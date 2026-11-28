@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T19:53:00Z",
+ "updated": "2026-11-28T20:46:23Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -3127,14 +3127,28 @@
    "providerKey": "kendoo",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://kendoo.com/games/zeus-power",
+    "from": "set by hand",
+    "at": "2026-11-28T20:46:22Z"
+   },
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-28-1954-kendoo-zeus-power"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-28T19:53:00Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-28-1954-kendoo-zeus-power",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/JQ1gp6ZjqWQW6r6HLxxd1C",
+     "completed": "2026-11-28T20:46:23Z",
+     "commit": "894adcd",
+     "started": "2026-11-28T19:53:00Z"
     }
    },
    "added": "2026-11-27T15:22:15Z",

@@ -1,0 +1,645 @@
+{
+ "run": "2026-11-28-1954-kendoo-zeus-power",
+ "game": "Zeus Power",
+ "started": "2026-11-28T19:54:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 145,
+  "components": 3232,
+  "spines": 67,
+  "fonts": 7
+ },
+ "units": [
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 8
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 4
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 9
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 15
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 12
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 16
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 17
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 3
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 16
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 1
+  }
+ ],
+ "measured": {
+  "brightness": 0.487,
+  "saturation": 0.743,
+  "contrast": 0.597,
+  "warm": 0.424,
+  "cool": 0.547,
+  "colourShare": 0.862,
+  "softEdge": 0.164,
+  "highlights": 0.145,
+  "palette": [
+   {
+    "hex": "#1d0933",
+    "share": 0.178,
+    "name": "black"
+   },
+   {
+    "hex": "#f9c310",
+    "share": 0.124,
+    "name": "gold"
+   },
+   {
+    "hex": "#5db8fb",
+    "share": 0.084,
+    "name": "blue"
+   },
+   {
+    "hex": "#f4fbfa",
+    "share": 0.079,
+    "name": "light cyan"
+   },
+   {
+    "hex": "#ef7109",
+    "share": 0.063,
+    "name": "orange"
+   },
+   {
+    "hex": "#411c70",
+    "share": 0.053,
+    "name": "dark purple"
+   },
+   {
+    "hex": "#fdec70",
+    "share": 0.042,
+    "name": "gold"
+   },
+   {
+    "hex": "#a6f1fd",
+    "share": 0.021,
+    "name": "light cyan"
+   }
+  ],
+  "hues": {
+   "blue": 0.263,
+   "orange": 0.184,
+   "purple": 0.159,
+   "yellow": 0.127
+  },
+  "lightFrom": {
+   "top": 165,
+   "right": 69,
+   "top-left": 38
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Typography": {
+   "brightness": 0.427,
+   "saturation": 0.822,
+   "contrast": 0.908,
+   "warm": 0.818,
+   "cool": 0.149,
+   "palette": [
+    {
+     "hex": "#5c0701",
+     "share": 0.285,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fbca08",
+     "share": 0.155,
+     "name": "gold"
+    },
+    {
+     "hex": "#0c0b13",
+     "share": 0.099,
+     "name": "black"
+    },
+    {
+     "hex": "#b80f01",
+     "share": 0.087,
+     "name": "red"
+    },
+    {
+     "hex": "#fefa41",
+     "share": 0.073,
+     "name": "gold"
+    },
+    {
+     "hex": "#fcfef9",
+     "share": 0.069,
+     "name": "light green"
+    },
+    {
+     "hex": "#e87b0b",
+     "share": 0.029,
+     "name": "orange"
+    },
+    {
+     "hex": "#fdf398",
+     "share": 0.026,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.655,
+   "saturation": 0.623,
+   "contrast": 0.091,
+   "warm": 0.61,
+   "cool": 0.067,
+   "palette": [
+    {
+     "hex": "#ef9006",
+     "share": 0.414,
+     "name": "orange"
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.265,
+     "name": "white"
+    },
+    {
+     "hex": "#e5547c",
+     "share": 0.083,
+     "name": "red"
+    },
+    {
+     "hex": "#fccb17",
+     "share": 0.076,
+     "name": "gold"
+    },
+    {
+     "hex": "#070110",
+     "share": 0.045,
+     "name": "black"
+    },
+    {
+     "hex": "#8874f6",
+     "share": 0.036,
+     "name": "blue"
+    },
+    {
+     "hex": "#35013b",
+     "share": 0.027,
+     "name": "black"
+    },
+    {
+     "hex": "#be3f11",
+     "share": 0.026,
+     "name": "orange"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.432,
+   "saturation": 0.732,
+   "contrast": 0.663,
+   "warm": 0.355,
+   "cool": 0.623,
+   "palette": [
+    {
+     "hex": "#1d0b3b",
+     "share": 0.231,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#5eb4fb",
+     "share": 0.114,
+     "name": "blue"
+    },
+    {
+     "hex": "#f4ba15",
+     "share": 0.109,
+     "name": "orange"
+    },
+    {
+     "hex": "#431d6f",
+     "share": 0.085,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#fde469",
+     "share": 0.048,
+     "name": "gold"
+    },
+    {
+     "hex": "#e2750f",
+     "share": 0.046,
+     "name": "orange"
+    },
+    {
+     "hex": "#edfbfe",
+     "share": 0.042,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#ca370a",
+     "share": 0.035,
+     "name": "red"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.61,
+   "saturation": 0.738,
+   "contrast": 0.579,
+   "warm": 0.541,
+   "cool": 0.406,
+   "palette": [
+    {
+     "hex": "#f7fdfb",
+     "share": 0.164,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#feef0a",
+     "share": 0.135,
+     "name": "gold"
+    },
+    {
+     "hex": "#13befe",
+     "share": 0.111,
+     "name": "cyan"
+    },
+    {
+     "hex": "#620e03",
+     "share": 0.095,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f05705",
+     "share": 0.063,
+     "name": "orange"
+    },
+    {
+     "hex": "#faa20b",
+     "share": 0.054,
+     "name": "orange"
+    },
+    {
+     "hex": "#140b0e",
+     "share": 0.036,
+     "name": "black"
+    },
+    {
+     "hex": "#1ff8fd",
+     "share": 0.028,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.292,
+   "saturation": 0.882,
+   "contrast": 0.398,
+   "warm": 0.445,
+   "cool": 0.539,
+   "palette": [
+    {
+     "hex": "#1e010e",
+     "share": 0.396,
+     "name": "black"
+    },
+    {
+     "hex": "#2c0358",
+     "share": 0.122,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#e85c0b",
+     "share": 0.08,
+     "name": "orange"
+    },
+    {
+     "hex": "#7bdffe",
+     "share": 0.065,
+     "name": "cyan"
+    },
+    {
+     "hex": "#800f06",
+     "share": 0.06,
+     "name": "dark red"
+    },
+    {
+     "hex": "#1662e7",
+     "share": 0.048,
+     "name": "blue"
+    },
+    {
+     "hex": "#f8f876",
+     "share": 0.036,
+     "name": "gold"
+    },
+    {
+     "hex": "#ecfcfa",
+     "share": 0.017,
+     "name": "light cyan"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.646,
+   "saturation": 0.708,
+   "contrast": 0.554,
+   "warm": 0.403,
+   "cool": 0.567,
+   "palette": [
+    {
+     "hex": "#18bafe",
+     "share": 0.177,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f4fafa",
+     "share": 0.143,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#feec1f",
+     "share": 0.083,
+     "name": "gold"
+    },
+    {
+     "hex": "#124ffe",
+     "share": 0.078,
+     "name": "blue"
+    },
+    {
+     "hex": "#f45507",
+     "share": 0.073,
+     "name": "orange"
+    },
+    {
+     "hex": "#faa50c",
+     "share": 0.065,
+     "name": "orange"
+    },
+    {
+     "hex": "#a0f4fe",
+     "share": 0.044,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#21f8ff",
+     "share": 0.038,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.466,
+   "saturation": 0.79,
+   "contrast": 0.502,
+   "warm": 0.411,
+   "cool": 0.524,
+   "palette": [
+    {
+     "hex": "#063490",
+     "share": 0.149,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0e7ecb",
+     "share": 0.136,
+     "name": "blue"
+    },
+    {
+     "hex": "#fdd820",
+     "share": 0.094,
+     "name": "gold"
+    },
+    {
+     "hex": "#f27909",
+     "share": 0.086,
+     "name": "orange"
+    },
+    {
+     "hex": "#941d0a",
+     "share": 0.073,
+     "name": "red"
+    },
+    {
+     "hex": "#0c0208",
+     "share": 0.058,
+     "name": "black"
+    },
+    {
+     "hex": "#5edafd",
+     "share": 0.047,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f4f9f9",
+     "share": 0.044,
+     "name": "light cyan"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.675,
+   "saturation": 0.607,
+   "contrast": 0.491,
+   "warm": 0.451,
+   "cool": 0.517,
+   "palette": [
+    {
+     "hex": "#f4f8f5",
+     "share": 0.25,
+     "name": "light green"
+    },
+    {
+     "hex": "#fe7e05",
+     "share": 0.155,
+     "name": "orange"
+    },
+    {
+     "hex": "#f6cc3a",
+     "share": 0.093,
+     "name": "gold"
+    },
+    {
+     "hex": "#12d5fb",
+     "share": 0.061,
+     "name": "cyan"
+    },
+    {
+     "hex": "#bbd1fd",
+     "share": 0.041,
+     "name": "light blue"
+    },
+    {
+     "hex": "#0527b1",
+     "share": 0.039,
+     "name": "blue"
+    },
+    {
+     "hex": "#fcf2a3",
+     "share": 0.036,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.691,
+   "saturation": 0.799,
+   "contrast": 0.486,
+   "warm": 0.802,
+   "cool": 0.197,
+   "palette": [
+    {
+     "hex": "#ff8f03",
+     "share": 0.385,
+     "name": "orange"
+    },
+    {
+     "hex": "#ffdd09",
+     "share": 0.174,
+     "name": "gold"
+    },
+    {
+     "hex": "#fdfff6",
+     "share": 0.126,
+     "name": "light green"
+    },
+    {
+     "hex": "#0b5efb",
+     "share": 0.092,
+     "name": "blue"
+    },
+    {
+     "hex": "#fff583",
+     "share": 0.07,
+     "name": "light gold"
+    },
+    {
+     "hex": "#ffec3c",
+     "share": 0.035,
+     "name": "gold"
+    },
+    {
+     "hex": "#fd401c",
+     "share": 0.033,
+     "name": "red"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.739,
+   "saturation": 0.381,
+   "contrast": 0.302,
+   "warm": 0.318,
+   "cool": 0.253,
+   "palette": [
+    {
+     "hex": "#fefefe",
+     "share": 0.569,
+     "name": "light purple"
+    },
+    {
+     "hex": "#fdf409",
+     "share": 0.091,
+     "name": "gold"
+    },
+    {
+     "hex": "#140211",
+     "share": 0.084,
+     "name": "black"
+    },
+    {
+     "hex": "#5a1003",
+     "share": 0.055,
+     "name": "dark red"
+    },
+    {
+     "hex": "#2c0e62",
+     "share": 0.035,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#971504",
+     "share": 0.021,
+     "name": "red"
+    },
+    {
+     "hex": "#ec1803",
+     "share": 0.018,
+     "name": "red"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 28 Nov 2026, alone (no sub-reviewers), from this run's 101 contact sheets, the motion sheets of the main rigs, the 66 frames drawn from the skeletons and the real game screens of a played free-play session. Measured figures come from tools/measure.py and are labelled as measured.",
+  "summary": "Zeus as a storm of blue electricity against a violet-and-gold sunset colonnade: cool cyan lightning for the god and his value orbs, hot gold for his fist, the temple and every title, on a 5x4 board of painted Olympian creatures and chrome-violet royals.",
+  "style": "Stylised 3D-look digital painting in the current mobile-slot manner. The hero is Zeus himself, painted as a portrait of blue-white hair and beard under a gold crown; the picture symbols are mythic beasts and treasures (eagle, Pegasus, trophy, lightning coin) on coloured square tiles; the royals are chrome-violet letters; the scene is a symmetrical colonnade painted as one matte picture.",
+  "rendering": "Smooth render-like gradients with hard specular highlights on gold and chrome, no outlines. Electricity, fire, rays and rings are separate frame sequences on additive slots, not painted into the objects (inference from the blend modes and the sheets). Zeus's head and fist are cut into many pieces (117 and 219 parts) so hair, beard and fingers move.",
+  "colour": "Measured over the game's own art: near-black violet #1d0933 is 18% of all pixels, then gold #f9c310 (12%), blue #5db8fb (8%), light cyan #f4fbfa (8%), orange #ef7109 (6%) and dark purple #411c70 (5%). Read: two temperatures carry the game, cool electric blue-cyan for Zeus and the value orbs and warm gold-orange for the fist, temple, titles and fire; the base backdrop is a violet sunset (bg_horiz_main #260f4c 33%, #511f65 25%), the reels a deep violet (#300153 93%), and the backdrop is recoloured blue for free spins and blue or orange for the bonus. Jackpots are coded by colour: ROYAL gold, GRAND red, MAJOR magenta, MIDI blue, MINOR teal, MINI green.",
+  "lighting": "Self-lit effects do most of the lighting: Zeus's eyes and hair glow, the orbs are plasma, the fist is rim-lit in violet. The backdrop is back-lit from a bright horizon at the centre, behind the reels, with the columns in silhouette. Objects are top-lit with strong speculars (measured light direction mostly from the top, then the right).",
+  "ambience": "Charged and heavenly: a god's storm at sunset in a temple open to the sky. The base game is warm violet and gold; the bonus turns the screen to night blue with blue fire torches on the board; the big wins are THUNDER, FLASH, STORM, DIVINE and MYTHIC.",
+  "shapes": "Round masses (orbs, coins, the power wheel and its six windows), the clenched fist, jagged lightning bolts repeated in the logo, the plate ends, the coin, the cup and the row panels; square symbol tiles; tall columns framing the centre.",
+  "materials": "Polished gold (crown, fist at level 6, temple, cup, frames), violet chrome (fist at level 1, the royals), green enamel, feathers and horse hair, painted marble and cloud, plasma and electricity.",
+  "typography": "Display words are drawn art in heavy rounded capitals with a stroke and extrusion: the logo (jagged gold ZEUS over violet-white POWER), FREE SPINS, BONUS GAME, THUNDER WIN and its tier words, NICE, GREAT, CHANCE, GAMBLE and the jackpot names. Numbers come in seven bitmap fonts of one rounded numeral, mostly gold on dark red. Seven font files are embedded: League Spartan, Myriad Pro and Carlito Bold (game) and Gilroy (Kendoo's game runner).",
+  "motion": "67 Spine 3.8.99 skeletons with 399 animations; 66 drawn here, the other (main_ctrl_reel) holds no picture. The fist has six power levels with idle, impact and evolution animations, its lightning arms lengthening level by level; Zeus's head sways hair and beard; the orbs turn as 30-frame plasma loops; a full figure of Zeus made of lightning rises over the board when the bonus starts (seen in play). Effects are frame sequences (fire frames, electric arcs, shock rings).",
+  "variants": "The backdrop exists in four colours (base, free spins, bonus blue, bonus orange) and two orientations; the lightning Zeus in blue and gold; reel torches and cell glows in blue and orange; the orb in a value and a jackpot version; eight big-win tiers.",
+  "construction": "Kendoo's usual build (the same as 4 Gold Carts and Locomotoro): one Spine 3.8 JSON skeleton per moving thing with its own atlas, TexturePacker sheets for loose sprites, bitmap fonts for numbers, whole-picture backdrops. Big pieces are cut into many small parts and pieces are reused across rigs (the fist hand pieces appear in the collector orb, the start strike and the feature cards).",
+  "consistency": "High: one blue-versus-gold rule runs through every symbol, effect and title, and the jackpot colours repeat on plates, titles and orbs. The royals' violet chrome ties to the reel colour. The weakest link is the generic slot vocabulary: the backdrop and the beasts are competent but not distinctive.",
+  "takeaways": [
+   "Split the theme into two energies and keep to them: here blue lightning is Zeus and his orbs, gold fire is his fist, temple and titles, so a player reads what pays at a glance.",
+   "Give the mascot levels instead of new screens: the fist's six power states (violet to gold, longer lightning) say the bonus is building.",
+   "Make the big moment a full figure: the god appears whole, drawn only in light, for the bonus trigger; a light figure is cheap to animate and reads at any size.",
+   "Recolour one backdrop per mode (sunset, night blue, bonus blue, bonus orange) rather than painting new scenes.",
+   "Colour-code jackpots and repeat the code on plates, titles and orbs.",
+   "Kendoo reuses its rigs and runner from game to game (gamble, shop, fonts, runner UI); a studio pipeline can do the same and spend the art budget on the hero and the symbols."
+  ]
+ },
+ "screens": [
+  {
+   "file": "base-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The game as it opens after the start card: the ZEUS POWER logo under the violet fist, the six jackpot plates (Royal 10,000.00, Grand 1,000.00, Major 80.00, Midi 40.00, Minor 20.00, Mini 10.00 at bet 1.00) at the left, Zeus stacked on reel 2, blue lightning orbs with values and MAJOR on reel 1, the sunset colonnade behind the 5x4 reels."
+  }
+ ]
+}
