@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T18:25:16Z",
+ "updated": "2026-11-28T19:52:20Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -3081,19 +3081,35 @@
   },
   {
    "id": "kendoo-locomoto",
-   "name": "Locomoto",
+   "name": "Locomotoro",
    "provider": "Kendoo",
    "providerKey": "kendoo",
    "type": "slot",
-   "aliases": [],
-   "demo": null,
+   "aliases": [
+    "Locomoto"
+   ],
+   "demo": {
+    "url": "https://kendoo.com/games/locomotoro",
+    "from": "set by hand",
+    "at": "2026-11-28T19:52:12Z"
+   },
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-28-1826-kendoo-locomotoro"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-28T18:25:16Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-28-1826-kendoo-locomotoro",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/SGeZZ41QDaks8CpsUsT1GC",
+     "completed": "2026-11-28T19:52:12Z",
+     "commit": "c8c1379",
+     "started": "2026-11-28T18:25:16Z"
     }
    },
    "added": "2026-11-27T15:22:15Z",

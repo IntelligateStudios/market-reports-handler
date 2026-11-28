@@ -1,0 +1,625 @@
+{
+ "run": "2026-11-28-1826-kendoo-locomotoro",
+ "game": "Locomotoro",
+ "started": "2026-11-28T18:26:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 173,
+  "components": 3754,
+  "spines": 74,
+  "fonts": 7
+ },
+ "units": [
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 11
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 12
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 9
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 13
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 3
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 19
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 12
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 19
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 5
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 3
+  }
+ ],
+ "measured": {
+  "brightness": 0.405,
+  "saturation": 0.766,
+  "contrast": 0.421,
+  "warm": 0.693,
+  "cool": 0.272,
+  "colourShare": 0.775,
+  "softEdge": 0.208,
+  "highlights": 0.126,
+  "palette": [
+   {
+    "hex": "#260a15",
+    "share": 0.268,
+    "name": "black"
+   },
+   {
+    "hex": "#dc850b",
+    "share": 0.131,
+    "name": "orange"
+   },
+   {
+    "hex": "#fc3604",
+    "share": 0.11,
+    "name": "red"
+   },
+   {
+    "hex": "#392680",
+    "share": 0.082,
+    "name": "blue"
+   },
+   {
+    "hex": "#f9e115",
+    "share": 0.063,
+    "name": "gold"
+   },
+   {
+    "hex": "#fbf3e5",
+    "share": 0.06,
+    "name": "light orange"
+   },
+   {
+    "hex": "#6c1606",
+    "share": 0.044,
+    "name": "dark red"
+   },
+   {
+    "hex": "#311747",
+    "share": 0.017,
+    "name": "dark purple"
+   }
+  ],
+  "hues": {
+   "orange": 0.38,
+   "red": 0.234,
+   "yellow": 0.165,
+   "purple": 0.107
+  },
+  "lightFrom": {
+   "top": 249,
+   "bottom": 104,
+   "top-right": 102
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Typography": {
+   "brightness": 0.447,
+   "saturation": 0.812,
+   "contrast": 0.882,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#4b0407",
+     "share": 0.243,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fbe725",
+     "share": 0.169,
+     "name": "gold"
+    },
+    {
+     "hex": "#cd1615",
+     "share": 0.138,
+     "name": "red"
+    },
+    {
+     "hex": "#831313",
+     "share": 0.112,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fcf0ae",
+     "share": 0.095,
+     "name": "light gold"
+    },
+    {
+     "hex": "#eaad1e",
+     "share": 0.073,
+     "name": "orange"
+    },
+    {
+     "hex": "#9e5222",
+     "share": 0.057,
+     "name": "brown"
+    },
+    {
+     "hex": "#f5d470",
+     "share": 0.027,
+     "name": "gold"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.203,
+   "saturation": 0.794,
+   "contrast": 0.249,
+   "warm": 0.433,
+   "cool": 0.535,
+   "palette": [
+    {
+     "hex": "#260a16",
+     "share": 0.514,
+     "name": "black"
+    },
+    {
+     "hex": "#3a2881",
+     "share": 0.164,
+     "name": "blue"
+    },
+    {
+     "hex": "#d08307",
+     "share": 0.13,
+     "name": "orange"
+    },
+    {
+     "hex": "#8a2e04",
+     "share": 0.102,
+     "name": "brown"
+    },
+    {
+     "hex": "#e9ce0f",
+     "share": 0.033,
+     "name": "gold"
+    },
+    {
+     "hex": "#2f1448",
+     "share": 0.028,
+     "name": "dark purple"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.337,
+   "saturation": 0.841,
+   "contrast": 0.457,
+   "warm": 0.954,
+   "cool": 0.011,
+   "palette": [
+    {
+     "hex": "#2f070a",
+     "share": 0.49,
+     "name": "black"
+    },
+    {
+     "hex": "#f2be0c",
+     "share": 0.129,
+     "name": "gold"
+    },
+    {
+     "hex": "#ff1404",
+     "share": 0.092,
+     "name": "red"
+    },
+    {
+     "hex": "#fcf619",
+     "share": 0.027,
+     "name": "gold"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.616,
+   "saturation": 0.759,
+   "contrast": 0.619,
+   "warm": 0.972,
+   "cool": 0.019,
+   "palette": [
+    {
+     "hex": "#fc3004",
+     "share": 0.195,
+     "name": "red"
+    },
+    {
+     "hex": "#fdea26",
+     "share": 0.179,
+     "name": "gold"
+    },
+    {
+     "hex": "#f9efdd",
+     "share": 0.131,
+     "name": "light orange"
+    },
+    {
+     "hex": "#eb7b0a",
+     "share": 0.117,
+     "name": "orange"
+    },
+    {
+     "hex": "#9e330a",
+     "share": 0.086,
+     "name": "brown"
+    },
+    {
+     "hex": "#fced94",
+     "share": 0.059,
+     "name": "light gold"
+    },
+    {
+     "hex": "#470606",
+     "share": 0.044,
+     "name": "dark red"
+    },
+    {
+     "hex": "#e2b196",
+     "share": 0.037,
+     "name": "orange"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.55,
+   "saturation": 0.708,
+   "contrast": 0.65,
+   "warm": 0.88,
+   "cool": 0.088,
+   "palette": [
+    {
+     "hex": "#fa2e06",
+     "share": 0.182,
+     "name": "red"
+    },
+    {
+     "hex": "#f9eedf",
+     "share": 0.17,
+     "name": "light orange"
+    },
+    {
+     "hex": "#e4b69b",
+     "share": 0.1,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ffed0f",
+     "share": 0.092,
+     "name": "gold"
+    },
+    {
+     "hex": "#560207",
+     "share": 0.087,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fef450",
+     "share": 0.038,
+     "name": "gold"
+    },
+    {
+     "hex": "#420250",
+     "share": 0.023,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#142c00",
+     "share": 0.019,
+     "name": "black"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.485,
+   "saturation": 0.757,
+   "contrast": 0.461,
+   "warm": 0.654,
+   "cool": 0.222,
+   "palette": [
+    {
+     "hex": "#fc3a08",
+     "share": 0.133,
+     "name": "red"
+    },
+    {
+     "hex": "#f8b211",
+     "share": 0.123,
+     "name": "orange"
+    },
+    {
+     "hex": "#fcf8f4",
+     "share": 0.121,
+     "name": "light orange"
+    },
+    {
+     "hex": "#350964",
+     "share": 0.077,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#650c05",
+     "share": 0.07,
+     "name": "dark red"
+    },
+    {
+     "hex": "#17030f",
+     "share": 0.043,
+     "name": "black"
+    },
+    {
+     "hex": "#e5780c",
+     "share": 0.043,
+     "name": "orange"
+    },
+    {
+     "hex": "#e2b79a",
+     "share": 0.037,
+     "name": "orange"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.553,
+   "saturation": 0.868,
+   "contrast": 0.574,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#ff3903",
+     "share": 0.586,
+     "name": "red"
+    },
+    {
+     "hex": "#fe8910",
+     "share": 0.11,
+     "name": "orange"
+    },
+    {
+     "hex": "#fff581",
+     "share": 0.078,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fece14",
+     "share": 0.074,
+     "name": "gold"
+    },
+    {
+     "hex": "#fffee4",
+     "share": 0.06,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fef623",
+     "share": 0.046,
+     "name": "gold"
+    },
+    {
+     "hex": "#ffa64b",
+     "share": 0.022,
+     "name": "orange"
+    },
+    {
+     "hex": "#fee051",
+     "share": 0.021,
+     "name": "gold"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.525,
+   "saturation": 0.762,
+   "contrast": 0.6,
+   "warm": 0.809,
+   "cool": 0.115,
+   "palette": [
+    {
+     "hex": "#f6b512",
+     "share": 0.134,
+     "name": "orange"
+    },
+    {
+     "hex": "#f36607",
+     "share": 0.133,
+     "name": "orange"
+    },
+    {
+     "hex": "#fceb51",
+     "share": 0.12,
+     "name": "gold"
+    },
+    {
+     "hex": "#fd1901",
+     "share": 0.071,
+     "name": "red"
+    },
+    {
+     "hex": "#17110e",
+     "share": 0.071,
+     "name": "black"
+    },
+    {
+     "hex": "#fdfae6",
+     "share": 0.034,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fbf1a6",
+     "share": 0.032,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.664,
+   "saturation": 0.631,
+   "contrast": 0.511,
+   "warm": 0.995,
+   "cool": 0.004,
+   "palette": [
+    {
+     "hex": "#fceed6",
+     "share": 0.23,
+     "name": "light orange"
+    },
+    {
+     "hex": "#f8cd8a",
+     "share": 0.216,
+     "name": "light orange"
+    },
+    {
+     "hex": "#fd2802",
+     "share": 0.111,
+     "name": "red"
+    },
+    {
+     "hex": "#f8af1a",
+     "share": 0.103,
+     "name": "orange"
+    },
+    {
+     "hex": "#ea6b0b",
+     "share": 0.098,
+     "name": "orange"
+    },
+    {
+     "hex": "#a2410e",
+     "share": 0.079,
+     "name": "brown"
+    },
+    {
+     "hex": "#591a09",
+     "share": 0.067,
+     "name": "dark red"
+    },
+    {
+     "hex": "#feef3f",
+     "share": 0.058,
+     "name": "gold"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.656,
+   "saturation": 0.622,
+   "contrast": 0.091,
+   "warm": 0.609,
+   "cool": 0.068,
+   "palette": [
+    {
+     "hex": "#ef9106",
+     "share": 0.412,
+     "name": "orange"
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.266,
+     "name": "white"
+    },
+    {
+     "hex": "#e5547c",
+     "share": 0.084,
+     "name": "red"
+    },
+    {
+     "hex": "#fccb17",
+     "share": 0.077,
+     "name": "gold"
+    },
+    {
+     "hex": "#070110",
+     "share": 0.045,
+     "name": "black"
+    },
+    {
+     "hex": "#8874f6",
+     "share": 0.036,
+     "name": "blue"
+    },
+    {
+     "hex": "#35013b",
+     "share": 0.027,
+     "name": "black"
+    },
+    {
+     "hex": "#be3f11",
+     "share": 0.026,
+     "name": "orange"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 28 Nov 2026, alone (no sub-reviewers), from this run's 106 contact sheets, the motion sheets of the main rigs, the 70 frames drawn from the skeletons and 33 real game screens of a played free-play session. Measured figures come from tools/measure.py and are labelled as measured.",
+  "summary": "A golden bull fused with a steam locomotive charges out of a violet desert night over a dark red reel board: hot gold, fire and red against cool purple, with western props on the reels and a riveted gold vault for the bonus.",
+  "style": "Stylised 3D-look digital painting with a comic, heroic edge. The hero is a sculpted gold object (the bull-headed locomotive), the one figure on the reels is a cartoon bull outlaw, the picture symbols are western props (hat, boots, lasso, money bag, wanted poster) painted as polished collectables, and the scene is a theatre set of flat mesa and cloud layers.",
+  "rendering": "Smooth render-like gradients with hard specular highlights on all metal, no outlines. Fire, glow, smoke and sparks are separate frame sequences on additive slots rather than painted into objects (inference from the blend modes and the sheets). Backdrops are soft blurred gradients; letters are bevelled with a dark extrusion.",
+  "colour": "Measured over the game's own art: near-black maroon #260a15 is 26% of all pixels, then orange #dc850b (13%), red #fc3604 (11%), blue-violet #392680 (8%), gold #f9e115 (6%) and light cream #fbf3e5 (6%). Read: the base scene is cool violet and blue (bg_main_game #351d5c 74%), everything that pays or acts is hot gold, orange and red, and the bonus turns the whole screen gold (vault wall #cf8303 45%). Jackpots are coded green (Mini), blue (Minor), purple (Major) and red (Grand).",
+  "lighting": "The light comes from the gold and the fire: the locomotive's eyes glow red, flames lick its base at higher levels, the Wild is lit from inside its coal, and the bonus vault is lit by a central burst. Objects are top- and top-left-lit with strong speculars; the night scene has a low cool glow on the horizon.",
+  "ambience": "Loud, hot and charging: a runaway train through a western night. The base game is moody violet with fire in front; the Toro Bonus is a closed gold vault; the big win screens are pure fire and coins.",
+  "shapes": "Heavy rounded masses (the bull head, coins, bell), long curling horns repeated on the logo, the Green Light symbol, the VIP Express title and the bonus gate head; square symbol tiles; rectangular glass bars for locked rows; circles for coins and jackpots.",
+  "materials": "Polished gold (locomotive, coins, gate, bell), lacquered enamel plates, leather and felt on the props, cloth bag and paper notes, coal and lava on the Wild, riveted brass plates in the vault, steam and fire.",
+  "typography": "Display words are drawn art in one family of heavy rounded capitals with a stroke and extrusion: the logo, LOCO SPINS, TORO BONUS, VIP EXPRESS, NICE, GREAT, LOCO WIN, BRAVO, RAGING!, RAMPAGE!, STAMPEDE! and the jackpot words. Numbers come in 11 bitmap fonts of one rounded numeral, coloured per use. Seven font files are embedded: League Spartan and Myriad Pro (game), Gilroy (Kendoo's game runner), and Carlito Bold.",
+  "motion": "74 Spine 3.8.99 skeletons; 70 drawn here, the other four (ctrl_coin_piles, translate_fake_collect, main_ctrl_reel, shaker_events) hold no pictures. The bull-train has idle, impact, anticipation, award and level-up animations for four power levels; the fire trail rig has 945 animations, one per path. Every symbol has its own rig with a win animation; the special symbols add fall, idle, add and unlock animations.",
+  "variants": "The bull-train in four power levels (bigger horns, red-hot head, flames); bonus coins in four skins (cash, Mini, Minor, Major); the base and Loco Spins scenes as one set of layers recoloured violet or red; landscape and portrait versions of every popup; a second money bag with silver coins (sym8_en_soc).",
+  "construction": "173 pictures hold 3,754 named sprites in 153 frame sequences (2,729 frames). Each skeleton has its own small atlas; loose sprites sit in TexturePacker sheets by game state. Symbols are about 140x120 px; backdrops are 1860x2144 px soft gradients (portrait size).",
+  "consistency": "High. One gold, one lettering family, one numeral, one fire treatment and the horn motif across logo, symbols and titles. The pieces outside it are Kendoo's shared runner buttons and the shared gamble and shop rigs.",
+  "takeaways": [
+   "Fuse the theme into one hero object: here the bull and the locomotive are one golden sculpture, and the logo, the Green Light symbol, the gate and the VIP title all repeat its horns.",
+   "Give the hero levels: four power states of the same rig (horn size, heat, flames) tell the player the feature is building without new screens.",
+   "Keep the scene cool and the money hot: a violet night behind, gold, orange and red for everything that pays.",
+   "Build effects as reusable sequences on additive slots (fire frames, rings, bursts, trails); one fire kit serves the Wild, the frames, the anticipation and the big wins.",
+   "Recolour rather than redraw: the free spins scene is the base scene's layers in red.",
+   "Code jackpots by colour everywhere (green, blue, purple, red) on plates, coins and words."
+  ]
+ },
+ "screens": [
+  {
+   "file": "base-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The game as it opens: LOCOMO TORO logo and the four jackpot plates (Grand 1,000.00, Major 80.00, Minor 30.00, Mini 10.00 at bet 1.00) at the left, the golden bull-train breaking out of the top over the 5x3 reels, purple mesas behind, gold coin heaps either side."
+  }
+ ]
+}
