@@ -1,290 +1,706 @@
 {
  "igt-cash-eruption": {
+  "loading": {
+   "file": "igt-cash-eruption-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro.webp",
+   "caption": "Intro panel over the temple hall: 6+ fireballs = BONUS, three Lucky 7s beside four full-reel wilds PAYS 1000x TOTAL BET, 3+ volcano symbols = FREE SPINS; stone close button top right, DON'T SHOW AGAIN tick box.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "igt-cash-eruption-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-25-1658-igt-cash-eruption/game-screens/01-main.webp",
+   "caption": "Base game at rest: the logo between the four prize meters (Grand red, Minor green, Major pink, Mini cyan), 5 reels of 3 rows on teal cells, the orange bet-panel tab on the left, the green spin button on the right, torches at both sides, TOTAL BET 1.20, WIN, BALANCE 1000.00.",
+   "label": null
+  },
+  "play": {
+   "file": "igt-cash-eruption-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/base-01-spin.webp",
+   "caption": "Reels landing in the base game, GOOD LUCK! in the win field, the spin button grey.",
+   "label": null
+  },
   "game": [
    {
     "file": "igt-cash-eruption-game.webp",
     "width": 240,
     "height": 135,
-    "from": "art file",
-    "component": "bgd/bgd"
+    "source": "bgd/bgd",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "igt-cash-eruption-reels.webp",
    "width": 44,
    "height": 120,
-   "from": "art file",
-   "component": "reel_background_spritesheet/reel_back_1"
+   "source": "reel_background_spritesheet/reel_back_1",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "lnw-huff-n-even-more-puff-grand": {
+  "loading": {
+   "file": "lnw-huff-n-even-more-puff-grand-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-loading-end.png",
+   "caption": "End of loading: the logo on its soap bubbles over the blurred avenue, a reel sample full of gold hard hats with the caption '6 OR MORE \u2026 TRIGGERS THE FREE SPINS FEATURE!', the Light & Wonder mark and CLICK ANYWHERE TO CONTINUE over the full load bar.",
+   "label": null
+  },
+  "rest": {
+   "file": "lnw-huff-n-even-more-puff-grand-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1842-lnw-huff-n-even-more-puff-grand/game-screens/01-base-at-rest.png",
+   "caption": "Base game at rest, 1280x720: six jackpot plaques down the left (ULTRA $20,000, SUPER $15,000, GRAND $10,000, MAJOR $2,000, MINOR $200.00, MINI $40.00), BUY PASS, the 5x3 reels on a see-through dark window with the two-ring prize wheel turning behind it, the wooden sign above reading SUPER MANSIONS FEATURE, the logo top right, the spin, autoplay and bet controls right. The wolf's tail swishes across the bottom-left symbol. Balance $1,000.00, Bet $2.00.",
+   "label": null
+  },
+  "play": {
+   "file": "lnw-huff-n-even-more-puff-grand-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/02-base-ultra-palaces-sign.png",
+   "caption": "The same board a little later: the sign above the wheel has rolled to ULTRA PALACES FEATURE, the outer wheel shows UPGRADE and SUPER wedges, and the wolf's tail is at the lower left edge of the reels.",
+   "label": null
+  },
   "game": [
    {
     "file": "lnw-huff-n-even-more-puff-grand-game.webp",
     "width": 150,
     "height": 150,
-    "from": "art file",
-    "component": "background/bg_basegame"
+    "source": "background/bg_basegame",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "lnw-huff-n-even-more-puff-grand-reels.webp",
    "width": 160,
    "height": 94,
-   "from": "art file",
-   "component": "basegame/reel_frame"
+   "source": "basegame/reel_frame",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "igt-triple-cash-eruption": {
+  "loading": {
+   "file": "igt-triple-cash-eruption-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/intro-01-loading.webp",
+   "caption": "Loading: the TRIPLE CASH ERUPTION logo over a burning globe above the crater, the provider's mark, the progress bar and the sound question.",
+   "label": null
+  },
+  "rest": {
+   "file": "igt-triple-cash-eruption-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1019-igt-triple-cash-eruption/game-screens/main-01-base-at-rest.webp",
+   "caption": "Base game: 5 reels of 3 rows on teal cells in the temple; the three volcanoes MULTIPLIER, COLLECT, DOUBLE above; GRAND 2000.00, MAJOR 200.00, MINOR 50.00, MINI 20.00 at the left; BONUS BUY, spin, auto spin and bet controls at the right; BALANCE 1000.00, BET 2.00.",
+   "label": null
+  },
+  "play": {
+   "file": "igt-triple-cash-eruption-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/base-02-spin-landing.webp",
+   "caption": "Reels landing with a red fireball on reel 5.",
+   "label": null
+  },
   "game": [
    {
     "file": "igt-triple-cash-eruption-game.webp",
     "width": 217,
     "height": 150,
-    "from": "art file",
-    "component": "default_land_landscape_webp80_jpg-0/baseGameBg"
+    "source": "default_land_landscape_webp80_jpg-0/baseGameBg",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "igt-triple-cash-eruption-reels.webp",
    "width": 160,
    "height": 82,
-   "from": "screen",
-   "component": null
+   "source": "runs/2026-11-26-1019-igt-triple-cash-eruption/game-screens/main-01-base-at-rest.webp",
+   "caption": "reel grid, from the screen",
+   "label": "screen"
   }
  },
  "igt-cleopatra": {
+  "loading": {
+   "file": "igt-cleopatra-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-loading.webp",
+   "caption": "Loading picture on black: Cleopatra's eyes and gold headdress above the red and gold logo, lotus flowers at the corners, the IGT mark, a loading bar and the plain 'Would you like sound?' box (No, Yes).",
+   "label": null
+  },
+  "rest": {
+   "file": "igt-cleopatra-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1045-igt-cleopatra/game-screens/01-main.webp",
+   "caption": "Base game at rest: the logo on the cornice of a gold and red-brown cabinet, 5 reels of 3 rows on cream cells, ten coloured payline beads down each side, lotus boat-prow ends, the meter bar (Lines 20, Line Bet 1.00, Total Bet 20.00, round gold spin button, Win, Balance 200.00, autospin) over a purple sky with pink temple columns.",
+   "label": null
+  },
+  "play": {
+   "file": "igt-cleopatra-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/02-line-win-kings.webp",
+   "caption": "A line win in the base game: three K cells lit and framed in the line's colour with a straight line to the bead, the amount 5.00 in a black tag under the third; every other cell greyed; WIN 10.00 in green.",
+   "label": null
+  },
   "game": [
    {
     "file": "igt-cleopatra-game.webp",
     "width": 240,
     "height": 135,
-    "from": "art file",
-    "component": "backgroundBasegame/backgroundBasegame"
+    "source": "backgroundBasegame/backgroundBasegame",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "igt-cleopatra-reels.webp",
    "width": 160,
    "height": 105,
-   "from": "art file",
-   "component": "frameII/reelsFrameBasegameBG"
+   "source": "frameII/reelsFrameBasegameBG",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "octoplay-fire-rail-express-hold-and-win": {
+  "loading": {
+   "file": "octoplay-fire-rail-express-hold-and-win-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro.webp",
+   "caption": "Intro: the gold and purple locomotive in steam between a red-to-yellow fire field and purple postcards, eight jackpot coins (MINI, MINOR, MAJOR, GRAND) around it, the FIRE RAIL EXPRESS ticket logo and the shell's START button.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-fire-rail-express-hold-and-win-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1556-octoplay-fire-rail-express-hold-win/game-screens/02-main.webp",
+   "caption": "Base game: 3x3 reels in a gold frame on near-black, the four jackpot plaques (GRAND 500x, MAJOR 100x, MINOR 30x, MINI 15x), the ticket logo, the locomotive on a pile of coins, fire field left and purple postcards right; the shell's menu, autoplay, stake, BUY FEATURE and spin buttons.",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-fire-rail-express-hold-and-win-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/04-base-02-wild-reel.webp",
+   "caption": "The middle reel filled with three flaming WILD words between lemons and cherries.",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-fire-rail-express-hold-and-win-game.webp",
     "width": 240,
     "height": 135,
-    "from": "screen",
-    "component": null
+    "source": "runs/2026-11-26-1556-octoplay-fire-rail-express-hold-win/game-screens/02-main.webp",
+    "caption": "game background, from the screen",
+    "label": "screen"
    }
   ],
   "reels": {
    "file": "octoplay-fire-rail-express-hold-and-win-reels.webp",
    "width": 99,
    "height": 120,
-   "from": "art file",
-   "component": "main-90-100-4096-0/slotBgNormal"
+   "source": "main-90-100-4096-0/slotBgNormal",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "ags-capital-gains": {
+  "loading": {
+   "file": "ags-capital-gains-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-loading.webp",
+   "caption": "Loading screen: three feature cards on the dark banknote ground. CASH VAULT FEATURE (two gold vault doors), MONEY CHARGE JACKPOTS (a grid of green value discs in lightning-blue cells), FREE SPINS BONUS (the gold spinner showing 15 and 200), with the PowerXStream mark, '243 ways to win' and the gold progress bar under the logo.",
+   "label": null
+  },
+  "rest": {
+   "file": "ags-capital-gains-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1037-ags-capital-gains/game-screens/01-main.webp",
+   "caption": "Base game at rest: the Money Charge Jackpots title and the four meters (Grand 10,000, Major 500, Minor 50, Mini 10) on the left with blue lightning at their corners, the Capital Gains logo above a black 5x3 reel window with a green edge, the flat green banknote ground, and the dark console below.",
+   "label": null
+  },
+  "play": {
+   "file": "ags-capital-gains-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-spin-landed.webp",
+   "caption": "A landed spin with no win: every symbol at rest on black; high symbols on their own coloured tiles (gold bars on blue, notes on purple, coins on green), the money bag and the letters free-standing, WILD top right.",
+   "label": null
+  },
   "game": [
    {
     "file": "ags-capital-gains-game.webp",
     "width": 240,
     "height": 135,
-    "from": "art file",
-    "component": "base_background_ls-2.25x/base_background_ls-2.25x"
+    "source": "base_background_ls-2.25x/base_background_ls-2.25x",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "ags-capital-gains-reels.webp",
    "width": 160,
    "height": 88,
-   "from": "art file",
-   "component": "matrix_0-1x/MatrixBackground-reel_background"
+   "source": "matrix_0-1x/MatrixBackground-reel_background",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "lnw-huff-n-puff-money-mansion": {
+  "loading": {
+   "file": "lnw-huff-n-puff-money-mansion-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-loading-jackpots.png",
+   "caption": "Loading screen, first card: the four jackpot words GRAND, MAJOR, MINOR and MINI stacked with sparkles, the caption WIN MULTIPLE JACKPOTS!, the logo over the garden, the Light & Wonder mark and the load bar on the green strip.",
+   "label": null
+  },
+  "rest": {
+   "file": "lnw-huff-n-puff-money-mansion-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-27-0457-lnw-huff-n-puff-money-mansion/game-screens/03-base-at-rest.png",
+   "caption": "Base game at rest, 1280x720, by day: the mansion's front fills the screen behind the 5x3 reels, five gold-zone prize plates on its roof (x3750, x4000, x750, x2500, x1250), dimmer plates showing through the reel window, a hard-hat top over each reel, four jackpot plaques down the left (GRAND $10,000, MAJOR $2,000, MINOR $200, MINI $40), the logo top right, spin, autoplay and bet controls right, menu and turbo bottom left. Balance $1,000.00, Bet $2.00.",
+   "label": null
+  },
+  "play": {
+   "file": "lnw-huff-n-puff-money-mansion-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/05-base-hard-hats.png",
+   "caption": "Five hard hats on the reels, two high on reel 1 and on reel 2 and one on reel 3, each on its glowing dotted backing and overflowing its cell; the boss pig stacked on reels 4 and 5. Six hats are needed for free spins.",
+   "label": null
+  },
   "game": [
    {
     "file": "lnw-huff-n-puff-money-mansion-game.webp",
     "width": 150,
     "height": 150,
-    "from": "art file",
-    "component": "background/MM_day_bg"
+    "source": "background/MM_day_bg",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "lnw-huff-n-puff-money-mansion-reels.webp",
    "width": 160,
    "height": 105,
-   "from": "art file",
-   "component": "basegame/darkpatch"
+   "source": "basegame/darkpatch",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "igt-money-gong-emperor": {
+  "loading": {
+   "file": "igt-money-gong-emperor-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-preloader.webp",
+   "caption": "Preloader: the logo MONEY GONG EMPEROR in bevelled gold on a gold coin with cloud scrolls, on a red ground of wave scales inside a ring of red cloud ornaments; PlayDigital IGT mark and an orange loading bar.",
+   "label": null
+  },
+  "rest": {
+   "file": "igt-money-gong-emperor-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-1846-igt-money-gong-emperor/game-screens/02-main.webp",
+   "caption": "Base game at rest: the logo top left over the gold gong in its ring of firecrackers, 5 reels of 3 rows in a gold scroll frame with 243 WAYS plaques and red tassels, the Grand, Major, Maxi, Minor and Mini meters and the yellow Money Gong Prize meter between two gold pots (6 and 12 BONUS SPINS), round spin, auto and bet buttons on the right.",
+   "label": null
+  },
+  "play": {
+   "file": "igt-money-gong-emperor-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/05-spin-money-balls.webp",
+   "caption": "Reels landed: two green money balls with gold values 0.08 and 0.05 on reel 2, among red brush-stroke royals (10, Q, K, A), a gold lantern on teal, a gold tree on blue and gold drums on purple. No win on this spin.",
+   "label": null
+  },
   "game": [
    {
     "file": "igt-money-gong-emperor-game.webp",
     "width": 240,
     "height": 109,
-    "from": "art file",
-    "component": "76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg/76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg"
+    "source": "76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg/76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "igt-money-gong-emperor-reels.webp",
    "width": 160,
    "height": 93,
-   "from": "art file",
-   "component": "7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg/7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg"
+   "source": "7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg/7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "octoplay-777-hot-reels-megacharged": {
+  "loading": {
+   "file": "octoplay-777-hot-reels-megacharged-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro-01.webp",
+   "caption": "Intro: the gold 777 over HOT REELS MEGA CHARGED in flames on the orange ray backdrop, the three jackpot plaques (MINI, MAJOR, MINOR) above, a blue, a red and a purple seven below, yellow neon frames, and the shell's START button.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-777-hot-reels-megacharged-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-2217-octoplay-777-hot-reels-megacharged/game-screens/02-main-01.webp",
+   "caption": "Base game: the cabinet on the purple ray backdrop with red neon frames. From the top: the MINI, MAJOR and MINOR plaques with their values, the logo between the Crown and Wild pays, the paytable rows for the sevens and the fruit, and the 5x3 reels; the shell's menu, autoplay, stake, BUY FEATURE and spin buttons.",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-777-hot-reels-megacharged-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/04-base-02.webp",
+   "caption": "A dark red 777 block in steep perspective slides in at the lower left behind the cabinet; red triple sevens, a Wild and crowns on the reels.",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-777-hot-reels-megacharged-game.webp",
     "width": 240,
     "height": 135,
-    "from": "screen",
-    "component": null
+    "source": "runs/2026-11-26-2217-octoplay-777-hot-reels-megacharged/game-screens/02-main-01.webp",
+    "caption": "game background, from the screen",
+    "label": "screen"
    }
   ],
   "reels": {
    "file": "octoplay-777-hot-reels-megacharged-reels.webp",
    "width": 63,
    "height": 120,
-   "from": "art file",
-   "component": "main-90-100-4096-0/slotBg"
+   "source": "main-90-100-4096-0/slotBg",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "lnw-huff-n-lots-of-goals": {
+  "loading": {
+   "file": "lnw-huff-n-lots-of-goals-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-loading-end.png",
+   "caption": "End of loading: the logo on its soap bubbles over the daytime stadium, a reel sample with empty bronze and silver star frames and the caption COLLECT (blue ball) TO TRIGGER THE KICK BALL FEATURE!, the Light & Wonder mark and the full load bar.",
+   "label": null
+  },
+  "rest": {
+   "file": "lnw-huff-n-lots-of-goals-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-27-0814-lnw-huff-n-lots-of-goals/game-screens/01-base-at-rest.png",
+   "caption": "Base game at rest, 1280x720: five jackpot plaques down the left (SUPER $7,500.00, GRAND $5,000.00, MAJOR $1,000.00, MINOR $100.00, MINI $20.00), the 5x3 reels on a see-through dark window, the blue and the red goal on grass islands above them with the prize wheel between (CUP FEATURE, MAJOR JACKPOT), the logo top right, the provider's grey controls. Reel 5 is a column of red balls; the wheel symbol, the wolf and a blue ball are on the reels. Balance $1,000.00, Bet $1.00.",
+   "label": null
+  },
+  "play": {
+   "file": "lnw-huff-n-lots-of-goals-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/02-base-whistles.png",
+   "caption": "A landed board from the capture: seven whistles, two aces, the fan pig and the piglet; the wheel stands at MINOR JACKPOT and MEGA BALL FEATURE and a ball sits in the logo's GOALS!.",
+   "label": null
+  },
   "game": [
    {
     "file": "lnw-huff-n-lots-of-goals-game.webp",
     "width": 150,
     "height": 150,
-    "from": "art file",
-    "component": "background/bg_basegame"
+    "source": "background/bg_basegame",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "lnw-huff-n-lots-of-goals-reels.webp",
    "width": 160,
    "height": 94,
-   "from": "art file",
-   "component": "basegame/reel_frame"
+   "source": "basegame/reel_frame",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "igt-mystery-of-the-lamp-secret-bazaar": {
+  "loading": {
+   "file": "igt-mystery-of-the-lamp-secret-bazaar-loading.webp",
+   "width": 213,
+   "height": 114,
+   "source": "game-screens/00-intro.webp",
+   "caption": "Intro panel over the bazaar: the violet genie with her teal lamp on a column of pink smoke at the left; both wordmarks; COLLECT GEMS with the three gold-mounted gems wrapped in white lightning; TO TRIGGER THE MYSTERY OF THE LAMP BONUS; the Collect, Jackpot and Ignite lamps WITH 1-3 FEATURES ACTIVE; the violet play button and the DO NOT SHOW AGAIN switch.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "igt-mystery-of-the-lamp-secret-bazaar-rest.webp",
+   "width": 213,
+   "height": 114,
+   "source": "runs/2026-11-26-1602-igt-mystery-of-the-lamp-secret-bazaar/game-screens/01-main.webp",
+   "caption": "Base game at rest: the wordmark in pink smoke over five prize plaques (Grand 2250.00, Major 1200.00, Maxi 150.00, Minor 37.50, Mini 15.00) and the teal lamp medallion; 5 reels of 3 rows in a thin gold frame on dark red; the three lamps with their gold piles on top of the frame; autospin, spin and settings buttons at the right; TOTAL BET 1.20, WIN, BALANCE.",
+   "label": null
+  },
+  "play": {
+   "file": "igt-mystery-of-the-lamp-secret-bazaar-play.webp",
+   "width": 213,
+   "height": 114,
+   "source": "game-screens/base-02-gems.webp",
+   "caption": "Three gems (white, orange, blue) landed and wrapped in white lightning; the orange and blue gems lift off their cells and small white gems fly up to the Jackpot lamp; the wordmark has changed to Secret Bazaar.",
+   "label": null
+  },
   "game": [
    {
     "file": "igt-mystery-of-the-lamp-secret-bazaar-game.webp",
     "width": 217,
     "height": 150,
-    "from": "art file",
-    "component": "default_webp80_jpg-0.84264b/baseGameBg"
+    "source": "default_webp80_jpg-0.84264b/baseGameBg",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "igt-mystery-of-the-lamp-secret-bazaar-reels.webp",
    "width": 160,
    "height": 81,
-   "from": "screen",
-   "component": null
+   "source": "runs/2026-11-26-1602-igt-mystery-of-the-lamp-secret-bazaar/game-screens/01-main.webp",
+   "caption": "reel grid, from the screen",
+   "label": "screen"
   }
  },
  "octoplay-mega-cash-boost-hold-and-win": {
+  "loading": {
+   "file": "octoplay-mega-cash-boost-hold-and-win-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro.webp",
+   "caption": "Intro: six gold jackpot plates, the MEGA CASH BOOST logo, three red diamonds on red plates, nine cyan Cash plates and the shell's START button, over white light bursting from the centre of a red field.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-mega-cash-boost-hold-and-win-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-2218-octoplay-mega-cash-boost-hold-and-win/game-screens/06-main.webp",
+   "caption": "Base game at rest: 5x3 reels in a red neon frame with the logo on its top edge, six gold jackpot plates at the left, nine cyan Cash plates above, a locked Red Diamond with lightning in the middle. Double Chance is on in this frame (the DISABLE button, total bet 1.50).",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-mega-cash-boost-hold-and-win-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/08-base-02-wilds-and-coins.webp",
+   "caption": "Four WILD buttons on the reels; gold coins fly from the Red Diamond up to the 10X Cash plate.",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-mega-cash-boost-hold-and-win-game.webp",
     "width": 240,
     "height": 135,
-    "from": "screen",
-    "component": null
+    "source": "runs/2026-11-26-2218-octoplay-mega-cash-boost-hold-and-win/game-screens/06-main.webp",
+    "caption": "game background, from the screen",
+    "label": "screen"
    }
   ],
   "reels": {
    "file": "octoplay-mega-cash-boost-hold-and-win-reels.webp",
    "width": 160,
    "height": 93,
-   "from": "screen",
-   "component": null
+   "source": "runs/2026-11-26-2218-octoplay-mega-cash-boost-hold-and-win/game-screens/06-main.webp",
+   "caption": "reel grid, from the screen",
+   "label": "screen"
   }
  },
  "inspired-bigger-piggy-bank-superwheel": {
+  "loading": {
+   "file": "inspired-bigger-piggy-bank-superwheel-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro-page.webp",
+   "caption": "Intro page over the vault hall: the full logo with SUPERWHEEL in gold, a navy panel with a feature clip (the clip is a video; this browser shows its upper part black), PRESS TO CONTINUE and the Inspired mark.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "inspired-bigger-piggy-bank-superwheel-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-27-0438-inspired-bigger-piggy-bank-superwheel/game-screens/01-base-rest.webp",
+   "caption": "Base game at rest: the 5x3 board in a thin gold frame before the vault door, the pink pig on top between the four prize panels (Grand 1000X, Major 50X, Minor 25X, Mini 10X), the six-wedge wheel behind the board, the Super Wheel arc and red buttons along the top, Fortune Bet, stake, gamble and spin controls at the sides.",
+   "label": null
+  },
+  "play": {
+   "file": "inspired-bigger-piggy-bank-superwheel-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-base-landed.webp",
+   "caption": "A landed spin with pink cash pigs carrying values, a COLLECT hammer on the last reel and briefcases.",
+   "label": null
+  },
   "game": [
    {
     "file": "inspired-bigger-piggy-bank-superwheel-game.webp",
     "width": 150,
     "height": 150,
-    "from": "art file",
-    "component": "backgroundStatic-0.75x/background"
+    "source": "backgroundStatic-0.75x/background",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "inspired-bigger-piggy-bank-superwheel-reels.webp",
    "width": 160,
    "height": 101,
-   "from": "art file",
-   "component": "bonusTransition03-0.75x/ReelBacking"
+   "source": "bonusTransition03-0.75x/ReelBacking",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "octoplay-the-lucky-fella-hold-and-win": {
+  "loading": {
+   "file": "octoplay-the-lucky-fella-hold-and-win-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro.webp",
+   "caption": "Intro: the leprechaun between the pipe and the WILD mug, the five jackpot banners with their values, the logo and the shell's START button, on the purple backdrop with its rainbow ribbon and coloured clovers.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-the-lucky-fella-hold-and-win-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-27-0430-octoplay-the-lucky-fella-hold-and-win/game-screens/03-main.webp",
+   "caption": "Base game at rest: 5x3 reels on a red-brown wooden board in a wavy gold frame, the rainbow ribbon and logo above with the Spin Progress counter (10 UNLOCK, watch and mug icon), five locked jackpot banners, five dark pots, the green clover backdrop.",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-the-lucky-fella-hold-and-win-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/06-base-03-golden-coins.webp",
+   "caption": "Two Golden Coins with their values on the top row; a coin falls towards the pots.",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-the-lucky-fella-hold-and-win-game.webp",
     "width": 164,
     "height": 150,
-    "from": "art file",
-    "component": "main-90-100-4096-0/bgNormal"
+    "source": "main-90-100-4096-0/bgNormal",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "octoplay-the-lucky-fella-hold-and-win-reels.webp",
    "width": 160,
    "height": 100,
-   "from": "art file",
-   "component": "main-90-100-4096-0/slotBg"
+   "source": "main-90-100-4096-0/slotBg",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "octoplay-serpent-gold-hold-and-win": {
+  "loading": {
+   "file": "octoplay-serpent-gold-hold-and-win-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro-01.webp",
+   "caption": "Intro: the three Snakes together (red, green in the middle, blue) over the logo SERPENT GOLD: HOLD AND WIN, in the misty jungle clearing with the waterfall, a red bird at the right, and the shell's START button.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-serpent-gold-hold-and-win-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-27-0430-octoplay-serpent-gold-hold-and-win/game-screens/03-main-01.webp",
+   "caption": "The base game: 5x4 reels in the vine-bound stone frame, the stone serpent above, the logo and the five jackpot plates at the left; the three collector frames at the right are still empty.",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-serpent-gold-hold-and-win-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/04-main-02.webp",
+   "caption": "The three Snakes sit dark inside their collector frames (red, green, blue gems on the frames).",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-serpent-gold-hold-and-win-game.webp",
     "width": 164,
     "height": 150,
-    "from": "art file",
-    "component": "main-90-100-4096-1/bgNormal"
+    "source": "main-90-100-4096-1/bgNormal",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "octoplay-serpent-gold-hold-and-win-reels.webp",
    "width": 154,
    "height": 120,
-   "from": "art file",
-   "component": "main-90-100-4096-1/slotBgNormalLandscape"
+   "source": "main-90-100-4096-1/slotBgNormalLandscape",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  },
  "octoplay-super-cash-boost-big-bad-bonus": {
+  "loading": {
+   "file": "octoplay-super-cash-boost-big-bad-bonus-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/00-intro-01.webp",
+   "caption": "Intro: the wolf in dungarees, hands on hips, before the village at sunset (straw house and plank house at the left, brick house at the right), the logo above, the three Wild pigs in their frames (Builder x3, Woodworker x2, Straw Farmer) and the shell's START button.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "octoplay-super-cash-boost-big-bad-bonus-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-26-2343-octoplay-super-cash-boost-big-bad-bonus/game-screens/03-main-01.webp",
+   "caption": "Base game: 5x3 reels in a thin gold frame on the meadow path. Five brick plates across the top hold MINI, MAJOR, GRAND, MEGA and MINOR; five hay plates at the left and five wood plates at the right hold cash multipliers and two jackpots; the logo with the wolf's head sits on a heap of coins. The shell's menu, autoplay, stake, EXTRA CHANCE and spin buttons are at the lower right.",
+   "label": null
+  },
+  "play": {
+   "file": "octoplay-super-cash-boost-big-bad-bonus-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/05-base-02.webp",
+   "caption": "The Woodworker Wild (x2) lands on reel 1; the reel flashes pink-white under it.",
+   "label": null
+  },
   "game": [
    {
     "file": "octoplay-super-cash-boost-big-bad-bonus-game.webp",
     "width": 164,
     "height": 150,
-    "from": "art file",
-    "component": "main-90-100-4096-1/bgNormal"
+    "source": "main-90-100-4096-1/bgNormal",
+    "caption": "game background, art file",
+    "label": "art file"
    }
   ],
   "reels": {
    "file": "octoplay-super-cash-boost-big-bad-bonus-reels.webp",
    "width": 160,
    "height": 95,
-   "from": "art file",
-   "component": "main-90-100-4096-0/slotBackground"
+   "source": "main-90-100-4096-0/slotBackground",
+   "caption": "reel background, art file",
+   "label": "art file"
   }
  }
 }

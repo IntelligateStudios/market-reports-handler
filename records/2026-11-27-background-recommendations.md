@@ -31,3 +31,15 @@ Decided without asking: the table is "What the backgrounds are (read)" on the su
 - Thumbnails are made by `tools/background_thumbs.py` into `documents/backgrounds/` (committed, a few KB each) and put inside the one-file summary by `build_site.py`, which now reads Markdown pictures.
 
 Checked: the 32 pictures were laid out on one contact sheet and looked at; four background art files are strips (Fire Rail Express's fire and postcards, 777 Hot Reels', Money Mansion's sky), so the tool uses the screen for those games' first picture where no full picture is left (Money Mansion keeps its mansion picture). The page was opened at 1280 and 390 wide: all 32 pictures load, no sideways page scroll (the table scrolls inside its box on a phone). A first pass of the table edit also changed the next table in the section ("Built as", "Motion"); it was restored from git and only the first table changed. When the document is rewritten over all analysed games, run `tools/background_thumbs.py` after `background-data.json` and keep the two picture columns.
+
+## The art reports' screenshots in the table (29 Nov 2026)
+
+Roei, in the chat: "i want the screenshots that are in each game art report (base game at rest, base game and loading screen) to be added".
+
+Decided without asking: the same table gets three more picture columns before the two art-file columns: **Loading screen**, **Base game at rest**, **Base game**. They are the run's own real screens (Games-AI-art `runs/<run>/game-screens/`, the ones its art report shows), picked by `tools/background_thumbs.py`:
+- loading: the first screen named or captioned as loading or preloader; where the run caught none, its first intro screen, marked "intro" (Cash Eruption, Fire Rail Express, 777 Hot Reels, Mystery Of The Lamp, Mega Cash Boost, Bigger Piggy Bank, The Lucky Fella, Serpent Gold, Super Cash Boost);
+- at rest: the base-game screenshot the measures were taken on;
+- base game: the first base-game screen after it with the reels landed, else the first one turning.
+The tool now rewrites the section's heading, its intro paragraph and that table itself (the three written columns kept), so a later rewrite of the document only has to run it.
+
+Checked: 80 pictures (419 KB) load on the page at 1280 and 390 wide, no sideways page scroll; the table scrolls inside its box. Each pick was compared with the run's screen list (file names and captions).
