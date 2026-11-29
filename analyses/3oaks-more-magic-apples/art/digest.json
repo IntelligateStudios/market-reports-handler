@@ -1,0 +1,535 @@
+{
+ "run": "2026-11-29-0808-3oaks-more-magic-apple",
+ "game": "More Magic Apple",
+ "started": "2026-11-29T08:08:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 40,
+  "components": 646,
+  "spines": 24,
+  "fonts": 4
+ },
+ "units": [
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 11
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 3
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 4
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 3
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 5
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 8
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 3
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 1
+  }
+ ],
+ "measured": {
+  "brightness": 0.336,
+  "saturation": 0.766,
+  "contrast": 0.495,
+  "warm": 0.263,
+  "cool": 0.612,
+  "colourShare": 0.952,
+  "softEdge": 0.105,
+  "highlights": 0.03,
+  "palette": [
+   {
+    "hex": "#221754",
+    "share": 0.241,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#1f35b7",
+    "share": 0.189,
+    "name": "blue"
+   },
+   {
+    "hex": "#10371a",
+    "share": 0.092,
+    "name": "dark green"
+   },
+   {
+    "hex": "#326cf0",
+    "share": 0.044,
+    "name": "blue"
+   }
+  ],
+  "hues": {
+   "blue": 0.429,
+   "green": 0.173,
+   "orange": 0.103,
+   "red": 0.077
+  },
+  "lightFrom": {
+   "top": 47,
+   "top-left": 29,
+   "bottom": 7
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Effects": {
+   "brightness": 0.552,
+   "saturation": 0.852,
+   "contrast": 0.246,
+   "warm": 0.626,
+   "cool": 0.306,
+   "palette": [
+    {
+     "hex": "#fec907",
+     "share": 0.395,
+     "name": "gold"
+    },
+    {
+     "hex": "#2423ae",
+     "share": 0.256,
+     "name": "blue"
+    },
+    {
+     "hex": "#fb7207",
+     "share": 0.145,
+     "name": "orange"
+    },
+    {
+     "hex": "#ff2302",
+     "share": 0.026,
+     "name": "red"
+    },
+    {
+     "hex": "#fdfef3",
+     "share": 0.024,
+     "name": "light gold"
+    },
+    {
+     "hex": "#121311",
+     "share": 0.016,
+     "name": "black"
+    },
+    {
+     "hex": "#19d90b",
+     "share": 0.015,
+     "name": "green"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.28,
+   "saturation": 0.785,
+   "contrast": 0.528,
+   "warm": 0.022,
+   "cool": 0.878,
+   "palette": [
+    {
+     "hex": "#1d185d",
+     "share": 0.257,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#1e33b2",
+     "share": 0.254,
+     "name": "blue"
+    },
+    {
+     "hex": "#0e3c1d",
+     "share": 0.131,
+     "name": "dark green"
+    },
+    {
+     "hex": "#255ce1",
+     "share": 0.102,
+     "name": "blue"
+    },
+    {
+     "hex": "#137147",
+     "share": 0.061,
+     "name": "dark green"
+    },
+    {
+     "hex": "#63c8f1",
+     "share": 0.039,
+     "name": "cyan"
+    },
+    {
+     "hex": "#15bae9",
+     "share": 0.037,
+     "name": "cyan"
+    },
+    {
+     "hex": "#4275fa",
+     "share": 0.023,
+     "name": "blue"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.425,
+   "saturation": 0.707,
+   "contrast": 0.551,
+   "warm": 0.731,
+   "cool": 0.088,
+   "palette": [
+    {
+     "hex": "#541b0a",
+     "share": 0.189,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a25d0f",
+     "share": 0.129,
+     "name": "brown"
+    },
+    {
+     "hex": "#7a7679",
+     "share": 0.114,
+     "name": "grey"
+    },
+    {
+     "hex": "#9c0904",
+     "share": 0.073,
+     "name": "red"
+    },
+    {
+     "hex": "#000000",
+     "share": 0.044,
+     "name": "black"
+    },
+    {
+     "hex": "#ab57aa",
+     "share": 0.036,
+     "name": "magenta"
+    },
+    {
+     "hex": "#6c316c",
+     "share": 0.029,
+     "name": "magenta"
+    },
+    {
+     "hex": "#fcfbf4",
+     "share": 0.015,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.489,
+   "saturation": 0.888,
+   "contrast": 0.871,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#680602",
+     "share": 0.38,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f9c20f",
+     "share": 0.234,
+     "name": "gold"
+    },
+    {
+     "hex": "#fef124",
+     "share": 0.097,
+     "name": "gold"
+    },
+    {
+     "hex": "#fcf457",
+     "share": 0.092,
+     "name": "gold"
+    },
+    {
+     "hex": "#b81103",
+     "share": 0.03,
+     "name": "red"
+    },
+    {
+     "hex": "#fefd97",
+     "share": 0.029,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.317,
+   "saturation": 0.734,
+   "contrast": 0.346,
+   "warm": 0.348,
+   "cool": 0.416,
+   "palette": [
+    {
+     "hex": "#251544",
+     "share": 0.418,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#53c530",
+     "share": 0.142,
+     "name": "green"
+    },
+    {
+     "hex": "#550c48",
+     "share": 0.08,
+     "name": "dark magenta"
+    },
+    {
+     "hex": "#732713",
+     "share": 0.056,
+     "name": "dark red"
+    },
+    {
+     "hex": "#cee9bf",
+     "share": 0.049,
+     "name": "light green"
+    },
+    {
+     "hex": "#272508",
+     "share": 0.035,
+     "name": "black"
+    },
+    {
+     "hex": "#388c16",
+     "share": 0.034,
+     "name": "green"
+    },
+    {
+     "hex": "#97d783",
+     "share": 0.02,
+     "name": "green"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.503,
+   "saturation": 0.774,
+   "contrast": 0.646,
+   "warm": 0.88,
+   "cool": 0.078,
+   "palette": [
+    {
+     "hex": "#af0804",
+     "share": 0.259,
+     "name": "red"
+    },
+    {
+     "hex": "#f8d120",
+     "share": 0.145,
+     "name": "gold"
+    },
+    {
+     "hex": "#f11610",
+     "share": 0.098,
+     "name": "red"
+    },
+    {
+     "hex": "#f15643",
+     "share": 0.096,
+     "name": "red"
+    },
+    {
+     "hex": "#fefef9",
+     "share": 0.077,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f9e97c",
+     "share": 0.066,
+     "name": "gold"
+    },
+    {
+     "hex": "#367711",
+     "share": 0.031,
+     "name": "dark green"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.486,
+   "saturation": 0.689,
+   "contrast": 0.497,
+   "warm": 0.629,
+   "cool": 0.297,
+   "palette": [
+    {
+     "hex": "#fcdb09",
+     "share": 0.113,
+     "name": "gold"
+    },
+    {
+     "hex": "#b00b11",
+     "share": 0.084,
+     "name": "red"
+    },
+    {
+     "hex": "#6c692c",
+     "share": 0.071,
+     "name": "brown"
+    },
+    {
+     "hex": "#374323",
+     "share": 0.06,
+     "name": "dark green"
+    },
+    {
+     "hex": "#fcf8f7",
+     "share": 0.058,
+     "name": "light red"
+    },
+    {
+     "hex": "#131410",
+     "share": 0.057,
+     "name": "black"
+    },
+    {
+     "hex": "#e6720a",
+     "share": 0.041,
+     "name": "orange"
+    },
+    {
+     "hex": "#7283f9",
+     "share": 0.022,
+     "name": "blue"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.39,
+   "saturation": 0.752,
+   "contrast": 0.659,
+   "warm": 0.742,
+   "cool": 0.188,
+   "palette": [
+    {
+     "hex": "#8e2416",
+     "share": 0.212,
+     "name": "red"
+    },
+    {
+     "hex": "#341731",
+     "share": 0.199,
+     "name": "dark magenta"
+    },
+    {
+     "hex": "#f4d012",
+     "share": 0.09,
+     "name": "gold"
+    },
+    {
+     "hex": "#fefbf1",
+     "share": 0.031,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.789,
+   "saturation": 0.293,
+   "contrast": 0.151,
+   "warm": 0.326,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.625,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ed6604",
+     "share": 0.198,
+     "name": "orange"
+    },
+    {
+     "hex": "#0b0907",
+     "share": 0.083,
+     "name": "black"
+    },
+    {
+     "hex": "#f3be07",
+     "share": 0.077,
+     "name": "gold"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, the run's single analyst, from all 39 unit sheets outside the provider's interface, the motion sheets, the 24 skeleton frames drawn by tools/render_spine.py from the shipped Spine 3.7.94 JSON, and 24 real game screens of a played session (base game, free spins from three scatters, the Bonus Game inside free spins, the paytable); 29 Nov 2026.",
+  "summary": "Snow White as a cash-apple slot: a painted storybook forest by day, a starlit castle by night for free spins, a cast of film-poster portraits on a 5x4 board, and glossy red and gold apples that carry the money into a Hold-and-Win bonus with wooden booster planks and four jackpots.",
+  "style": "Two styles side by side, as 3 Oaks (formerly Booongo) uses them: semi-realistic painted portraits of the fairy-tale cast (princess, prince, Evil Queen, huntsman, dwarf) and photo-real fruit, set in a soft animated-film forest; around them a casual casino layer of bouncy bevelled gold-rimmed lettering, carved wooden panels and bright additive effects.",
+  "rendering": "Digital painting throughout: soft-shaded faces on coloured tile fields, glossy apples with a hot top-left highlight, loose atmospheric backdrops (1560x2144 portrait paintings cropped to landscape). Wood is painted grain with lit edges; every glow, flash, fire and spark is a separate additive layer (most rigs blend additively), and reel motion is shown by pre-blurred copies of each symbol.",
+  "colour": "Measured over the game's own art: mid-tone (brightness 34%) and vivid (saturation 77%), cool 61% against warm 26%; dark blue #221754 24%, blue #1f35b7 19%, dark green #10371a 9%, blue #326cf0 4% (the night backdrops and board backs weigh heavily). Read: a green-turquoise day and a blue-violet night as the two worlds, with red apples, gold rims and lettering, and colour-coded wood (red, green, violet, blue) for boosters and jackpots.",
+  "lighting": "Top light through the canopy by day, moonlight and a glowing sky behind the castle by night; symbols and letters take a top or top-left key light (measured light directions over the parts: top 47, top-left 29, bottom 7); effects are emissive.",
+  "ambience": "Gentle fairy-tale magic: a calm sunny glade, a dreamlike castle at night, a tempting apple as the prize; wins burst in gold and leaves rather than fire and thunder.",
+  "shapes": "Round and organic: tree crowns, apples, the oval mirror wild, the scalloped castle shield; rectangles only for the wooden board, planks and panels.",
+  "materials": "Apple skin, polished gold (wild frame, lettering, coins), carved and painted wood (board frame, booster planks, jackpot signs, respin bar), velvet-dark board backs, foliage and stars; light itself as gold and green sparks.",
+  "typography": "Drawn display lettering: the More MAGIC APPLE logo in a red-gold script over blue and red bevelled capitals; BIG, SUPER, MEGA and EPIC WIN in tier colours; FREE SPINS and BONUS GAME in red and gold; three bitmap numeral fonts in gold with red or brown rims. Running text uses four shipped faces: Calibri, Roboto Bold and the game runner's Gilroy Regular and Bold (the Bold file names itself \"My Font\" inside, read from the font sheet).",
+  "motion": "All 24 rigs are Spine 3.7.94 JSON, drawn here with the project's own renderer: the wild's water swirls in a 4 s loop, the scatter breathes and bursts, the bonus apple glows and turns gold, the apple behind the logo ripens over ten levels, the jackpot signs sparkle and flash, the respin bar fills and drains, and big-win banners climb tier by tier over 9 to 25 s. Transitions are a blue cloud roll into free spins and a gold leaf-blaze into the Bonus Game.",
+  "variants": "Day forest for the base game, the same forest at night for the Bonus Game and a castle-on-the-hill night for free spins; three board backs (navy, indigo, violet); wild in plain, x2, x3 and x5; bonus apple in red and gold; jackpot panels in desktop and mobile layouts; four big-win tiers.",
+  "construction": "37 symbol pictures on one TexturePacker sheet (each in a still and a blurred version), 24 Spine 3.7.94 rigs with their own atlases, full-screen JPG backdrops, three bitmap fonts; 40 textures and 646 named sprites as counted, of which 50 are second cuts of the big-win page (bigwin.atlas and game_popups.atlas both name it): 596 distinct sprites.",
+  "consistency": "High within the game: one gold-rim lettering style, one wood material for every panel, one apple treatment from the symbol to the logo meter to the coin. The two styles (realistic portraits, casual UI) are held apart by their frames, which is what keeps it coherent.",
+  "takeaways": [
+   "A known story makes the cast instantly readable: five portrait symbols of one tale, each on its own coloured field, read at a glance without labels.",
+   "One prize object carries the whole game: the apple is a symbol, a cash carrier, a jackpot token, the logo's meter and the coin; our themes should pick one such object and use it everywhere.",
+   "Mode changes by time of day, not new places: the base forest repainted at night becomes the bonus backdrop; a cheap, strong way to mark a feature.",
+   "Colour-coded wood for mechanics (red multiplier, green plus, violet GOLD, four jackpot colours) teaches the feature through colour before the player reads a word.",
+   "A visible charge meter behind the logo (the ripening apple, ten levels) gives the base game a sense of building toward the bonus.",
+   "Blurred copies of each symbol for spinning reels are a simple, reusable production trick for AI-made symbol sets.",
+   "Keep effects additive and separate from painted art, as here, so generated art can stay clean and effects can be swapped per theme."
+  ]
+ },
+ "screens": [
+  {
+   "file": "base-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The base game: the logo before the ripening apple at the top left, the four jackpot panels (GRAND 5,000.00, MAJOR 100.00, MINOR 50.00, MINI 20.00 at bet 1.00) under it, the 5x4 board in a wooden frame on the forest; red and gold bonus apples with values, the princess, the Evil Queen, three WILDs and the castle scatter."
+  },
+  {
+   "file": "intro-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Start card",
+   "caption": "The start card over the daytime forest: the More MAGIC APPLE logo, the bonus board with +10, X2, GOLD, X5 and +20 planks over apples worth 5 to 45 and a basket of 220, the GRAND/MAJOR/MINOR/MINI list (5, 4, 3, 2 gold apples), three multiplier wilds x5, x3, x2, and TAP ANYWHERE TO START!"
+  }
+ ]
+}
