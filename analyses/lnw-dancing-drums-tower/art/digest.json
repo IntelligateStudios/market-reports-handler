@@ -1,0 +1,627 @@
+{
+ "run": "2026-11-27-1549-lnw-dancing-drums-tower",
+ "game": "Dancing Drums Tower",
+ "started": "2026-11-27T15:49:57.966Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 90,
+  "components": 1120,
+  "spines": 13,
+  "fonts": 2
+ },
+ "units": [
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 19
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 6
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 8
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 11
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 3
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 4
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 8
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 3
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 1
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 3
+  }
+ ],
+ "measured": {
+  "brightness": 0.337,
+  "saturation": 0.774,
+  "contrast": 0.484,
+  "warm": 0.701,
+  "cool": 0.209,
+  "colourShare": 0.834,
+  "softEdge": 0.08,
+  "highlights": 0.07,
+  "palette": [
+   {
+    "hex": "#1c0f0d",
+    "share": 0.199,
+    "name": "black"
+   },
+   {
+    "hex": "#5f0d08",
+    "share": 0.159,
+    "name": "dark red"
+   },
+   {
+    "hex": "#a8100a",
+    "share": 0.054,
+    "name": "red"
+   },
+   {
+    "hex": "#280d4a",
+    "share": 0.052,
+    "name": "dark purple"
+   },
+   {
+    "hex": "#f8f4ed",
+    "share": 0.03,
+    "name": "light orange"
+   }
+  ],
+  "hues": {
+   "red": 0.324,
+   "orange": 0.202,
+   "yellow": 0.192,
+   "green": 0.104
+  },
+  "lightFrom": {
+   "top": 65,
+   "top-left": 33,
+   "bottom": 21
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm",
+   "medium contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Provider interface (shared)": {
+   "brightness": 0.542,
+   "saturation": 0.21,
+   "contrast": 0.158,
+   "warm": 0.213,
+   "cool": 0.345,
+   "palette": [
+    {
+     "hex": "#838481",
+     "share": 0.369,
+     "name": "grey"
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.211,
+     "name": "light blue"
+    },
+    {
+     "hex": "#181819",
+     "share": 0.113,
+     "name": "black"
+    },
+    {
+     "hex": "#555557",
+     "share": 0.113,
+     "name": "grey"
+    },
+    {
+     "hex": "#62cb62",
+     "share": 0.037,
+     "name": "green"
+    },
+    {
+     "hex": "#1941f2",
+     "share": 0.022,
+     "name": "blue"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.444,
+   "saturation": 0.263,
+   "contrast": 0.243,
+   "warm": 0.346,
+   "cool": 0.435,
+   "palette": [
+    {
+     "hex": "#797979",
+     "share": 0.66,
+     "name": "grey"
+    },
+    {
+     "hex": "#484749",
+     "share": 0.128,
+     "name": "grey"
+    },
+    {
+     "hex": "#70be70",
+     "share": 0.038,
+     "name": "green"
+    },
+    {
+     "hex": "#bf6d6d",
+     "share": 0.024,
+     "name": "red"
+    },
+    {
+     "hex": "#40e740",
+     "share": 0.019,
+     "name": "green"
+    },
+    {
+     "hex": "#6e6ec1",
+     "share": 0.019,
+     "name": "blue"
+    },
+    {
+     "hex": "#7a1a7a",
+     "share": 0.019,
+     "name": "dark magenta"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.276,
+   "saturation": 0.822,
+   "contrast": 0.553,
+   "warm": 0.558,
+   "cool": 0.33,
+   "palette": [
+    {
+     "hex": "#370d0f",
+     "share": 0.361,
+     "name": "dark red"
+    },
+    {
+     "hex": "#8b0c06",
+     "share": 0.116,
+     "name": "dark red"
+    },
+    {
+     "hex": "#37075b",
+     "share": 0.074,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#c81506",
+     "share": 0.062,
+     "name": "red"
+    },
+    {
+     "hex": "#244d0b",
+     "share": 0.058,
+     "name": "dark green"
+    },
+    {
+     "hex": "#5e0a9b",
+     "share": 0.047,
+     "name": "purple"
+    },
+    {
+     "hex": "#3a8506",
+     "share": 0.031,
+     "name": "dark green"
+    },
+    {
+     "hex": "#f0e4e6",
+     "share": 0.03,
+     "name": "light red"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.469,
+   "saturation": 0.663,
+   "contrast": 0.575,
+   "warm": 0.704,
+   "cool": 0.221,
+   "palette": [
+    {
+     "hex": "#5e0d04",
+     "share": 0.168,
+     "name": "dark red"
+    },
+    {
+     "hex": "#8080fd",
+     "share": 0.139,
+     "name": "blue"
+    },
+    {
+     "hex": "#fbe360",
+     "share": 0.099,
+     "name": "gold"
+    },
+    {
+     "hex": "#1a191b",
+     "share": 0.085,
+     "name": "black"
+    },
+    {
+     "hex": "#f29d0a",
+     "share": 0.062,
+     "name": "orange"
+    },
+    {
+     "hex": "#a81609",
+     "share": 0.057,
+     "name": "red"
+    },
+    {
+     "hex": "#f7ebac",
+     "share": 0.045,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fbfaef",
+     "share": 0.042,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.313,
+   "saturation": 0.849,
+   "contrast": 0.371,
+   "warm": 0.538,
+   "cool": 0.364,
+   "palette": [
+    {
+     "hex": "#060b35",
+     "share": 0.285,
+     "name": "black"
+    },
+    {
+     "hex": "#6c0a26",
+     "share": 0.142,
+     "name": "dark red"
+    },
+    {
+     "hex": "#c2037f",
+     "share": 0.058,
+     "name": "magenta"
+    },
+    {
+     "hex": "#f7ec78",
+     "share": 0.056,
+     "name": "gold"
+    },
+    {
+     "hex": "#e49611",
+     "share": 0.056,
+     "name": "orange"
+    },
+    {
+     "hex": "#cf0414",
+     "share": 0.039,
+     "name": "red"
+    },
+    {
+     "hex": "#88d819",
+     "share": 0.025,
+     "name": "green"
+    },
+    {
+     "hex": "#e8e824",
+     "share": 0.017,
+     "name": "gold"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.532,
+   "saturation": 0.6,
+   "contrast": 0.596,
+   "warm": 0.713,
+   "cool": 0.113,
+   "palette": [
+    {
+     "hex": "#f9e8a3",
+     "share": 0.105,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f5cc6a",
+     "share": 0.097,
+     "name": "orange"
+    },
+    {
+     "hex": "#faf7e7",
+     "share": 0.077,
+     "name": "light gold"
+    },
+    {
+     "hex": "#100905",
+     "share": 0.075,
+     "name": "black"
+    },
+    {
+     "hex": "#949391",
+     "share": 0.062,
+     "name": "grey"
+    },
+    {
+     "hex": "#c0bdba",
+     "share": 0.025,
+     "name": "grey"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.433,
+   "saturation": 0.613,
+   "contrast": 0.431,
+   "warm": 0.882,
+   "cool": 0.037,
+   "palette": [
+    {
+     "hex": "#6b4908",
+     "share": 0.265,
+     "name": "brown"
+    },
+    {
+     "hex": "#140e08",
+     "share": 0.197,
+     "name": "black"
+    },
+    {
+     "hex": "#b37f07",
+     "share": 0.12,
+     "name": "brown"
+    },
+    {
+     "hex": "#fdfaf6",
+     "share": 0.095,
+     "name": "light orange"
+    },
+    {
+     "hex": "#faf363",
+     "share": 0.047,
+     "name": "gold"
+    },
+    {
+     "hex": "#6e5756",
+     "share": 0.047,
+     "name": "red"
+    },
+    {
+     "hex": "#3b3032",
+     "share": 0.046,
+     "name": "grey"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.331,
+   "saturation": 0.812,
+   "contrast": 0.371,
+   "warm": 0.894,
+   "cool": 0.055,
+   "palette": [
+    {
+     "hex": "#190f03",
+     "share": 0.281,
+     "name": "black"
+    },
+    {
+     "hex": "#53430c",
+     "share": 0.187,
+     "name": "brown"
+    },
+    {
+     "hex": "#a0881c",
+     "share": 0.144,
+     "name": "brown"
+    },
+    {
+     "hex": "#dfdd54",
+     "share": 0.128,
+     "name": "gold"
+    },
+    {
+     "hex": "#5a0205",
+     "share": 0.057,
+     "name": "dark red"
+    },
+    {
+     "hex": "#8e070f",
+     "share": 0.02,
+     "name": "dark red"
+    },
+    {
+     "hex": "#095c01",
+     "share": 0.019,
+     "name": "dark green"
+    },
+    {
+     "hex": "#cdbd2d",
+     "share": 0.016,
+     "name": "gold"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.387,
+   "saturation": 0.696,
+   "contrast": 0.653,
+   "warm": 0.86,
+   "cool": 0.048,
+   "palette": [
+    {
+     "hex": "#440e16",
+     "share": 0.349,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a65a26",
+     "share": 0.127,
+     "name": "orange"
+    },
+    {
+     "hex": "#830e0d",
+     "share": 0.086,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f2dc98",
+     "share": 0.085,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f6d33e",
+     "share": 0.077,
+     "name": "gold"
+    },
+    {
+     "hex": "#f6f0e0",
+     "share": 0.025,
+     "name": "light orange"
+    },
+    {
+     "hex": "#cb0a06",
+     "share": 0.018,
+     "name": "red"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.316,
+   "saturation": 0.867,
+   "contrast": 0.446,
+   "warm": 0.949,
+   "cool": 0.023,
+   "palette": [
+    {
+     "hex": "#430408",
+     "share": 0.39,
+     "name": "dark red"
+    },
+    {
+     "hex": "#b95710",
+     "share": 0.153,
+     "name": "orange"
+    },
+    {
+     "hex": "#ed9321",
+     "share": 0.124,
+     "name": "orange"
+    },
+    {
+     "hex": "#85170e",
+     "share": 0.121,
+     "name": "dark red"
+    },
+    {
+     "hex": "#ecc270",
+     "share": 0.069,
+     "name": "orange"
+    },
+    {
+     "hex": "#fadb1e",
+     "share": 0.049,
+     "name": "gold"
+    },
+    {
+     "hex": "#c6855e",
+     "share": 0.021,
+     "name": "orange"
+    },
+    {
+     "hex": "#be0c03",
+     "share": 0.019,
+     "name": "red"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 29 Nov 2026, one reader, finishing a run whose capture the main session made on 27 Nov and nobody had read: the served files laid out with the run's prep/prepare_raw.py and cut again, the 47 unit sheets outside the provider's interface and the 13 motion sheets (every one opened), the 13 Spine 4.1.24 rigs drawn with Spine's own runtime (prep/skel.js), the three 3D drums' .gltf files read in the play session, the client's own rules text (translations) and Pay Table and Information pages, and real frames of the public demo from the capture and one played session (29 Nov): the three loading cards, the base game at rest and in play, drums dropped onto the reels, ways wins with the wild, the menu, the pay table, the Information pages, the Buy Pass panel, three single drums triggering the free spins, the flying drums, the Select a Feature screen and the single-drum free spins twice (a Mystery Pick of 10 spins on 3x5 reels that grew to 16 with additional spins, and 3 spins on the 6x5 grid) and the gold transition back to the base game; and a base spin that landed three double drums, with the purple double-drum Select a Feature screen. Resting on the files alone, because none came in play: the Fu Babies Bonus and its jackpot awards, the double and triple drum free spins themselves and their uneven grids (up to 6,7,8,7,6), the Fu Bat adding a wild, the bowl closing or exploding, the big win and the WINNER banner. Those readings mark what is inference.",
+  "summary": "A Lunar New Year temple of gold luck: four laughing Fu Babies and a tower of red, green and purple festival drums beside 5x3 reels of gold charms on jewel-coloured tiles, under a glowing red-and-gold palace roof with a lidded treasure bowl and four colour-coded jackpot plaques, whose free spins can grow the reels upward into a tower.",
+  "style": "The Dancing Drums series' Asian-fortune look: polished cartoon-realism children (the Fu Babies) posed like New Year prints, auspicious gold objects (guardian lion, junk, money tree, ingot, cash coins, bat, peach, koi) and lacquered festival drums, all set in a palace of upturned eaves and red lattice. Nothing in it is ironic or stylised away from the tradition; it is the established casino-floor idiom, made glossier.",
+  "rendering": "Digital painting with a metallic-gold treatment on almost every object (sharp white speculars, warm bounce, dark outline) and soft, bloom-washed backdrops. The babies are cut-out Spine 4.1 puppets with mesh-deformed hair, sleeves and gifts; the drum symbols, the bowl, the coins and the bat are rigs of painted parts; the three drums of the cast are real-time 3D models (one 37,856-vertex mesh with red, green and purple colour maps and a shared normal map); effects are frame sequences rendered on black for additive blending.",
+  "colour": "Red and gold carry the game: the measured palette over all captured art leads with near-black #1c0f0d 20% and dark red #5f0d08 16%, then red #a8100a 5%, dark purple #280d4a 5% and warm white #f8f4ed 3%; vivid (saturation 0.774) and warm (0.701). Two colour codes run through everything: the drums (one drum red, two purple, three green: the drum symbols' tiles, the select backdrops, the free-spins pagoda's glow, the pick coins' rings) and the jackpots (GRAND red, MAJOR magenta, MINOR blue, MINI green: the plaques, the award banners, the coin rings). The high symbols are all gold and told apart by their tile colour. The normal map's lilac-blue #8080fd makes up a large share of the characters' measured table; it is surface data, not a colour on screen.",
+  "lighting": "A warm festival light from above everywhere: a bright bloom behind the palace roof in the base game, rays behind the pagoda in the free spins, top-left keys on the gold (measured: most parts lit from the top or top-left). Glows are separate screen-blended layers (the babies' coloured halos, the drum strike rings, the bowl's light) rather than painted in.",
+  "ambience": "Festive, prosperous and loud: a New Year celebration where every object is a luck charm and every win rings a drum. The base game is busy but readable (dark red reel columns let the gold symbols glow); the free spins move to a single glowing pagoda tower. In play small events came often: drums dropped onto the reels in several base spins, and the Buy Pass led straight to a drum trigger and the free spins.",
+  "shapes": "Round forms lead: drums, coins, the bowl, the babies' round faces and bellies, peaches. Squares frame them (symbol tiles, the wild medallion, the select panels), and the architecture adds sweeping curved eaves and scrollwork; spikes are kept for the bat's wings and the light flares.",
+  "materials": "Polished and cast gold, red lacquer, drum hide with brass studs, blue and red enamel, silk satin and embroidery, jade bracelets, velvet stage curtains, glazed roof tiles, paper lanterns.",
+  "typography": "The logo mixes 'DANCING' in gold-rimmed red-orange capitals, a playful brush-script lowercase 'drums' and 'TOWER' in red block capitals, with three drums between the words. Tier names are glossy bubble capitals in the jackpot colours (GRAND, MAJOR, MINOR, MINI, JACKPOT, PREMIO); 'SELECT A FEATURE' and the select panels' numbers are gold capitals on a scroll. The client ships Merriweather in six weights as distance-field pages; the plaques' prize values are in a heavy serif of that kind (inference). Menus, rules and messages are the provider's Noto Sans.",
+  "motion": "Seen in play: loading cards change in turn; before a spin drums drop onto reel positions (single, double and triple drum symbols land oversized and settle); the reels blur vertically and the spin button turns into a white stop square; the wild flashes gold on a ways win ('6 WAYS PAY $3.00'); three drums are struck again and again with white-gold flashes and rings while 'SCATTER PAYS' shows; drums fly across the screen into the Select a Feature screen; in the free spins the Fu Bat glows at the top left, the pagoda's lattice glow pulses, the reels rise to six rows with gold glitter burning along the crest (the 6X5 option), and 'ADDITIONAL SPINS AWARDED!' comes up over the reels; at their end a gold brocade field sweeps over the screen behind a band of white sparkle, covers it and gives way to the base game. From the 13 drawn rigs: the babies laugh and rock in coloured halos for 5.63 s, gifts fly in glitter arcs (1 to 1.71 s), pick coins flip edge-on to reveal a baby or drums (0.67 s), the bowl fills (5 s), closes and bursts, and the pagoda's rays sweep (3.13 s).",
+  "variants": "Three drum features in three colours (red, purple, green) with three backdrops and three select screens offering five, four or three options; four babies for four jackpot tiers; reel grids from 3 to 8 rows by the select icons and the Information page's tables (3x5 243 ways up to 6,7,8,7,6 for 14,112 ways); every scene in landscape and portrait files; jackpot lettering in English and Spanish.",
+  "construction": "Light & Wonder's GDM client: 'Red 7 Exporter' sprite sheets (frames as rows of numbers, names in an `animations` table), 13 Spine 4.1.24 rigs as JSON, three glTF drums (red.gltf, green.gltf, Purple.gltf over one shared drum.bin and normal map, exported from Blender), Merriweather as multi-channel distance-field pages. 90 textures, 1,120 named sprites after the run's prep/prepare_raw.py, 37 frame sequences (644 frames). It shares the client, the file formats and 18 byte-identical provider-interface pictures with the Huff N' Puff runs, and none of their game art.",
+  "consistency": "High. One palette and one gold treatment across symbols, characters and frames; the drum and jackpot colour codes are kept in every place a feature or prize appears; the babies are the same four portraits on the tower, the plaques, the pick coins and the award banners. The one seam is between 2D and 3D: on the real screens the tower's drums look more saturated than the painted cast picture they belong to, and the flying drums at the free-spins trigger are drawn far larger than any painted drum part; which pictures are the 3D models was not settled (inference).",
+  "takeaways": [
+   "Make colour carry the rules: here every feature has one colour (red, purple, green drums) and every jackpot another (red, magenta, blue, green), repeated on tiles, backdrops, rings and banners, so a player reads what was won before reading text.",
+   "A small cast with jobs: the four Fu Babies are the jackpot tiers, the throwers of the reel replacements (ingot, peach, fish, bat) and the pick bonus's reveals. Our characters should hold game roles, not only decorate.",
+   "All-gold high symbols stay readable because each sits on its own coloured tile; ship tile, object and full symbol separately (sym01 to sym05 come as `_bg`, `_ol` and whole) so the object can lift off for wins.",
+   "The game's title is its mechanic: 'Tower' is the reel grid growing upward (the select screen's grid icons, the rising crest sequence, the pagoda). Give a feature a visual promise the art can grow into.",
+   "A hybrid pipeline in one client: painted backdrops, Spine 4.1 puppets with mesh deformation for the children, and real 3D models (one mesh, three colour maps, a normal map) for the drums that must spin and fly. Our AI art work can split the same way: paint what is still, rig what acts, model what turns.",
+   "Effects are cheap and separate: glitter, flashes and rings are frame sequences on black for additive blending, reused across the game; the gold look comes from the painted objects, not from the effects.",
+   "Portrait and landscape are planned from the start: every backdrop, the cast picture, the babies' throws and the banners ship in both."
+  ]
+ },
+ "screens": [
+  {
+   "file": "03-base-at-rest.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The base game as it opens: the drum tower with the four Fu Babies at the left, the open treasure bowl at the top centre between the GRAND $20,000, MAJOR $1,600, MINOR $100.00 and MINI $50.00 plaques, the small logo at the top right, 5x3 reels of gold symbols on coloured tiles and royals on dark red columns, the round spin button, BUY PASS, menu and turbo buttons. Balance $1,000.00, bet $2.00."
+  },
+  {
+   "file": "18-buypass-panel.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "feature",
+   "screen": "Buy Pass panel",
+   "caption": "The Buy Pass panel over the dimmed game: FREE SPINS FEATURE, the three-drum card on a gold burst, $100.00 TOTAL COST at a $2.00 stake, BUY (play money in this demo)."
+  },
+  {
+   "file": "00-loading-pick-board.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Loading screen, Fu Babies Bonus card",
+   "caption": "Loading screen at its end: the pick board of 15 gold coins and baby medallions on a tilted red curtain stage, 'WIN JACKPOTS OR TRIGGER FREE SPINS THROUGH THE FU BABIES BONUS!' under the DANCING drums TOWER logo, over the golden temple backdrop; the Light & Wonder mark and the load bar on the dark red strip, CLICK ANYWHERE TO CONTINUE in white."
+  }
+ ]
+}

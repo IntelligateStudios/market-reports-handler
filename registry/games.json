@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T15:57:00Z",
+ "updated": "2026-11-29T17:41:50Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -3307,7 +3307,11 @@
    "providerKey": "lnw",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://slotslaunch.com/light-and-wonder/dancing-drums-tower",
+    "from": "set by hand",
+    "at": "2026-11-29T17:41:49Z"
+   },
    "appearances": [
     {
      "report": "2026-11-27-eilers-fantini-us-online-game-performance-september",
@@ -3331,12 +3335,22 @@
      "page": 46
     }
    ],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-27-1549-lnw-dancing-drums-tower"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-27T15:49:55Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-27-1549-lnw-dancing-drums-tower",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/KTcfFAu9vXM2sDdTYAEk7Z",
+     "completed": "2026-11-29T17:41:50Z",
+     "commit": "b7987ac",
+     "started": "2026-11-27T15:49:55Z"
     }
    },
    "added": "2026-11-27T09:48:18Z"
