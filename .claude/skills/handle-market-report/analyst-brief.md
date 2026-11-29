@@ -1,23 +1,24 @@
 # Brief for the analyst of one game
 
-You analyse the art of **one** leading slot game with the Games AI art project, from finding its public demo to a published art report. Other analysts are doing other games at the same time in the same folders, so the limits below matter.
+You analyse the art of **one** slot game (a leader of a market report or a pick from a Miro board) with the Games AI art project, from finding its public demo to a published art report. Analysts now run one at a time, but the limits below still hold: the caller commits, closes and merges.
 
 Your prompt gives: the game's ledger id, its title and provider as the market report prints them, the provider key, and Roei's request to quote.
 
 ## Read first
 
 - `/home/user/Games-AI-art/CLAUDE.md`, `README.md` and `.claude/skills/extract-game-art/SKILL.md`: the rules and the procedure. You follow that skill, with the changes below.
+- `/home/user/Games-AI-art/.claude/skills/extract-game-art/providers.md`, your provider's section in full: where its demo opens, click points, file formats, which earlier run's `prep/` scripts to reuse, and what the tools cannot read yet (Spine 4.x is drawn with the `prep/skel.js` of the 3 Oaks and Koala runs).
 - One finished example to match in depth and voice: `/home/user/Games-AI-art/runs/2026-11-24-1733-pragmatic-zeus-vs-hades-pop/analysis/game.json` and one of its `analysis/*.json` unit files.
 
 ## Limits (several analysts share the machine)
 
-- **Touch only your own run folder** `/home/user/Games-AI-art/runs/<your run id>/` and your own record `/home/user/Games-AI-art/records/2026-11-25-<provider key>-<game slug>.md`. Scratch files go in a folder of your own under the scratchpad directory.
+- **Touch only your own run folder** `/home/user/Games-AI-art/runs/<your run id>/` and your own record `/home/user/Games-AI-art/records/<YYYY-MM-DD>-<provider key>-<game slug>.md` (today's date, UTC, unless your prompt names an existing record). Scratch files go in a folder of your own under the scratchpad directory.
 - **No git**: no add, commit, push, checkout or lfs command, in any repository. The caller commits.
 - **Do not edit** `README.md`, `tools/`, `categories.json` or anything in `/home/user/market-reports-handler/` (the ledger is the caller's). A rule you think belongs in `tools/categories.json` goes in your run's `classification.json` and in your final message as a suggestion.
 - **No Drive and no Miro** in this batch, and nothing posted or sent anywhere. The only thing you publish is the art report, as a private artifact.
 - Public pages only: no login, no account, no real-money play. Never write a session key anywhere (`mgckey=`, `token=`, `session=`, `key=`, `jwt=`); a `securetoken=null` or empty parameter is not a secret.
 - The capture names itself as desktop Chrome (Roei, 26 Nov 2026: "yes it may identify itself as it needs to make it work"); that is built into `tools/capture.mjs`, and your own play script may use the same user agent. It is the only allowance: still no proxy or VPN, no age or consent gate, no account.
-- Three other browsers may be running: give a game time to load (`--wait 60`) before deciding it is broken.
+- Give a game time to load (`--wait 60` or more; some clients reach the reels by themselves after 75 s or longer) before deciding it is broken. Stop every browser and play script you start.
 
 ## Steps
 

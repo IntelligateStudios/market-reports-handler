@@ -4,7 +4,7 @@ The scripts the main session and each art analyst wrote while handling the marke
 
 - `analysts/<game>/` — one art analyst's scratch: play and capture scripts, probes, sheet and reading helpers (scripts, notes and small data only; no captured game files).
 - `backgrounds/` — what built `documents/background-recommendations.md` and `background-data.json`: measuring, grids, overlays, `build_doc.py`, and the measured data.
-- `close.sh` — closes an analysed game: secrets grep over the run, README row, commit and push in Games-AI-art, ledger `set demo` and `complete`, `build_site.py`, the tests. Usage in its first line.
+- `close.sh` — the scratch version of `tools/close_game.sh`, which replaced it.
 - `find_demo.js` — the copy used in session; the kept version is `tools/find_demo.js`.
 - `rank.py` — typed the July and August reports' rankings into `rankings.json`.
 - `lnw/`, `lp3/`, `playson/`, `screen-2026-11-27/`, `probe-freedom/`, `shot*.js`, `screen.py` — probes for demo links and screenshots of the site.

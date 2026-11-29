@@ -25,8 +25,10 @@ The skill `.claude/skills/handle-market-report/SKILL.md` is the procedure. `docu
 | `registry/providers.json` | Each provider's key and the ways reports write its name. |
 | `reports/<YYYY-MM-DD>-<slug>/` | One report: `source.pdf`, `pages/NNN.txt` and `.png`, `tables/`, `report.json` (header and, once unified, its leaders), `rankings.json` (its lists as printed), `unify.json` (what each name was taken as). |
 | `analyses/<game id>/art/` | The digest of a finished art run: `digest.json` (counts, measured palette and tone, the art direction as read, takeaways), `Art-report.md` (the full report as text) and up to four small game screens. The run itself, with all its art, stays in Games-AI-art. |
-| `documents/` | `method.md`, and when written `art-report.md` and `next-steps.md`. |
-| `site/index.html` | The summary report, generated. Pages: Summary, Reports (one per report), Games (one per game), Art of the leaders, Next steps in art, Method. |
+| `documents/` | `method.md`, `art-report.md`, `next-steps.md`, `background-recommendations.md` with `background-data.json`. |
+| `boards/<YYYY-MM-DD>-<slug>/board.json` | A Miro board's games, typed in (see Boards). |
+| `work-scripts/` | Earlier sessions' and analysts' scratch scripts, kept for reference (its README). |
+| `site/index.html` | The summary report, generated. Pages: Summary, Reports (one per report), Games (one per game), Art of the leaders, Next steps in art, Backgrounds, Method. |
 | `records/` | Dated records: what was asked, what was decided, how it was checked. |
 | `tools/`, `tests/` | The tools below and their tests. |
 
@@ -46,6 +48,9 @@ Python 3 with pdfplumber and Pillow; `pdftotext` and `pdftoppm` (poppler) when p
 | `tools/ledger.py start <game id>` | An art run has begun. A complete game is refused: a game is analysed once. |
 | `tools/ledger.py complete <game id> --run <run folder> --report <artifact address> [--drive …] [--miro …] [--commit …]` | The run is finished and published; keeps its digest here. |
 | `tools/ledger.py block <game id> --reason "…"` | The game cannot be analysed, and why. |
+| `tools/ledger.py board <board id> [--dry-run]` | Joins a Miro board's games (`boards/<id>/board.json`) to the ledger as picks. |
+| `tools/close_game.sh <game id> <run id> <report address> <public game page> "<Title (Provider)>"` | Closes an analysed game: secrets grep, Games-AI-art README row, commit and push there, ledger `set demo` and `complete`, summary build, tests. `COMMIT_TRAILER` adds attribution lines. |
+| `node tools/find_demo.js "<slotslaunch page>" [ms] [screenshot]` | Presses Free Play on a Slotslaunch page and prints the frames: the provider's frame is the demo link. |
 | `tools/ledger.py seed` | Takes in what the sibling repositories hold (run once, on 25 Nov 2026; safe to run again). |
 | `tools/build_site.py` | Writes `site/index.html` from all of the above. |
 | `python3 -I -m unittest discover tests` | The tests. |
@@ -93,10 +98,14 @@ Every game has a **source**, shown by `ledger.py status` and in the summary's ta
 
 ## Where things stand
 
-27 Nov 2026: two reports are handled (Eilers-Fantini, U.S. Online Game Performance, July and August 2026 editions). They name 30 leading slot games between them; the ledger holds 93 games.
+29 Nov 2026 (`ledger.py status` is always the current word):
 
-- **16 leaders are analysed**, each with a published art report: IGT (5), Octoplay (6), Light & Wonder (3), AGS (1), Inspired (1).
-- **14 leaders are blocked**, each with its reason on the ledger (`ledger.py status`): Games Global (8, public demos refused for visitors from the United States), White Hat Studios (2), Aristocrat, Evolution, ReelPlay and IGT's Cash Eruption High Stakes (no public demo that opens). A blocked game is taken up again when a link or another machine is available: `ledger.py start <id>`.
-- **Both documents are written** from the sixteen: `documents/art-report.md` and `documents/next-steps.md`. They are written again when a blocked leader is analysed or a new report adds leaders.
-- The record of the run is `records/2026-11-25-eilers-fantini-july-august.md`.
+- **Inputs handled:** five reports (Eilers-Fantini, U.S. Online Game Performance, July to November 2026 editions) and one Miro board of reference games (`boards/2026-11-27-miro-reference-games`). The ledger holds 159 games.
+- **33 games have a complete art analysis**, each with a published art report: Octoplay 11, IGT 6, Light & Wonder 3, Kendoo 3, 3 Oaks Gaming 3, White Hat Studios 2, AGS 2, Inspired, Koala Games and Pragmatic Play 1 each (Pragmatic's came from Intelligate HQ before the handler).
+- **27 are blocked**, each with its reason on the ledger: Games Global 10 and Playson 6 (their demo servers refuse the United States), White Hat Studios 5, Aristocrat 3 (demos only behind an account), ReelPlay, Evolution and IGT's Cash Eruption High Stakes (no public demo that opens). A blocked game is taken up again when a link or another machine is available: `ledger.py start <id>`.
+- **In progress:** Roei, 29 Nov 2026: "Complete all what you can". One analyst at a time finishes the three stopped runs (Jewel Boom Xxx, Huff N Puff Haunted Mansion, Dancing Drums Tower), then the leaders not started yet, in the order of `records/2026-11-27-miro-board-games.md`.
+- **Documents:** `art-report.md` and `next-steps.md` were written from the first 16 games and `background-recommendations.md` from the games analysed on 27 Nov; all three are rewritten over every analysed game once the queue is done.
 
+## What is in git and what is not
+
+Everything that carries the work is committed: the ledger, the reports with their rankings, the boards, the digests, the documents, the summary page, the records, the tools and `work-scripts/` here; and in Games-AI-art every run's pictures, skeletons, fonts, sheets, screens, readings and published report page (images and clips through Git LFS). Left out on purpose: each run's `raw/` (what the game's server sent, about 1.3 GB over all runs, with session keys in places) and the pictures the tools redraw (`components/`, `assembled/`, motion strips). The Spine 4.x drawings are redrawn by the runs' `prep/skel.js`, which needs the public `@esotericsoftware/spine-webgl` runtime of the run's version.
