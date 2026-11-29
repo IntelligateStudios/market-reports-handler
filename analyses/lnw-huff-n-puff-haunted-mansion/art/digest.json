@@ -1,0 +1,585 @@
+{
+ "run": "2026-11-27-1507-lnw-huff-n-puff-haunted-mansion",
+ "game": "Huff N Puff Haunted Mansion",
+ "started": "2026-11-27T15:07:58.445Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 214,
+  "components": 2977,
+  "spines": 19,
+  "fonts": 5
+ },
+ "units": [
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 23
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 3
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 2
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 6
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 9
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 8
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 5
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 3
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 1
+  }
+ ],
+ "measured": {
+  "brightness": 0.536,
+  "saturation": 0.397,
+  "contrast": 0.596,
+  "warm": 0.528,
+  "cool": 0.352,
+  "colourShare": 0.444,
+  "softEdge": 0.182,
+  "highlights": 0.176,
+  "palette": [
+   {
+    "hex": "#a8a6a2",
+    "share": 0.174,
+    "name": "grey"
+   },
+   {
+    "hex": "#636160",
+    "share": 0.141,
+    "name": "grey"
+   },
+   {
+    "hex": "#f5f8f4",
+    "share": 0.139,
+    "name": "light green"
+   },
+   {
+    "hex": "#13363a",
+    "share": 0.098,
+    "name": "dark cyan"
+   },
+   {
+    "hex": "#0c1112",
+    "share": 0.094,
+    "name": "black"
+   },
+   {
+    "hex": "#fbce08",
+    "share": 0.057,
+    "name": "gold"
+   },
+   {
+    "hex": "#ccdde1",
+    "share": 0.051,
+    "name": "light cyan"
+   },
+   {
+    "hex": "#4e3432",
+    "share": 0.041,
+    "name": "dark red"
+   }
+  ],
+  "hues": {
+   "cyan": 0.285,
+   "yellow": 0.199,
+   "orange": 0.172,
+   "red": 0.126
+  },
+  "lightFrom": {
+   "top": 503,
+   "top-right": 227,
+   "bottom": 43
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "warm and cool mixed",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Provider interface (shared)": {
+   "brightness": 0.595,
+   "saturation": 0.172,
+   "contrast": 0.173,
+   "warm": 0.132,
+   "cool": 0.271,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.369,
+     "name": "light blue"
+    },
+    {
+     "hex": "#838481",
+     "share": 0.21,
+     "name": "grey"
+    },
+    {
+     "hex": "#171617",
+     "share": 0.18,
+     "name": "black"
+    },
+    {
+     "hex": "#555557",
+     "share": 0.065,
+     "name": "grey"
+    },
+    {
+     "hex": "#1742f1",
+     "share": 0.034,
+     "name": "blue"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.42,
+   "saturation": 0.167,
+   "contrast": 0.133,
+   "warm": 0.342,
+   "cool": 0.477,
+   "palette": [
+    {
+     "hex": "#777878",
+     "share": 0.608,
+     "name": "grey"
+    },
+    {
+     "hex": "#3f403f",
+     "share": 0.204,
+     "name": "grey"
+    },
+    {
+     "hex": "#a3a2a2",
+     "share": 0.049,
+     "name": "grey"
+    },
+    {
+     "hex": "#1b1b1a",
+     "share": 0.036,
+     "name": "black"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.273,
+   "saturation": 0.789,
+   "contrast": 0.441,
+   "warm": 0.272,
+   "cool": 0.614,
+   "palette": [
+    {
+     "hex": "#0f1918",
+     "share": 0.363,
+     "name": "black"
+    },
+    {
+     "hex": "#114344",
+     "share": 0.21,
+     "name": "dark cyan"
+    },
+    {
+     "hex": "#176288",
+     "share": 0.094,
+     "name": "cyan"
+    },
+    {
+     "hex": "#57160c",
+     "share": 0.062,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f77724",
+     "share": 0.053,
+     "name": "orange"
+    },
+    {
+     "hex": "#1db8e1",
+     "share": 0.032,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f0efcb",
+     "share": 0.02,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.737,
+   "saturation": 0.353,
+   "contrast": 0.236,
+   "warm": 0.333,
+   "cool": 0.514,
+   "palette": [
+    {
+     "hex": "#fdfefe",
+     "share": 0.483,
+     "name": "light green"
+    },
+    {
+     "hex": "#fdd204",
+     "share": 0.086,
+     "name": "gold"
+    },
+    {
+     "hex": "#16080a",
+     "share": 0.069,
+     "name": "black"
+    },
+    {
+     "hex": "#7f7a7f",
+     "share": 0.058,
+     "name": "grey"
+    },
+    {
+     "hex": "#fdde65",
+     "share": 0.046,
+     "name": "gold"
+    },
+    {
+     "hex": "#570907",
+     "share": 0.031,
+     "name": "dark red"
+    },
+    {
+     "hex": "#32c7bc",
+     "share": 0.029,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f9a604",
+     "share": 0.026,
+     "name": "orange"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.534,
+   "saturation": 0.417,
+   "contrast": 0.237,
+   "warm": 0.63,
+   "cool": 0.319,
+   "palette": [
+    {
+     "hex": "#54403f",
+     "share": 0.258,
+     "name": "dark red"
+    },
+    {
+     "hex": "#d0e2ee",
+     "share": 0.177,
+     "name": "light blue"
+    },
+    {
+     "hex": "#102b33",
+     "share": 0.166,
+     "name": "dark cyan"
+    },
+    {
+     "hex": "#fcc705",
+     "share": 0.132,
+     "name": "gold"
+    },
+    {
+     "hex": "#b6a986",
+     "share": 0.087,
+     "name": "orange"
+    },
+    {
+     "hex": "#fffefa",
+     "share": 0.078,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.557,
+   "saturation": 0.283,
+   "contrast": 0.665,
+   "warm": 0.48,
+   "cool": 0.278,
+   "palette": [
+    {
+     "hex": "#a4a5a4",
+     "share": 0.243,
+     "name": "grey"
+    },
+    {
+     "hex": "#f6f8f3",
+     "share": 0.175,
+     "name": "light green"
+    },
+    {
+     "hex": "#666663",
+     "share": 0.14,
+     "name": "grey"
+    },
+    {
+     "hex": "#12170c",
+     "share": 0.087,
+     "name": "black"
+    },
+    {
+     "hex": "#26461b",
+     "share": 0.081,
+     "name": "dark green"
+    },
+    {
+     "hex": "#d2dcd6",
+     "share": 0.044,
+     "name": "grey"
+    },
+    {
+     "hex": "#925510",
+     "share": 0.031,
+     "name": "brown"
+    },
+    {
+     "hex": "#5d100b",
+     "share": 0.019,
+     "name": "dark red"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.636,
+   "saturation": 0.644,
+   "contrast": 0.579,
+   "warm": 0.462,
+   "cool": 0.477,
+   "palette": [
+    {
+     "hex": "#f3fcf8",
+     "share": 0.187,
+     "name": "light green"
+    },
+    {
+     "hex": "#f8ab0a",
+     "share": 0.148,
+     "name": "orange"
+    },
+    {
+     "hex": "#04aa77",
+     "share": 0.108,
+     "name": "cyan"
+    },
+    {
+     "hex": "#d95407",
+     "share": 0.094,
+     "name": "orange"
+    },
+    {
+     "hex": "#03523a",
+     "share": 0.057,
+     "name": "dark cyan"
+    },
+    {
+     "hex": "#07120d",
+     "share": 0.055,
+     "name": "black"
+    },
+    {
+     "hex": "#fef80c",
+     "share": 0.04,
+     "name": "gold"
+    },
+    {
+     "hex": "#969694",
+     "share": 0.032,
+     "name": "grey"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.625,
+   "saturation": 0.024,
+   "contrast": 0.768,
+   "warm": 0.757,
+   "cool": 0.112,
+   "palette": [
+    {
+     "hex": "#a7a8a7",
+     "share": 0.414,
+     "name": "grey"
+    },
+    {
+     "hex": "#646464",
+     "share": 0.258,
+     "name": "grey"
+    },
+    {
+     "hex": "#f5f7ee",
+     "share": 0.194,
+     "name": "light green"
+    },
+    {
+     "hex": "#d6dbd1",
+     "share": 0.062,
+     "name": "grey"
+    },
+    {
+     "hex": "#2c2c2c",
+     "share": 0.051,
+     "name": "grey"
+    },
+    {
+     "hex": "#0c0608",
+     "share": 0.016,
+     "name": "black"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.472,
+   "saturation": 0.691,
+   "contrast": 0.896,
+   "warm": 0.358,
+   "cool": 0.572,
+   "palette": [
+    {
+     "hex": "#075158",
+     "share": 0.183,
+     "name": "dark cyan"
+    },
+    {
+     "hex": "#051015",
+     "share": 0.145,
+     "name": "black"
+    },
+    {
+     "hex": "#f6fb15",
+     "share": 0.097,
+     "name": "gold"
+    },
+    {
+     "hex": "#f0eb5a",
+     "share": 0.075,
+     "name": "gold"
+    },
+    {
+     "hex": "#0a988e",
+     "share": 0.036,
+     "name": "cyan"
+    },
+    {
+     "hex": "#0d39be",
+     "share": 0.033,
+     "name": "blue"
+    },
+    {
+     "hex": "#0bd7a4",
+     "share": 0.024,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.079,
+   "saturation": 0.732,
+   "contrast": 0.43,
+   "warm": 0.046,
+   "cool": 0.782,
+   "palette": [
+    {
+     "hex": "#020114",
+     "share": 0.835,
+     "name": "black"
+    },
+    {
+     "hex": "#2a2b7b",
+     "share": 0.048,
+     "name": "blue"
+    },
+    {
+     "hex": "#cad6f6",
+     "share": 0.029,
+     "name": "light blue"
+    },
+    {
+     "hex": "#739ac3",
+     "share": 0.016,
+     "name": "blue"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 29 Nov 2026, one reader, finishing a run another analyst had laid out and cut on 27 Nov: from the run's 39 unit sheets outside the provider's interface and 19 motion sheets (every one opened), the 19 skeletons drawn with Spine's own 4.1 runtime, the client's pay table and Information pages, and real frames of the public demo from the capture and five played sessions (27 and 29 Nov, 75 base spins in all): the loading cards, the base game at rest, reels turning, ways wins with the wolf wild, Ghost Pigs carrying pumpkins, stacked pigs, the menu, the pay table and the Information page. Resting on the files alone, because none came in play: the free spins, the Torch-Up, Halloween, Graveyard and Haunted Mansion features, the frames and coffins on the reels, the jackpot awards, the big win, the transition and the evening and night scenes. Those readings mark what is inference.",
+  "summary": "Huff N' Puff's building-site pigs re-dressed for Halloween in front of a moonlit haunted house: a glossy cartoon cast of monster pigs, a grinning jack-o'-lantern and a grey wolf on see-through reels, with the house front as the prize board and bone frames and coffins as the feature's prize tiers.",
+  "style": "Family-animation cartoon with a Halloween costume: the pigs are a Frankenstein pig, a slasher pig in a sack mask and a skeleton pig rising from a grave, the special symbols are a pumpkin with a pig's snout, a WILL and coffins, and the wolf is a classic cartoon villain. Everything stays round and friendly; the horror is in the props, not the faces.",
+  "rendering": "Smooth digital painting with airbrushed gradients, dark outlines and light rims so pieces lift off the dark reel panel. The backdrop is painted in layers, repainted per time of day. The wolf and the big win's wolf are whole drawn frames (sequences of 7 to 83 frames), the Ghost Pig is a mesh-deformed puppet, and the props are painted stills moved by rigs with flat graphic effects (crescent fire swirls, puff-cloud blasts, speed lines).",
+  "colour": "On screen the game is a cool blue-teal night (the backdrop's day version, the dark navy reel panel) with warm accents: orange pumpkins, gold numbers, yellow-lit windows and the four tier colours (red GRAND, blue MAJOR, green MINOR, purple MINI). The backdrop's other two versions are one hue each, red-orange evening and acid-green night. The palette measured over all captured art (#a8a6a2 17%, #636160 14%, #f5f8f4 14%, #13363a 10%) is led by the grey frames of the two wolf rigs, which fill 20 atlas pages; it is not what the screen looks like. The symbols' measured table, led by #f3fcf8, #f8ab0a and #04aa77, is closer: white highlights, pumpkin orange and the ghost-fire green.",
+  "lighting": "Night lighting with warm sources: the moon backlights the house, windows, door lanterns, the pumpkins and the torch glow from inside, and fog is lit cyan from below. Objects keep a top key light and hot highlights; glows are separate additive and screen layers, not painted in.",
+  "ambience": "Spooky-cute: a children's Halloween at a haunted house, more party than fright. The base game is calm and readable, the house's lit windows and open door keep it inviting, and the wolf is a comic villain. The pace of features is not known from this run: none came in 75 base spins, and five pumpkins (one short of the six that award the free spins) was the most seen.",
+  "shapes": "Round and chunky: pumpkins, ghost blobs, bubble letters, coins. Hexagonal coffins and rough planks give the hard edges; spikes are kept for bat wings, the wolf's ears and teeth, the bare trees and fire.",
+  "materials": "Pumpkin skin, candle wax, parchment and sealing wax, bone, gold, red lacquer, black marble, rough painted planks with nails and cobwebs, weathered clapboard and shingles, sheet-ghost cloth, fur, fire, slime.",
+  "typography": "Drawn display lettering: the series logo on top (riveted-plank HUFF, hazard-tape N', bubble PUFF) and a dripping slime HAUNTED MANSION under it; tier words in drippy coloured capitals; feature titles in an orange horror face on the plaques; gold multiplier numbers on the plates. The client ships three horror fonts as distance-field pages (Creepster, MonsterFonts House Of Death and Spookhouse) besides the provider's Noto Sans and Frutiger Neue; running text on screen is Noto Sans.",
+  "motion": "Seen in the real frames: the loading cards slide in turn; reels blur vertically and the spin button becomes a white stop square; Ghost Pigs rise behind the top of a reel with one to three pumpkins on their heads; the WILL overflows its cell; a win names its ways in a strip across the reels and turns the wolf's cell into a howling silhouette on a red moon. From the 19 drawn rigs (Spine 4.1.24): time-of-day changes of 2.0 s per layer, the pumpkin turning to its face in a fire swirl (1.25 to 3.04 s), bone frames building bone by bone (1.29 s) and coffins burning away (1.25 s), the Ghost Pig's bounces and blinks (0.33 to 1.0 s), the wolf's rise, puffs, blows and howl (0.27 to 2.97 s), the door's rattle and swing (0.2 to 0.53 s), the hammer's hits (1.53 to 2.67 s) and the torch's flights to the reels (0.83 to 0.87 s), the prize plates' flicker, stop and sparkle (0.83 to 2.87 s), the feature plaque assembling and shattering, the hazard-tape transition (1.75 s) and the big win's tombstone, ghost, coffins and wolf (up to 5.47 s). Long acted pieces are drawn frame by frame: the wolf (up to 83 frames), two wind loops of 136 and 165 half-screen frames.",
+  "variants": "Three times of day for every backdrop layer. Three tiers of frame and coffin (white bone and wood, red bone and red lacquer, gold bone and black stone). Single, double and triple pumpkin stacks on the Ghost Pig. Each prize plate in a resting, a 'day' and a highlighted state, in teal, blue and red rows. Reel frames for 3 and 4 rows. Four feature plaques in four colours. A Spanish copy of the coin rig.",
+  "construction": "PixiJS client ('nextgen' wrapper) with 'Red 7 Exporter' sprite sheets and Spine 4.1.24 rigs in their own folders; this run's prep/prepare_raw.py laid them out for the reader. In this run: 214 textures, 2,977 named sprites, 77 frame sequences (2,472 frames), 19 skeletons, 5 fonts. Every rig drawn here with Spine's own 4.1 runtime (prep/skel.js, copied from Jewel Boom Xxx's). Against Money Mansion, the game it was built from: 17 of 19 rigs have the same names and 14 the same animation names, 1,307 of 2,977 sprite names recur, but only 11 textures are byte-identical (the gold flare, a smoke puff, five of the provider's interface pictures and four Noto Sans font pages). Part and animation names stay Money Mansion's (sym_hat for the pumpkin, sym_toolbox for the cat, straw, stick and brick for the coffin tiers, touchup and paint_brush for the torch).",
+  "consistency": "High: one outline-and-gloss treatment, one colour per prize tier everywhere (plaques, plates, coin labels, frames), and the Halloween motif carried into symbols, frames, coffins, plaques, transition and big win. Three things stand apart: the neon jackpot plaques shipped but not used (Money Mansion's), the stock fireworks and glints, and the wind loops; the series logo on top keeps its building-site look under the haunted title.",
+  "takeaways": [
+   "Re-theme a proven game by re-skinning its rigs, not rebuilding them. This game keeps Money Mansion's rig names, animation names and layouts (hat becomes pumpkin, toolbox becomes cat, houses become coffins, paint brush becomes torch) and re-draws only the pictures. For our AI art work this is the cheapest kind of new game: a fixed list of named slots, each re-drawn in the new theme at the same size and pose.",
+   "One silhouette, three materials for tiers. Frames and coffins share one shape across three tiers, told apart by white bone, red and gold; the rules teach them with the same pictures. A tier system that survives a busy board is a shape repeated with one material swap.",
+   "Make the scene the prize board. The house front carries the multiplier plates in rows of colour (teal, blue, red) and the see-through reels let the lower ones show; the player reads prizes off the backdrop before each spin.",
+   "Keep horror friendly for a mass audience: monsters as costumes on round, smiling characters, a grinning pumpkin as the brightest piece, warm windows and an open door in a cool night. The scariest elements (skulls, coffins, blood-spattered tape) are small props.",
+   "Repaint for time of day rather than tint, and split the scene into a house layer and a sky layer that change on their own animations; each version is one strong hue (blue day, red evening, green night).",
+   "Spend drawn animation where the character is: the wolf's acting is drawn frame by frame, while plates, coins, frames and plaques are stills moved by rigs with glow overlays. Stills and overlays suit image generation; acted sequences need a consistent frame-by-frame method.",
+   "Audit the build: the neon jackpot plaques, a Spanish coin rig and two near-identical prize-meter rigs ship unused or doubled, and two wind loops take 32 atlas pages. Worth checking on our own builds.",
+   "Not seen in play, so not yet a reference for timing: the free spins, the four features, frames and coffins on the reels, the jackpot awards and the big win. In 75 base spins no feature came and this demo shows no Buy Pass."
+  ]
+ },
+ "screens": [
+  {
+   "file": "03-base-at-rest.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The base game as it opens: the haunted house by moonlight fills the screen, red multiplier plates X3750, X4000, X750, X2500 and X1250 on its roof, five pumpkins on the reel tops, the wooden GRAND $10,000, MAJOR $2,000, MINOR $200 and MINI $40 plaques down the left, the logo at the top right and the see-through 5x3 reels with candles, cats, pigs and royals. Balance $1,000.00, bet $2.00."
+  },
+  {
+   "file": "00-loading-free-spins.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Loading screen, free spins card",
+   "caption": "Loading screen, first card: a tilted reel board with glowing jack-o'-lanterns among the cats, candles, pigs and royals, and the line '6 [pumpkin] AWARDS THE FREE SPINS!' under the logo, over the moonlit graveyard backdrop; the Light & Wonder mark and the load bar on the blue strip."
+  }
+ ]
+}

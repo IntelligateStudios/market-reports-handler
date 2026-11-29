@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T14:34:13Z",
+ "updated": "2026-11-29T15:57:00Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -3571,7 +3571,11 @@
    "providerKey": "lnw",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://slotslaunch.com/light-and-wonder/huff-n-puff-haunted-mansion",
+    "from": "set by hand",
+    "at": "2026-11-29T15:57:00Z"
+   },
    "appearances": [
     {
      "report": "2026-11-27-eilers-fantini-us-online-game-performance-october",
@@ -3588,12 +3592,22 @@
      "page": 46
     }
    ],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-27-1507-lnw-huff-n-puff-haunted-mansion"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-27T15:07:56Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-27-1507-lnw-huff-n-puff-haunted-mansion",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/24bWPGzZBJucXoh6ZbnXFs",
+     "completed": "2026-11-29T15:57:00Z",
+     "commit": "c2fa3fe",
+     "started": "2026-11-27T15:07:56Z"
     }
    },
    "added": "2026-11-27T09:48:18Z"
