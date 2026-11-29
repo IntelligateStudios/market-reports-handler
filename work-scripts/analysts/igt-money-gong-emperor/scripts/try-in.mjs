@@ -1,0 +1,17 @@
+import { open } from './lib.mjs';
+const out = process.argv[2];
+const { browser, page } = await open();
+const t0 = Date.now(); const t = () => ((Date.now() - t0) / 1000).toFixed(0);
+page.on('response', async (r) => { if (/play_isb/.test(r.url())) console.log(t(), 'server', (r.request().postData() || '').match(/cmd=(\d+)/)?.[1], (await r.text().catch(() => '')).slice(0, 60).replace(/[0-9a-f-]{30,}/g, '<id>')); });
+console.log('frames', page.frames().map((f) => f.url().replace(/[?].*/, '').slice(0, 90)));
+const info = await page.evaluate(() => [...document.querySelectorAll('canvas,iframe')].map((e) => [e.tagName, e.id, Math.round(e.getBoundingClientRect().x), Math.round(e.getBoundingClientRect().y), Math.round(e.getBoundingClientRect().width), Math.round(e.getBoundingClientRect().height)].join(' ')));
+console.log(info);
+const top = await page.evaluate(() => { const e = document.elementFromPoint(1203, 358); return e ? e.tagName + '#' + e.id + '.' + e.className : null; });
+console.log('top element', top);
+const shot = (n) => page.screenshot({ path: `${out}/${n}.png` });
+await page.mouse.move(1203, 358); await page.mouse.down(); await page.waitForTimeout(200); await page.mouse.up(); await page.waitForTimeout(4000); await shot('t1'); console.log(t(), 't1 slow click');
+await page.keyboard.press('Enter'); await page.waitForTimeout(3000); await shot('t2'); console.log(t(), 't2 enter');
+await page.mouse.click(640, 300); await page.waitForTimeout(3000); await shot('t3'); console.log(t(), 't3 centre');
+await page.mouse.click(1203, 358, { delay: 120 }); await page.waitForTimeout(4000); await shot('t4'); console.log(t(), 't4');
+await page.waitForTimeout(15000); await shot('t5');
+await browser.close();

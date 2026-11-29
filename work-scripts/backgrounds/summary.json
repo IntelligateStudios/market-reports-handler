@@ -1,0 +1,423 @@
+{
+ "summary": {
+  "games": 16,
+  "leaders": 57,
+  "leadersNotAnalysed": 41,
+  "backgroundTypes": {
+   "scene": [
+    "igt-cash-eruption",
+    "lnw-huff-n-even-more-puff-grand",
+    "igt-triple-cash-eruption",
+    "lnw-huff-n-puff-money-mansion",
+    "lnw-huff-n-lots-of-goals",
+    "igt-mystery-of-the-lamp-secret-bazaar",
+    "inspired-bigger-piggy-bank-superwheel",
+    "octoplay-serpent-gold-hold-and-win",
+    "octoplay-super-cash-boost-big-bad-bonus"
+   ],
+   "field": [
+    "igt-cleopatra",
+    "octoplay-fire-rail-express-hold-and-win",
+    "ags-capital-gains",
+    "igt-money-gong-emperor",
+    "octoplay-the-lucky-fella-hold-and-win"
+   ],
+   "lightOnly": [
+    "octoplay-777-hot-reels-megacharged",
+    "octoplay-mega-cash-boost-hold-and-win"
+   ]
+  },
+  "elementCountRange": [
+   1,
+   5
+  ],
+  "elementCountRangeScenes": [
+   3,
+   5
+  ],
+  "elementCountRangeFieldsAndLight": [
+   1,
+   3
+  ],
+  "reelWindowDarkerThanGameBackground": [
+   "igt-cash-eruption",
+   "lnw-huff-n-even-more-puff-grand",
+   "igt-triple-cash-eruption",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "lnw-huff-n-puff-money-mansion",
+   "igt-money-gong-emperor",
+   "lnw-huff-n-lots-of-goals",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-the-lucky-fella-hold-and-win",
+   "octoplay-serpent-gold-hold-and-win",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "reelWindowBrightnessAtMost0.18": [
+   "lnw-huff-n-even-more-puff-grand",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "lnw-huff-n-puff-money-mansion",
+   "igt-money-gong-emperor",
+   "octoplay-777-hot-reels-megacharged",
+   "lnw-huff-n-lots-of-goals",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-the-lucky-fella-hold-and-win",
+   "octoplay-serpent-gold-hold-and-win",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "reelWindowContrastAtMost0.17": [
+   "lnw-huff-n-even-more-puff-grand",
+   "igt-triple-cash-eruption",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "igt-money-gong-emperor",
+   "lnw-huff-n-lots-of-goals",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-the-lucky-fella-hold-and-win",
+   "octoplay-serpent-gold-hold-and-win",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "reelWindowContrastBelowGameBackground": [
+   "igt-cash-eruption",
+   "lnw-huff-n-even-more-puff-grand",
+   "igt-triple-cash-eruption",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "lnw-huff-n-puff-money-mansion",
+   "igt-money-gong-emperor",
+   "lnw-huff-n-lots-of-goals",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-the-lucky-fella-hold-and-win",
+   "octoplay-serpent-gold-hold-and-win",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "reelWindowBrightnessRange": [
+   0.0,
+   0.838
+  ],
+  "gameBackgroundBrightnessRange": [
+   0.091,
+   0.692
+  ],
+  "symbolsVsReelWindowRange": [
+   1.77,
+   7.79
+  ],
+  "symbolsVsReelWindowMedian": 4.47,
+  "symbolsVsReelWindowAtLeast3.99": [
+   "lnw-huff-n-even-more-puff-grand",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "lnw-huff-n-puff-money-mansion",
+   "igt-money-gong-emperor",
+   "lnw-huff-n-lots-of-goals",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "reelWindowVsGameBackgroundRange": [
+   1.22,
+   8.84
+  ],
+  "symbolsBrighterThanGameBackground": [
+   "igt-cash-eruption",
+   "lnw-huff-n-even-more-puff-grand",
+   "igt-triple-cash-eruption",
+   "igt-cleopatra",
+   "octoplay-fire-rail-express-hold-and-win",
+   "ags-capital-gains",
+   "igt-money-gong-emperor",
+   "octoplay-777-hot-reels-megacharged",
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "octoplay-mega-cash-boost-hold-and-win",
+   "inspired-bigger-piggy-bank-superwheel",
+   "octoplay-the-lucky-fella-hold-and-win",
+   "octoplay-serpent-gold-hold-and-win",
+   "octoplay-super-cash-boost-big-bad-bonus"
+  ],
+  "gameBackgroundBrightnessRangeWhereSymbolsBrighter": [
+   0.091,
+   0.397
+  ],
+  "symbolsBrightnessRange": [
+   0.343,
+   0.559
+  ],
+  "symbolsSaturationRange": [
+   0.453,
+   0.854
+  ],
+  "gameBackgroundSaturationAtLeast0.88": {
+   "games": [
+    "igt-cash-eruption",
+    "igt-cleopatra",
+    "ags-capital-gains",
+    "igt-money-gong-emperor",
+    "octoplay-mega-cash-boost-hold-and-win",
+    "octoplay-the-lucky-fella-hold-and-win"
+   ],
+   "saturationRange": [
+    0.889,
+    0.975
+   ],
+   "brightnessRange": [
+    0.108,
+    0.303
+   ]
+  },
+  "gameBackgroundSaturationBelow0.88": {
+   "games": [
+    "lnw-huff-n-even-more-puff-grand",
+    "igt-triple-cash-eruption",
+    "octoplay-fire-rail-express-hold-and-win",
+    "lnw-huff-n-puff-money-mansion",
+    "octoplay-777-hot-reels-megacharged",
+    "lnw-huff-n-lots-of-goals",
+    "igt-mystery-of-the-lamp-secret-bazaar",
+    "inspired-bigger-piggy-bank-superwheel",
+    "octoplay-serpent-gold-hold-and-win",
+    "octoplay-super-cash-boost-big-bad-bonus"
+   ],
+   "saturationRange": [
+    0.473,
+    0.801
+   ],
+   "brightnessRange": [
+    0.091,
+    0.692
+   ]
+  },
+  "gameBackgroundContrastRangeScenes": [
+   0.319,
+   0.865
+  ],
+  "gameBackgroundContrastRangeFieldsAndLight": [
+   0.099,
+   0.388
+  ],
+  "otherPaintedScenesSaturationRange": [
+   0.473,
+   0.731
+  ],
+  "providers": {
+   "AGS": 1,
+   "IGT": 5,
+   "Inspired": 1,
+   "Light & Wonder": 3,
+   "Octoplay": 6
+  },
+  "reelFieldInPlayBrightnessRange": [
+   0.197,
+   0.571
+  ],
+  "seeThroughWindows": {
+   "games": [
+    "lnw-huff-n-even-more-puff-grand",
+    "lnw-huff-n-puff-money-mansion",
+    "lnw-huff-n-lots-of-goals",
+    "inspired-bigger-piggy-bank-superwheel"
+   ],
+   "brightnessRange": [
+    0.072,
+    0.15
+   ]
+  },
+  "featureMode": {
+   "sameCompositionRecolouredOrRegraded": [
+    "igt-cash-eruption",
+    "igt-cleopatra",
+    "ags-capital-gains",
+    "lnw-huff-n-puff-money-mansion",
+    "octoplay-777-hot-reels-megacharged",
+    "lnw-huff-n-lots-of-goals",
+    "octoplay-mega-cash-boost-hold-and-win",
+    "octoplay-the-lucky-fella-hold-and-win",
+    "octoplay-serpent-gold-hold-and-win",
+    "octoplay-super-cash-boost-big-bad-bonus"
+   ],
+   "newScene": [
+    "igt-cash-eruption",
+    "igt-triple-cash-eruption",
+    "octoplay-fire-rail-express-hold-and-win",
+    "igt-mystery-of-the-lamp-secret-bazaar",
+    "inspired-bigger-piggy-bank-superwheel"
+   ],
+   "noFeatureBackgroundSeenOrPlaced": [
+    "lnw-huff-n-even-more-puff-grand",
+    "igt-money-gong-emperor"
+   ]
+  },
+  "rankedInNewestEdition": {
+   "games": [
+    "igt-cash-eruption",
+    "lnw-huff-n-even-more-puff-grand",
+    "igt-triple-cash-eruption",
+    "igt-cleopatra",
+    "octoplay-fire-rail-express-hold-and-win",
+    "ags-capital-gains"
+   ],
+   "gameBackgroundBrightnessRange": [
+    0.164,
+    0.397
+   ],
+   "gameBackgroundSaturationRange": [
+    0.682,
+    0.975
+   ],
+   "reelWindowBrightnessRange": [
+    0.0,
+    0.838
+   ],
+   "symbolsVsReelWindowRange": [
+    1.77,
+    7.79
+   ],
+   "elementCountRange": [
+    1,
+    5
+   ]
+  },
+  "notRankedInNewestEdition": {
+   "games": [
+    "lnw-huff-n-puff-money-mansion",
+    "igt-money-gong-emperor",
+    "octoplay-777-hot-reels-megacharged",
+    "lnw-huff-n-lots-of-goals",
+    "igt-mystery-of-the-lamp-secret-bazaar",
+    "octoplay-mega-cash-boost-hold-and-win",
+    "inspired-bigger-piggy-bank-superwheel",
+    "octoplay-the-lucky-fella-hold-and-win",
+    "octoplay-serpent-gold-hold-and-win",
+    "octoplay-super-cash-boost-big-bad-bonus"
+   ],
+   "gameBackgroundBrightnessRange": [
+    0.091,
+    0.692
+   ],
+   "gameBackgroundSaturationRange": [
+    0.473,
+    0.962
+   ],
+   "reelWindowBrightnessRange": [
+    0.047,
+    0.172
+   ],
+   "symbolsVsReelWindowRange": [
+    2.62,
+    5.44
+   ],
+   "elementCountRange": [
+    2,
+    5
+   ]
+  }
+ },
+ "order": [
+  [
+   "igt-cash-eruption",
+   "Nov",
+   1,
+   "48.53x"
+  ],
+  [
+   "lnw-huff-n-even-more-puff-grand",
+   "Nov",
+   4,
+   "36.65x"
+  ],
+  [
+   "igt-triple-cash-eruption",
+   "Nov",
+   11,
+   "18.24x"
+  ],
+  [
+   "igt-cleopatra",
+   "Nov",
+   13,
+   "17.07x"
+  ],
+  [
+   "octoplay-fire-rail-express-hold-and-win",
+   "Nov",
+   17,
+   "15.29x"
+  ],
+  [
+   "ags-capital-gains",
+   "Nov",
+   18,
+   "15.02x"
+  ],
+  [
+   "lnw-huff-n-puff-money-mansion",
+   "Oct",
+   41,
+   "9.57x"
+  ],
+  [
+   "igt-money-gong-emperor",
+   "Oct",
+   44,
+   "9.10x"
+  ],
+  [
+   "octoplay-777-hot-reels-megacharged",
+   "Sep",
+   18,
+   "14.06x"
+  ],
+  [
+   "lnw-huff-n-lots-of-goals",
+   "Aug",
+   22,
+   "13.72x"
+  ],
+  [
+   "igt-mystery-of-the-lamp-secret-bazaar",
+   "Aug",
+   26,
+   "12.30x"
+  ],
+  [
+   "octoplay-mega-cash-boost-hold-and-win",
+   "Aug",
+   32,
+   "11.15x"
+  ],
+  [
+   "inspired-bigger-piggy-bank-superwheel",
+   "Jul",
+   10,
+   "17.63x"
+  ],
+  [
+   "octoplay-the-lucky-fella-hold-and-win",
+   "Jul",
+   16,
+   "15.79x"
+  ],
+  [
+   "octoplay-serpent-gold-hold-and-win",
+   "Jul",
+   17,
+   "14.55x"
+  ],
+  [
+   "octoplay-super-cash-boost-big-bad-bonus",
+   "Jul",
+   19,
+   "14.30x"
+  ]
+ ]
+}

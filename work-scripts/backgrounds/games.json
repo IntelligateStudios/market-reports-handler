@@ -1,0 +1,412 @@
+[
+ {
+  "id": "ags-capital-gains",
+  "name": "Capital Gains",
+  "provider": "AGS",
+  "run": "2026-11-26-1037-ags-capital-gains",
+  "ranks": {
+   "Jul": {
+    "rank": 18,
+    "value": "Theo Win Index 14.35x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 14,
+    "value": "Theo Win Index 16.35x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 14,
+    "value": "Theo Win Index 16.23x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 13,
+    "value": "Theo Win Index 16.13x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 18,
+    "value": "Theo Win Index 15.02x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "igt-cash-eruption",
+  "name": "Cash Eruption",
+  "provider": "IGT",
+  "run": "2026-11-25-1658-igt-cash-eruption",
+  "ranks": {
+   "Jul": {
+    "rank": 1,
+    "value": "Theo Win Index 43.30x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 1,
+    "value": "Theo Win Index 47.65x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 2,
+    "value": "Theo Win Index 46.69x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 1,
+    "value": "Theo Win Index 47.49x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 1,
+    "value": "Theo Win Index 48.53x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "igt-cleopatra",
+  "name": "Cleopatra",
+  "provider": "IGT",
+  "run": "2026-11-26-1045-igt-cleopatra",
+  "ranks": {
+   "Jul": {
+    "rank": 14,
+    "value": "Theo Win Index 16.33x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 17,
+    "value": "Theo Win Index 15.21x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 15,
+    "value": "Theo Win Index 15.22x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 18,
+    "value": "Theo Win Index 14.48x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 13,
+    "value": "Theo Win Index 17.07x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "igt-money-gong-emperor",
+  "name": "Money Gong Emperor",
+  "provider": "IGT",
+  "run": "2026-11-26-1846-igt-money-gong-emperor",
+  "ranks": {
+   "Aug": {
+    "rank": 19,
+    "value": "Theo Win Index 14.12x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 19,
+    "value": "Theo Win Index 13.39x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   }
+  }
+ },
+ {
+  "id": "igt-mystery-of-the-lamp-secret-bazaar",
+  "name": "Mystery Of The Lamp Secret Bazaar",
+  "provider": "IGT",
+  "run": "2026-11-26-1602-igt-mystery-of-the-lamp-secret-bazaar",
+  "ranks": {
+   "Jul": {
+    "rank": 15,
+    "value": "Theo Win Index 15.91x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 26,
+    "value": "Theo Win Index 12.30x",
+    "page": 46,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   }
+  }
+ },
+ {
+  "id": "igt-triple-cash-eruption",
+  "name": "Triple Cash Eruption",
+  "provider": "IGT",
+  "run": "2026-11-26-1019-igt-triple-cash-eruption",
+  "ranks": {
+   "Jul": {
+    "rank": 9,
+    "value": "Theo Win Index 17.66x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 10,
+    "value": "Theo Win Index 20.20x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 10,
+    "value": "Theo Win Index 18.45x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 10,
+    "value": "Theo Win Index 17.73x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 11,
+    "value": "Theo Win Index 18.24x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "inspired-bigger-piggy-bank-superwheel",
+  "name": "Bigger Piggy Bank Superwheel",
+  "provider": "Inspired",
+  "run": "2026-11-27-0438-inspired-bigger-piggy-bank-superwheel",
+  "ranks": {
+   "Jul": {
+    "rank": 10,
+    "value": "Theo Win Index 17.63x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   }
+  }
+ },
+ {
+  "id": "lnw-huff-n-even-more-puff-grand",
+  "name": "Huff N Even More Puff Grand",
+  "provider": "Light & Wonder",
+  "run": "2026-11-26-1842-lnw-huff-n-even-more-puff-grand",
+  "ranks": {
+   "Jul": {
+    "rank": 2,
+    "value": "Theo Win Index 43.12x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 2,
+    "value": "Theo Win Index 41.28x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 3,
+    "value": "Theo Win Index 39.84x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 4,
+    "value": "Theo Win Index 37.92x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 4,
+    "value": "Theo Win Index 36.65x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "lnw-huff-n-lots-of-goals",
+  "name": "Huff N Lots Of Goals",
+  "provider": "Light & Wonder",
+  "run": "2026-11-27-0814-lnw-huff-n-lots-of-goals",
+  "ranks": {
+   "Jul": {
+    "rank": 6,
+    "value": "Theo Win Index 21.36x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 22,
+    "value": "Theo Win Index 13.72x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   }
+  }
+ },
+ {
+  "id": "lnw-huff-n-puff-money-mansion",
+  "name": "Huff N Puff Money Mansion",
+  "provider": "Light & Wonder",
+  "run": "2026-11-27-0457-lnw-huff-n-puff-money-mansion",
+  "ranks": {
+   "Jul": {
+    "rank": 21,
+    "value": "Theo Win Index 13.98x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 18,
+    "value": "Theo Win Index 14.58x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 24,
+    "value": "Theo Win Index 12.12x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   }
+  }
+ },
+ {
+  "id": "octoplay-777-hot-reels-megacharged",
+  "name": "777 Hot Reels Megacharged",
+  "provider": "Octoplay",
+  "run": "2026-11-26-2217-octoplay-777-hot-reels-megacharged",
+  "ranks": {
+   "Aug": {
+    "rank": 12,
+    "value": "Theo Win Index 17.70x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 18,
+    "value": "Theo Win Index 14.06x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   }
+  }
+ },
+ {
+  "id": "octoplay-fire-rail-express-hold-and-win",
+  "name": "Fire Rail Express Hold And Win",
+  "provider": "Octoplay",
+  "run": "2026-11-26-1556-octoplay-fire-rail-express-hold-win",
+  "ranks": {
+   "Jul": {
+    "rank": 3,
+    "value": "Theo Win Index 27.51x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 7,
+    "value": "Theo Win Index 22.78x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   },
+   "Sep": {
+    "rank": 9,
+    "value": "Theo Win Index 18.53x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-september"
+   },
+   "Oct": {
+    "rank": 12,
+    "value": "Theo Win Index 16.59x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-october"
+   },
+   "Nov": {
+    "rank": 17,
+    "value": "Theo Win Index 15.29x",
+    "page": 46,
+    "report": "2026-11-27-eilers-fantini-us-online-game-performance-november"
+   }
+  }
+ },
+ {
+  "id": "octoplay-mega-cash-boost-hold-and-win",
+  "name": "Mega Cash Boost Hold And Win",
+  "provider": "Octoplay",
+  "run": "2026-11-26-2218-octoplay-mega-cash-boost-hold-and-win",
+  "ranks": {
+   "Jul": {
+    "rank": 5,
+    "value": "Theo Win Index 21.41x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   },
+   "Aug": {
+    "rank": 32,
+    "value": "Theo Win Index 11.15x",
+    "page": 46,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-august"
+   }
+  }
+ },
+ {
+  "id": "octoplay-serpent-gold-hold-and-win",
+  "name": "Serpent Gold Hold And Win",
+  "provider": "Octoplay",
+  "run": "2026-11-27-0430-octoplay-serpent-gold-hold-and-win",
+  "ranks": {
+   "Jul": {
+    "rank": 17,
+    "value": "Theo Win Index 14.55x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   }
+  }
+ },
+ {
+  "id": "octoplay-super-cash-boost-big-bad-bonus",
+  "name": "Super Cash Boost Big Bad Bonus",
+  "provider": "Octoplay",
+  "run": "2026-11-26-2343-octoplay-super-cash-boost-big-bad-bonus",
+  "ranks": {
+   "Jul": {
+    "rank": 19,
+    "value": "Theo Win Index 14.30x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   }
+  }
+ },
+ {
+  "id": "octoplay-the-lucky-fella-hold-and-win",
+  "name": "The Lucky Fella Hold And Win",
+  "provider": "Octoplay",
+  "run": "2026-11-27-0430-octoplay-the-lucky-fella-hold-and-win",
+  "ranks": {
+   "Jul": {
+    "rank": 16,
+    "value": "Theo Win Index 15.79x",
+    "page": 45,
+    "report": "2026-11-25-eilers-fantini-us-online-game-performance-july"
+   }
+  }
+ }
+]

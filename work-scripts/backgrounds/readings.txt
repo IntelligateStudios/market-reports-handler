@@ -1,0 +1,715 @@
+
+
+######## ags-capital-gains
+GAME colour: Green, gold and black, with blue as the charge. Measured over the game's own art: black #060f09 33%, black-teal #0e3e2f 10%, orange-gold #e79510 10%, white #f3f9f8 5%, dark green #0d6d06 4%, blue #0366f6 3%, green #06a04b 2%; saturation 0.67, warm 39% against cool 41%; hues green 31%, orange 22%, blue 13%, yellow 12%. The base background is two greens only (#046c31, #04af53). Each high symbol owns a tile colour (diamond red, gold bars blue, notes purple, coins dark green) and each letter one fla
+GAME variants: Every symbol in three states: still, dimmed copy (drawn, about a quarter as bright) and animation. The Money Charge disc in 29 baked values, lit and dimmed. Reel window with a green or a red edge; background in green, red, paytable and loading versions. Titles with and without the word JACKPOTS, for markets without the jackpot. Only the desktop landscape layout was captured; the files name portrait cuts as well.
+
+-- backgrounds base_background_ls-2.25x | Base game background
+    subject: A flat banknote-green field with two soft lighter pools, one behind the jackpot panel and a larger one behind the reels, a faint guilloche line pattern like the engraving on paper money, and a pale scrollwork ornament along the bottom right.
+    variants: One picture, 1440x810, for the landscape layout; the portrait layout was not captured.
+    motion: Still.
+    construction: One JPEG; the file name says 2.25x of a 640x360 design.
+    notes: The quietest background in the batch of leaders: all attention goes to the symbols and the jackpot meters.
+
+-- backgrounds fs_background_ls-2.25x | Free spins background
+    subject: The base background recoloured: the two pools and most of the field turn red, with the top edge left green and the same scrollwork at the bottom right.
+    variants: One picture, 1440x812.
+    motion: Still.
+    construction: One JPEG.
+    notes: The free spins were not reached in play, so this background is read from the file only.
+
+-- backgrounds landscape_paytable_background-2.25x | Paytable background
+    subject: A near-black teal panel with a faint ring pattern, framed by a green banknote band at the top, where a small Capital Gains logo sits, and a green band with white scrollwork at the bottom; thin gold rules divide them.
+    variants: One picture, 1440x810.
+    motion: Still.
+    construction: One JPEG with the logo baked in.
+
+-- backgrounds preloader_background_ls-2.25x | Loading screen background
+    subject: Green at the top fading down into black-teal, fine radiating engraved lines, and two pale scrollwork ornaments at the bottom corners.
+    variants: One picture, 1440x810.
+    motion: Still.
+    construction: One JPEG.
+
+-- backgrounds money-charge_L6-raw_0-1x | Money Charge bonus scene and the J symbol
+    subject: A round green vault chamber in a thick riveted gold ring on an orange-gold field, heaps of green banknote bundles along its floor; two separate cash piles for the screen's top corners; a WINNER title in white-violet capitals; black meter panels with a rainbow hairline and gold corner beads; a red-boxed green disc reading 75000; the green J.
+    variants: The vault panel in a landscape cut (719x1082, three copies) and a portrait cut (1080x1142); cash left and right; WINNER; three meter backgrounds.
+    motion: L6_win, 38 frames: the J with a light moving on it, like the other low symbols. The scene parts are stills; in play the panel slides in from the left over the logo and blue lightning frames the locked discs (seen in the bonus screens).
+    construction: 50 sprites on one page; the J is here only because of how the pages were packed.
+    notes: In play the jackpot meters sit inside the gold ring, so the panel is built as a frame for them.
+
+-- reels matrix_0-1x | Reel board
+    subject: A black rectangle divided by four thin grey vertical lines, with a soft glowing edge: green for the base game, red for the free spins.
+    variants: Two: green edge (1235x678) and red edge (1265x658).
+    motion: Still.
+    construction: Two sprites.
+    notes: A black board on a flat field is the plainest reel treatment among the games read so far; it is also why each high symbol carries its own coloured tile.
+
+
+######## igt-cash-eruption
+GAME colour: Red, black and gold, with teal as the single counter-colour. Measured over the game's own art, the palette is led by near-black #170507, dark red #5c0d0f and red #9b130f and #ee2509, then orange #ed9e1c and gold #f7dd5b; saturation 80%, warm 87% against cool 9%. The reel cells are teal (#07998e, #036156) in the base game, so the board separates from the red hall (#a31d05); in the free spins the cells turn red (#9b0108) and the hall brighter red (#f52205). The bonus adds magenta (#7e072a and a 19
+GAME variants: One hall in two brightnesses (base and free spins) and one separate bonus scene, which is also the loading picture. Reel backing in teal and red. Each symbol in three forms: a reel picture, a small paytable copy and a layered win version. In the free spins the three middle reels are linked and show one giant symbol, the same reel picture at three cells high. The fireball as a blank ball, with a live value, and with Mini, Minor or Major lettering. The wild as a one-cell bust and a three-cell stan
+
+-- backgrounds bgd | Temple hall, base game background
+    subject: The inside of a stone temple seen straight on: a flat back wall of large blocks, stepped stone piers left and right with carved bands and round rosettes, a ledge, and a stair with scroll-pattern risers running across the bottom.
+    variants: bgd_fs is the same picture pushed brighter and redder for the free spins; bgd_bg is a different scene for the bonus.
+    motion: None in the file. In the game two torches with live flames stand at the sides (seen in the screens; their frames are not among the captured files, so they are probably drawn by the client's particle effects: inference).
+    construction: One JPEG of 1920x1080.
+    notes: The wall is deliberately blank where the reel board sits, and the detail is pushed to the edges: the background is designed around the board.
+
+-- backgrounds bgd_fs | Temple hall, free spins background
+    subject: The same temple hall as the base game.
+    variants: A recolour of bgd.
+    motion: None in the file.
+    construction: One JPEG of 1920x1080.
+    notes: A feature mode made from one colour adjustment of the base background: no new painting.
+
+-- backgrounds bgd_bg | Volcano crater under a spiral sky, bonus background
+    subject: A dark volcano seen from above its rim, with a lake of yellow-orange lava in the crater and red lava lines down its slopes, under a huge red spiral of cloud; magenta haze at the horizon.
+    variants: background (the loading picture) is the same painting.
+    motion: None in the file.
+    construction: One JPEG of 1920x1080.
+    notes: The bonus changes the place, the palette (magenta enters) and the manner (painted, not rendered) at once: the strongest break in the game's look.
+
+-- backgrounds background | Volcano crater, loading background
+    subject: The same volcano crater under a red spiral sky as the bonus background.
+    variants: The same painting as bgd_bg, saved as a separate file.
+    motion: None.
+    construction: One JPEG of 1920x1080.
+    notes: The loading screen and the bonus share one painting.
+
+-- reels reel_background_spritesheet | Reel backing strips
+    subject: Tall plain strips with a vertical gradient, two teal and two red.
+    variants: Two teal and two red strips of 209x571 (reel_back_1 and 2, reel_back_free_1 and 2).
+    motion: None.
+    construction: 5 sprites, one of them an empty placeholder.
+    notes: Complementary contrast does the work of a frame: teal board, red world. In the free spins the board turns red too and the contrast is given up for heat.
+
+-- reels reel_foreground_spritesheet | Reel frame and free spins panel
+    subject: A thin orange-gold rectangular frame with four vertical dividers, with a fine pattern along its rails; and a plain dark red gradient panel with a thin gold edge.
+    variants: reel_fore (1146x646) and reel_back_free_2 (650x569): the wide red panel is the backing of the three middle reels when they are linked into one giant symbol in the free spins (seen in the screens).
+    motion: None.
+    construction: 2 sprites.
+    notes: The board is a thin frame over flat colour; no carved stone surround, unlike the heavy background.
+
+-- reels aspect_frame_spritesheet | Aspect frame placeholder
+    subject: Nothing visible: a 10x10 transparent square.
+    variants: None.
+    motion: None.
+    construction: One empty sprite.
+    notes: Listed because the game ships it; it holds no art.
+
+-- reels WIN_FRAME_VB_spritesheet | Win frame for a paying cell
+    subject: A rounded yellow-orange glowing rectangle, three frames of fine white-green sparkles running around a rectangle, and a short white streak.
+    variants: One frame; a grey disabled copy is its own sheet.
+    motion: winframe_blick, 3 frames at 248x218: sparkles travel around the frame; the white streak sweeps along it (inference from its shape).
+    construction: 5 sprites; the frame is 172x148.
+    notes: The sparkles are pale green, not gold: a small cool accent that keeps the frame from disappearing against gold symbols.
+
+-- reels WIN_FRAME_DISABLED_VB_spritesheet | Win frame, greyed
+    subject: A rounded grey rectangle outline with a soft edge.
+    variants: The grey twin of the yellow win frame.
+    motion: None.
+    construction: One sprite of 172x148.
+    notes: A grey copy rather than a tint in code.
+
+-- reels WIN_TENSION_FRAME_VB_spritesheet | Burning frames: anticipation on a reel and on a cell
+    subject: A tall rectangle and a square, each drawn as a line of white-hot fire with orange sparks, in six frames each.
+    variants: A reel-high frame (350x850) and a cell frame (350x354).
+    motion: Two loops of six frames each: the fire line flickers and sparks shift around the rectangle.
+    construction: 12 sprites.
+    notes: Six frames are enough for a convincing burning outline when the shape is thin and bright.
+
+
+######## igt-cleopatra
+GAME colour: Gold on purple. Measured over the game's own art the palette is gold #f0c70a (15%), orange #de7f25 (13%), near-black #120a04, sand #eeca79, brown #67370a, red #861425 and cream #f9e9bc; saturation 0.76, warm 90% against cool 6%. The backdrop is the counter-colour, magenta #9d1cae and purple #6a0cca in the base game, and turns dark red #880d30 in the free spins. The reel cells are cream #f8e6bf in the base game and tan #e8c684 in the free spins. Each picture symbol owns a cloth colour (scarab gre
+GAME variants: Two modes made by recolour: backdrop purple or crimson, cabinet window cream or tan, every symbol on a cream or tan ground, and each animated sequence shipped once per ground. Scatter in two words (SCATTER, BONUS), wild in two plates (DOUBLE, Cleopatra). Twenty bead colours and a grey. Buttons in four states. The client ships a desktop pack (symbols 244x244, backdrop 1920x1080, read here) and a mobile pack with the same art at half size in fewer atlases (symbols 122x122; captured first by mistak
+
+-- backgrounds backgroundBasegame | Base-game backdrop: purple sky and temple columns
+    subject: An empty sky graded from violet at the top to magenta, with a ruined Egyptian colonnade (papyrus-capital columns, a statue, drifted sand) at the lower left, mirrored at the lower right.
+    variants: One of two: the free-spin backdrop is the same picture in red.
+    motion: None: a still. Nothing in it moves on the screens.
+    construction: A single 1920x1080 JPEG, the centre left empty because the cabinet covers it; the two sides are one picture mirrored.
+    notes: Mirrored sides and a single hue are the cheapest possible backdrop; it works because the cabinet carries all the detail.
+
+-- backgrounds backgroundFreespins | Free-spin backdrop: crimson sky and temple columns
+    subject: The same mirrored colonnade and empty sky, recoloured from purple to red.
+    variants: The recolour of backgroundBasegame.
+    motion: None: a still. The game cuts to it through the gold-frame transition.
+    construction: A single JPEG, the same composition as the base backdrop.
+    notes: A feature mode made from a hue shift of the backdrop plus the tan symbol grounds.
+
+-- reels frameII | Reel cabinet, base game, and the reel dividers
+    subject: A shrine-like cabinet: a curved gold cornice with rows of hieroglyphs, red-brown lacquered beams, two side columns with blue lotus capitals, a gold boat-shaped base ending in two lotus-fan prows, around a plain cream window. `reelsFrame` is a 5-column grid of thin bead-like red, blue and gold dividers with a dark outer line.
+    variants: Base-game version; frameIII is the free-spin version with a tan window. The divider grid is shared.
+    motion: None in the files: stills. Inference from the screens: the cabinet never moves.
+    construction: Two parts: the cabinet with its cell ground painted in as one 1645x1080 picture, and the divider grid (1306x762) laid over the symbols. The symbols carry their own grounds, so the window colour shows only between and behind them.
+    notes: The window colour matches the symbol paper (#f8e6bf against #fce9cb), which hides the seams between cells.
+
+-- reels frameIII | Reel cabinet, free spins
+    subject: The cabinet of frameII with the window in tan.
+    variants: The free-spin copy of frameII's cabinet.
+    motion: None: a still.
+    construction: One 1645x1080 picture: the whole cabinet is shipped a second time for a change of window colour.
+    notes: A third instance of the same habit: a full copy where a tint or a layer would do.
+
+-- reels pips | Payline beads and their sparkle
+    subject: Twenty round glass beads in gold rings, each a different colour, an unlit grey one, and a 30-frame white sparkle.
+    variants: 20 colours and one inactive grey; lines not played show grey (inference from the name `Pip_inactive`).
+    motion: PipAnim, 30 frames: a white disc fades in over the bead, a streak crosses it and a four-point star flares and fades. On a win the line is drawn from its bead across the reels.
+    construction: One atlas of 51 small parts (beads 48x48, sparkle up to 70x63); the sparkle is one white sequence reused over any bead.
+    notes: Colour-coding the paylines is the game's whole win language: bead, line, cell frame share one colour. Several of the twenty colours are close to each other (three greens, three pinks).
+
+
+######## igt-money-gong-emperor
+GAME colour: Red and gold with almost no cool colour: measured over the game's own art, dark red #600d04 at 20% and near-black #1d0d08 at 18% lead, then gold-orange #edb517 at 8%; warm 74% against cool 4%, saturation 0.62, brightness 0.39. Hues are orange 43%, red 33%, yellow 19%, green 3%. Colour outside red and gold is rationed and always means something: green #06ed61 is the money ball, green, blue, purple and red-gold are the gong's four features, and each jackpot tier has a colour of its own (Grand red,
+GAME variants: One base ground, one curtain scene for the intro, and a board that changes backing from dark red to gold for the bonus spins; a Hold & Win grid and a round Money Gong Bonus wheel as feature scenes (parts only, not seen in play). Every reel symbol ships sharp and motion-blurred. The money ball comes green and gold, plain and with four jackpot names. The gong has five faces. Landscape only was captured; portrait animations are named in the files.
+
+-- backgrounds 76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg | Red wave-scale ground, base game background
+    subject: A flat red ground covered with a small wave-scale pattern (overlapping arcs), with one raised round frame at the left: a ring with cloud-scroll ornaments at four points and a recessed disc in its middle. The right two thirds are empty.
+    variants: The preloader ground is the same pattern with the logo painted in; FeaturesBG is a separate curtain scene. A portrait version exists by the animation names (MainAmbientPortrait) but was not captured.
+    motion: None in the file. The skeleton MainAmbient that would animate over it ships only a placeholder.
+    construction: One JPEG of 1584x720, no layers.
+    notes: The recessed ring is the seat of the gong: the background is built around the feature device, and the reel area is left plain because the reel backing covers it.
+
+-- backgrounds 76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Preloader--Landscape-jpg | Preloader picture with the logo
+    subject: The logo MONEY GONG EMPEROR on a gold coin with gold cloud scrolls, centred on the red wave-scale ground inside two concentric rings with cloud-scroll ornaments.
+    variants: Only the landscape picture was captured (the file name says Landscape).
+    motion: None in the file; the loading bar and marks are drawn over it by the launcher.
+    construction: One JPEG of 1584x720 with the logo baked in.
+    notes: It is the only place where the logo is a finished flat picture; in the game the logo is assembled from parts (unit Intro).
+
+-- backgrounds 76512634ad5e24bd264ae5a7d48701fc30b342c33ba3FeaturesBG-jpg | Red curtain scene with firecrackers
+    subject: A dark red stage: curtain folds at both sides, a brighter band of light across the top, two thin vertical light lines framing the middle, and rows of round red firecrackers with striped fuses along the bottom corners, soft and out of focus.
+    variants: None captured.
+    motion: None in the file.
+    construction: One JPEG of 3168x1440, twice the size of the base ground.
+    notes: It is the darkest and plainest picture of the game, made to sit behind bright text and tokens.
+
+-- backgrounds MainAmbient | Base game ambient layer (placeholder only)
+    subject: No picture: the atlas holds one 1x1 placeholder on a 16x16 texture.
+    variants: Two animations by name, MainAmbientLandscape and MainAmbientPortrait.
+    motion: A Spine 4.0 skeleton of 2 bones and 1 slot. What it moves in the game, if anything, is drawn elsewhere, probably by the particle emitters (inference).
+    construction: A 16x16 PNG and a skeleton file.
+    notes: Listed so that the package is whole; it carries no art.
+
+-- backgrounds FreeSpinsAmbient | Bonus spins ambient layer (placeholder only)
+    subject: No picture: one 1x1 placeholder on a 16x16 texture.
+    variants: Six animations by name: FreeSpins Landscape and Portrait, each with IdleIn, IdleLoop and IdleOut.
+    motion: A Spine 4.0 skeleton of 2 bones and 1 slot; the particle files FreeGameTrailTop and FreeGameTrailBottom suggest the ambience is particles (inference).
+    construction: A 16x16 PNG and a skeleton file.
+    notes: Listed so that the package is whole; it carries no art.
+
+-- reels 7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg | Reel backing, base game
+    subject: Five vertical columns of dark red, each brightest down its middle and black at its edges, like five lit cylinders or cloth panels.
+    variants: The bonus spins backing is gold (next unit); the Hold & Win board uses its own cells.
+    motion: None.
+    construction: One JPEG of 1567x907 for the whole board: about 313 wide per reel and 302 high per row.
+    notes: Red royals on a red board work only because the board is this dark and the letters carry a bright rim.
+
+-- reels 765163884f0202977094baecccc2c8b15bbe14a502e2Reel--FS--Background-jpg | Reel backing, bonus spins
+    subject: The same five lit columns, now gold and covered with the wave-scale pattern.
+    variants: The gold counterpart of the base backing.
+    motion: None.
+    construction: One JPEG of 1567x907.
+    notes: The red royals will sit on gold here, the reverse of the base game; no real screen of the bonus spins was reached to confirm how it looks in play.
+
+-- reels 765166a53f7fbab67db96b9a95b64e9b329c19e95d57HW--Reel--Blank--Image-jpg | Blank cell, Hold & Win
+    subject: A flat grey square.
+    variants: None.
+    motion: None.
+    construction: One JPEG of 299x303: the size of one cell.
+    notes: A neutral picture, probably tinted or used as a mask by the client (inference). It gives the cell size.
+
+-- reels HoldAndWin.desktop | Hold & Win board parts
+    subject: A long dark red bar with gold scroll ends, a thin horizontal and a thin vertical divider line, and two round cell tokens with a gold rim: one dark and empty, one bright green.
+    variants: Empty and filled cell token.
+    motion: None in the files.
+    construction: 5 sprites in a TexturePacker sheet; the dividers are 1571x15 and 21x943, the bar 1073x134, the tokens 112x107.
+    notes: The filled token is the same green as the money ball, so a held position and a collected ball read as one thing.
+
+-- reels FreeSpins.desktop | Bonus spins frame and counter digits
+    subject: One half of the gold scroll frame (a top rod with a side plaque and red tassel), a gold plaque with notched ends, and a set of heavy white digits with currency signs, comma and point.
+    variants: The base game frame is the same drawing in Main.desktop; the digits come with pound, dollar and euro signs.
+    motion: None in the files.
+    construction: 17 sprites; the frame half is 918x1189 and is mirrored for the other side (inference from one half being shipped).
+    notes: Shipping half a frame and mirroring it halves the texture cost of the largest ornament.
+
+-- reels Gong | The Money Gong and its feature faces
+    subject: A large round gold gong with a red openwork emblem (a symmetric fret knot) in its middle; a gold ring with a Greek-key band; four coloured outline rings; and four feature faces of the same disc: green REPEAT PAYS, blue PRIZE BOOST, purple MULTIPLIER and red-gold MONEY GONG BONUS, plus a small blue gong, a PRIZE BOOST wordmark and a dark red YOU WIN bar with gold scroll ends.
+    variants: Five faces of one disc (plain, green, blue, purple, red) and four outline rings in the same colours: the feature is told by colour first, by the word second.
+    motion: 34 animations by name, among them Idle1, Idle2, AnticipationIn/Loop/Out, FeatureRotate, RotationStop, Collide, TriggerSplash, YouWinIn/Loop and RespinsTransition: the gong turns like a coin to show a feature face (the side strips in Gong1 are its edge) and is struck (inference from the names; no frame was drawn or seen).
+    construction: A Spine 4.0 skeleton of 44 bones and 46 slots over 15 pictures; the plain gong is 905x907, the feature faces 343x343.
+    notes: The gong carries the same fret emblem as the money balls and the coins: one motif at three sizes ties the feature together.
+
+-- reels Gong1 | Gong edge and ring shadow
+    subject: A thin ring shadow, a half-round orange strip and a straight orange strip with horizontal bands.
+    variants: Round and straight edge.
+    motion: Used in the gong's rotation (inference from the names SideRound and SideStraight).
+    construction: 3 sprites on a second page of the Gong atlas.
+    notes: A flat disc is given thickness with two strips instead of a 3D model.
+
+-- reels Pot | Gold pots with bonus spins plaques
+    subject: A round-bellied gold pot with ring handles and a hammered band, heaps of gold coins and ingots for its top at three sizes, an oval red-brown plaque with a gold rim reading 12 and one reading 6, a BONUS SPINS ribbon in white on dark red, a square-holed coin turning in 20 frames and a small ingot.
+    variants: Two plaques (6 and 12); three coin heaps (Coins 2, 4 and 5 of a 4-frame set) for the pot filling.
+    motion: 10 animations by name: Idle1 to 3, Grow1 and Grow2, Collide1 to 3, Win and WinIdle: the pot grows as it collects and is hit by arriving coins (inference from the names); the coin spins in a 20-frame sequence.
+    construction: A Spine 4.0 skeleton of 111 bones and 125 slots over 29 pictures; the pot is 417x316.
+    notes: The pots are the progress meters of the bonus spins trigger, drawn as objects instead of bars.
+
+-- reels FireCracker | Firecracker
+    subject: A short red paper cylinder with gold bands, a gold character on a red diamond label, a striped wick, a small smoke puff and a shadow.
+    variants: Three small sizes and one big, by the animation names (Idle1 to 3, IdleBig).
+    motion: 20 animations by name: Static, IdleStart, Idle, WinActivate and Win, each for sizes 1 to 3 and Big: a cracker is lit, burns and goes off (inference from the names).
+    construction: A Spine 4.0 skeleton of 46 bones and 40 slots over 4 pictures; the cracker is only 100x149.
+    notes: A whole trigger mechanic rests on one 100-pixel sprite repeated in a ring.
+
+-- reels BonusRespinWheel1 | Money Gong Bonus wheel parts
+    subject: A dark red round ground wreathed in gold clouds, a dark disc with a gold glow, the large gold coin with the red fret emblem, a gold ring with a Greek-key band, a shadow ring, an orange-gold panel pill, a purple disc and eight gold cloud-scroll ornaments for the eight directions.
+    variants: Eight ornaments for eight positions; one purple cell ground (reelBG_purple), other colours not in the files.
+    motion: Driven by the BonusRespinWheel skeleton: WheelAppear, WheelIdle, GongAppear, GongIdle, PanelIn, PanelIdle, PanelCollide, CellCollectEffect.
+    construction: 16 sprites on the second page of the BonusRespinWheel atlas; the cloud ground is 1274x995.
+    notes: No real screen of this bonus was reached, so how the parts sit together is read from names only.
+
+
+######## igt-mystery-of-the-lamp-secret-bazaar
+GAME colour: Measured over the game's own art, the palette is led by near-black #0a0509 (26%), dark red #501614 (8%) and dark blue-violet #2c2842 (8%), then near-white #f7f8f5 and golds #f6d117 and #f9f15c. On screen the board is deep red with gold, the street warm orange and rose with violet-blue shadow, and the controls violet and blue with yellow glyphs. Colour carries meaning: each picture symbol has one smoke colour (violet, yellow, orange-red, green), each lamp one glass colour (blue Collect, pearl Jac
+GAME variants: Two scenes (bazaar, cave), each in landscape and portrait. Every symbol as a still and a blurred copy; picture symbols also as object and halo apart. One lamp design in three colours, one treasure pile in three sizes for each. One prize plaque in five titles, one numeral face in nine colourings. One button design in four states for every function. One bonus tile in blue and gold.
+
+-- backgrounds default_webp80_jpg-0.84264b | Base game background (landscape) and layout masks
+    subject: A covered bazaar street at dusk: fruit and vegetable stalls, baskets, sacks, clay jars and crates in the foreground, stone arches and awnings behind, lanterns on the walls. No people.
+    variants: A landscape picture here (2040x1410) and a portrait one on its own sheet; the bonus has its own cave scene. The meter plates come as balance, total bet (disabled, enabled, over) and two win-meter backings.
+    motion: The picture itself is still. Inference: any movement over it comes from the smoke and star skeletons, not from layers of this picture.
+    construction: One 2040x1410 picture with no separate layers, larger than the 1280x720 view so the same file can be cropped for several aspect ratios (inference from its size). Masks: reelMask 852x435, symbol cell 164x145.
+    notes: The sheet mixes the background with layout masks; the sorting places it by its largest piece.
+
+-- backgrounds default_webp80_jpg-1.cae779 | Base game background (portrait)
+    subject: The bazaar street seen in a taller frame: red cloth awnings sweep across the top with blue sky behind, stalls at left and right, an open paved floor in the lower half.
+    variants: The portrait counterpart of the landscape background. It was loaded by the capture but not shown at 1280x720.
+    motion: Still.
+    construction: One 1410x2040 picture, the landscape size turned on its side.
+    notes: Not seen in play in this run: the capture was landscape only.
+
+-- backgrounds default_webp80_jpg-2.242151 | Bonus background: the treasure cave (landscape)
+    subject: The inside of a cave seen through a dark rock opening: shafts of blue light fall on ruined arches and columns, heaps of gold and jewels, and a rock path strewn with coins, gems and a gold lamp leading in.
+    variants: Landscape here, portrait on its own sheet. A separate sprite, greben (2720x1709, on the interface sheet), is the rock ridge with treasure that lies in front of it.
+    motion: Still; inference: the star, smoke and diamond pieces of the bonusBgdanim skeleton move over it.
+    construction: One 2040x1410 picture plus one large foreground cut-out, so the scene has two depth layers.
+    notes: No real screen of this scene in the run.
+
+-- backgrounds default_webp80_jpg-3.6aa947 | Bonus background: the treasure cave (portrait)
+    subject: The same cave opening, light shafts and treasure path, with the path running longer toward the viewer.
+    variants: Portrait counterpart of the landscape cave.
+    motion: Still.
+    construction: One 1410x2040 picture.
+    notes: Not seen in play in this run.
+
+-- reels default_webp80_png-1.22aa5a | Reel frame, reel backing, prize plaques and the large buttons
+    subject: A thin gold reel frame with four dividers and curled finials (893x487), a dark red damask backing in five panels, a darkening plate, five prize plaques named Grand, Major, Maxi, Mini and Minor, the intro panel's shaped backing, and the spin, play, skip and stop buttons as glass domes in gold rings.
+    variants: Five plaques that differ only in the title lettering and its two jewels. Spin button in disabled, enabled, over and pressed; play, skip and slam-stop buttons in the same family. Royals (A, K, Q, J, 9) each as a still and a motion-blurred copy.
+    motion: On a win the symbols off the line are darkened (the reel_darken plate, seen in the real screens). The blue and gold tiles on this sheet are frames of the bonus's cell turn (16 frames here, more on the symbols sheet).
+    construction: Frame and backing are separate pieces so the backing can stay while symbols pass behind the frame. The plaques are 955x423 each, far larger than they are shown (about 330 wide at 1280x720).
+    notes: A mixed sheet: the sorting places it with the reel board.
+
+-- reels bonusReels_png.a6b4a7 | Bonus cell tile: the incoming animation
+    subject: A square slab of blue lapis-like stone with a thin gold edge, seen turning in space over 18 frames.
+    variants: One tile, 18 frames; the skeleton names four animations (incoming from bottom, from top, full, static), read from its file.
+    motion: An 18-frame tumble into place.
+    construction: A frame sequence about 121x115 driven by a small Spine skeleton (bonusReels).
+    notes: Gold counterparts of the tile are on the two main sheets (lockRespinBgGold).
+
+-- reels lamps_png.254a83 | The Ignite lamp (orange), in parts
+    subject: A round-bellied bottle lamp in glowing orange glass with spiral gold bands, a short neck, a gold foot and rings, cut into parts.
+    variants: The same construction in three colours: orange here, blue (Collect) and pearl white (Jackpot) on their own sheets.
+    motion: In the real screens the lamp sits still with a flame above it and its gold pile beside it; the skeleton lists tension and jump animations (read from its file, not drawn).
+    construction: 13 parts (belly, bands, neck, foot rings in three frames, top pieces) for one Spine 4.0 skeleton, lamps, that holds all three lamps. A path string inside that skeleton names the sibling game Treasure Oasis, which suggests the lamp rig is shared with it (inference).
+    notes: The skeleton is binary Spine 4.0 and was not drawn by the tools: the real screens show the lamp whole.
+
+-- reels lamps_2_png.39e731 | The Collect lamp (blue), in parts
+    subject: The same bottle lamp in deep blue glass with a cyan inner glow.
+    variants: Blue variant of the lamp; only the glass parts are here, the gold bands are shared with the orange sheet (inference from the part names).
+    motion: In the real screens a blue swirl of smoke turns above it behind the word Collect.
+    construction: 4 parts.
+
+-- reels lamps_3_png.a6ae86 | The Jackpot lamp (pearl white), in parts
+    subject: The same bottle lamp in milky pearl glass with a warm light inside and a mauve shadow side.
+    variants: White variant of the lamp.
+    motion: In the real screens pink smoke rises behind the word Jackpot above it.
+    construction: 4 parts.
+
+-- reels coinStates_png.b2a08b | Treasure piles beside the lamps
+    subject: Heaps of gold coins in stacks and drifts, sprinkled with cut gems: blue gems in the Collect piles, white in the Jackpot piles, yellow in the Ignite piles.
+    variants: Three sizes for each of three lamps, nine pictures, plus loose stacks and single gems that fly in.
+    motion: The skeleton names states and transitions (1 to 2, 2 to 3, back to 1); loose stacks have three frames.
+    construction: Nine pre-rendered piles, the largest 246x171, swapped rather than built coin by coin.
+    notes: The file calls the blue pile double; on screen that lamp is labelled Collect.
+
+
+######## igt-triple-cash-eruption
+GAME colour: Warm and dark overall. Measured over the game's own art: black #180908 24%, dark red #581413 14%, red #88172c 8%. Against that the reel cells are teal (#079a8f, #04655d), the one cool field in the base game, so warm symbols sit on their complement. Colour is also the rule system: red is the Multiplier volcano and fireball, green is Collect, blue is Double, orange is plain cash; the jackpots are orange (Grand), magenta (Major), blue (Minor) and green (Mini), and the multipliers are 2X blue, 3X gr
+GAME variants: One cone, three colours; one fireball, four colours, each with a matching flame border; one flared serif, six colour codes. Every reel symbol ships as a still, a spin-blur copy and as layers (body, gold contour, shadow). Backgrounds and menus have landscape and portrait versions. The bonus buy offers two cards: a mystery card and a hotter super card.
+
+-- backgrounds default_land_landscape_webp80_jpg-0 | Base game background (landscape)
+    subject: The inside of a ruined stone temple: carved pillars with glyphs left and right, a broken wall in the middle with a white-hot crack of lava light pouring through it, and a cobbled floor leading to it.
+    variants: A portrait painting of the same scene ships as baseGameBg_prt; the bonus has its own background (bonusBg).
+    motion: A still picture; in the real game screens the reels cover its centre and no moving layer of the temple was seen.
+    construction: One 2040x1410 picture on its own WebP page (the sheet's name says quality 80, from a JPEG source), drawn larger than the 1280x720 view.
+    notes: The base game shows a temple and the bonus shows the volcano itself: the scene change carries the feature.
+
+-- backgrounds default_prt_portrait_webp80_jpg-0 | Base game background (portrait)
+    subject: The same temple chamber recomposed tall: the glowing break in the wall in the upper middle, pillars close at both sides, a long cobbled floor below.
+    variants: The landscape version (baseGameBg) is the other layout of this piece.
+    motion: A still picture.
+    construction: One 1410x2040 picture on its own page.
+    notes: A recomposition, not a crop: the floor is extended and the pillars are moved in.
+
+-- backgrounds default_land_landscape_webp80_jpg-1 | Bonus background (landscape)
+    subject: The rim of a volcano seen from just above: a lake of yellow lava in the crater, dark ridged slopes, a red spiral of cloud turning in the sky and embers in the air.
+    variants: The portrait version is bonusBg_prt; the loading splash uses a brighter painting of the same view.
+    motion: A still picture; in the bonus screens embers drift over it (the ember frames are in the effects units).
+    construction: One 2040x1410 picture on its own page.
+    notes: Kept much darker than the base scene, so the fire frames and gold numbers of the bonus are the brightest things on screen.
+
+-- backgrounds default_prt_portrait_webp80_jpg-1 | Bonus background (portrait)
+    subject: The same crater rim and red spiral sky, recomposed tall with the crater in the lower middle and a long dark foreground.
+    variants: Landscape version: bonusBg.
+    motion: A still picture.
+    construction: One 1410x2040 picture on its own page.
+
+-- backgrounds 4d787f445e5f871068dd | Loading screen background
+    subject: The same crater and spiral sky as the bonus background, brighter and wider.
+    variants: A relative of bonusBg: the same view with more light in it.
+    motion: A still picture.
+    construction: One 1440x810 PNG outside the atlases, loaded by the splash page.
+
+-- backgrounds intro_jpg | Opening sequence sky
+    subject: A red spiral of cloud over a magenta and violet haze with faint mountain shapes at the bottom.
+    variants: One version.
+    motion: In the opening sequence the volcano, lava, fire and title are layered over it (see the opening sequence parts).
+    construction: One 2044x2044 square page, larger than the view, so it can be scaled or moved (inference).
+
+-- backgrounds intro_png | Opening sequence parts
+    subject: A pink-red volcano cone in two pieces (front and back rim), lava streams, a fire burst, smoke puffs in red-orange and in grey, a flaming rock, fog, dust, rays, and the two title words as lettering.
+    variants: Fire and smoke come in small numbered sets (intro_tr_fire_00, _05, _07_00; intro_volcano_smoke a, b, c).
+    motion: A Spine 4.0 skeleton (binary .skel, not drawn by this run's tools) moves these pieces; in the real screens the smoke column grows, three flaming rocks cross the view from top right to bottom left, and the picture ends in a full yellow fire wipe.
+    construction: 23 parts on one 2006x1331 page plus the sky page; the layout names one animation, intro.
+    notes: The opening spends its budget on the volcano, which then appears in the game only as three small cones and a symbol.
+
+-- backgrounds swirlAnims_3_jpg | Red cloud vortex (tutorial and feature panel background)
+    subject: A spiral of red storm cloud turning into a bright centre, with darker cloud walls around it.
+    variants: A masked copy with a soft round edge ships as swirlAnims_png.
+    motion: The layout names an animation idleSwirlBgAnim; in the real screens of the panels the cloud is the ground and red particle clouds turn over it (inference from the particle frames in swirlAnims_jpg).
+    construction: One 2042x2042 page.
+    notes: The only art in the game painted in this soft, textured way.
+
+-- backgrounds swirlAnims_png | Red cloud vortex, masked
+    subject: The spiral of red cloud inside a feathered round mask.
+    variants: The unmasked square is swirlAnims_3_jpg.
+    motion: Meant to rotate (inference: a round, feathered copy of a square picture has no other use).
+    construction: One 1363x1375 page with alpha.
+
+-- reels winBox_png | Win box
+    subject: A thin silver-white square outline and 15 frames of the same outline with a highlight travelling around it.
+    variants: One.
+    motion: 15 frames (Box0001 to Box0015), animation winBox.
+    construction: 16 parts, 194x194, with a tiny skeleton of its own.
+    notes: Not seen in the real screens of this run, where winning cells wear the fire frame instead (inference: a fallback or a shared part).
+
+-- reels winFrameAnims_png | Fire win frame
+    subject: A rounded square of orange fire with a bright yellow core line, licking outwards.
+    variants: One colour; the fireball symbols have their own coloured borders.
+    motion: 30 frames (winframe_00 to _29), animation winFrame; the flame crawls around the square.
+    construction: 30 parts of about 200x180 with alpha.
+    notes: While it plays the rest of the board is dimmed, so the frames and the gold number carry the win.
+
+
+######## inspired-bigger-piggy-bank-superwheel
+GAME colour: Measured over the game's own art: mid-tone, saturated (59%), warm 52% against cool 40%, high contrast; the largest measured areas are the dark navy and plum grounds (#131025, #372e63, #683a50). On them sit three candy families: pig pink and magenta (#f676b7, #fe30a2), gold (#f4d020, #bc7d0b) and money green (#63b53e), with cyan (#08f9f1) behind pink pigs and feature tiles. Four prize colours are fixed everywhere: red Grand, purple Major, blue Minor, green Mini. The shared wheel adds its own red 
+GAME variants: Pink to gold is the upgrade rule for every pig (symbol, pot pig, wheel pig). The cash pig exists at 1x1, 2x2, 3x3 and 4x3. Scenes, panels and logos ship in landscape and portrait versions inside one pack; base and bonus versions of the board, wheel and prize panels differ by backing and glow. Win words ship in six languages. The client serves the same art at 0.5 and 0.75 of the studio's size; this run holds the 0.75 pack.
+
+-- backgrounds backgrounds | Backgrounds (bank vault hall; inside the vault)
+    subject: Base: a navy bank hall with tall paper-screen windows, a checkered gold floor, an orange carpet with snout medallions, and a round steel vault door with a gold pig snout at its centre. Bonus: inside the vault, gold walls of deposit boxes and a floor heaped with coins, with a snout plaque glowing at the back.
+    variants: Two scenes; both 1920x1920 at this pack, cropped by the layout for landscape and portrait.
+    motion: Stills; the moving copy is the BonusTransition rig.
+    construction: One picture each; square so that one file serves both orientations.
+    notes: The reels cover the centre, so the vault door is mostly hidden in play: the painting is made to read at its edges. In the free spins the gold room is shown brighter and paler than the file, with the reels over its centre (game screens 11 to 18).
+
+-- backgrounds BonusTransition | Vault scene rig and door opening
+    subject: Walls, the flattened hall, the steel door with its four pistons and gold snout, rings of bolts, light shafts, three depths of coin heaps and the gold room behind.
+    variants: Base idle, bonus intro, bonus outro, bonus idle.
+    motion: Seen in the frames: baseIdle 4.67 s (shafts and glints), bonusIntro 5 s (pistons draw back, the door swings, the gold room fills the view), bonusOutro the reverse, bonusidle 4.67 s.
+    construction: Spine 3.8.99 skeleton as JSON inside the client's data manifest; parts are trimmed sprites on shared atlas pages at 0.75 of the studio's size. 40 bones, 48 slots, 10 additive; 58 parts, among them the 31-frame door sequence spread over five 4096 px pages.
+    notes: The costliest piece of the game in texture memory: five pages for one transition.
+
+-- backgrounds super-wheel | Super Wheel (the shared wheel)
+    subject: A wheel-of-fortune disc of thin rainbow wedges with a ring of bulbs, a red and gold rim reading SUPER WHEEL, a gold hub, a question-mark pointer, white tapered segment cards with red multipliers, on a starry blue backdrop.
+    variants: Landscape and portrait backdrops; segment values 8x to 50x and BONUS as separate cards.
+    motion: None in these pictures; the wheel is turned by code.
+    construction: Separate base, pins, centre, blank centre, hub and clacker so the disc can spin under a fixed rim.
+    notes: Its look (red buttons, Arial-like numerals) differs from the pig art: it reads as a shared Inspired feature dressed for this game (inference).
+
+-- backgrounds SuperWheel_Background_Base | Super Wheel aura
+    subject: A gold ring with blue, violet and iridescent bursts behind it, a field of small stars and streaking sparks.
+    variants: Base and Super Bonus colourings; five idle levels each.
+    motion: Seen in the frames: long loops (9 to 14 s) in which the halo breathes and sparks cross; level 5 cycles through rainbow tints.
+    construction: Spine 3.8.99 skeleton as JSON inside the client's data manifest; parts are trimmed sprites on shared atlas pages at 0.75 of the studio's size. 39 bones, 36 slots of which 29 additive; a 19-frame spark streak sequence.
+    notes: Intensity is done with more layers and faster loops, not new art.
+
+-- reels reel-board | Reel board
+    subject: A thin gold rounded frame, a near-black backing with faint blue column lines, a green-edged backing for the Super Bonus, a small snout coin, and a help picture of lit reels.
+    variants: Base and Super Bonus backings.
+    motion: None.
+    construction: Single pictures about 815x515 at this pack.
+    notes: The board is the quietest thing on screen by design.
+
+-- reels Wheel | Bonus wheel behind the reels
+    subject: A gold-rimmed wheel of six bright wedges (Grand red, Major purple, Minor blue, Mini green, Free Spins, Golden Free Spins) with a snout coin as its pin, plus cash piles for its foot.
+    variants: Base and bonus contents; a US-CT variant page exists in the manifest and was not loaded.
+    motion: Activate (0.83 s): the wedge's edges glow and a light arc sweeps across it.
+    construction: Spine 3.8.99 skeleton as JSON inside the client's data manifest; parts are trimmed sprites on shared atlas pages at 0.75 of the studio's size. 7 bones, 5 slots; the wheel face is one 660 px picture turned by code.
+    notes: Only the wedge highlight is rigged.
+
+-- reels Winlines | Win lines and win bar
+    subject: A yellow comet trail led by a small gold pig head, a white bar sweep, and ten small grid diagrams of the lines.
+    variants: Ten lines.
+    motion: Each Winline animation (0.67 s) runs the pig along its path with the trail behind.
+    construction: Spine 3.8.99 skeleton as JSON inside the client's data manifest; parts are trimmed sprites on shared atlas pages at 0.75 of the studio's size. 42 bones carry the ten paths; two sprites.
+    notes: A pig as the head of the win line keeps even this small effect on theme.
+
+-- reels MatrixPig | Side meter (pigs and safe)
+    subject: A narrow navy column of five pig-shaped slots, small pink pig and gold safe tokens, a glow, and sweeping light bars.
+    variants: Landscape and portrait panels.
+    motion: The pig token hops (1 s); a 17-frame light sequence circles the meter.
+    construction: Spine 3.8.99 skeleton as JSON inside the client's data manifest; parts are trimmed sprites on shared atlas pages at 0.75 of the studio's size. 3 bones; two 17-frame sequences.
+    notes: Nothing further.
+
+
+######## lnw-huff-n-even-more-puff-grand
+GAME colour: Warm cast on a cool stage. Feature and prize art is gold, orange and red (hat and saw rig: #8e2215, #f8ae0c, #d84f07, 88% warm); the background is 84% cool (#143240, #2f7040, #455787, #0d1a88) and the wolf is blue-violet (#56558c). Royals are a single emerald green (#1a6348). Prize tiers keep one colour each wherever they appear: magenta Mini, green Minor, blue Major, red Grand, white-blue Ultra. Measured over the game's own captured art: black #080907 13%, dark blue #162946 7%, orange #f4aa14 7
+GAME variants: Grades by recolour on shared rigs: the saw in steel, diamond and gold; the wheel in silver and gold; features in plain, Super and Ultra; four houses on one rig. The hat and mansion blocks in 2x2, 3x3 and 3x5. English and Spanish versions of every worded picture. Landscape and portrait versions of most animations and plaques.
+
+-- backgrounds background | Base game background
+    subject: A cobbled avenue running straight to a pale violet mansion with two white domes and a red, gold-lit entrance, between rows of rounded topiary trees, clipped box hedges, flower beds and lit street lamps, under a deep blue night sky with clouds, a few stars and far mountains.
+    variants: One background picture in the capture. The free spins pieces (a hedge overlay strip, a counter) suggest the same scene is kept for free spins with overlays (inference); not seen.
+    motion: None in the file, and none visible between the real frames of the base game: trees, lamps and sky are identical in all of them.
+    construction: One 1920x1920 picture on its own page (WebP), square so that the same file serves landscape and portrait; the reel board and the wheel cover its lower middle.
+    notes: Cool, dark and low in the centre, so the warm gold symbols sit on it with the greatest possible contrast. In play the centre is covered anyway: the painting's job is the green and blue margin around the machinery.
+
+-- reels basegame | Reel board, jackpot plaques and base-game furniture
+    subject: A flat near-black green reel backing (1095x640) with a hairline top edge, drawn see-through in play so the turning wheel shows faintly behind the symbols; a strip of bright lawn and two dark bushes at its foot; plaques for Ultra, Super, Grand, Major, Minor and Mini stacked down the left edge, each a dark blue glass field with a thin jewelled gold frame and a title word above it: ULTRA and SUPER on hazard-stripe plate
+    variants: Plaques come in a landscape and a portrait cut (names ending _L and _P). The wedge glow exists in yellow and silver; the button in base and hover.
+    motion: None in the sheet. The wedge glows are animated by the small superwheelfire skeleton (1.87 s).
+    construction: One 'Red 7 Exporter' sheet over three pages, 28 frames; the largest is the 1920x1277 ground picture. No drawn reel frame or dividers: the board is a single dark rectangle.
+    notes: All six jackpot levels show at once in the base game, largest at the top and shrinking downwards (at a $2.00 bet: $20,000, $15,000, $10,000, $2,000, $200.00, $40.00, as the screen states). The reels have no drawn frame or dividers at all; the 5x3 grid is read from the symbols alone.
+
+-- reels freespins | Free spins pieces
+    subject: The gold hard hat with pig badge at 884x850 (named megahat), an orange rounded counter plate with a dark rim, a blue REEL WAYS tag in a horizontal and a vertical cut, and a 1920 px strip of glowing cyan hedge edge.
+    variants: The tag in landscape and portrait cuts.
+    motion: None in the sheet; the hat's landings are in the sym12-13 rig.
+    construction: One 'Red 7 Exporter' sheet, 5 frames on one page.
+    notes: The free spins have no background of their own in the files: inference, the same scene with overlays.
+
+
+######## lnw-huff-n-lots-of-goals
+GAME colour: Green field, red and blue teams, gold prizes. Measured over the game's own captured art: cream-white #f9f7ea 19%, pale orange #ead5bc 10% (smoke and cream fills weigh heavily), grass green #86c70c 9%, black #0a0f0b 5%, wolf blue #565b82 5%, yellow #f4ec13 3%. The background is 61% green hues with a red and pink crowd; the feature balls sit on pure red and royal blue squares; royals are one emerald green (#1c6c38); the coin is 96% warm. Prize tiers keep one colour each on plaque and wedge: magent
+GAME variants: Two team colours on shared rigs: blue and red ball, blue and red goal. Three metals on one trophy rig and one frame set. Gold and super versions of the wheel wedges. The red ball as a 1x1, 2x2, 3x3 and 3x5 block. Day and night stadium on one drawing. English and Spanish versions of worded pictures. Landscape and portrait versions of most animations. Two control sets: the provider's grey one, used on the desktop screens, and a game-coloured one not seen in play.
+
+-- backgrounds background | Stadium backgrounds and the still logo
+    subject: A football stadium seen from the pitch: striped grass with a centre line running to a touchline wall, two tiers of crowd in red, pink and white, and a glass roof. By day the sky is pale turquoise; the free-game version is the same view at night under a starry sky with six floodlights casting pale beams. The logo sprite reads HUFF N' LOTS OF PUFF GOALS! with PUFF struck through by a black brush stroke.
+    variants: Two times of day on one drawing: the same stands, roof and pitch, recoloured and relit.
+    motion: None in the pictures themselves.
+    construction: 'Red 7 Exporter' sheet: two 1920x1920 square pictures (one square serves landscape and portrait), the 876x581 logo and a 3 px grass swatch.
+    notes: The square format is the provider's way to cover both orientations with one painting; the centre of the square is kept empty for the reels.
+
+-- reels basegame | Base-game furniture: pitch layers, reel window, jackpot plaques
+    subject: Four wide pitch and grass layers and a touchline wall, a dark green reel window with a thin grass top edge, five plaque frames outlined in the tier colours with drawn titles (SUPER, GRAND, MAJOR, MINOR, MINI), a blue goal and a red goal each on a round grass island, a white wedge outline for the wheel upgrade, a blue 'click to start' button and a win meter.
+    variants: Landscape and portrait versions of the SUPER plaque ('_L', '_P'); base and hover states of the start button.
+    motion: None in this unit. On the real screens the plaque amounts are live text: $7,500.00 SUPER, $5,000.00 GRAND, $1,000.00 MAJOR, $100.00 MINOR, $20.00 MINI at a $1.00 bet.
+    construction: 'Red 7 Exporter' sheet on two pages, 26 frames: pitch layers 1920 px wide, the reel window 1095x640, plaques 239 to 366 px wide, goals 456 px.
+    notes: The reel window is a plain dark rectangle with no drawn frame, as in the sibling game: the wheel shows through it and nothing competes with the symbols. Files still call the goals 'Toolboxes_left' and 'Toolboxes_right'.
+
+-- reels pots | The two goals (collection pots)
+    subject: A goal with a net on a round island of mown grass, in blue and in red, as layers (ground, net, back frame, side frame), two footballs, a round blue counter badge, and six small numerals 1 to 6.
+    variants: Blue (left) and red (right) on one rig. Animation names keep the older game's words: 'hat_stage_01..06' for one goal and 'saw_stage_01..06' for the other, each with an idle and a trigger.
+    motion: 35 animations by the file's key times: a stage change 0.63 s, a trigger 0.37 to 0.40 s, idles up to 1.47 s. Six stages per goal; the first stage put one ball in the net on a real screen; that the later stages add more is inference from the two ball parts and the six numerals. No skeleton frame is shown: the tool twists Spine 4.1 rigs.
+    construction: Spine skeleton exported as 4.1 from 4.2.43, 11 bones, 16 slots, 2 meshes; 17 parts on two pages, every part on a shared 517x476 canvas.
+    notes: Putting the two collection meters on screen as goals turns the sibling game's pots into the theme's own object.
+
+-- reels freespins | Free-spins pieces
+    subject: A very large football with a thin gold rim (named megahat), an orange counter plate, and a REEL WAYS label in gold letters on a blue bar, horizontal and vertical.
+    variants: Landscape and portrait REEL WAYS labels.
+    motion: None in this unit.
+    construction: 'Red 7 Exporter' sheet, 5 frames; the ball is 844x843, more than five reel cells wide at 1280x720.
+    notes: The 844 px ball is the 'megahat' of the older game: one symbol large enough to cover a block of the reels.
+
+
+######## lnw-huff-n-puff-money-mansion
+GAME colour: Warm cast on a cyan sky. Symbols and props are gold, orange and red (reel stills: #f9dd0c 14%, #750f05 10%; hat rig: #f8ad0a 27%, #e05a0a 18%); the day background is red brick and gold under cyan (#5cceed, #12bef8); the wolf is blue-violet (#6d72a0, #9099c7). Royals are a single emerald green. Prize tiers keep one colour each wherever they appear: red Grand, blue Major, green Minor, magenta Mini; the mansion's prize plates are gold at the top, blue in the middle, dark at the bottom. The palette 
+GAME variants: Three times of day for the background and the prize plates. Three tiers of frame and house on one rig (straw, stick, brick). The hat at symbol size and as Mega Hat (the text names 2x2, 3x3 and 3x5). Reel frames in gold and blue-white for 3 and 4 rows. Every plaque, plate and number in a resting and a highlighted state. Three copies of the wolf (main, Major, Grand). Landscape and portrait versions of the transition.
+
+-- backgrounds background | Mansion background, three times of day
+    subject: A red-brick mansion with a gold-brick mansard roof, two dormer towers, blue cornices and a lit white doorway with lanterns; cypress trees and clipped round bushes on a lawn; a wide crazy-paved drive in the foreground. Three skies (blue day, violet and yellow evening with rays, deep blue night), day and night cloud banks, a glowing moon.
+    variants: Day, evening and night, each as mansion picture, sky and clouds; twelve transitions between them.
+    motion: From the skeleton file (Spine 4.1.24, 16 bones, 16 slots, 12 animations): every change between day, evening and night is 2.0 s, each in a version with clouds and one without ('seprated'). Only the day version was seen on a real screen; when the time of day changes is not known from this run.
+    construction: One skeleton, atlas on 7 pages, 10 parts: three mansion pictures of 1920x1920, three skies of 1920x2472 (taller, so the sky can serve a portrait layout; inference), four cloud and moon pieces.
+    notes: The mansion is both the backdrop and the prize board: the jackpot meters rig places its multiplier plates on this facade.
+
+-- backgrounds loading_bg | Loading screen background
+    subject: A blue sky with flat white clouds, a far line of blue-green hedge, cypress trees and four clipped bushes on a lawn, a strip of flowers, and the crazy-paved drive falling to dark brown at the bottom.
+    variants: One picture; the same garden appears with the mansion in the background rig.
+    motion: Still. On the real loading screen the cards in front of it change every few seconds.
+    construction: One JPEG of 1920x1920, square so that it serves landscape and portrait (inference).
+
+-- reels basegame | Reel frames, jackpot plaques and message bar
+    subject: Two reel frames in gold and two in pale blue-white, each at two heights (1039x517 for three rows and about 1030x680 for four); a blurred dark patch that goes behind the reels; four empty jackpot plaques (GRAND red in gold, MAJOR blue in white, MINOR green, MINI magenta); a yellow and red total-win bar; an orange striped message bar; a game-name strip.
+    variants: Gold and blue-white frames, each for 3 and for 4 rows. By the client's text the grid grows to 4 rows in the Home Improvement feature; which feature uses the blue-white frame was not seen.
+    motion: Seen on the real frames: reels turn with a vertical blur and stop left to right, and the spin button becomes a white stop square while they turn. The hammer rig holds a 30-frame 'grow_reels' sequence in which the frame grows taller; that was not seen.
+    construction: One 'Red 7 Exporter' sheet on 2 pages, 12 frames.
+    notes: On the base-game screen the mansion's prize plates show dimly through the reel window: the see-through panel is doing real work.
+
+
+######## octoplay-777-hot-reels-megacharged
+GAME colour: Measured over the game's art: near-black purple #1f0a2c 27%, red #9d2117 14%, orange #e96d0f 13%, gold #f9c013 11%, light golds #fdfbf3 and #fbed86 9% together, hot red #f11f07 3%, dark blue #0c0872 1%. The code is three hues: blue for the single seven and MINI, purple for the double seven and MINOR, red for the triple seven and MAJOR, repeated on symbol, plaque, jackpot win, gem and particle. Gold is the Wild, the frame, the logo and every amount. Cyan appears only as electricity.
+GAME variants: Two backdrop states (Normal, Special) for the ground and for each of eight 777 block views; one seven in four colourings (blue, purple, red, gold) and three counts; three jackpot plaques and three jackpot win plates from one idea; three win tiers and a total from one layout; lit and unlit paytable plates and numerals.
+
+-- backgrounds backgrounds | Backdrops: purple night and orange blaze, with neon frame lines
+    subject: Two tall pictures of light rays fanning from one point (bgNormal 1376x2513, bgSpecial 1375x2510), three thin outline pieces with a dotted inner line (side, top, bottom), a white starburst and two thin rays.
+    variants: Two states of the same composition (Normal, Special). The names bgNormal and bgSpecial are also used in Fire Rail Express, with other pictures.
+    motion: Not drawn here (Spine 4.2). The files give BackgroundEffects a "lasers" animation of 20.67 s; on the screens the neon frames at the sides and behind the cabinet sit at a different width in almost every frame, so they breathe in and out all the time.
+    construction: Each backdrop is one half of the scene, mirrored around the vanishing point to make a ground of about 2750x2510 (inference from the rays meeting on one edge and the symmetric screens). Frames are assembled from side, top and bottom pieces.
+    notes: A whole environment from two gradient pictures and three line pieces: almost no painting, all of the life comes from movement and tint.
+
+-- backgrounds background-sevens | The flying 777 blocks behind the cabinet
+    subject: Eight views of a triple-seven block seen in steep perspective, named by where they sit (UR, UMR, UML, ML, DL, DM, DMR, DR), each in a Normal and a Special colouring, plus 21 white halftone highlight pieces and one white outline of a seven.
+    variants: Eight positions times two colourings (16 pictures). Normal is seen in the base game, Special in Free Spins.
+    motion: Not drawn here (Spine 4.2). BackgroundEffects has one animation per block, seven1 to seven8, 5 s each, with 75 bones and 136 slots. On the screens a block slides in at a corner, crosses behind the cabinet and leaves; several screens have none.
+    construction: Pre-rendered perspective views, not a 3D model in the game: the largest is 551x1577. The light pieces are separate so they can be animated over the still block.
+    notes: Depth without a 3D engine: eight fixed views of one object, moved slowly, are enough to make the flat ray backdrop feel like a space.
+
+-- reels reel-board | The cabinet: reel board, frame and neon outline
+    subject: A tall dark panel with a gold edge and three vertical dividers (slotBg 556x1053), a pinched cabinet outline in thin yellow neon with a dotted bulb line (slotFrameOutsideNeon), thin gold frame bars and corners, a blue-violet anticipation column, win line pieces with a gold diamond end, and guide squares.
+    variants: One board for both states; on the screens its outer glow is gold in the base game and brighter yellow in Free Spins. frameGlowSpecial is a white glow piece for the special state.
+    motion: Not drawn here (Spine 4.2). Files: SlotFrame and SlotBackgrounds are still; SlotBackgroundsEffects has activate 1.35 s, loop 5.5 s, upgrade 0.67 s; ReelAnticipationBack and Front loop 0.8 and 0.67 s. On the screens of a Free Spins trigger the last reel turns into a blue-violet column with white lightning while two scatters wait.
+    construction: The panel is one half, mirrored (inference from the edge on one side only). Frame bars are 463x16 and 20x548 strips with 25 px corners. tileGuide is a 182 px cell, larger than the 150 to 190 px symbols drawn in it.
+    notes: The paytable is on the machine, above the reels, at all times: the board is two thirds information and one third play, and still reads as one object.
+
+
+######## octoplay-fire-rail-express-hold-and-win
+GAME colour: Gold and fire against purple. Measured over the game's art: near-black #240d0f 26%, orange #e9800f 13%, dark purple #431a56 11%, brown #804309 11%, gold #f6c723 6%, light gold #fdfcf7 4%, dark red #740505 3%. The four jackpots own purple (MINI), blue (MINOR), green (MAJOR) and red (GRAND), repeated on coin, plaque and win word; the three win tiers are purple, blue and red. The amounts are purple numerals with a gold rim. Steel grey appears once, on the horseshoe.
+GAME variants: Three backdrop states (base, cash bonus, jackpot bonus), two reel boards, six coin faces from one blank, two collectors from one train, two splash cards, three win tiers from one layout, fruit symbols from one fruit each with darker side copies.
+
+-- backgrounds backgrounds | Backdrops: fire field and train postcards
+    subject: bgNormal is a tall column of dark red with yellow fire at its foot and sparks rising; bgNormalCards is a stack of torn purple postcards printed with pale line drawings of locomotives, wheels and the word POSTCARD. bgSpecial is a full spread of the same postcards in purple and gold; bgSpecial1 is a column of orange and yellow flame.
+    variants: Base game: fire left, purple cards right. Cash Hold & Win: the gold and purple spread (bgSpecial). Jackpot Hold & Win: fire across the whole screen (seen in play; bgSpecial1 is the flame column it is made with, inference).
+    motion: The pictures are still. On the screens sparks, light streaks and a four-point glint drift over the fire; these come from the BackgroundEffects and ForegroundEffects skeletons (loop 6.63 s, the last key time in the file) and from particle textures, not from the backdrop itself.
+    construction: Four opaque pictures, each 2510 px high: columns 866, 785 and 1100 px wide and one spread 2750 px wide. The columns are placed, stretched or mirrored by the Backgrounds skeleton (2 bones, 2 slots); how exactly is not read from the file.
+    notes: Shipping narrow columns instead of full screens keeps four backdrops on one 4096 px page. The postcard motif is reused by the feature splash and the buy cards.
+
+-- reels reel-board | Reel board: gold frame, dark backing, lock bars and markers
+    subject: slotBgNormal and slotBgSpecial are the left half of a board: near-black panels with a faint chevron weave inside a thin gold frame with a small scroll at mid-height; the special one adds the horizontal divisions of nine cells. tileLockBg is an orange Art Deco fan pattern, tile17 a small red faceted triangle, line and lineEnd the gold pieces of a win line, tileLockEffect a horizontal bar of fire in 29 frames; tileGuid
+    variants: Normal board (three undivided reels) and special board (nine cells) for the Hold & Win games. In the bonus an empty cell shows the red triangle and a held reel is edged by the fire bars.
+    motion: The board is still; SlotFrame has an idle of 1.67 s that runs glints along the frame (whiteGlow and blinkRealistic parts in its skin). tileLockEffect is a 29-frame fire bar; three of its frames were seen on the sheet. Reel effects (ReelEffectNormal 0.67 s, ReelAnticipationBack 1.07 s) use the soft square.
+    construction: Half a board, 589x715, mirrored to make the whole; a win line is a 16x25 tile stretched with an end cap. Guides ship with the art.
+    notes: A mirrored half and a stretched line tile are the cheap parts; the fire bar sequence is the expensive one.
+
+
+######## octoplay-mega-cash-boost-hold-and-win
+GAME colour: Red field, gold and cyan signs. Measured over the art files: near-white #fafaf8 21% (the white light sprites, which the game tints), gold #f7c030 11%, orange #f08617 10%, red #f2292e 10%, dark red #ab2b0f 3%, dark purple-blue #19083b 2%. On screen the backdrop is set by tints in the skeleton files: near-black wine #1f0014 under red #be1000 and #ff0000 beams. The code is strict: cyan-blue is Cash (plates, Blue Diamond, blue Booster), gold is Jackpot (plates, Gold Diamond, gold Booster), red is bo
+GAME variants: Two states of the whole stage from one set of parts (normal and special skins: red for the base game, orange-gold with yellow beams for the Hold & Win, both seen in play); two states of every plate outline (resting and red); cash and jackpot plates as one component in two colours; three diamonds and two Boosters as recolours of one design each; desktop and mobile plate shapes; a brighter Add copy of almost every symbol for win flashes.
+
+-- backgrounds backgrounds | Backdrop: tinted light beams, no painted picture
+    subject: No scene and no picture: white beam shapes (a long fading wedge, a round-ended glowing bar with a solid core, a thin rhombus line with its glow, a short slanted bar), two halftone dot fields and one neon chevron. In play they add up to a dark red space crossed by red and white laser beams that fan out from behind the reels.
+    variants: Two skins of the same construction, normal and special, in the three skeletons Backgrounds, BackgroundEffects and SlotFrame. Seen in play: the base game is the red field with red and white beams; the Hold & Win turns the same field orange-gold with yellow beams and yellow outlined rhombuses, after a full-screen yellow flash.
+    motion: BackgroundEffects (106 bones, 142 slots) has idle1 3.33 s, idle2 10 s and three loops of 11.68 s, 1.5 s and 8.33 s; seen in play, the beams sweep and cross slowly behind the board, a different arrangement in every frame, and thin outlined rhombuses expand from the centre.
+    construction: Eleven sprites, the largest 1863x347, most of them white. The whole backdrop is three skeletons that scale, rotate and tint these few shapes over a 202 px white square stretched 15 times. There is not one background painting in the game's files.
+    notes: The cheapest possible backdrop in file size and the most flexible: a new colour scheme is a change of tint values. It is also why the game reads as flat graphic design rather than a place.
+
+-- reels reel-board | Reel board: neon frame on black
+    subject: A thin neon frame drawn as four pieces (top, bottom, two sides) with stepped, cut corners, in red (Normal) and in gold (Special); hairline dividers in dark red; a white chevron; a soft white square and a hard white square; a small blue diamond-shaped pip (tile15); two tiny gold caps (line, lineEnd); a green guide square; an eleven-frame white lightning line.
+    variants: Normal (red) for the base game and Special (gold) for the bonus, both seen in play. In the bonus the gold frame holds a grid of fifteen separate cells with horizontal and vertical dividers, and every empty cell shows the small blue pip.
+    motion: SlotFrame (15 bones, 42 slots) has idle 5.83 s, win 2.67 s, winLoop 0.75 s and reset 0.83 s and runs the lightningTrail sequence along the frame in pale blue #dcfbff and gold #ffce2f. winLine is an 11-frame lightning line (500x80) that the WinLine skeleton (38 bones) plays for 1 s along a paying line. ReelAnticipation has a 1 s loop.
+    construction: 27 sprites. The board has no backing picture: SlotBackgrounds builds it from the white square, twelve copies of the chevron slotArrow, a halftone field and the dividers. The pip tile15 is the picture of the TileEmpty skeleton, the empty cell of the bonus (help picture tile16; seen in play). line and lineEnd are byte-identical to the same files in Fire Rail Express: Hold & Win, so they are the provider's own.
+    notes: A frame of four thin strips costs almost nothing in the atlas and can change colour and size per layout.
+
+
+######## octoplay-serpent-gold-hold-and-win
+GAME colour: Measured over the game's art: near-black brown #18130f 29%, jungle grey-green #526254 14%, dark wine #392d2c 10%, pale grey #b8b7b5 6%, orange-brown #a53b11 5%, near-white #f9f9f7 4%, pale green #83927f 3%, deep red #601a0a 1%. The base game is green haze around a dark brown board with gold; the bonus turns the surround to red stone, violet and orange. Colour carries the rules: red, green and blue for Collect, Clone and Double (heads, frames, gems, side lights, the NEW SNAKE words); purple, blue
+GAME variants: Two scenes on one picture (day, and a dusk regrade). Three Snakes on one rig with identical part sizes. Five jackpot plates on one shape, drawn twice (ladder size and win size). Three win tiers and a total on one lettering. Three collector frames told apart by gems and side lights. Two reel backings (five and six reels) and a frame cut in strips so the board grows from 5x4 to 6x6. Numerals in three coloured fonts.
+
+-- backgrounds backgrounds | Two jungle scenes on one composition
+    subject: A misty rainforest clearing seen from a low path: a mossy stone slab over a small waterfall in the middle distance, a fallen moss-covered trunk across a still pool, red bromeliads at the left, large banana and monstera leaves framing the top corners. The special version is the same picture at dusk, flooded with orange, pink and violet light, with the foreground leaves turned to black silhouettes and a red-and-blue bi
+    variants: Two: normal and special, 2750x2510 px each, both square-ish so one file serves landscape and portrait (the skeletons carry landscape and portrait placements).
+    motion: The picture itself does not move. Over it the skeletons BackgroundEffects and ForegroundEffects sway branches and leaves on a 3.67 s loop, two birds perch in the corners, and the textures bgDisplacementMaskNormal and seaDisplacement are, by their names and shapes, a mask over the pool and a ripple map that make the water shimmer (inference from the files; a faint shimmer is seen in play).
+    construction: Each scene is one opaque 2750x2510 picture on its own 4096 px atlas page. In landscape at 1280x720 only a band across its middle is on screen.
+    notes: The waterfall and the stone slab sit exactly behind the reel board, so in the base game they are hidden; they are seen only on the intro screen.
+
+-- backgrounds foliage-and-birds | Branches, ferns, falling leaves and two birds
+    subject: Fern fronds, a palm frond, a broad dark taro-like clump, a bright yellow-green sapling, a bromeliad cluster with orange-red spikes, a hanging vine of small pale leaves, single leaves (sharp and blurred), three white leaf silhouettes, and two red-and-black birds with long yellow-orange bills (one perched upright with a red crest, one crouched in profile).
+    variants: Four side branches (bgBranchL1, L2, R1, R2), three foreground leaf fringes (fgLeaves1 to 3), two leaf clumps of the intro plate (gsPlateLeaves1, 2), four blurred leaf particles, three white falling-leaf shapes tinted by the engine, one sharp leaf (leaf01), one vine patch, two birds.
+    motion: Branches and fringes sway on the 3.67 s loops of BackgroundEffects and ForegroundEffects; GameIntro (show 1.75 s) parts the fgLeaves fringes like a curtain; SpinEffect and ReelEffectNormal throw the sharp leaf (leaf01) across the reels (0.83 to 1.15 s); the blurred and white leaf particles are named in no skeleton, so the engine's particle emitters drop them (inference). In play the birds stay perched at the lower le
+    construction: 21 separate sprites up to 552x871 px, placed by Spine skeletons. The falling leaves are white so that the engine can colour them.
+    notes: The same fringes are reused under the win bar (WinBar uses fgLeaves3 and gsPlateLeaves), so one set of leaves dresses the scene, the intro and the win plate.
+
+-- backgrounds temple-and-gold | Temple steps and treasure: the bonus foreground
+    subject: Two corner pieces of a carved stone temple: an upper wall of blocks with a large half sun-disc relief in gold and a stepped fret border, and a lower flight of stone steps with a small heap of gold coins on a slab; and one large pile of gold coins with stacked columns and a green gem in it.
+    variants: Top part and bottom part (1375x1024 and 1375x832 px) and the coin pile (978x473 px). By the skeleton they are placed at the screen's sides around the enlarged reel board.
+    motion: SlotTransition brings them in with dustCloud and two stone particles (rubble), and takes them out again at the end of the bonus.
+    construction: Three sprites on the special scene's atlas page; drawn already graded to the bonus colours, so they are not used in the base game.
+    notes: Seen in play: the walls stand at both sides of the 6x6 board as a red band above and below the dusk jungle, and the statue's burning eyes look through an opening at the top.
+
+-- reels reel-board | Reel panel and vine-bound frame
+    subject: A dark brown stone panel carved with a faint round calendar relief and hung with thin green vines as reel dividers; a narrow frame of carved brown stone with gold fret ornaments at the ends and corners, a small gold snake head on the top left corner, and lianas wound round it; two bracket ornaments (logoD); a gold chain in five pieces; a short red-and-gold striped line with a snake-head end.
+    variants: Two backings: slotBgNormalLandscape (1038x809, four vine dividers for five reels) and slotBgSpecialLandscape (1032x1034, five dividers for the six reels of the bonus). Frame pieces come as D and M sets (by their sizes, the desktop and mobile layouts; inference) and the top right piece as Normal and Special. Chain: middle, inner, outer, crossed and overlap edges, for drawing a chain border round any cluster shape.
+    motion: Seen in play: a cluster of Golden Coins is bound by the gold chain with a lock disc at its corner, and winning lines are drawn in gold with the snake-head end at the right. SlotFrame has landscape (1.42 s) and portrait animations; ReelEffectNormal and ReelEffectSpecial flash a soft square glow with leaves on a reel (0.83 s), in three skins named for the three snakes.
+    construction: The frame is assembled from about a dozen strips so it can stretch from 5x4 to 6x6. The chain pieces are 68 px tiles meant to be repeated by the engine round a cluster of locked coins. tileGuide is a plain green 202 px square: the artists' cell guide, left in the atlas and used as an invisible anchor in most skeletons.
+    notes: The win line's end is a tiny snake head, so even the payline is a snake.
+
+-- reels jackpot-ladder | Five jackpot plates beside the reels
+    subject: Five trapezoid plates in a gold stepped-fret frame, each filled with one glossy colour; five drawn words in slanted comic capitals; five small coloured discs with a gold rim; and white glint frames for the plate and each word.
+    variants: Five plates on one shape (the ULTIMATE plate is larger, 483x159 against about 398x130), five words, five progress discs, and six 18-frame glint sequences (one for the plate, one per word).
+    motion: Jackpot: idle 1.67 s, win and winLoop 0.67 s, collect 0.67 s, with the glint sequences, sparks and small fireworks. JackpotProgress and JackpotProgressEffect (fire pillars rising to the plate in 0.33 to 0.68 s) mark a jackpot coming closer. Seen in the bonus: a disc beside each plate counts the symbols still needed (33, 27, 22, 17, 7 after three coins). A jackpot win was not reached.
+    construction: One skeleton with five skins (jackpot0 to 4); the multiplier figures are text over the plate, in the heavy gold numerals (Rubik Mono One, by their look).
+    notes: The same five plates are drawn again at larger size for the jackpot win (see the unit jackpot-win).
+
+
+######## octoplay-super-cash-boost-big-bad-bonus
+GAME colour: Measured over the game's art: dark forest greens #192f29 19% and #375d56 10%, near-white #eef2f0 9% (smoke, numerals), brick brown #8d3d17 6%, warm yellow #f3d07a 6%, sky blues #6498bd 6% and #a7cfe1 4%, straw #efdaae 2%. The scene is green and blue, the interface warm brown, tan and gold, and the symbols take one saturated hue each. Jackpots are coded by colour: MINI magenta, MINOR blue, MAJOR green, MEGA red-orange, GRAND gold. Frame metal ranks the pigs: steel, copper, gold.
+GAME variants: Two scenes on one composition (day building site, sunset village). Three pigs on one portrait layout and, by their parts, one rig. Three houses, each whole and destroyed. Three prize plates and three plate effects on one timing. Five jackpot names and five sets of coloured brick strips. Three win tiers and a total on one lettering. One numeral face in two colourings.
+
+-- backgrounds backgrounds | Backgrounds: the meadow path and the village at sunset
+    subject: bgNormal: a dirt path through a flowered meadow into rounded bushes, fir woods and blue mountains under piled white clouds, with the pigs' building site in front: stacks of orange bricks, a sawhorse, a hay bale, crossed planks with nails and a blue trowel. bgSpecial: the same valley at sunset with the three houses built, a straw house with ears and round blue windows at the left, a plank house behind it, a tiled bric
+    variants: Two scenes of 2750x2510 px on one composition: path in the middle, trees framing both top corners, mountains on the horizon.
+    motion: Still pictures. The Backgrounds skeleton only places them; BackgroundEffects adds white rays (idle 5 s, loopSpecial 6.67 s) and ParticleButterflyNormal sends small white butterflies across, seen in play as specks over the meadow.
+    construction: Each scene is one sprite of about 2750 px, larger than the 1280x720 view, so the same picture serves landscape and portrait (inference from SectorsPosition holding both layouts).
+    notes: The scene is where the theme lives: the reels carry only tools and letters, so the tale is told by what stands in the meadow behind them.
+
+-- reels reel-board | Reel board: a thin gold frame on a dark panel
+    subject: Four thin gold rails (up, down, left, right), a grey gradient backing, a 4 px divider, a grey pig-snout emblem that sits faintly behind the reels like a watermark, the gold win line piece and its end, an orange diamond outline (tile17, the empty cell), and layout guides (the green tileGuide square, whiteSquare) that are never shown.
+    variants: One frame; no second state for the bonus was found among the sprites.
+    motion: SlotFrame idle 1.17 s with the 30-frame glint; ReelAnticipation loop 0.33 s and ReelEffect 0.67 s reuse the dust sequence of the prize plates. Seen in play: the reel under a landing Wild flashes pink-white, a win draws a thin gold line through the row with the winning symbols enlarged and the rest dimmed, and a landing Boost sign bleaches the whole panel to cream.
+    construction: Rails of 1028x23 and 29x651 px, so the reel window is about 1028x651 at source scale; the backing is a small 529x315 gradient stretched.
+    notes: The grey, tinted-in-engine backing and emblem are a cheap way to recolour the board without new art.
+
+-- reels sector-plates | Prize plates: hay, wood and brick
+    subject: A straw bale seen from the front, a rough-sawn plank with split ends, and a red brick panel with a pale mortar border.
+    variants: Three plates of about 320x170 px; the value on each is set in the white numeral font, and the jackpot names are separate drawn words.
+    motion: The Sectors skeleton has show 0.55 s, pick 0.33 s, swap 0.53 s, boost 1.33 s, win 0.67 s and four boost loops of 0.77 s. Seen in play: when a Boost symbol lands, a white BOOST word flies to a plate, the plate glows gold-white and its number rises (2x to 3x, 25x to 75x).
+    construction: One sprite per material, repeated five times; the top row repeats the brick plate at a larger size.
+    notes: Material carries rank: straw is the low ladder (1x to 5x at the start), wood the higher one (5x to 10x), brick the jackpots, which is the tale's own order of strength.
+
+
+######## octoplay-the-lucky-fella-hold-and-win
+GAME colour: Dark green and dark purple fields under gold and a full rainbow. Measured over the art files: near-black green #0b290b 17%, near-white #fcfbf7 11% (white effect sprites the game tints), dark magenta #36082e 10%, gold-orange #f2bb19 7%, wood brown #682b16 6%, purple #550867 3%, green #0c750e 2%. Gold marks what pays (coins, pots, WILD, frame, jackpot names); the rainbow marks what is magic (ribbon, progress meter, Collector panel, Jackpot Coin, transitions); and a five-step rainbow scale ranks th
+GAME variants: Two states of the whole stage from two backdrops and one tinted board (skins normal and special; holdAndWin for the board): green for the base game, purple with coloured clovers and a rainbow ribbon for Free Spins (seen) and, by the skin names, the Hold & Win. Frame in two states (gold; white with rainbow glow). Pots in two states with a 14-frame change. One character at two crops (1x2 symbol and full reel). Five jackpot banners as two mirrored shapes in four colours plus the Grand. Splashes in 
+
+-- backgrounds backgrounds | Backdrops: green clover field and purple rainbow night
+    subject: A dark green field quilted with a faint diamond lattice of shamrocks, ringed by large clover leaves and twigs; and a dark purple field with the same lattice, crossed by a glowing rainbow ribbon and ringed by blue, purple, pink and yellow clovers.
+    variants: Two backdrops of 1375x1255 (normal, special), three- and four-leaf lobes in green, blue-violet, yellow-orange, pink and purple, three green branches and two bare ones. The skeletons carry the same two skins, normal and special.
+    motion: BackgroundEffects (44 bones, 50 slots; skins normal and special) moves the leaves and branches: branches 4.5 s, clovers 3.17 s, glow 3.33 s. BackgroundsReactions has a level0 to level5 loop (4 s down to 2 s) and a levelUp of 1.17 s, so the backdrop reacts faster as the Spin Progress level rises (inference from the names and lengths).
+    construction: One 1375x1255 picture per state, stretched to the screen, plus 11 loose leaf and branch sprites animated by bones. The purple scene's rainbow is painted into bgSpecial.
+    notes: The backdrop is the cheapest large piece of the game: a pattern, a vignette and a dozen leaves.
+
+-- reels reel-board | Reel board: wooden panel in a wavy gold frame
+    subject: A board of wood grain with an irregular, hand-cut outline; a thin gold frame line that bulges at the middle of each side, with a sprig of clover at each top corner; hairline dividers; a small wooden diamond tile for an empty cell.
+    variants: Frame in two states, Normal (gold with a green underside) and FS (white and rainbow-tinted, with glow strips); four slightly different dividers; SlotBackgrounds has three skins: normal, special and holdAndWin.
+    motion: SlotFrame (15 bones) idles in 2.25 s; SlotTransition plays 3.33 s with a rainbow strip, coins, fireworks and the pots; LevelUpReelSplash sweeps a rainbow strip over a reel in 0.75 s; SpinEffect 0.67 s; ReelAnticipation loops clovers over a reel in 1 s; WinLine (39 bones) bends winLine1, a 1920x100 strip, along the paying line in 1 s. In play a win showed thin lines across the paying symbols with the amount in cream a
+    construction: The frame is built from one side piece, one top and one bottom piece, mirrored; the backing is one grey picture tinted per state; reelsMask is a white picture of the board's outline. tileGuide (a pure green 218x218 square), whiteBox and glowSquare are helpers.
+    notes: Shipping the wood in grey and tinting it is how one picture serves the base game, the features and the Hold & Win.

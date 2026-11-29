@@ -1,0 +1,16 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+const out = process.argv[2];
+const link = 'https://eu-rgs.gameiom.com/games/launch?operatorId=41&gameCode=capital_gains&partnerid=63&moneymode=fun&channel=desktop&language=en_US';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+await p.goto(link, { waitUntil: 'domcontentloaded' });
+await p.waitForTimeout(8000);
+await p.screenshot({ path: `${out}/00-loading.png` });
+await p.waitForTimeout(40000);
+await p.screenshot({ path: `${out}/01-main.png` });
+await p.mouse.click(135, 670);
+await p.waitForTimeout(2500);
+await p.screenshot({ path: `${out}/02-menu.png` });
+await b.close();

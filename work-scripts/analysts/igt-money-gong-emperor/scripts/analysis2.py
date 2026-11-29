@@ -1,0 +1,275 @@
+# Scratch: writes analysis/logo.json, celebrations-effects.json, interface.json for the Money Gong Emperor run.
+import json, sys, os
+run = sys.argv[1]
+F = "title role subject style rendering colour lighting ambience materials variants motion construction notes".split()
+def U(*v):
+    assert len(v) == len(F), v[0]
+    return dict(zip(F, v))
+def fx(title, role, subject, colour, motion, construction, notes, variants="None."):
+    return U(title, role, subject, "Effect texture.", "Soft light shapes on black, meant to be added over the picture (the black is the blend ground: inference from the format).",
+             colour, "Self-lit.", "Sparkle and heat.", "Light, sparks.", variants, motion, construction, notes)
+logo = {
+"Intro": U(
+ "Logo in parts, and intro pieces",
+ "The logo as it is assembled in the game and on the intro, with the intro's own firecracker and cloud.",
+ "MONEY and GONG as two rows of heavy angular capitals in bevelled yellow gold, EMPEROR as a smaller row in the same letters, a dark red base shape of the two big words, an arc of small gold clouds, a large gold coin with the red fret emblem, a big gold cloud scroll, a large red firecracker with a gold label and a field of white sparkles.",
+ "Faux-brush display lettering with cut, wedge-shaped strokes, made into a glossy gold object: the common look of an Asian-themed slot title.",
+ "Each letter has a pale yellow face with a white top highlight, a darker gold bevel and a deep red extrusion; clouds are outlined gold scrolls with soft shading.",
+ "Yellow and gold over red: #fdf44e at 18%, #f9bd18 at 18%, #fdfaab, with #6b110a and #a21108; brightness 0.57, contrast 0.73.",
+ "Lit from the top, with glints added as separate sparkles.", "Loud, rich and lucky; the brightest thing on any screen it is on.",
+ "Polished gold, red lacquer.",
+ "Landscape and portrait intro animations by name; the small in-game logo and the preloader logo are the same design at other sizes.",
+ "Two animations, IntroLandscape and IntroPortrait, on a skeleton of 135 bones: the words, coin and clouds arrive separately (inference from the parts being separate).",
+ "A Spine 4.0 skeleton with 10 pictures; MONEY is 1096x306, the coin 1030x1032: the logo is kept at about three times the size it has in the base game.",
+ "The coin behind the title is the gong itself: title, feature device and money ball all share the fret emblem.",
+),
+"Logo": U(
+ "Logo mask",
+ "A mask of the words MONEY GONG for the logo's win shine.",
+ "The two words on one line in dark red with a thin orange edge.", "The logo lettering, flat.",
+ "Flat fill with a soft edge (soft edge 0.49).", "#4d0a04 and #8a0e08.", "None.", "None on its own.", "None.",
+ "None.", "One animation, Win, on a skeleton of 29 bones: a light wipe runs across the logo inside this mask (inference from the names LogoMask and Wipe).",
+ "One picture of 421x72 and a Spine 4.0 skeleton.",
+ "The in-game logo is 421 pixels wide here against 1096 for the intro's MONEY alone.",
+),
+"Logo1": U(
+ "Logo shine layers",
+ "The light effects of the logo's Win animation.",
+ "A field of white sparkles, a fan of soft rays, a four-point yellow star, a glow copy of EMPEROR and a white wipe bar.",
+ "Effect textures.", "Soft shapes on black for adding over the logo.",
+ "Greys with a little gold (#f9ef70).", "Self-lit.", "A quick sparkle.", "Light.", "None.",
+ "Played by the Logo skeleton's Win animation.", "5 sprites on a 512x512 JPEG.",
+ "Effects are shipped as JPEG on black, the solid art as PNG: the same split holds across the game.",
+),
+}
+json.dump(logo, open(os.path.join(run, "analysis/logo.json"), "w"), indent=1, ensure_ascii=False)
+
+ce = {
+"SpecialMessages": U(
+ "Win tier titles",
+ "The titles of the four big-win tiers.",
+ "BIG WIN, HUGE WIN, MASSIVE WIN and SPECTACULAR in condensed capitals, each also as a blurred copy at half size.",
+ "Plain bold sans capitals in gold, far simpler than the logo.", "A yellow face with a darker gold lower edge; little bevel.",
+ "All gold: #c8ad0b at 40%, #f4e47f, #d7be54, #f3d718; brightness 0.67.",
+ "Flat, with a light upper half.", "Clear announcement rather than spectacle.", "Gold foil.",
+ "Four tiers in one design, told apart only by the word; a blurred copy of each for the entrance.",
+ "21 animations by name: In, Loop and Out for each tier, plus ReelsAmbient and two SpecialMessagesAmbient loops. The skeleton has 209 bones for 8 pictures, so the letters or particles ride many bones (inference). No big win was reached in play.",
+ "A Spine 4.0 skeleton; each title is one picture of 901x119.",
+ "A title is a single strip of text, not letter-by-letter art: the celebration is carried by particles and rays (next unit).",
+),
+"SpecialMessages1": U(
+ "Win celebration lights",
+ "The light and particle layers of the big-win titles.",
+ "A large disc of orange sparks, a tall yellow ray, a half-round orange glow, a glow copy of each title, a 30-frame strip of small orange sparks and a cluster of sparks for a path.",
+ "Effect textures.", "Soft and additive on black.",
+ "Orange and brown on black: #5f3109, #a8570b, #d98e25, #f8db78.", "Self-lit; the glow rises from below the title.",
+ "Warm fireworks.", "Sparks.", "One set for all four tiers.",
+ "TopParticles is a 30-frame sequence; the rest are moved by the SpecialMessages skeleton.",
+ "38 sprites on a JPEG page; the spark disc is 819x819.",
+ "The same lights serve every tier, so tiers differ by the word and, probably, by duration (inference).",
+),
+"JackpotPanel": U(
+ "Jackpot meter sparkle trails",
+ "The sparkle that runs around a prize meter when it is idle or won.",
+ "Twenty-one frames of a long rounded outline made of small pale yellow sparkles, a soft grey vertical gradient bar and a small orange star.",
+ "Effect texture.", "Fine sparkles on black.",
+ "Pale yellow-green greys: #55563d, #95967e, #85865a on #1a1a12.", "Self-lit.", "A gentle glitter around the meters.", "Sparkles.",
+ "One trail reused for Grand, Major, Maxi, Minor, Mini and the Money Gong Prize (by the animation names).",
+ "28 animations by name: Idle, TrailPath, WinIn, WinLoop and WinOut for each of the five jackpots, and Idle, WinIn and WinLoop for the Money Gong Prize.",
+ "A Spine 4.0 skeleton of 18 bones and 35 slots. Its atlas is in the newer Spine text format with rotated frames, which the reader did not cut: the unit is shown as one whole 1709x1020 page.",
+ "The frames lie on their side on the page (the atlas says rotate 90). The meter plaques themselves are in the interface sheet Main.desktop.",
+),
+"Multiplier": U(
+ "Multiplier tags x2, x5, x8",
+ "The multiplier shown when the gong awards the Multiplier feature.",
+ "x8, x2 and x5 in fat rounded red characters with a white outline and a dark red drop.",
+ "Comic, sticker-like lettering.", "Flat red with a slight top highlight, a thick white outline and a hard dark shadow below.",
+ "#f01e0c at 55%, #fffdfd at 26%, #450202 at 15%; contrast 0.94, the highest of any unit.",
+ "Top highlight only.", "Punchy; made to be read in a glance on top of gold.", "Flat enamel or sticker.",
+ "Three values in this unit; the paytable sheet also has x3, x4, x10 and x25 small.",
+ "Two animations, Appear and Static; each value is listed as a 4-frame sequence by the reader, but the sheet shows one drawing per value.",
+ "A Spine 4.0 skeleton of 3 bones over 4 pictures of about 140x100.",
+ "Red with a white outline is used nowhere else: the multiplier is the only art that leaves the gold palette on purpose.",
+),
+"FeatureScreen": U(
+ "Intro panel pieces",
+ "The pictures of the three-part intro panel that explains the features.",
+ "MONEY GONG BONUS as stacked gold letters, alone and on a green ball; a large green money ball; MULTIPLIER in purple-pink, REPEAT PAYS in green and PRIZE BOOST in blue, each with a white outline and dark extrusion; three red firecrackers at different angles.",
+ "The symbol manner at large size; the feature words are heavy poster capitals in one colour each.",
+ "Glossy gradients inside the letters, white outline, dark drop; the firecrackers are smooth 3D-looking objects.",
+ "#7d0d04, green #07ec62 at 11%, gold #f8d029 and #fbf27e, red #e60709; contrast 0.85.",
+ "Top-lit letters; the ball glows from inside.", "A bright, simple poster of the rules.", "Gold, glass ball, paper firecrackers.",
+ "One colour per feature, the same colours as the gong's faces and outline rings.",
+ "Three animations, Feature1 to Feature3, one per column of the panel (inference); the firecracker has a 6-frame sequence.",
+ "A Spine 4.0 skeleton of 97 bones and 118 slots over 13 pictures; the largest wordmark is 607x495.",
+ "The intro teaches by colour: green ball, then the three coloured feature words, exactly as they will appear on the gong.",
+),
+"FeatureScreen1": U(
+ "Intro panel gong, glows and shadows",
+ "The gong of the intro panel and the soft layers under its pieces.",
+ "The gold gong with a red-gold emblem at 664x646, red outline glows shaped to the Money Gong Bonus mark and the ball, grey drop shadows shaped to each feature word, two dark red smoke-like shadows and a yellow dot particle.",
+ "Support layers.", "Soft-edged glows and shadows; the gong is the glossy emblem again.",
+ "#dbb91f at 27%, #d4670a, #671a03, with pure red #ff0100 for the glows.", "The gong is top-lit; the glows are red light around objects.",
+ "Depth and warmth under the poster.", "Gold; light.", "A shadow per word.",
+ "Used by the FeatureScreen skeleton.", "11 sprites on a second page.",
+ "Every word has its own drawn shadow, so nothing depends on a runtime shadow.",
+),
+"AllSymbols1-0": fx(
+ "Symbol effects (sheet 1)", "The light effects of the symbols' landing, win, near-miss and anticipation.",
+ "A star flare, gold dust, WILD rays, a sunburst, grey sparkle fields, a glowing fret disc, a BONUS SPINS glow, coloured ball shines in purple, green, blue and yellow, near-miss spark strips, rings of gold dust, an orange emperor silhouette glow and outline, curved gold trails, a pink disc, a fire-like explosion, white light sweeps shaped to BONUS SPINS, the ball and MONEY GONG BONUS, and small blinks.",
+ "Gold on black: #6d400d, #e9ad16, #b07815, with single purple, green, blue, yellow and pink pieces.",
+ "Frame sequences: NearMiss 30 frames, particles_antic 18, Trail 18, Bonus_Spins_Lsweep 17, moneyballLSweep 9, emperor_Blick 9, moneyGongBonus_lSweep 8.",
+ "137 sprites on a JPEG page of the AllSymbols atlas, up to 490x490.",
+ "A light sweep is drawn per symbol shape (the sweep frames carry the lettering's outline), so the shine follows the letters exactly.",
+ "Ball shine in four colours, matching the jackpot tiers."),
+"AllSymbols1-1": fx(
+ "Symbol effects (sheet 2)", "More symbol effects: fireworks, rings and bursts.",
+ "A white firework burst, gold dust rings, three frames of a copper Greek-key fire ring, dotted gold rings, curved gold trails, particle bursts, a white radial gradient, a thin ring and more light sweeps.",
+ "Orange-gold on black: #9f7142, #d5a872, #ecae10.",
+ "Frame sequences: particleBurst 30 frames, MoneyBallFireEffect 20, particles_antic 13, Trail 12.",
+ "86 sprites on a second JPEG page, up to 184x184.",
+ "The fire ring around a money ball is itself made of the Greek-key band: even the effects carry the ornament."),
+"BonusRespinWheel": fx(
+ "Money Gong Bonus wheel effects", "The rays and particles of the bonus wheel.",
+ "A fine star of rays, a green-yellow ring of rays, a soft yellow blob, a gold dust ring, an orange panel glow, a sunburst, a radial gradient and a yellow ring.",
+ "Yellow and orange on black: #fae811, #e19c0f, #8b6712.",
+ "A 38-frame particle sequence; the skeleton's animations are RaysAppear, RaysIdle, CellCollectEffect and the wheel and panel moves.",
+ "A Spine 4.1.24 skeleton of 100 bones and 117 slots; 44 sprites on this page, the rays 701x701.",
+ "The one skeleton exported as Spine 4.1; the others say 4.0 exported from 4.1.24."),
+"FeatureScreen2": fx(
+ "Intro panel effects", "The moving bits of the intro panel.",
+ "Three frames of a silver gong disc turning edge-on, three white light sweeps shaped to the Money Gong Bonus mark, three frames of orange firecracker flame with sparks, a grey glow and a white four-point spark.",
+ "Greys with orange-yellow flame: #a19f9b, #f6e80e, #732f03.",
+ "Sequences: FirecrackerFlame 5 frames, Gong 3, MoneyGongBonusBlick 3.",
+ "13 sprites on a JPEG page.",
+ "The grey gong frames are tinted in the client (inference): only brightness is stored."),
+"FireCracker1": fx(
+ "Firecracker effects", "Smoke, flash and firework of a firecracker going off.",
+ "A white smoke cloud, a 16-frame firework that opens into purple and pink streaks with orange tips, a white glow in the shape of the cracker, a small cloud, a sparkle, a short line and a fuse dot.",
+ "Greys with magenta and pink: #f7edef, #6c505e, #9f808d, #cfaeb5.",
+ "fireworks2 is a 16-frame sequence; the particle file Fuse.json drives the burning fuse (inference from its name).",
+ "22 sprites on a JPEG page, up to 154x154.",
+ "The firework is the one purple-pink effect in a gold game."),
+"Gong2-0": fx(
+ "Gong effects (sheet 1)", "Bursts and sparkles of the gong being struck and awarding.",
+ "White blob bursts, rings of white sparkles, small orange sparks, flat white streak fans and a yellow fireball cloud.",
+ "Neutral greys and white (saturation 0.02), with one yellow piece.",
+ "Sequences: Burst 16 frames, FeatureFX 4, YouWinFX 4.",
+ "26 sprites on a JPEG page, up to 531x427.",
+ "Stored colourless and tinted per feature colour in the client (inference from four coloured features sharing one grey set)."),
+"Gong2-1": fx(
+ "Gong effects (sheet 2)", "More gong bursts, splashes and particles.",
+ "White bursts, sparkle rings, round splash rings, orange spark fields, a fine star of rays and a streak fan.",
+ "Greys with some orange: #c0bfbf, #f6f6f6, #e9c386.",
+ "Sequences: Particles 14 frames, FeatureFX 10, Splash 9, Burst 3.",
+ "38 sprites on a JPEG page.",
+ "Splash rings suit a struck metal disc: the hit is shown as a ring of light, not as a mallet."),
+"Gong2-2": fx(
+ "Gong effects (sheet 3)", "Further gong effects and the emblem as a white mask.",
+ "Orange spark fields, sparkle rings, white bursts and splashes, streak fans, a ring of dots and the fret emblem as a white shape on black (named Green).",
+ "Greys with some orange: #c1c0c0, #f8f8f8, #e9c186.",
+ "Sequences: Particles 14 frames, YouWinFX 11, FeatureFX 10, Splash 9, Burst 4.",
+ "50 sprites on a JPEG page.",
+ "The white emblem is a tint mask: one drawing gives the emblem in any feature colour."),
+"Gong2-3": fx(
+ "Gong effects (sheet 4)", "The streak fan of the You Win moment.",
+ "Three of fourteen frames of a flat fan of white streaks spreading sideways.",
+ "Greys only.", "YouWinFX, 14 frames.", "14 sprites on a JPEG page, about 400x140.",
+ "A wide, low burst made to sit behind the You Win bar."),
+"Intro1": fx(
+ "Intro effects and pattern", "The light layers of the logo intro and its pattern strip.",
+ "A dark red-brown strip of the wave-scale pattern, a soft olive ellipse glow, white sparkles, a white ray burst, a flat lens flare, a yellow four-point star and a white bar gradient.",
+ "#2c180b at 66%, #5b4d1e, greys.", "Moved by the Intro skeleton.", "8 sprites on a JPEG page; the pattern strip is 1628x784.",
+ "The pattern strip is the only tiling ornament shipped as its own texture."),
+"Multiplier1": fx(
+ "Multiplier particles", "The burst behind a multiplier tag.",
+ "Orange and yellow soft dots clustered, fading to nothing across the sequence.",
+ "#6a3d0d, #af6d10, #d3a119, #fae968.", "Particles, 17 frames.", "17 sprites, up to 272x275.",
+ "The same 17-frame burst is in ValueUpdate at a smaller size."),
+"PopUps1": fx(
+ "Pop-up scroll effects", "Rays behind the emperor and shines on the scroll.",
+ "A ring of orange-gold rays at 880x801, pale pink light sweeps shaped to the scroll rods, flat orange lens blinks and stars, and a white vertical sweep.",
+ "#634509, #ac8112, with pale pink #e8c6b9.", "Sequences: Star 8 frames, Blick 5, ScrollBlick 3.", "17 sprites on a JPEG page.",
+ "The rays are as large as the figure's head: the pop-up is staged as a sunburst behind him."),
+"Pot1": fx(
+ "Pot effects", "Glows and sparkles of the gold pots.",
+ "Round flares, a particle mask, a flat orange glow, a white glow, a white pot-shaped glow, a blink, a ray, a star sparkle and a few orange sparks.",
+ "Greys with gold #f9ec4f.", "Moved by the Pot skeleton; the particle files PotCoinSplash and PotCoinsFall add coins (inference from their names).",
+ "10 sprites, the largest 139x136.", "Like the cracker, the pot has a white glow cut to its own outline."),
+"ValueUpdate": fx(
+ "Value update effect", "The effect when a money ball's value changes (by the name).",
+ "Two dark strips of a hexagonal pattern for landscape and portrait, and the 17-frame orange dot burst.",
+ "#0f0c0a, #332c25, with gold #fcea87.", "One animation, ValueUpdate, and a 17-frame particle sequence.",
+ "A Spine 4.0 skeleton of 4 bones; 19 sprites.",
+ "The pattern strips are named PatternPortrait and PatternLandscape but look swapped by shape (the wide one is called Portrait); their use was not seen."),
+"Transition": U(
+ "Transition (placeholder only)", "A skeleton for the transition between base game and feature.",
+ "No picture: one 1x1 placeholder on a 16x16 texture.", "Nothing to read.", "Nothing to read.", "Nothing measured: the unit has no art.",
+ "None.", "None.", "None.", "TransitionLandscape and TransitionPortrait by name.",
+ "A Spine 4.0 skeleton of 2 bones and 1 slot; the transition's picture is drawn by something else in the client (inference).",
+ "A 16x16 PNG and a skeleton file.", "Listed so that the package is whole; it carries no art."),
+}
+json.dump(ce, open(os.path.join(run, "analysis/celebrations-effects.json"), "w"), indent=1, ensure_ascii=False)
+
+ui = {
+"Main.desktop": U(
+ "Main interface sheet",
+ "The controls, meter plaques and board furniture of the base game.",
+ "Round dark glass buttons with white icons (trophy, sound on and off, gear, auto spin, bet coins, clock, home, spin arrow, stop square, lightning, fast-forward, tick, minus, plus, close); pill plaques with a gold rim in red, yellow, blue, orange, purple and green for the prize meters; the meter names GRAND, MAJOR, MAXI, MINOR, MINI and MONEY GONG PRIZE; half of the gold scroll frame; gold rods; x2, x5 and x8 tags; and stray symbol copies (emperor, coin, lantern, small royals).",
+ "Two layers that do not mix: themed gold ornament for the game's own furniture, and a neutral dark set of round buttons shared with other games of the launcher (inference: the same button set appears in the launcher's generic sheets).",
+ "Plaques: glossy enamel with a bevelled gold rim and a top highlight. Buttons: flat white icons on translucent charcoal discs with a thin light rim.",
+ "#1e0b0c at 39%, #964a0d, #fefdfd, greys #53495a and #9990a2 from the buttons, orange #e38f13, red #e90e07.",
+ "Plaques lit from the top (measured on 22 parts).", "Orderly: colour belongs to the prizes, the controls stay grey.",
+ "Enamel, gold, smoked glass.",
+ "Six plaque colours, one per prize: Grand red, Major green, Maxi purple, Minor blue, Mini orange and the Money Gong Prize yellow (matched to the real screen).",
+ "None in the sheet.", "75 sprites in a TexturePacker sheet, the largest a 1736x704 soft shadow.",
+ "The prize meters use the same five colours as the jackpot money balls, so a ball's label and its meter match by colour.",
+),
+"Paytable.desktop": U(
+ "Paytable sheet",
+ "The pictures of the payouts pages.",
+ "A tall red banner with a gold top, a green button plaque, a ways diagram with question marks and a pay example (5 - 100, 4 - 25, 3 - 5), green and grey highlight bars, the word FIRECRACKERS, big gold digits 0, 3, 5 and X, small copies of the gong, the emperor, the jackpot balls in gold and green, BONUS SPINS, WILD, MONEY GONG BONUS, the three feature words and small red multiplier tags x2 to x25.",
+ "The game's symbols reduced, with plain diagram graphics beside them.", "Small glossy copies; the diagrams are flat black, white, red and green.",
+ "#430e07 at 38%, #901d05, #fdfcfb, greens #36892a and #6fd859; contrast 0.64.",
+ "Top-lit copies (measured on 20 parts).", "Informative; the red and gold stay, the page is otherwise plain.",
+ "As the symbols.", "Jackpot balls in gold and in green, as on the reels.", "None.",
+ "42 sprites; the banner is 739x1020, the small symbols about 110x110.",
+ "The paytable pages were not reached in play, so their layout and text are not described; only the pictures are read. Multiplier values up to x25 appear here.",
+),
+"FeatureScreen.desktop": U(
+ "Intro panel interface",
+ "The controls of the intro panel.",
+ "A large charcoal disc, the small logo, a dark gradient bar, a white play triangle, left arrows in four states and a page dot.",
+ "The neutral launcher button manner.", "Flat white and grey shapes with thin dark outlines.",
+ "#171216 at 66%, #fffffc, with the logo's gold.", "None.", "Neutral.", "Smoked glass.",
+ "Arrow states for normal, hover, pressed and disabled (inference from four tints).", "None.",
+ "11 sprites; the disc is 386x386, the logo 541x157.",
+ "The play arrow seen on the real intro screen is this disc and triangle.",
+),
+"7651027e388672692afe19dc03fc34f88b87aea5f19aPT_Preview_1-jpg": U(
+ "Feature preview picture",
+ "A flattened picture of the intro panel inside a gold border, used in the paytable (by its name PT_Preview; inference).",
+ "The three columns of the intro: firecrackers and the green ball trigger Hold & Win; the gong may award Multiplier, Repeat Pays, Prize Boost or the Money Gong Bonus; each Money Gong Bonus ball awards the Money Gong Bonus.",
+ "The intro panel as one image.", "Flattened; slightly soft from JPEG.",
+ "#640302 at 67%, #b47b28, #981809, #e0c456.", "As the intro.", "A summary card.", "None.",
+ "One picture.", "None.", "One JPEG of 1163x585.",
+ "Label text here is yellow and white bold sans capitals, the same as on the live intro screen.",
+),
+}
+json.dump(ui, open(os.path.join(run, "analysis/interface.json"), "w"), indent=1, ensure_ascii=False)
+
+typo = {
+"MoneyGong.desktop": U(
+ "Money Gong Bonus digits",
+ "Two bitmap number fonts for the Money Gong Bonus, with a dark disc and a yellow square.",
+ "A heavy rounded digit set in dark brown with a banded sheen, a cream inner line and an orange outer glow line, with pound, dollar, euro, x, comma and point; and a plain flat yellow set of the same characters.",
+ "Poster numerals; the brown set is styled like lacquered wood or bronze.", "Layered outlines (dark, cream, orange) with a horizontal highlight band; the yellow set is flat.",
+ "#1f0704 at 45%, yellow #fce12a at 28%, #632d14, cream #f9d893, orange #f45b05.",
+ "A band of light across the middle of each brown digit.", "Weighty; prize figures that look like objects.",
+ "Lacquer or bronze with a gilt edge.", "Two sets: decorated brown and flat yellow.", "None.",
+ "34 sprites, digits about 93x140 and 64x98.",
+ "With the white digits of the bonus spins and the magenta and gold digits of the money balls, the game ships five drawn number sets, each for one place.",
+),
+}
+json.dump(typo, open(os.path.join(run, "analysis/typography.json"), "w"), indent=1, ensure_ascii=False)
+print(len(logo), len(ce), len(ui), len(typo))

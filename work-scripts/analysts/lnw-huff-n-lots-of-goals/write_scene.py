@@ -1,0 +1,148 @@
+import json
+F = "title role subject style rendering colour lighting ambience materials variants motion construction notes".split()
+def u(*v):
+    assert len(v) == len(F), len(v)
+    return dict(zip(F, v))
+d = {}
+d["wolf"] = u(
+ "The wolf referee (pop-up and blow)",
+ "The game's one character rig: the wolf who rises over a hedge of pitch, blows, and whose tail swishes at the reels. In the real screens he appears only as the reel symbol; the pop-up, the blow and the tail were not seen.",
+ "A blue-violet wolf in a black-and-white striped referee shirt: 19 drawn heads from a sly look to a wide-mouthed blow, a body, paws, blinks, a tongue lick, a whistle in five drawn frames, air streaks, a ball, and two very wide strips ('hedge', 'hedge_dark') that here are mown pitch and a pale touchline wall.",
+ "Classic hand-drawn cartoon villain: long muzzle, arched brows, blue eyes, a grin with small fangs. He is drawn flatter and more like cel animation than the painted symbols.",
+ "Flat colour with one shadow tone and a thin dark line; no airbrush on the heads. The pitch strip is painted with the background's striped grass.",
+ "Measured over the parts: pale cream #e2e3d2 35% and grass green #85c403 21% (the two wide strips), wolf blue-violet #58578a 21% and #aaa9bf 7%, dark navy #191932 4%. The wolf himself is a two-tone violet with light blue eyes.",
+ "Flat; no cast light on the character. Measured 'light from bottom' comes from the grass strips' gradient.",
+ "A pantomime villain as match official: the threat is a whistle and a puff of air.",
+ "Fur as flat shapes, jersey cloth, a steel whistle.",
+ "Landscape and portrait versions of pop-up, blow and tail; left and right tails. The sibling building-site game's wolf has the same animation list; here he wears the referee shirt and carries a whistle.",
+ "26 animations by the file's key times: pop-up in 3.08 s, loop 6.83 s, out 1.38 s; blow in 1.54 s, loop 4.17 s, out 0.92 s, reveal 5.04 s; tail 1.33 s. Faces are drawn frames (19 heads, 25-frame lick, 3 blinks, 4 paws, 5 whistles) placed on a 17-bone rig with 3 meshes. No skeleton frame is shown: the tool twists Spine 4.1 rigs.",
+ "Spine skeleton exported as 4.1 from 4.2.43, 17 bones, 24 slots; 70 parts on five pages; character frames on a 1000x800 canvas, the lick on 1344x756, the pitch strips 3888x1108.",
+ "The body is rigged and the face is drawn, the split the sibling game uses too: expression by hand, movement by rig.")
+d["background"] = u(
+ "Stadium backgrounds and the still logo",
+ "The two full backgrounds, one for the base game and one named for the free game, and a flat copy of the logo. The base-game picture is behind every real screen; the free-game one was not seen in play.",
+ "A football stadium seen from the pitch: striped grass with a centre line running to a touchline wall, two tiers of crowd in red, pink and white, and a glass roof. By day the sky is pale turquoise; the free-game version is the same view at night under a starry sky with six floodlights casting pale beams. The logo sprite reads HUFF N' LOTS OF PUFF GOALS! with PUFF struck through by a black brush stroke.",
+ "Simplified painted scenery in a children's-book manner: the crowd is thousands of dabs, not people; the architecture is clean bands.",
+ "Opaque brushwork with visible grass texture in the foreground, hard edges (soft edge 0.01 measured) and strong one-point perspective that pulls the eye up the centre line.",
+ "Measured: grass green #87ca0b 23%, dark blue #213c50 14%, the crowd's pink-beige #c4b3a9 8%, deeper greens #28963c 7% and #52970e 5%, lime #c8f002 6%. The crowd is red and pink, so the scene is green below and red above, the two halves of the game's palette.",
+ "Day: even, shadowless light with brighter and darker mown stripes. Night: the stripes turn blue-green and the floodlight cones are laid over the stands.",
+ "Match day, full house. The day version is fresh and sunny; the night version raises the stakes for the bonus (that it is used for free spins is the file's name, not a seen screen).",
+ "Mown turf, painted concrete, glass and steel, a crowd as confetti.",
+ "Two times of day on one drawing: the same stands, roof and pitch, recoloured and relit.",
+ "None in the pictures themselves.",
+ "'Red 7 Exporter' sheet: two 1920x1920 square pictures (one square serves landscape and portrait), the 876x581 logo and a 3 px grass swatch.",
+ "The square format is the provider's way to cover both orientations with one painting; the centre of the square is kept empty for the reels.")
+d["basegame"] = u(
+ "Base-game furniture: pitch layers, reel window, jackpot plaques",
+ "Everything fixed around the reels in the base game. Seen in every real screen: the pitch strips at the sides, the dark see-through reel window, the five jackpot plaques down the left, and the two goals on grass islands above the reels.",
+ "Four wide pitch and grass layers and a touchline wall, a dark green reel window with a thin grass top edge, five plaque frames outlined in the tier colours with drawn titles (SUPER, GRAND, MAJOR, MINOR, MINI), a blue goal and a red goal each on a round grass island, a white wedge outline for the wheel upgrade, a blue 'click to start' button and a win meter.",
+ "The storybook stadium carried into the interface: grass is used as a frame material, and the goals sit above the reels like props.",
+ "Painted grass with stripes and a soft fade; the plaques are dark glass panels with a thin coloured rim; titles are fat rounded capitals with a white outline and a dark drop.",
+ "88% green hues by measure: #66c558 36%, lime #a1e211 18%, cream #ebeecf 14%, near-black #071609 10%. The tier titles keep one colour each: red on gold SUPER, red GRAND, blue MAJOR, green MINOR, magenta MINI.",
+ "Top light on the plaques; the reel window is the darkest area on screen and the grass the brightest.",
+ "Tidy and bright; the reels are a dark stage cut into a sunny pitch.",
+ "Turf, dark glass, painted steel goal posts and netting, enamel lettering.",
+ "Landscape and portrait versions of the SUPER plaque ('_L', '_P'); base and hover states of the start button.",
+ "None in this unit. On the real screens the plaque amounts are live text: $7,500.00 SUPER, $5,000.00 GRAND, $1,000.00 MAJOR, $100.00 MINOR, $20.00 MINI at a $1.00 bet.",
+ "'Red 7 Exporter' sheet on two pages, 26 frames: pitch layers 1920 px wide, the reel window 1095x640, plaques 239 to 366 px wide, goals 456 px.",
+ "The reel window is a plain dark rectangle with no drawn frame, as in the sibling game: the wheel shows through it and nothing competes with the symbols. Files still call the goals 'Toolboxes_left' and 'Toolboxes_right'.")
+d["pots"] = u(
+ "The two goals (collection pots)",
+ "The blue goal and the red goal above the reels, the game's two 'pots': each fills as its ball is collected, as the loading screen's line COLLECT (ball) TO TRIGGER THE KICK BALL FEATURE says. Both are in every base-game screen. After a blue ball was collected the blue goal held one ball and its badge read 1; later stages were not seen.",
+ "A goal with a net on a round island of mown grass, in blue and in red, as layers (ground, net, back frame, side frame), two footballs, a round blue counter badge, and six small numerals 1 to 6.",
+ "Chunky toy goal in three-quarter view; the net is drawn as a loose white grid.",
+ "Painted with soft shading; the net is a semi-transparent layer over a black backing so balls can sit inside it.",
+ "Measured: grass green #8aa747 28%, black #030404 22%, dark green #425837 10%, blue #1d4c8d 7% and #337cc0 3%, white #f6f7ed 5%.",
+ "Top-left light on the frame; a soft shadow under the island.",
+ "Playful: the bonus meters are goals to be scored in.",
+ "Painted tube steel, string netting, turf.",
+ "Blue (left) and red (right) on one rig. Animation names keep the older game's words: 'hat_stage_01..06' for one goal and 'saw_stage_01..06' for the other, each with an idle and a trigger.",
+ "35 animations by the file's key times: a stage change 0.63 s, a trigger 0.37 to 0.40 s, idles up to 1.47 s. Six stages per goal; the first stage put one ball in the net on a real screen; that the later stages add more is inference from the two ball parts and the six numerals. No skeleton frame is shown: the tool twists Spine 4.1 rigs.",
+ "Spine skeleton exported as 4.1 from 4.2.43, 11 bones, 16 slots, 2 meshes; 17 parts on two pages, every part on a shared 517x476 canvas.",
+ "Putting the two collection meters on screen as goals turns the sibling game's pots into the theme's own object.")
+d["freespins"] = u(
+ "Free-spins pieces",
+ "A few pieces used only in the bonus rounds. Not seen on a real screen.",
+ "A very large football with a thin gold rim (named megahat), an orange counter plate, and a REEL WAYS label in gold letters on a blue bar, horizontal and vertical.",
+ "The big ball is painted in more detail than the reel ball, with stitched panels; the label is arcade-style lettering.",
+ "Smooth painting with strong gloss on the ball; bevelled gold letters with a dark outline on the label.",
+ "Measured: warm grey #a89a8c 27%, cream #f3ecdd 27%, blue-black #212930 26%, orange #e8894c 5% and #f9970a 4%.",
+ "Top-left light on the ball.",
+ "One oversized object for the Mega Ball feature: scale as the spectacle.",
+ "Leather, glossy orange enamel, gold lettering.",
+ "Landscape and portrait REEL WAYS labels.",
+ "None in this unit.",
+ "'Red 7 Exporter' sheet, 5 frames; the ball is 844x843, more than five reel cells wide at 1280x720.",
+ "The 844 px ball is the 'megahat' of the older game: one symbol large enough to cover a block of the reels.")
+d["loading"] = u(
+ "Loading screen pieces",
+ "The pictures of the loading screen, which the real screens show: the logo, a sample of the reels with the caption COLLECT (ball) TO TRIGGER THE KICK BALL FEATURE!, the Light & Wonder mark and the load bar over the daytime stadium.",
+ "Three feature teasers (a 5x3 sample of reels full of balls, a sample with empty bronze and silver star frames, the stack of five jackpot titles), a half wheel with a SUPER MEGA BALL wedge in English and Spanish, the provider's mark, a green faceplate, a load bar with orange hazard stripes and a grey ring spinner.",
+ "Composed from the game's own symbols and plaques, shrunk; nothing is drawn only for this screen but the bar.",
+ "As the symbols: glossy painted pieces on dark cells.",
+ "Measured: grey-green #374439 25%, near-black #101910 22%, greys #c8c7c5 16% and #7e7d7e 13%, green #26872e 5%, red #a60907 2%.",
+ "As the symbols.",
+ "A quick promise of the features before play.",
+ "As the symbols; flat vector for the provider's mark.",
+ "English and Spanish half wheels ('feature_EN', 'feature_sp').",
+ "On the real loading screen the caption changes between teasers and the orange bar fills; the logo's letters animate.",
+ "'Red 7 Exporter' sheet, 10 frames, the spinner ring 1654 px, teasers 779 to 955 px wide.",
+ "The loading screen teaches the two collection mechanics with real reel art instead of text panels.")
+d["game_logo"] = u(
+ "Animated logo",
+ "The logo at the top right of every real screen, on a bank of soap bubbles. It moves: between frames a ball rolls through GOALS!, the letters of PUFF pop and the black stroke crosses them.",
+ "HUFF in riveted yellow planks, a small N' in black-and-yellow hazard stripes, LOTS OF in red, PUFF in glossy blue bubble letters struck out by a black brush stroke, and GOALS! in green with a football for the O over a black halftone shadow; grey-blue bubble clouds behind. A MORE word in red and a 'Text_EVEN' picture (which holds LOTS OF) are also in the set.",
+ "Each word in its own material, a sticker-pack logo; the struck-out PUFF is a joke on the series title: this one is about goals.",
+ "Fat bevelled letters with a white outline and a dark outer line; glass highlights on PUFF; flat comic shadow under GOALS!.",
+ "Measured over the parts: black #050705 25%, green #27c41c 16% and #32492d 14% (72 frames of the GOALS! word dominate), pale green-white #f0f8ee 8%, cyan #70d0f0 3%, gold #e0b70f 3%.",
+ "Top and top-left light on every letter (measured 17 and 14).",
+ "Loud, jokey, self-aware.",
+ "Wood with rivets, hazard tape, glossy plastic, soap bubbles, green enamel.",
+ "One idle animation. The words HUFF, N', PUFF and MORE are the sibling games' logo parts reused; LOTS OF, the strike and GOALS! are new.",
+ "One 4.0 s 'idle' by the file's key times, built from drawn sequences: the ball rolling through GOALS! 72 frames, HUFF 21, PUFF 21, MORE 16, N' 13, clouds 6. No skeleton frame is shown.",
+ "Spine skeleton exported as 4.1 from 4.2.43, 16 bones, 22 slots, no meshes; 153 parts on eleven pages, word frames 490x320, the GOALS! frames 837x595.",
+ "Eleven pages for one logo is the cost of animating lettering by redrawing it: the largest texture budget of any single element in the game.")
+d["ui"] = u(
+ "Game-styled buttons (not seen on screen)",
+ "A full set of game-coloured controls: spin, stop, skip, fast-forward, autoplay, stake, settings, plus and minus. The real desktop screens do not show them: there the provider's grey round controls are used. Where this set appears (another layout or market) is not known from this run.",
+ "Round buttons with a steel-blue rim: orange with a green arrow for spin, skip and fast-forward, red with a yellow square for stop, green with yellow icons for autoplay, stake and settings; green plus and minus bars; dark green meter and toggle backgrounds; an orange message bar.",
+ "Arcade console buttons in the game's green and gold.",
+ "Glossy domed buttons with a top highlight, a bevelled metal rim and a dark outline; hard edges (soft edge 0.03).",
+ "Measured: dark green #0f3b10 29%, muted orange-brown #796849 18% (the disabled states), grey #849c99 8%, gold #f7c234 6%, orange #d2690e 3%.",
+ "Top light on every button (41 of 47 measured).",
+ "Friendly and toy-like, warmer than the provider's glass controls.",
+ "Enamel domes in metal rims.",
+ "Four states of every button: base, hover, down, disabled.",
+ "None in the files beyond the state swaps.",
+ "'Red 7 Exporter' sheet on one page, 57 frames: large buttons 204 px, small ones 114 px.",
+ "A themed control set exists beside the provider's standard one; a studio can ship both and let the platform choose.")
+d["en_us_wheel_2048x2048"] = u(
+ "Prize wheel wedges",
+ "The wedges of the big prize wheel that turns behind and above the reels. The real screens show its top arc with CUP FEATURE, MAJOR JACKPOT, MINI JACKPOT, MINOR JACKPOT, MEGA BALL FEATURE and SUPER JACKPOT wedges passing.",
+ "Sixteen long pennant-shaped wedges with a round medallion and drawn words: the four jackpots, SUPER JACKPOT, KICK BALL FEATURE, CUP FEATURE, MEGA BALL FEATURE, their SUPER versions and a gold UPGRADE wedge with chevrons; two wedge outline frames; and two pointers that are shield-shaped badges holding a football, in gold and in silver.",
+ "Fairground wheel crossed with football pennants: each wedge is a club pennant with a crest.",
+ "Glossy gradients inside a bright rim line, lettering bevelled and outlined; flames painted on the Mega Ball wedges, mown stripes on the Kick Ball wedges.",
+ "Measured: brown-orange #a94b13 10%, black #0e0d0b 8%, dark red #55120a 6%, gold #f7dd61 6%, navy #111b52 5%, blue #0a4eef 3%. One colour per prize: magenta Mini, green Minor, blue Major, red-orange Grand, gold Super, purple Cup, cyan and green Kick Ball, red with fire Mega Ball.",
+ "Top light on the medallions (9 of 12 measured); each wedge darkens to black at its point.",
+ "The loudest, most saturated thing on screen, kept half hidden behind the reels so it promises more than it shows.",
+ "Enamel, gold trim, flame, turf.",
+ "A '_g' (gold wheel) and an '_s' (super wheel) version of several wedges, and gold and silver pointers. File names keep the older words: buzz_saw is Kick Ball, megahat is Mega Ball, House is Cup.",
+ "The wedges are stills; the wheel is turned by the client. On the real screens it stands at a different wedge in each frame.",
+ "'Red 7 Exporter' sheet on six 2048x2048 pages, 21 frames; a wedge is about 548x1059, so the whole wheel is over 2,000 px across at the shipped size.",
+ "The tier colours on the wedges are the same as on the plaques at the left: one colour per prize on every surface.")
+d["_paytable"] = u(
+ "Paytable pictures",
+ "Pictures made for the paytable's feature pages. The real paytable screen reached shows only the first page (the five high symbols with their pays); the pages that use these pictures were not reached.",
+ "A half wheel in English and in Spanish, the three star frames (named brick, stick, straw: gold, silver, bronze) and the three trophies, and the red ball block at three sizes plus the ball on blue.",
+ "As the game's own art, reduced for the help pages.",
+ "As the source pieces.",
+ "Measured: dark red #a10503 11%, silver-blue #abb5c5 10%, black #121012 9%, brown #603312 7%, gold #f4d83a 6%, blue #243f8a 4%.",
+ "As the source pieces.",
+ "Explanatory.",
+ "As the source pieces.",
+ "English and Spanish wheel pictures; the red ball in 2x2, 3x3 and 3x5 block shapes ('megahat_two_two', 'megahat_three_three', 'megahat_three_five').",
+ "None.",
+ "'Red 7 Exporter' sheet, 12 frames, 135 to 379 px.",
+ "The block pictures confirm what the skeleton's names say: the red ball can land as a 2x2, 3x3 or 3x5 block.")
+json.dump(d, open("/home/user/Games-AI-art/runs/2026-11-27-0814-lnw-huff-n-lots-of-goals/analysis/scene.json", "w"), indent=1, ensure_ascii=False)
+print(len(d))

@@ -1,0 +1,133 @@
+import json, sys
+F = "title role subject style rendering colour lighting ambience materials variants motion construction notes".split()
+def u(*v):
+    assert len(v) == len(F), len(v)
+    return dict(zip(F, v))
+A = {}
+A["default_shared_webp80_png-1"] = u(
+ "Symbol stills, fireballs, reel frames and controls",
+ "The main sprite page: every reel symbol as a still and as a spin-blur copy, the four fireball stills, the wild, the reel frames, the jackpot labels and plates, the bonus buy button and the round control buttons.",
+ "Two sevens (red with a gold ribbon band, blue), a gold bell, watermelon, grapes, plum, orange, lemon and cherries; green, blue, red and orange burning globes in square coloured borders; a WILD tile showing the volcano under a sunset sky; teal reel cells in a thin red frame; MAJOR, MINOR, MINI and GRAND words with 2X, 3X, 5X.",
+ "Classic fruit-machine set drawn as glossy, rounded 3D-look objects; each fruit carries a small engraved swirl or Greek-key mark, and the cells behind low symbols have a faint Greek-key pattern.",
+ "Smooth airbrushed volumes with a hard white specular spot and a tiny four-point sparkle on each symbol, a thin gold rim on sevens and bell; no outlines.",
+ "Teal cells (#079a8f, #04655d) against warm symbols: the page measures 45% warm to 42% cool. Jackpot words are colour-coded: GRAND orange, MAJOR magenta, MINOR blue, MINI green.",
+ "Each symbol is lit from the top left with a strong highlight and a soft shadow underneath; the fireballs are self-lit and glow past their borders.",
+ "Bright, clean and familiar: a fruit machine with one loud new element.",
+ "Enamel-like fruit, polished gold bell, lacquered sevens, molten globes.",
+ "Every symbol has a _static and a _blur sprite (the blur is a vertical smear used while the reels turn: inference from the real spin screens). Jackpot labels come in 2x, 3x and 5x versions.",
+ "Stills; movement is in the symbolsAnims units.",
+ "106 sprites on one 1975x1988 page; symbol stills are about 150x130 in a 180x158 cell.",
+ "Nine paying symbols and a wild are all the picture symbols there are; the money is in the four fireballs, which are also the brightest and most saturated things on the board.")
+A["symbolsAnims_png"] = u(
+ "Symbol animation parts: fireballs, borders, fruit layers",
+ "The layered parts the symbol animations are built from: 30-frame loops of the blue and green fireballs, their flaming square borders in four colours, and each fruit, bell and seven split into body, gold outline and shadow.",
+ "Boiling plasma globes; open square brackets of blue, green, red and orange flame; the fruit again as clean cut-outs with a separate thin gold contour (melon_a, plum_a, lemon_a) and a soft black shadow shape; the bell in three pieces (top, bottom, shadow); 2X, 3X and 5X tags; a blurred wild.",
+ "As the stills; the fireballs are closer to a rendered fluid simulation than to drawing.",
+ "Globes: bright veins over a dark core with a soft halo, changing every frame. Fruit: the same airbrushed volumes as the stills.",
+ "Blue #08589f and light cyan #9becfd, green #0cc70d and #95fe95; measured 53% cool, the coolest unit in a warm game.",
+ "Globes and borders are self-lit; fruit keep their top-left light.",
+ "Energy held in a box.",
+ "Plasma, flame, enamel fruit, gold wire.",
+ "Fireball loops in blue and green here, red and orange on the next page; borders in all four colours; one multiplier tag per value, colour-coded 2X blue, 3X green, 5X magenta.",
+ "Frame loops of 30 frames for each fireball and border (inference from the parts: a win plays by pulsing the gold contour and shadow layers around the fruit; the symbols' skeleton file was not among the captured files, so this is read from the parts and the win screens).",
+ "293 parts on a 2047x2045 page.",
+ "A fruit is three layers (body, gold contour, shadow), which is all a win highlight needs.")
+A["symbolsAnims_2_png"] = u(
+ "Symbol animation parts: red and orange fireballs, bonus globes, expanded wild",
+ "More layered parts: the red and orange fireball loops, the four larger bonus globes with their square frames, and the pieces of the tall expanded wild.",
+ "Red and orange plasma globes; four clean globes (bonus_blue, _green, _orange, _red) and four neon square frames; for the wild: a tall gold frame, a tall volcano picture with a lava stream, a sunset sky strip, a rocky foreground, smoke, sparkles and glow shapes.",
+ "As above; the wild's pictures are small painted landscapes, more illustrative than the rest of the symbols.",
+ "Globes as above; the wild's landscape has painted cloud and rock detail at very small size.",
+ "Red #ef2f21 and #f6714e, orange #f6a94e, gold #fde279.",
+ "Self-lit globes; the wild's volcano glows from its lava stream.",
+ "The hottest symbols on the board.",
+ "Plasma, lava, rock, sky.",
+ "bonus_ globes are the larger, cleaner versions used when values are held in the bonus (inference from the bonus screens, where every held cell is an orange globe in a fire ring).",
+ "30-frame loops for red and orange; the expanding wild's pieces (frame, sky, volcano, rocks, smoke) are separate so the picture can grow to three cells (the paytable calls it the Expanding Wild Feature; it was not seen expanding in this run).",
+ "78 parts on a 1925x1336 page.",
+ "")
+A["symbolsAnims_jpg"] = u(
+ "Symbol light effects: seven outline, wild frame fire, bell sweep, multiplier splash",
+ "Light layers for symbol wins: a burning outline of the seven, a horizontal fire line for the wild's frame, a white sweep for the bell and a red splash for a multiplier.",
+ "A glowing orange outline of a 7 on black; a short bar of yellow fire; white feather-like streaks; a ragged ring of red and yellow lava drops.",
+ "Hand-drawn effect frames.",
+ "Pictures on black with soft glow, to be added as light (inference from the black grounds; the blend mode is in the binary skeleton and was not read).",
+ "Black #0c0602, gold #f5e75d and light gold #faf8ce, brown #5c4309.",
+ "These are the light.",
+ "A flash for each kind of win.",
+ "Fire, light.",
+ "One effect per symbol family: sevens, wild, bell, multiplier.",
+ "frame_sevens_seq 21 frames, w01_frame_seq 31, bell_sweep 10, multiplier_splash 20. In the real win screens the sevens flash to a pale gold glow for a moment.",
+ "84 parts on an 1872x808 page without alpha; two empty black cells are placeholders.",
+ "")
+A["symbolsAnims_2_jpg"] = u(
+ "5X glow and smoke puff",
+ "A glowing 5X tag and a puff of white smoke, both as frames on black.",
+ "5X in white with a magenta glow; a small white cloud that grows and breaks up.",
+ "Neon sign lettering; simulated smoke.",
+ "Soft glow on black.",
+ "Mostly white and grey with magenta (#b7518c, #871f52); measured muted (saturation 0.07).",
+ "Self-lit.",
+ "A cool neon accent in a fire game.",
+ "Light, smoke.",
+ "Only the 5X has this glow sequence among the captured pages.",
+ "5x: 22 frames; nose_particle: 9 frames here and more on the next page.",
+ "31 parts on a 1947x1764 page.",
+ "The file name nose_particle is the studio's own; what it is attached to was not seen.")
+A["symbolsAnims_3_jpg"] = u(
+ "Smoke puff, later frames",
+ "The rest of the white smoke puff sequence.",
+ "A white cloud thinning to grey wisps on black.",
+ "Simulated smoke.",
+ "Soft, grey, on black.",
+ "Greys only (#767676, #3a3a3a, #b7b7b7).",
+ "None.",
+ "Aftermath.",
+ "Smoke.",
+ "One.",
+ "9 frames (nose_particle_00014 onwards).",
+ "9 parts of 566x500 on a 1698x1500 page.",
+ "A large page for nine frames of smoke: effects, not symbols, take the texture space in this game.")
+A["symbolsAnims_3_png"] = u(
+ "Spin swirl",
+ "A white spiral used on a symbol position, 30 frames.",
+ "A soft white spiral of two turns that rotates.",
+ "Simple brush shape.",
+ "White with soft edges and alpha.",
+ "White #fdfdfd; colour would come from tinting (inference).",
+ "None.",
+ "Motion without content.",
+ "Light or vapour.",
+ "One.",
+ "spinParticle, 30 frames of rotation.",
+ "30 parts of 160x160.",
+ "Not identified in the real screens.")
+A["symbolsAnims_4_jpg"] = u(
+ "Fireball landing ring",
+ "A ring of white smoke-light that opens when a fireball lands (folder FireballLandEffect).",
+ "A ragged white ring with a dark centre on black.",
+ "Simulated smoke ring.",
+ "White on black, to be tinted and added (inference).",
+ "White and greys only.",
+ "Self-lit.",
+ "Impact.",
+ "Smoke, light.",
+ "One, colourless.",
+ "glow, 22 frames.",
+ "22 parts of 160x160.",
+ "Kept grey so one sequence can serve all four fireball colours (inference).")
+A["symbolsAnims_5_jpg"] = u(
+ "Wild volcano fire",
+ "The fire that bursts from the volcano on the wild symbol.",
+ "A small orange fireball that swells, throws sparks and turns to pale smoke.",
+ "Simulated explosion at symbol size.",
+ "Soft, on black.",
+ "Muted orange and brown (#bd9f94, #5c4842) with cream highlights (#f6d29e, #f9f6e1).",
+ "Self-lit.",
+ "A small eruption inside one cell.",
+ "Fire, smoke.",
+ "One.",
+ "W01, 38 frames.",
+ "38 parts of 197x151.",
+ "")
+json.dump(A, open(sys.argv[1], "w"), indent=1, ensure_ascii=False); print(len(A))
