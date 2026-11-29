@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T08:46:10Z",
+ "updated": "2026-11-29T08:47:37Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -3181,7 +3181,7 @@
   {
    "id": "koala-voltage-blitz",
    "name": "Voltage Blitz",
-   "provider": "Koala",
+   "provider": "Koala Games",
    "providerKey": "koala",
    "type": "slot",
    "aliases": [],
@@ -3190,8 +3190,9 @@
    "existing": [],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-29T08:46:10Z",
+     "status": "blocked",
+     "reason": "No game is titled plain 'Voltage Blitz': it is Koala Games' series name (Voltage Blitz®), and every title carries a subtitle (Slotslaunch koala-games lists 13: Christmas, Egypt, Hades Awakens, Heat Rush, King Ra, Lucky Wukong, Medusa's Ascension, Neptune Rise, Rapid, Rapid Boost, Stars 'N' Stripes, Vortex, Zeus Up; koalagames.com/games shows 8). Vortex is the debut title (ICE press release), so it is the likeliest reading, but that is inference. Waiting for Roei to name the game or ask for the series. No demo opened, no run made (29 Nov 2026; Games-AI-art records/2026-11-29-koala-voltage-blitz.md).",
+     "at": "2026-11-29T08:47:37Z",
      "run": null
     }
    },
