@@ -1,0 +1,558 @@
+{
+ "run": "2026-11-29-1039-koala-voltage-blitz-vortex",
+ "game": "Voltage Blitz® Vortex",
+ "started": "2026-11-29T10:39:18.524Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 1595,
+  "components": 1595,
+  "spines": 21,
+  "fonts": 8
+ },
+ "units": [
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 6
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 2
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 5
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 9
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 3
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 2
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 5
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 5
+  }
+ ],
+ "measured": {
+  "brightness": 0.539,
+  "saturation": 0.581,
+  "contrast": 0.518,
+  "warm": 0.16,
+  "cool": 0.794,
+  "colourShare": 0.774,
+  "softEdge": 0.521,
+  "highlights": 0.192,
+  "palette": [
+   {
+    "hex": "#eff6fc",
+    "share": 0.159,
+    "name": "light blue"
+   },
+   {
+    "hex": "#3d5cf8",
+    "share": 0.142,
+    "name": "blue"
+   },
+   {
+    "hex": "#3c96fa",
+    "share": 0.083,
+    "name": "blue"
+   },
+   {
+    "hex": "#aaebfb",
+    "share": 0.069,
+    "name": "light cyan"
+   },
+   {
+    "hex": "#0a0f83",
+    "share": 0.067,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#8a94f5",
+    "share": 0.062,
+    "name": "light blue"
+   },
+   {
+    "hex": "#060412",
+    "share": 0.044,
+    "name": "black"
+   },
+   {
+    "hex": "#0749e7",
+    "share": 0.03,
+    "name": "blue"
+   }
+  ],
+  "hues": {
+   "blue": 0.62,
+   "cyan": 0.104,
+   "purple": 0.102,
+   "orange": 0.075
+  },
+  "lightFrom": {
+   "top": 97,
+   "top-right": 31,
+   "top-left": 27
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "cool",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Win celebrations and banners": {
+   "brightness": 0.49,
+   "saturation": 0.688,
+   "contrast": 0.629,
+   "warm": 0.329,
+   "cool": 0.592,
+   "palette": [
+    {
+     "hex": "#f4f1f9",
+     "share": 0.141,
+     "name": "light purple"
+    },
+    {
+     "hex": "#ca17f7",
+     "share": 0.088,
+     "name": "purple"
+    },
+    {
+     "hex": "#090976",
+     "share": 0.069,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0a4df5",
+     "share": 0.053,
+     "name": "blue"
+    },
+    {
+     "hex": "#0d0113",
+     "share": 0.05,
+     "name": "black"
+    },
+    {
+     "hex": "#f63205",
+     "share": 0.038,
+     "name": "red"
+    },
+    {
+     "hex": "#0911bd",
+     "share": 0.023,
+     "name": "blue"
+    },
+    {
+     "hex": "#fcec0c",
+     "share": 0.018,
+     "name": "gold"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.244,
+   "saturation": 0.873,
+   "contrast": 0.499,
+   "warm": 0.0,
+   "cool": 1.0,
+   "palette": [
+    {
+     "hex": "#0d128d",
+     "share": 0.378,
+     "name": "blue"
+    },
+    {
+     "hex": "#122dc7",
+     "share": 0.261,
+     "name": "blue"
+    },
+    {
+     "hex": "#1563ed",
+     "share": 0.146,
+     "name": "blue"
+    },
+    {
+     "hex": "#1ea8fc",
+     "share": 0.058,
+     "name": "blue"
+    },
+    {
+     "hex": "#515fc0",
+     "share": 0.052,
+     "name": "blue"
+    },
+    {
+     "hex": "#522ee5",
+     "share": 0.045,
+     "name": "blue"
+    },
+    {
+     "hex": "#65c4fc",
+     "share": 0.016,
+     "name": "blue"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.727,
+   "saturation": 0.462,
+   "contrast": 0.338,
+   "warm": 0.202,
+   "cool": 0.778,
+   "palette": [
+    {
+     "hex": "#ebfbfc",
+     "share": 0.279,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#a3fafc",
+     "share": 0.254,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#d0972d",
+     "share": 0.078,
+     "name": "orange"
+    },
+    {
+     "hex": "#1947bd",
+     "share": 0.075,
+     "name": "blue"
+    },
+    {
+     "hex": "#71defb",
+     "share": 0.044,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.264,
+   "saturation": 0.665,
+   "contrast": 0.444,
+   "warm": 0.237,
+   "cool": 0.739,
+   "palette": [
+    {
+     "hex": "#04050c",
+     "share": 0.282,
+     "name": "black"
+    },
+    {
+     "hex": "#0c1489",
+     "share": 0.192,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#1133c5",
+     "share": 0.125,
+     "name": "blue"
+    },
+    {
+     "hex": "#1262ee",
+     "share": 0.077,
+     "name": "blue"
+    },
+    {
+     "hex": "#16d4fc",
+     "share": 0.05,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f2f1f9",
+     "share": 0.024,
+     "name": "light blue"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.23,
+   "saturation": 0.282,
+   "contrast": 0.402,
+   "warm": 0.642,
+   "cool": 0.018,
+   "palette": [
+    {
+     "hex": "#060503",
+     "share": 0.55,
+     "name": "black"
+    },
+    {
+     "hex": "#362e20",
+     "share": 0.149,
+     "name": "brown"
+    },
+    {
+     "hex": "#815c18",
+     "share": 0.063,
+     "name": "brown"
+    },
+    {
+     "hex": "#fdfdf5",
+     "share": 0.062,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f6ab10",
+     "share": 0.036,
+     "name": "orange"
+    },
+    {
+     "hex": "#858584",
+     "share": 0.034,
+     "name": "grey"
+    },
+    {
+     "hex": "#b68b2b",
+     "share": 0.027,
+     "name": "orange"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.834,
+   "saturation": 0.451,
+   "contrast": 0.437,
+   "warm": 0.935,
+   "cool": 0.039,
+   "palette": [
+    {
+     "hex": "#fefde4",
+     "share": 0.35,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fef69c",
+     "share": 0.336,
+     "name": "light gold"
+    },
+    {
+     "hex": "#faa109",
+     "share": 0.17,
+     "name": "orange"
+    },
+    {
+     "hex": "#76058c",
+     "share": 0.047,
+     "name": "dark magenta"
+    },
+    {
+     "hex": "#f9d14a",
+     "share": 0.032,
+     "name": "gold"
+    },
+    {
+     "hex": "#0e1295",
+     "share": 0.016,
+     "name": "blue"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.708,
+   "saturation": 0.393,
+   "contrast": 0.501,
+   "warm": 0.063,
+   "cool": 0.821,
+   "palette": [
+    {
+     "hex": "#f2f6fd",
+     "share": 0.351,
+     "name": "light blue"
+    },
+    {
+     "hex": "#859af8",
+     "share": 0.14,
+     "name": "blue"
+    },
+    {
+     "hex": "#cdadfa",
+     "share": 0.094,
+     "name": "light purple"
+    },
+    {
+     "hex": "#cf29f8",
+     "share": 0.081,
+     "name": "purple"
+    },
+    {
+     "hex": "#b1e1fb",
+     "share": 0.078,
+     "name": "light blue"
+    },
+    {
+     "hex": "#398cfb",
+     "share": 0.073,
+     "name": "blue"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.657,
+   "saturation": 0.598,
+   "contrast": 0.577,
+   "warm": 0.251,
+   "cool": 0.732,
+   "palette": [
+    {
+     "hex": "#e7fdf9",
+     "share": 0.147,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#9bf7fa",
+     "share": 0.143,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#398ebf",
+     "share": 0.124,
+     "name": "blue"
+    },
+    {
+     "hex": "#44cbf2",
+     "share": 0.116,
+     "name": "cyan"
+    },
+    {
+     "hex": "#a25e0f",
+     "share": 0.085,
+     "name": "brown"
+    },
+    {
+     "hex": "#0be8fa",
+     "share": 0.026,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f7f6a6",
+     "share": 0.026,
+     "name": "light gold"
+    },
+    {
+     "hex": "#8b12fc",
+     "share": 0.024,
+     "name": "purple"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.529,
+   "saturation": 0.606,
+   "contrast": 0.559,
+   "warm": 0.12,
+   "cool": 0.869,
+   "palette": [
+    {
+     "hex": "#3d5dfa",
+     "share": 0.315,
+     "name": "blue"
+    },
+    {
+     "hex": "#3f98fb",
+     "share": 0.143,
+     "name": "blue"
+    },
+    {
+     "hex": "#e6f6fc",
+     "share": 0.078,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#63d9fb",
+     "share": 0.077,
+     "name": "cyan"
+    },
+    {
+     "hex": "#848af3",
+     "share": 0.062,
+     "name": "blue"
+    },
+    {
+     "hex": "#a4e8fb",
+     "share": 0.04,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#010241",
+     "share": 0.028,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#060b88",
+     "share": 0.025,
+     "name": "dark blue"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 39 contact sheets and motion sheets, the 21 skeleton frames drawn with Spine's own 4.1 runtime, the 1920x1080 played session of 29 Nov 2026 (base game, a Hold & Win that came by itself, the paytable, the buy window and a bought Hold & Win) and the measured game palette; and a byte-for-byte comparison with Voltage Blitz® Rapid's packs, read the same day.",
+  "summary": "A cool neon storm: crystal gems and old fruit-machine icons on a plain glowing 3x3 board under a violet-lit night sky, where everything that pays is electricity, a violet plasma globe on the middle reel that swallows crackling prize spheres and a coin-filled power sphere above the logo, built mostly from the Voltage Blitz® series' shared kit with Vortex's own symbols, logo and sky.",
+  "style": "Glossy casual-game 3D-look painting: classic slot icons (a triple 7 WILD on a reel drum, bells, gold bars) restyled as candy-bright toys beside realistic cut crystals; energy effects as hand-painted lightning; the board and interface as clean sci-fi neon panels. Big-win and template parts (Vegas bulb marquees, fiery AMAZING words, gold ingots) come from a shared library and sit outside that look.",
+  "rendering": "Smooth gradients, hard silhouettes and no outlines on objects; soft additive glows on everything charged. Effects are pre-rendered frame sequences (orbs, sphere levels, coins, trails, anticipation) swapped by Spine rather than built from moving parts; symbols and banners are rigged from parts. Lettering is drawn bevelled type with a coloured outline.",
+  "colour": "Blue owns the game (blue 62% of hue by measure, cool 79% against warm 16%): pale ice #eff6fc, cobalt #3d5cf8 and #3c96fa, light cyan #aaebfb, navy #0a0f83, periwinkle #8a94f5, near-black #060412. Violet (#d029f8 on the orb) marks the collector, gold the coins, numbers and logo, and one hue per gem and per jackpot (GRAND red-magenta, MAJOR purple, MINOR green, MINI blue). Measured over the game's own art: mid-tone (brightness 0.54), saturated (0.58), strong highlights.",
+  "lighting": "Almost all light is emitted: the horizon and the cloud interiors light the sky, the board's edges glow, orbs, prizes and the power sphere are light sources, and gems carry a coloured glow and a coloured shadow puddle rather than a cast shadow. Objects are top-lit (top by measure); metal and crystal get bright specular streaks.",
+  "ambience": "Electric calm turning to charge: a dreamy violet storm at night that crackles whenever value appears; bright, clean and arcade-like rather than menacing.",
+  "shapes": "Round and glowing for everything that carries value (orbs, spheres, coins, buttons); faceted for gems; rectangles with neon edges for the board, cells, counter and panels; jagged lightning and spirals for energy, the spiral being the 'vortex' (the logo's O, the sphere's trigger).",
+  "materials": "Plasma and glass, lightning, faceted crystal, polished gold (bells, bars, coins, logo), candy-pink lacquer (the 7s), neon tube and dark glass panels, painted cloud and sea.",
+  "typography": "Display lettering is drawn art: VORTEX in extruded cracked gold with a glowing O under a blue VOLTAGE BLITZ® badge; bevelled cyan titles (HOLD & WIN FEATURE!, BUY FEATURE, TOTAL WIN); amounts in two picture fonts, gold with a magenta outline for prizes and glowing pale gold for big wins (both shared). Eight embedded typefaces (Roboto, Montserrat, Work Sans, PF DIN Display, Gothic) serve the client's interface.",
+  "motion": "Spine 4.1.24 throughout (21 rigs). Symbols win in three escalating levels, each adding lightning; the wild collapses into a spinning WILD drum and springs back. Orbs and the power sphere loop pre-rendered frames; prizes flare and fly to the orb as comets; coins rise to the sphere; the Hold & Win counts down respins on a 1-2-3 counter and ends with a coin burst. The backdrop breathes slowly (8.5 s ray loop).",
+  "variants": "Recolouring does the work: one prize sphere in five colours by a colour ball under a greyscale lightning sequence; one jackpot burst in four colours; one jackpot plate in four; win levels 1 and 2 on every symbol. The board is repainted per mode (base backing against a Hold & Win cell grid).",
+  "construction": "1,594 pictures shipped loose in RubyPlay's MessagePack packs (no atlas), 1,093 of them named by 21 Spine 4.1.24 JSON rigs; the 1920x1080 pack's pictures are drawn at the rigs' own sizes. Measured against Voltage Blitz® Rapid, 1,287 of Vortex's 1,594 pictures and 8 of its 21 rigs are byte-identical: the orbs, power sphere, transitions, trails, jackpots, big wins, numerals and the whole interface are the series' kit. Vortex's own are the symbols (95 rig pictures and 9 stills), the logo, the pay lines and 143 repainted same-named pictures (backdrop, board, plates, intro, anticipation, buy window, end card).",
+  "consistency": "The themed layer (sky, board, symbols, orbs, logo, Hold & Win) is tight: one blue neon world with violet and gold accents. The shared layers break it: the big-win marquee and the AMAZING/AWESOME words are warm Vegas art, the particle set includes square-holed coins and gold ingots from an Asian theme, and template parts with placeholder text ('[feature name/logo]') ship unused (inference: not seen in play).",
+  "takeaways": [
+   "A series kit is a production strategy: Koala Games keeps the feature art (orbs, meter, trails, jackpots, big wins) identical across Voltage Blitz® titles and repaints only the symbols, logo, sky and board. For our own series, decide early which layers are shared and which carry the theme.",
+   "Value is light. Everything that pays glows and moves toward a counter (prizes fly to the orb, coins to the sphere, totals to the tally), which reads instantly; plain symbols stay quiet on a plain board.",
+   "Recolour through layers, not repaints: a greyscale lightning sequence over a soft colour ball gives five prize spheres; one burst recoloured four ways gives the jackpots. Ask an image model for the white layer and the colour layer separately.",
+   "Escalating win levels by added effect (lightning flick, then a lightning ring) give three win states per symbol from one rig, with no new symbol art.",
+   "Watch the seams: shared big-win and particle art in another palette, and template placeholders shipped in the build, are what make a series game look assembled. A generated package should be checked for the same."
+  ]
+ },
+ "screens": [
+  {
+   "file": "base-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The base game: four jackpot plates (GRAND €2,000, MAJOR €300, MINOR €100, MINI €50 at bet €2.00) and the logo under the dark power sphere, the 3x3 board of gems and bells with the violet orb glowing below reel 2, BUY FEATURE at the left, the gold spin ring at the right and the shell bar below."
+  },
+  {
+   "file": "intro-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro screen",
+   "caption": "The card before the game: the coin-filled power sphere and the VOLTAGE BLITZ® VORTEX logo over the storm sky, a board where the violet orb collects GRAND, MAJOR, MINOR and 20x spheres into 7777x, COLLECTS ALL PRIZES! and PRESS ANYWHERE TO CONTINUE."
+  }
+ ]
+}
