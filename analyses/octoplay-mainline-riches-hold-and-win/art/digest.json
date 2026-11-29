@@ -1,0 +1,596 @@
+{
+ "run": "2026-11-27-1510-octoplay-mainline-riches-hold-and-win",
+ "game": "Mainline Riches Hold And Win",
+ "started": "2026-11-27T15:10:56.717Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 48,
+  "components": 644,
+  "spines": 45,
+  "fonts": 3
+ },
+ "units": [
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 1
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 7
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 3
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 3
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 2
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 2
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 4
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 2
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 2
+  }
+ ],
+ "measured": {
+  "brightness": 0.584,
+  "saturation": 0.448,
+  "contrast": 0.483,
+  "warm": 0.635,
+  "cool": 0.211,
+  "colourShare": 0.664,
+  "softEdge": 0.234,
+  "highlights": 0.17,
+  "palette": [
+   {
+    "hex": "#f2d497",
+    "share": 0.205,
+    "name": "light orange"
+   },
+   {
+    "hex": "#24222a",
+    "share": 0.154,
+    "name": "grey"
+   },
+   {
+    "hex": "#f6f7f6",
+    "share": 0.149,
+    "name": "white"
+   },
+   {
+    "hex": "#d1a069",
+    "share": 0.062,
+    "name": "orange"
+   },
+   {
+    "hex": "#c4cbd2",
+    "share": 0.046,
+    "name": "light blue"
+   },
+   {
+    "hex": "#eb6a3b",
+    "share": 0.043,
+    "name": "orange"
+   },
+   {
+    "hex": "#94989a",
+    "share": 0.024,
+    "name": "grey"
+   },
+   {
+    "hex": "#040403",
+    "share": 0.017,
+    "name": "black"
+   }
+  ],
+  "hues": {
+   "orange": 0.511,
+   "blue": 0.171,
+   "red": 0.162,
+   "yellow": 0.056
+  },
+  "lightFrom": {
+   "top": 75,
+   "top-right": 35,
+   "right": 11
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "warm and cool mixed",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Provider interface (shared)": {
+   "brightness": 0.523,
+   "saturation": 0.96,
+   "contrast": 0.738,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#e48305",
+     "share": 0.505,
+     "name": "orange"
+    },
+    {
+     "hex": "#b13a02",
+     "share": 0.169,
+     "name": "brown"
+    },
+    {
+     "hex": "#fbd812",
+     "share": 0.168,
+     "name": "gold"
+    },
+    {
+     "hex": "#7f1002",
+     "share": 0.124,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fcec58",
+     "share": 0.028,
+     "name": "gold"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.542,
+   "saturation": 0.598,
+   "contrast": 0.597,
+   "warm": 0.64,
+   "cool": 0.235,
+   "palette": [
+    {
+     "hex": "#f7f8f1",
+     "share": 0.143,
+     "name": "light green"
+    },
+    {
+     "hex": "#2b201e",
+     "share": 0.109,
+     "name": "dark red"
+    },
+    {
+     "hex": "#ef592e",
+     "share": 0.085,
+     "name": "red"
+    },
+    {
+     "hex": "#8b0e0a",
+     "share": 0.084,
+     "name": "dark red"
+    },
+    {
+     "hex": "#207709",
+     "share": 0.045,
+     "name": "dark green"
+    },
+    {
+     "hex": "#7fcdf8",
+     "share": 0.028,
+     "name": "blue"
+    },
+    {
+     "hex": "#4e8eea",
+     "share": 0.021,
+     "name": "blue"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.538,
+   "saturation": 0.403,
+   "contrast": 0.945,
+   "warm": 0.898,
+   "cool": 0.102,
+   "palette": [
+    {
+     "hex": "#b5bfc5",
+     "share": 0.213,
+     "name": "grey"
+    },
+    {
+     "hex": "#0d0503",
+     "share": 0.167,
+     "name": "black"
+    },
+    {
+     "hex": "#edf3f5",
+     "share": 0.132,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#6e3d1a",
+     "share": 0.106,
+     "name": "brown"
+    },
+    {
+     "hex": "#7c7971",
+     "share": 0.097,
+     "name": "grey"
+    },
+    {
+     "hex": "#efbe45",
+     "share": 0.089,
+     "name": "orange"
+    },
+    {
+     "hex": "#d07b3e",
+     "share": 0.082,
+     "name": "orange"
+    },
+    {
+     "hex": "#bfdbee",
+     "share": 0.027,
+     "name": "light blue"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.49,
+   "saturation": 0.777,
+   "contrast": 0.895,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#f0c135",
+     "share": 0.361,
+     "name": "gold"
+    },
+    {
+     "hex": "#1d0703",
+     "share": 0.246,
+     "name": "black"
+    },
+    {
+     "hex": "#741a0a",
+     "share": 0.141,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f4eb74",
+     "share": 0.137,
+     "name": "gold"
+    },
+    {
+     "hex": "#ba1318",
+     "share": 0.03,
+     "name": "red"
+    },
+    {
+     "hex": "#faf3b2",
+     "share": 0.023,
+     "name": "light gold"
+    },
+    {
+     "hex": "#a9532d",
+     "share": 0.021,
+     "name": "orange"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.62,
+   "saturation": 0.342,
+   "contrast": 0.556,
+   "warm": 0.5,
+   "cool": 0.169,
+   "palette": [
+    {
+     "hex": "#f7f7f6",
+     "share": 0.302,
+     "name": "white"
+    },
+    {
+     "hex": "#c9cdd0",
+     "share": 0.141,
+     "name": "grey"
+    },
+    {
+     "hex": "#322830",
+     "share": 0.128,
+     "name": "grey"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.352,
+   "saturation": 0.645,
+   "contrast": 0.809,
+   "warm": 0.903,
+   "cool": 0.097,
+   "palette": [
+    {
+     "hex": "#190504",
+     "share": 0.267,
+     "name": "black"
+    },
+    {
+     "hex": "#590c07",
+     "share": 0.143,
+     "name": "dark red"
+    },
+    {
+     "hex": "#900e0a",
+     "share": 0.108,
+     "name": "red"
+    },
+    {
+     "hex": "#c3771a",
+     "share": 0.092,
+     "name": "orange"
+    },
+    {
+     "hex": "#363533",
+     "share": 0.066,
+     "name": "grey"
+    },
+    {
+     "hex": "#f7f8f0",
+     "share": 0.064,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#faeaa0",
+     "share": 0.052,
+     "name": "light gold"
+    },
+    {
+     "hex": "#934021",
+     "share": 0.03,
+     "name": "brown"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.573,
+   "saturation": 0.474,
+   "contrast": 0.435,
+   "warm": 0.714,
+   "cool": 0.269,
+   "palette": [
+    {
+     "hex": "#f1d299",
+     "share": 0.375,
+     "name": "light orange"
+    },
+    {
+     "hex": "#0d1825",
+     "share": 0.117,
+     "name": "black"
+    },
+    {
+     "hex": "#cd9c6c",
+     "share": 0.097,
+     "name": "orange"
+    },
+    {
+     "hex": "#263e60",
+     "share": 0.074,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#a4614b",
+     "share": 0.069,
+     "name": "red"
+    },
+    {
+     "hex": "#3985df",
+     "share": 0.052,
+     "name": "blue"
+    },
+    {
+     "hex": "#eaf1f3",
+     "share": 0.032,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#f46842",
+     "share": 0.029,
+     "name": "red"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.755,
+   "saturation": 0.326,
+   "contrast": 0.362,
+   "warm": 0.382,
+   "cool": 0.224,
+   "palette": [
+    {
+     "hex": "#f9f9f9",
+     "share": 0.383,
+     "name": "white"
+    },
+    {
+     "hex": "#fcdf72",
+     "share": 0.141,
+     "name": "gold"
+    },
+    {
+     "hex": "#c15915",
+     "share": 0.067,
+     "name": "orange"
+    },
+    {
+     "hex": "#494949",
+     "share": 0.056,
+     "name": "grey"
+    },
+    {
+     "hex": "#d0d6d7",
+     "share": 0.054,
+     "name": "grey"
+    },
+    {
+     "hex": "#999898",
+     "share": 0.035,
+     "name": "grey"
+    },
+    {
+     "hex": "#8eb7ed",
+     "share": 0.032,
+     "name": "blue"
+    },
+    {
+     "hex": "#0e0e0e",
+     "share": 0.015,
+     "name": "black"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.325,
+   "saturation": 0.343,
+   "contrast": 0.199,
+   "warm": 0.623,
+   "cool": 0.087,
+   "palette": [
+    {
+     "hex": "#221b20",
+     "share": 0.633,
+     "name": "grey"
+    },
+    {
+     "hex": "#feffff",
+     "share": 0.132,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#48fe3f",
+     "share": 0.067,
+     "name": "green"
+    },
+    {
+     "hex": "#45363a",
+     "share": 0.049,
+     "name": "grey"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.568,
+   "saturation": 0.535,
+   "contrast": 0.601,
+   "warm": 0.799,
+   "cool": 0.011,
+   "palette": [
+    {
+     "hex": "#924630",
+     "share": 0.193,
+     "name": "red"
+    },
+    {
+     "hex": "#f1f0ed",
+     "share": 0.178,
+     "name": "white"
+    },
+    {
+     "hex": "#481b1b",
+     "share": 0.125,
+     "name": "dark red"
+    },
+    {
+     "hex": "#c3bdbc",
+     "share": 0.046,
+     "name": "grey"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 27 Nov 2026, from the run's contact sheets (every unit outside the provider's shared interface opened), a labelled sheet of every named sprite, the game's own files (45 skeletons read as data, the help text) and real screens of one played free-play session at 1280x720 with Extra Chance on: the intro, the opening, the twelve help pages, twelve base presses and a Hold & Win that came by itself, played from its splash to its SUPER WIN of 55.00 (about 70 presses), plus the capture's own eight base spins with a line win. One reader wrote all units; there were no sub-reviewers. Frame sequences were seen as a few frames each on the sheets. What was not seen in play is marked as read from the files.",
+  "summary": "A gold-and-wine show locomotive and its jovial conductor cross an antique world map: the reels are a dark carriage panel in brass trim, the prizes are gold coins stamped with the globe, and every feature is a new stretch of scenery in the window behind the train.",
+  "style": "Three manners held together by two colours. The conductor and the train are glossy toy-like 3D figures; the symbols are realistic polished objects (whistle, ticket, cap, suitcase, watch) and slab-serif letters; the world is a flat vintage map with small soft-painted landscape strips. Wine red and gold run through all of them. Inference: the conductor, the train and the landscapes have the look of an image model's work finished and cut by hand; frame, plates, lettering and effects are drawn in the usual production way.",
+  "rendering": "Figures and objects: smooth rendered shading, crisp white speculars, no outline. Lettering: chrome or gold gradients with a horizon line, dark outline and drop shadow. Plates and dials: glossy enamel gradients with diagonal sheen bands in a bevelled gold rim. Map: flat two-tone fills on paper grain. Landscapes: soft painted gradients. Effects: white sprites tinted by the engine, hand-animated lightning, rendered coin and gem turnarounds.",
+  "colour": "Measured over the game's art: parchment #f2d497 20%, charcoal #24222a 15%, near-white #f6f7f6 15%, tan #d1a069 6%, pale blue-grey #c4cbd2 5%, red-orange #eb6a3b 4%. Parchment for the world, charcoal for the board, gold and wine for everything that matters. Colour carries the rules: black-and-gold, red, green, blue and purple for GRAND, MAXI, MAJOR, MINOR and MINI on the ladder, the Jackpot Coins and the jackpot win; the same blue, green and red on Q, K and A; one scenery colour per train feature (white mist for Steam, navy for Tunnel, storm blue for Storm, pink-violet for Conductor); red-orange for the Hold & Win, where the whole map is tinted; green for the SUPER WIN seen.",
+  "lighting": "No scene light: the map is unlit and every game piece carries its own top or upper-left light with strong speculars. Light is used as an event instead: a pale yellow flood in the opening, a white wash on a reel as a Cash Train lands, two soft suns behind the board in the Hold & Win, a green wash and rays on the big win.",
+  "ambience": "A grand rail journey in the age of steam, told as a money story: cheerful, polished and warm, with steam as the constant sign of life. The bonus is the same board at sunset on a mountain of gold.",
+  "shapes": "Circles and slabs. Round: coins, medallions, dials, the engine's smokebox door, the conductor himself. Slab: the heavy serif of the logo, the letters, the jackpot names and every heading. The five-point gold star is the mark (the A of the logo, the Wild, the stars on the engine, the jackpot rosettes, the total win), and the globe is the second motif (map, coins, medallions, the intro floor).",
+  "materials": "Polished gold and brass, wine lacquer, chrome, enamel; parchment and ink; dark woven cloth for the board; steam and smoke; leather, felt, steel and printed card on the symbols.",
+  "typography": "One heavy Western slab serif drawn as pictures: chrome-white for the logo, the jackpot names, the win tiers, WILD and the feature names, orange-gold for HOLD & WIN, white with a red-orange edge for the bonus splash. Numbers come from three bitmap fonts of the provider's shared store, all the fat \"Ultra\" face: gold with a dark red extrusion (the win sum seen; by inference the jackpot values), black with a gold rim (by inference the values on coins and Cash Trains), red with a gold rim (use not established). The shell's Poppins sets the help, buttons and balance line.",
+  "motion": "All layout and character motion is Spine: 45 skeletons in one bundle file, all version 4.2.43, with 20 frame sequences (400 frames): a 19-frame neon outline for each picture symbol and 21 frames for the Wild, turning glints on coins, the Cash Train and the engine, a 30-frame coin and three 30-frame gems, five lightning sequences, a fire ring and a burst. Seen in play: the conductor waving on the intro; a flood of light and the train rolling in; steam at the funnel all the time; coins tipping on edge and flying to the heap, which rises around the logo; a thin gold win line with the amount on it; the Bonus Game splash with falling coins; the train crossing a dark screen in mist and lightning as the change of scene, in both directions; smoke clearing from the board; a smoke trail to the 1 2 3 counter at each reset; coins drawn to the Cash Trains on white trails; the SUPER WIN count with the conductor rising from the heap among coins and green gems. No skeleton frame is drawn in this report: the project's renderer does not read Spine 4.2.",
+  "variants": "One background serves every state: the base and the bonus differ by a tint of the map, a 1097x340 scenery strip and the counter in place of the dial; four more strips wait for the four train features. One jackpot shape in five colours, three times over (ladder plate, coin, win medallion). One coin rig with six skins. One rig with eight skins for all pay symbols. Two logo sizes. Only the landscape desktop layout was captured.",
+  "construction": "Two atlas pages (4096 px wide) hold 556 sprites; localised words are separate en-GB pictures; help pictures and fonts come from the provider's asset store. The conductor is an eight-part cut-out and the train a single picture on a large rig (57 bones) with blur wheels and a glint sequence; the same engine picture is reused in the symbol and the transition. Symbols are single sprites: a win is a traced outline sequence, not a rigged animation. White base art is tinted at run time for the jackpot medallions, the win tiers and the bonus map (inference from the white sprites shipped and the colours on screen). The board's frame is built from short rail pieces so it can grow to 5x5.",
+  "consistency": "Strong in colour and lettering, looser in drawing: wine and gold, the slab serif, the star and the globe tie everything together, while the realistic symbols, the toy-like figures, the flat map and the soft landscapes are four different hands. The dark board keeps them from clashing by isolating the symbols. The effects are mostly the provider's stock light kit; steam and lightning are the game's own.",
+  "takeaways": [
+   "A theme can be carried by two colours and two motifs: here wine and gold, the star and the globe. Decide them first and stamp them on the character, the hero prop, the coin, the logo and the frame.",
+   "Make the collector a prop in the scene, not only a symbol: the same engine picture is the scene piece, the symbol and the transition, so one asset does three jobs and the rule is visible above the reels.",
+   "Feature states do not need full backgrounds. A flat backdrop plus a small scenery strip per feature (1097x340 here) gives six states for the cost of one background and six strips, and the engine's tint gives the bonus its own mood.",
+   "Ship jackpot art white and tint it: one medallion, one plate shape and one word set cover five jackpots on the ladder, on the reels and on the win screen.",
+   "Symbols can stay single sprites if the win is a traced neon outline sequence in the symbol's colour: 19 frames each here, no rigging, and it reads well on a dark board.",
+   "A dark, plain board is what lets realistic objects, slab letters and gold coins sit together; on a busy board this mix of manners would not hold.",
+   "A cheap host works: an eight-part cut-out with a wave is enough for an intro and a big-win cameo.",
+   "For AI art work: the figures, objects and landscapes here are the kind of picture an image model makes well (inference that they were made so); what needed a designer is the system around them: the plates, the lettering, the dial, the frame pieces and the colour code."
+  ]
+ },
+ "screens": [
+  {
+   "file": "03-main.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "main",
+   "screen": "Base game at rest",
+   "caption": "Base game at rest: the 5x3 charcoal board in its gold frame on the world map; above it the sunset mountain strip with the five jackpot plates (500x, 100x, 50x, 25x, 15x), the Cash Train, the logo, and the Train Progress dial reading 10 SPINS TO UNLOCK over four dark feature lamps."
+  },
+  {
+   "file": "04-base-01-cash-train.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "A Cash Train lands",
+   "caption": "A Cash Train symbol on the middle reel among caps, watches, whistles and letters; Extra Chance is on (the DISABLE button)."
+  },
+  {
+   "file": "30-extra-chance.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "feature",
+   "screen": "Extra Chance window",
+   "caption": "The shell's Extra Chance window with the shared Double Chance card."
+  },
+  {
+   "file": "00-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro screen",
+   "caption": "Intro: the conductor waving in front of the Cash Train, five scenery panels behind them on a round floor, the five jackpot medallions GRAND, MAXI, MAJOR, MINOR and MINI, the logo and the shell's START button, on the world map."
+  }
+ ]
+}

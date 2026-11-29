@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T08:49:22Z",
+ "updated": "2026-11-29T08:51:05Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -4372,7 +4372,11 @@
    "providerKey": "octoplay",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://lobby-api.octoplay.com/platform/public/launch/mainline-riches-hold-and-win",
+    "from": "set by hand",
+    "at": "2026-11-29T08:51:05Z"
+   },
    "appearances": [
     {
      "report": "2026-11-27-eilers-fantini-us-online-game-performance-october",
@@ -4389,12 +4393,22 @@
      "page": 46
     }
    ],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-27-1510-octoplay-mainline-riches-hold-and-win"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-27T15:04:34Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-27-1510-octoplay-mainline-riches-hold-and-win",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/FRqY9zLmtu6DqTczAunhCK",
+     "completed": "2026-11-29T08:51:05Z",
+     "commit": "13be988",
+     "started": "2026-11-27T15:04:34Z"
     }
    },
    "added": "2026-11-27T09:48:18Z"
