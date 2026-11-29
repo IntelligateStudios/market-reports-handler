@@ -55,3 +55,7 @@ Coin Strike's analyst found that Playson's demo server refuses this container's 
 ## Voltage Blitz: which game (29 Nov 2026)
 
 The board's "Voltage Blitz" (Koala) is Koala Games' series name; all 13 of its games carry a subtitle, so the analyst blocked it rather than guess (Games-AI-art `records/2026-11-29-koala-voltage-blitz.md`). Asked which, Roei answered: "Do Vortex". The ledger entry `koala-voltage-blitz` is now Voltage Blitz Vortex, with "Voltage Blitz" kept as another name. It runs after Mainline Riches, one analyst at a time.
+
+## Everything that can be done (29 Nov 2026)
+
+Roei: "Complete all what you can". Taken to mean: carry on, one analyst at a time, through every game that can still be analysed, then rewrite the written documents over all analysed games. Order decided without asking: Mainline Riches (finishing), Voltage Blitz Vortex, then the report games stopped earlier (Break More Piggy Banks, Money Stacks, Jewel Boom Xxx, Huff N Puff Haunted Mansion, Dancing Drums Tower), then the leaders not started yet in the queue's order (Quick Hit Link 888, Halloween Golden Winner Grand Chance, Mummy Reel Riches, Golden Winner Bonus Cherries, Piggy Prizes Lock And Spin Ghost Of Gambini, 5 Perfect Diamonds, Super Crystal 7s, Mystery Of The Lamp Desert Veil). Blocked games stay blocked unless something new opens them. After the last game: the art report, next steps and background recommendations rewritten over every analysed game.
