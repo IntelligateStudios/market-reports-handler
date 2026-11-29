@@ -51,3 +51,7 @@ Roei, 27 Nov 2026 (evening): "Reduce to 1 at the time." Seven of the eight runni
 ## Playson: all six blocked (27 Nov 2026, evening)
 
 Coin Strike's analyst found that Playson's demo server refuses this container's location: the client's first server call gets 403, "This service is not available from your location or network", and the game shows "Sorry, this game is not available in your country." The main session then loaded each of the other five Playson games' demos once through Slotslaunch (`scratchpad/playson/check.js`): every one opens Playson's launch address and gets the same 403 on its first server call. All six are blocked on the ledger with that reason. Slotslaunch titles: Coin Strike: Hold and Win, Coin Strike 2: Hold and Win, Coin Strike XXL: Hold and Win, 4 Pots Riches: Hold and Win, Sugar Teddy, King of the Sky: Hit the Bonus (that the last is the board's "King of the sky" is inference). No proxy or VPN was used. They need a machine outside the United States or links from the product team.
+
+## Voltage Blitz: which game (29 Nov 2026)
+
+The board's "Voltage Blitz" (Koala) is Koala Games' series name; all 13 of its games carry a subtitle, so the analyst blocked it rather than guess (Games-AI-art `records/2026-11-29-koala-voltage-blitz.md`). Asked which, Roei answered: "Do Vortex". The ledger entry `koala-voltage-blitz` is now Voltage Blitz Vortex, with "Voltage Blitz" kept as another name. It runs after Mainline Riches, one analyst at a time.
