@@ -1,0 +1,462 @@
+{
+ "run": "2026-11-27-1548-ags-money-stacks",
+ "game": "Money Stacks",
+ "started": "2026-11-27T15:48:19.966Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 40,
+  "components": 603,
+  "spines": 2,
+  "fonts": 6
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 6
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 8
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 2
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 7
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 6
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 6
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 3
+  }
+ ],
+ "measured": {
+  "brightness": 0.393,
+  "saturation": 0.55,
+  "contrast": 0.594,
+  "warm": 0.221,
+  "cool": 0.434,
+  "colourShare": 0.752,
+  "softEdge": 0.117,
+  "highlights": 0.064,
+  "palette": [
+   {
+    "hex": "#1e5322",
+    "share": 0.209,
+    "name": "dark green"
+   },
+   {
+    "hex": "#06160a",
+    "share": 0.202,
+    "name": "black"
+   },
+   {
+    "hex": "#53724c",
+    "share": 0.127,
+    "name": "green"
+   },
+   {
+    "hex": "#169a31",
+    "share": 0.08,
+    "name": "green"
+   },
+   {
+    "hex": "#7ca175",
+    "share": 0.069,
+    "name": "green"
+   },
+   {
+    "hex": "#f7f4ef",
+    "share": 0.042,
+    "name": "light orange"
+   },
+   {
+    "hex": "#a4be9b",
+    "share": 0.035,
+    "name": "green"
+   },
+   {
+    "hex": "#fa0201",
+    "share": 0.018,
+    "name": "red"
+   }
+  ],
+  "hues": {
+   "green": 0.68,
+   "yellow": 0.103,
+   "orange": 0.079,
+   "blue": 0.069
+  },
+  "lightFrom": {
+   "top": 165,
+   "top-left": 54,
+   "bottom": 51
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "warm and cool mixed",
+   "medium contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.509,
+   "saturation": 0.459,
+   "contrast": 0.798,
+   "warm": 0.314,
+   "cool": 0.343,
+   "palette": [
+    {
+     "hex": "#b5c7a2",
+     "share": 0.282,
+     "name": "green"
+    },
+    {
+     "hex": "#285221",
+     "share": 0.179,
+     "name": "dark green"
+    },
+    {
+     "hex": "#7e9f6e",
+     "share": 0.158,
+     "name": "green"
+    },
+    {
+     "hex": "#0b1c0a",
+     "share": 0.129,
+     "name": "black"
+    },
+    {
+     "hex": "#52783d",
+     "share": 0.096,
+     "name": "green"
+    },
+    {
+     "hex": "#ecc345",
+     "share": 0.062,
+     "name": "gold"
+    },
+    {
+     "hex": "#b17b23",
+     "share": 0.054,
+     "name": "orange"
+    },
+    {
+     "hex": "#e9edc8",
+     "share": 0.019,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.367,
+   "saturation": 0.023,
+   "contrast": 0.723,
+   "warm": 0.129,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#3b3b3b",
+     "share": 0.794,
+     "name": "grey"
+    },
+    {
+     "hex": "#fdfdfd",
+     "share": 0.147,
+     "name": "white"
+    },
+    {
+     "hex": "#f38222",
+     "share": 0.025,
+     "name": "orange"
+    },
+    {
+     "hex": "#c4c4c5",
+     "share": 0.024,
+     "name": "grey"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.093,
+   "saturation": 0.337,
+   "contrast": 0.166,
+   "warm": 0.266,
+   "cool": 0.532,
+   "palette": [
+    {
+     "hex": "#010102",
+     "share": 0.643,
+     "name": "black"
+    },
+    {
+     "hex": "#fb0101",
+     "share": 0.207,
+     "name": "red"
+    },
+    {
+     "hex": "#181cb8",
+     "share": 0.058,
+     "name": "blue"
+    },
+    {
+     "hex": "#292635",
+     "share": 0.029,
+     "name": "dark blue"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.995,
+   "saturation": 0.0,
+   "contrast": 0.009,
+   "warm": 0.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#fefefe",
+     "share": 0.999,
+     "name": "white"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.544,
+   "saturation": 0.627,
+   "contrast": 0.79,
+   "warm": 0.579,
+   "cool": 0.312,
+   "palette": [
+    {
+     "hex": "#303c0a",
+     "share": 0.161,
+     "name": "dark green"
+    },
+    {
+     "hex": "#f8f4ed",
+     "share": 0.113,
+     "name": "light orange"
+    },
+    {
+     "hex": "#f2b626",
+     "share": 0.09,
+     "name": "orange"
+    },
+    {
+     "hex": "#f7eda5",
+     "share": 0.065,
+     "name": "light gold"
+    },
+    {
+     "hex": "#042e49",
+     "share": 0.063,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#575e2f",
+     "share": 0.05,
+     "name": "brown"
+    },
+    {
+     "hex": "#f5e669",
+     "share": 0.044,
+     "name": "gold"
+    },
+    {
+     "hex": "#560f8b",
+     "share": 0.021,
+     "name": "purple"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.365,
+   "saturation": 0.576,
+   "contrast": 0.567,
+   "warm": 0.0,
+   "cool": 0.5,
+   "palette": [
+    {
+     "hex": "#124019",
+     "share": 0.407,
+     "name": "dark green"
+    },
+    {
+     "hex": "#4e704c",
+     "share": 0.235,
+     "name": "green"
+    },
+    {
+     "hex": "#15922e",
+     "share": 0.194,
+     "name": "green"
+    },
+    {
+     "hex": "#7aa377",
+     "share": 0.109,
+     "name": "green"
+    },
+    {
+     "hex": "#a1c49e",
+     "share": 0.047,
+     "name": "green"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.392,
+   "saturation": 0.456,
+   "contrast": 0.554,
+   "warm": 0.411,
+   "cool": 0.327,
+   "palette": [
+    {
+     "hex": "#020105",
+     "share": 0.355,
+     "name": "black"
+    },
+    {
+     "hex": "#f6f8f0",
+     "share": 0.104,
+     "name": "light green"
+    },
+    {
+     "hex": "#ebaa25",
+     "share": 0.1,
+     "name": "orange"
+    },
+    {
+     "hex": "#c66a13",
+     "share": 0.082,
+     "name": "orange"
+    },
+    {
+     "hex": "#0e0e67",
+     "share": 0.074,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#fbe9a1",
+     "share": 0.059,
+     "name": "light gold"
+    },
+    {
+     "hex": "#3441ee",
+     "share": 0.043,
+     "name": "blue"
+    },
+    {
+     "hex": "#2325a2",
+     "share": 0.02,
+     "name": "blue"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.575,
+   "saturation": 0.156,
+   "contrast": 0.956,
+   "warm": 0.771,
+   "cool": 0.225,
+   "palette": [
+    {
+     "hex": "#8e8c92",
+     "share": 0.25,
+     "name": "grey"
+    },
+    {
+     "hex": "#efeefb",
+     "share": 0.212,
+     "name": "light blue"
+    },
+    {
+     "hex": "#c3bfe7",
+     "share": 0.15,
+     "name": "light blue"
+    },
+    {
+     "hex": "#020201",
+     "share": 0.142,
+     "name": "black"
+    },
+    {
+     "hex": "#695a66",
+     "share": 0.096,
+     "name": "grey"
+    },
+    {
+     "hex": "#a4abce",
+     "share": 0.067,
+     "name": "blue"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 29 Nov 2026, finishing a run an earlier analyst left after the pipeline: every sheet outside the provider's shared interface opened, the two big-win skeletons split out of the client's config and drawn, the game's own files, and real screens of free-play sessions of the same demo on 29 Nov 2026. One reader wrote all units; there were no sub-reviewers.",
+  "summary": "A classic three-reel stepper dressed as engraved money: red, blue and purple sevens, BARs and gold-framed 2X and 3X wilds on silver reel drums, over an animated green banknote field heaped with bundles, with cash-value plaques as its one feature and a stock-looking blue-and-gold marquee for big wins.",
+  "style": "Land-based mechanical slot, redrawn glossy: the symbol set of a stepper (sevens, BARs, multiplier wilds, a blank) with every fill engraved like a banknote. The world is a money collage rather than a place: guilloche-patterned green light, floating bills and stacks of banded notes. No character. The big-win plaques (crown, bulb-lit marquee, trumpets) are drawn in a different, generic cartoon-marquee manner.",
+  "rendering": "Hard silhouettes and smooth gradients on the symbols, with a fine guilloche wave mesh inside the sevens, the wild ovals and the logo; bevelled gold rims with a dark green outer edge; the reels are modelled as brushed silver cylinders; the background is pre-rendered, photographic-looking money under an engraved pattern. 12% of edges measure soft over the game's own art. The coins, gems and piggy banks of the celebrations are soft 3D renders, unlike the crisp symbols.",
+  "colour": "Banknote green with gold, and the symbols' own colours on silver. Measured over the game's own art: dark green #1e5322 21%, black-green #06160a 20%, grey-green #53724c 13%, green #169a31 8%, sage #7ca175 7%, off-white #f7f4ef 4%, pale green #a4be9b 4%, red #fa0201 2% (the interface's invisible hit areas, never seen in play); hues green 68%, yellow 10%, orange 8%, blue 7%; saturation 0.55, cool 43% against warm 22%. The background is green only (#124019, #4e704c, #15922e). Each symbol owns its colour: the red-orange seven (#f9b41f, #b2170e), the blue seven (#16399e, #1ca2d8), the purple seven and the 3X (#b438d3, #4f0f85), the green 2X, the teal-and-cyan cash plaque (#032f49, #03aecb). The reel drums are silver and lilac (#efeefb, #c3bfe7, #8e8b93). The interface and the big-win plaques bring a royal blue (#1c20b2, #3440ed) that the game's own art does not use.",
+  "lighting": "A plain light from above on nearly everything (top on 165 parts measured, top-left 54); the bottom count (51) is mostly the background frames (41), whose pale bundles sit low. Gold rims carry bright upper edges; the cash plaque glows from its centre; the background glows behind the reels and darkens to the corners. Win animations add a travelling glint and, on the wilds, a burst of light.",
+  "ambience": "Bright, plain and nostalgic: a casino-floor stepper with money spilling around it. Calm at rest, a coin shower and a flipping wild for wins, a loud fanfare plaque for big ones.",
+  "shapes": "The slanted seven, the BAR plate, the oval: wilds and plaques are all ovals in gold frames, the wilds with acanthus scrolls that the logo repeats. Round pips, rounded reel windows, the diamond-shaped marquee of the big-win plaques. The background's only ornament is the guilloche wave.",
+  "materials": "Polished and engraved gold, banknote paper and its engraving, brushed silver drums, black enamel BAR plates, dark glass for the plaque and the meters; gold coins and cyan diamonds for celebrations.",
+  "typography": "The logo is MONEY in tall green engraved slab capitals over STACKS in gold, with scrolls. Symbol lettering is baked into the pictures (2X and 3X in a cream slab with a dark outline, BAR in white sans capitals); the cash values are live text set in Ultra Regular, a heavy slab serif, cream on the teal plaque. The layout file names the rest: Oswald Bold for the jackpot meters, Roboto Bold for the bet bar and the big-win count, Roboto Medium and Regular for menus and alerts; Arimo is embedded but its use was not found in the desktop layout. The big-win words are drawn letters (one sprite per letter) in white-to-ice-blue extruded sans capitals. The help pages set pays in an orange serif and headings in glowing orange capitals.",
+  "motion": "Frame sequences for the symbols and the scene, Spine for the two big-win plaques. The three sevens, the cash plaque and the two wilds each have a 40-frame win animation at 30 fps (sevens glow and glint, the plaque bursts with white streaks, the 2X and 3X lettering flips like a coin in a burst of light); the BARs have none; the background is a 41-frame loop at 30 fps in landscape and another in portrait; coins (16 frames) and gems (24) spin at 14 fps as particles. 362 animation frames in all (the tool counts 376, of which 15 are numbered names and not animation). The BIG WIN (9.7 s) and MEGA WIN (48.97 s) skeletons move by scale, rotation and translation only: letters, crown and trumpets pulse, the glow turns, stars fly out.",
+  "variants": "One base game with no free spins or bonus round in this game's help: the variety is in the wilds (2X, 3X, alone, together, stacked) and in the values on the cash plaque, which are live text on one picture. Big-win tiers: BIG and MEGA. Landscape and portrait cuts of the background, reel board, logo and meters ship in the desktop pack; only the landscape desktop layout was captured.",
+  "construction": "40 textures: 32 TexturePacker atlas pages at 1x for the desktop and 8 loose pictures (the loader's logos, sparkle and scroll hint, the help page's close button), 603 named sprites. One atlas per symbol animation and one per screen part (Header, BetBar, SmartButton, HamburgerMenu, MenusContent, Alerts, Jackpots, Banners, MatrixBackground, StepperLineDisplay, CelebrationContent, CelebrationForeground, Rays). The two skeletons are Spine 3.8 JSON (exported from 4.1.23) embedded in config/asset-config.json, with their parts on their own atlas pages. Particles are configured in the same file (ten emitters; five of their textures are not in this game's files). Interface states repeat the same pictures (the spin button one picture in 11 states), and red shapes mark invisible hit areas.",
+  "consistency": "The game's own art is consistent and narrow: green money, gold frames, engraved fills, silver drums. Two things are foreign to it: the dark interface kit with royal-blue and lilac icons, and the blue-and-gold marquee plaques of the big wins, which look like a celebration made for any game (inference). The cyan of the cash plaque and the gems is the one cool accent inside the theme.",
+  "takeaways": [
+   "A leading US online slot can be a three-reel stepper with nine symbols: sevens in three colours, two BARs, two multiplier wilds, one cash plaque and a blank. Its art budget goes into making a few classic symbols rich, not into a world or a character.",
+   "One surface treatment carries the theme: a banknote guilloche pattern engraved into the sevens, the wilds, the logo and the background. A single pattern applied everywhere makes a generic stepper read as 'money' at a glance.",
+   "The reel board is drawn as silver mechanical drums with lamp-like payline pips: the land-based cabinet look is kept on purpose, and the cool neutral drums make every coloured symbol stand out.",
+   "The cash plaque is one picture with the value as live text (Ultra Regular), against Capital Gains' 29 baked value discs drawn twice: a cheaper and more flexible way to show values, which an image pipeline can copy directly.",
+   "Win animations are short frame sequences on the symbol itself (40 frames, 1.3 s): glow, glint and, for the wilds, a coin-flip turn. The coin-flip of the multiplier is the game's most recognisable move and costs only a pre-rendered turn.",
+   "The jackpot meters sit above the reels with the winning combination drawn under each value, so the top prize is explained before the first spin.",
+   "Big-win plaques, coins and gems are generic and can be shared across games: they are a separate layer from the game's own art and need not follow its style.",
+   "From Capital Gains (AGS) to Money Stacks the provider kept its naming (H1 to H3, L4, L5, Hn_win), its atlas layout, part of its menu kit and a shared text file that still carries Capital Gains' feature names (Cash Vault, Money Charge), but moved to a newer client: per-screen atlases, Spine for big wins, an animated background loop and six fonts instead of 25."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-main.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "main",
+   "screen": "Base game at rest",
+   "caption": "Base game at rest: the logo at the top left, three jackpot meters (150 for three 2X, 3,500 for three 3X, 40 for any three mixed), three silver reel drums in gold with green payline pips at both sides, the green guilloche field with drifting bills and a heap of banknote bundles, the dark bar with bet, win and balance, and the big blue spin button."
+  },
+  {
+   "file": "07-cash-on-reels.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "feature",
+   "screen": "Cash On Reels paying",
+   "caption": "Cash On Reels: plaques of 150, 50 and 300 on a diagonal line pay their sum, LINE 4 WINS 5.00, with the yellow line traced over them; the cream values sit on the dark teal plaques."
+  }
+ ]
+}

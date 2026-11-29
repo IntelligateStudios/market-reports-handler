@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T11:34:59Z",
+ "updated": "2026-11-29T12:47:36Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -297,7 +297,11 @@
    "providerKey": "ags",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://slotslaunch.com/ags/money-stacks",
+    "from": "set by hand",
+    "at": "2026-11-29T12:47:35Z"
+   },
    "appearances": [
     {
      "report": "2026-11-27-eilers-fantini-us-online-game-performance-september",
@@ -307,12 +311,22 @@
      "page": 46
     }
    ],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-27-1548-ags-money-stacks"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-27T15:18:19Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-27-1548-ags-money-stacks",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/QKWR7yGTWghPVcLoMK2PRc",
+     "completed": "2026-11-29T12:47:36Z",
+     "commit": "ceddb54",
+     "started": "2026-11-27T15:18:19Z"
     }
    },
    "added": "2026-11-27T09:48:18Z"
