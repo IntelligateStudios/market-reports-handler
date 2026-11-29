@@ -20,3 +20,14 @@ Roei, 27 Nov 2026, while the new leaders' analyses were running: "meanwhile, sen
 - **Sort rule (ours)**: each game stands at its rank in the most recent edition that ranks it in "Top Game Ranks – Slots"; newer editions first, then by rank. Six of the sixteen are ranked in November; the other ten stand at an older edition, so the order mixes editions and the document says so.
 - **How it was checked**: every figure in the document is in the data file with its source (screenshot and crop box, or report and rank); the agent's first version was sorted on ranks 1 to 25 of the three newest editions, so ranks 26 to 50 were typed and the tables re-sorted (two games moved); the page was opened at desktop and phone width with no overflow.
 - **Open**: one screenshot per game, crop boxes chosen by eye; motion not checked; feature backgrounds of five games read from files, not seen; the leaders analysed after this join when it is next written.
+
+## Pictures in the table (29 Nov 2026)
+
+Roei, in the chat: "in the ledger, on the background part - add the game backgrounds and reels background as another column to the table in that section".
+
+Decided without asking: the table is "What the backgrounds are (read)" on the summary's Backgrounds page, the one that describes each game's background and reel window in words. Two columns are added beside the words: **Game background** and **Reel background**, each a small picture.
+- The picture is the game's own art file where the run has one (the base background and the reel backing named in `background-data.json` under `measured.artFiles`, cut from the shipped textures).
+- Where the game ships no such file, the picture is cut from the base-game screenshot the measures were taken on (the whole screen for the background, the reel grid box for the reels), and its caption says "screen".
+- Thumbnails are made by `tools/background_thumbs.py` into `documents/backgrounds/` (committed, a few KB each) and put inside the one-file summary by `build_site.py`, which now reads Markdown pictures.
+
+Checked: the 32 pictures were laid out on one contact sheet and looked at; four background art files are strips (Fire Rail Express's fire and postcards, 777 Hot Reels', Money Mansion's sky), so the tool uses the screen for those games' first picture where no full picture is left (Money Mansion keeps its mansion picture). The page was opened at 1280 and 390 wide: all 32 pictures load, no sideways page scroll (the table scrolls inside its box on a phone). A first pass of the table edit also changed the next table in the section ("Built as", "Motion"); it was restored from git and only the first table changed. When the document is rewritten over all analysed games, run `tools/background_thumbs.py` after `background-data.json` and keep the two picture columns.

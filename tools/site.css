@@ -532,3 +532,24 @@ details .scroll {
     transition: background-color 0.12s;
   }
 }
+
+.thumb {
+  display: block;
+  max-width: 240px;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+  background: repeating-conic-gradient(var(--line, #8884) 0% 25%, transparent 0% 50%) 50% / 12px 12px;
+}
+
+.grid td .thumb + .thumb {
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .thumb {
+    max-width: 150px;
+    max-height: 100px;
+  }
+}

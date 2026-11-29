@@ -20,10 +20,10 @@ You are called again and again, often in a fresh container, sometimes after a re
 | `reports/<id>/` | Each market report: the PDF, page text and pictures, `rankings.json` as printed. |
 | `boards/<id>/board.json` | Each Miro board's games, typed in. |
 | `analyses/<game id>/art/` | A finished art run's digest. The run itself is in Games-AI-art `runs/<run id>/`. |
-| `documents/` | `art-report.md`, `next-steps.md`, `background-recommendations.md` (+ `background-data.json`), `method.md`. |
+| `documents/` | `art-report.md`, `next-steps.md`, `background-recommendations.md` (+ `background-data.json` and the pictures in `backgrounds/`), `method.md`. |
 | `site/index.html` | The summary report, built by `tools/build_site.py` and published at the address in README. |
 | `records/` | Dated records: what was asked in Roei's words, what was decided, how it was checked. |
-| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`. |
+| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`. |
 | `work-scripts/` | The scratch scripts of earlier sessions and analysts, kept for reference; not tools. |
 
 ## Rules

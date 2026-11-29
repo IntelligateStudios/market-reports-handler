@@ -125,24 +125,26 @@ Rank and Theo Win Index in each edition, as the reports state them (list "Top Ga
 
 ### What the backgrounds are (read)
 
-| Game | Rank | Game background | Elements | Reel window |
-| --- | --- | --- | --- | --- |
-| [Cash Eruption](#game-igt-cash-eruption) | Nov 1 | Scene: temple hall | 4 | Opaque teal cells |
-| [Huff N Even More Puff Grand](#game-lnw-huff-n-even-more-puff-grand) | Nov 4 | Scene: garden avenue at night | 5 | See-through dark tint |
-| [Triple Cash Eruption](#game-igt-triple-cash-eruption) | Nov 11 | Scene: ruined temple | 3 | Opaque teal cells |
-| [Cleopatra](#game-igt-cleopatra) | Nov 13 | Graded field with ruins | 2 | Opaque cream window |
-| [Fire Rail Express](#game-octoplay-fire-rail-express-hold-and-win) | Nov 17 | Split field: fire and postcards | 2 | Opaque near-black |
-| [Capital Gains](#game-ags-capital-gains) | Nov 18 | Flat field | 1 | Opaque black |
-| [Huff N Puff Money Mansion](#game-lnw-huff-n-puff-money-mansion) | Oct 41 | Scene: mansion front by day | 5 | See-through dark tint |
-| [Money Gong Emperor](#game-igt-money-gong-emperor) | Oct 44 | Pattern field | 2 | Opaque dark red columns |
-| [777 Hot Reels](#game-octoplay-777-hot-reels-megacharged) | Sep 18 | Light only: rays and neon lines | 2 | Opaque dark red-black |
-| [Huff N Lots Of Goals](#game-lnw-huff-n-lots-of-goals) | Aug 22 | Scene: football stadium by day | 4 | See-through dark tint |
-| [Mystery Of The Lamp](#game-igt-mystery-of-the-lamp-secret-bazaar) | Aug 26 | Scene: bazaar street at dusk | 4 | Opaque dark red damask |
-| [Mega Cash Boost](#game-octoplay-mega-cash-boost-hold-and-win) | Aug 32 | Light only: beams | 2 | Opaque near-black |
-| [Bigger Piggy Bank](#game-inspired-bigger-piggy-bank-superwheel) | Jul 10 | Scene: bank hall | 4 | See-through dark tint |
-| [The Lucky Fella](#game-octoplay-the-lucky-fella-hold-and-win) | Jul 16 | Pattern field with leaves | 3 | Opaque wooden board |
-| [Serpent Gold](#game-octoplay-serpent-gold-hold-and-win) | Jul 17 | Scene: misty rainforest | 3 | Opaque dark stone |
-| [Super Cash Boost](#game-octoplay-super-cash-boost-big-bad-bonus) | Jul 19 | Scene: meadow and mountains | 5 | Opaque dark brown |
+The two pictures are the game's own art files (the base background and the reel backing, as shipped, at small size) where the game has them as one picture; "screen" marks a cut from the base-game screenshot the measures were taken on, used where the game ships no such picture or ships its background as a strip it repeats. The grey reel backings of The Lucky Fella and Super Cash Boost are shown as shipped; on screen they look darker and coloured, so the game probably tints them (inference).
+
+| Game | Rank | Game background (picture) | Reel background (picture) | Game background | Elements | Reel window |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Cash Eruption](#game-igt-cash-eruption) | Nov 1 | ![Cash Eruption, game background (art file)](backgrounds/igt-cash-eruption-game.webp) art file | ![Cash Eruption, reel background (art file)](backgrounds/igt-cash-eruption-reels.webp) art file | Scene: temple hall | 4 | Opaque teal cells |
+| [Huff N Even More Puff Grand](#game-lnw-huff-n-even-more-puff-grand) | Nov 4 | ![Huff N Even More Puff Grand, game background (art file)](backgrounds/lnw-huff-n-even-more-puff-grand-game.webp) art file | ![Huff N Even More Puff Grand, reel background (art file)](backgrounds/lnw-huff-n-even-more-puff-grand-reels.webp) art file | Scene: garden avenue at night | 5 | See-through dark tint |
+| [Triple Cash Eruption](#game-igt-triple-cash-eruption) | Nov 11 | ![Triple Cash Eruption, game background (art file)](backgrounds/igt-triple-cash-eruption-game.webp) art file | ![Triple Cash Eruption, reel background (screen)](backgrounds/igt-triple-cash-eruption-reels.webp) screen | Scene: ruined temple | 3 | Opaque teal cells |
+| [Cleopatra](#game-igt-cleopatra) | Nov 13 | ![Cleopatra, game background (art file)](backgrounds/igt-cleopatra-game.webp) art file | ![Cleopatra, reel background (art file)](backgrounds/igt-cleopatra-reels.webp) art file | Graded field with ruins | 2 | Opaque cream window |
+| [Fire Rail Express](#game-octoplay-fire-rail-express-hold-and-win) | Nov 17 | ![Fire Rail Express, game background (screen)](backgrounds/octoplay-fire-rail-express-hold-and-win-game.webp) screen | ![Fire Rail Express, reel background (art file)](backgrounds/octoplay-fire-rail-express-hold-and-win-reels.webp) art file | Split field: fire and postcards | 2 | Opaque near-black |
+| [Capital Gains](#game-ags-capital-gains) | Nov 18 | ![Capital Gains, game background (art file)](backgrounds/ags-capital-gains-game.webp) art file | ![Capital Gains, reel background (art file)](backgrounds/ags-capital-gains-reels.webp) art file | Flat field | 1 | Opaque black |
+| [Huff N Puff Money Mansion](#game-lnw-huff-n-puff-money-mansion) | Oct 41 | ![Huff N Puff Money Mansion, game background (art file)](backgrounds/lnw-huff-n-puff-money-mansion-game.webp) art file | ![Huff N Puff Money Mansion, reel background (art file)](backgrounds/lnw-huff-n-puff-money-mansion-reels.webp) art file | Scene: mansion front by day | 5 | See-through dark tint |
+| [Money Gong Emperor](#game-igt-money-gong-emperor) | Oct 44 | ![Money Gong Emperor, game background (art file)](backgrounds/igt-money-gong-emperor-game.webp) art file | ![Money Gong Emperor, reel background (art file)](backgrounds/igt-money-gong-emperor-reels.webp) art file | Pattern field | 2 | Opaque dark red columns |
+| [777 Hot Reels](#game-octoplay-777-hot-reels-megacharged) | Sep 18 | ![777 Hot Reels, game background (screen)](backgrounds/octoplay-777-hot-reels-megacharged-game.webp) screen | ![777 Hot Reels, reel background (art file)](backgrounds/octoplay-777-hot-reels-megacharged-reels.webp) art file | Light only: rays and neon lines | 2 | Opaque dark red-black |
+| [Huff N Lots Of Goals](#game-lnw-huff-n-lots-of-goals) | Aug 22 | ![Huff N Lots Of Goals, game background (art file)](backgrounds/lnw-huff-n-lots-of-goals-game.webp) art file | ![Huff N Lots Of Goals, reel background (art file)](backgrounds/lnw-huff-n-lots-of-goals-reels.webp) art file | Scene: football stadium by day | 4 | See-through dark tint |
+| [Mystery Of The Lamp](#game-igt-mystery-of-the-lamp-secret-bazaar) | Aug 26 | ![Mystery Of The Lamp, game background (art file)](backgrounds/igt-mystery-of-the-lamp-secret-bazaar-game.webp) art file | ![Mystery Of The Lamp, reel background (screen)](backgrounds/igt-mystery-of-the-lamp-secret-bazaar-reels.webp) screen | Scene: bazaar street at dusk | 4 | Opaque dark red damask |
+| [Mega Cash Boost](#game-octoplay-mega-cash-boost-hold-and-win) | Aug 32 | ![Mega Cash Boost, game background (screen)](backgrounds/octoplay-mega-cash-boost-hold-and-win-game.webp) screen | ![Mega Cash Boost, reel background (screen)](backgrounds/octoplay-mega-cash-boost-hold-and-win-reels.webp) screen | Light only: beams | 2 | Opaque near-black |
+| [Bigger Piggy Bank](#game-inspired-bigger-piggy-bank-superwheel) | Jul 10 | ![Bigger Piggy Bank, game background (art file)](backgrounds/inspired-bigger-piggy-bank-superwheel-game.webp) art file | ![Bigger Piggy Bank, reel background (art file)](backgrounds/inspired-bigger-piggy-bank-superwheel-reels.webp) art file | Scene: bank hall | 4 | See-through dark tint |
+| [The Lucky Fella](#game-octoplay-the-lucky-fella-hold-and-win) | Jul 16 | ![The Lucky Fella, game background (art file)](backgrounds/octoplay-the-lucky-fella-hold-and-win-game.webp) art file | ![The Lucky Fella, reel background (art file)](backgrounds/octoplay-the-lucky-fella-hold-and-win-reels.webp) art file | Pattern field with leaves | 3 | Opaque wooden board |
+| [Serpent Gold](#game-octoplay-serpent-gold-hold-and-win) | Jul 17 | ![Serpent Gold, game background (art file)](backgrounds/octoplay-serpent-gold-hold-and-win-game.webp) art file | ![Serpent Gold, reel background (art file)](backgrounds/octoplay-serpent-gold-hold-and-win-reels.webp) art file | Scene: misty rainforest | 3 | Opaque dark stone |
+| [Super Cash Boost](#game-octoplay-super-cash-boost-big-bad-bonus) | Jul 19 | ![Super Cash Boost, game background (art file)](backgrounds/octoplay-super-cash-boost-big-bad-bonus-game.webp) art file | ![Super Cash Boost, reel background (art file)](backgrounds/octoplay-super-cash-boost-big-bad-bonus-reels.webp) art file | Scene: meadow and mountains | 5 | Opaque dark brown |
 
 How each is built and what moves. The motion column repeats each run's own reading of its frames and files; this section looked at stills.
 

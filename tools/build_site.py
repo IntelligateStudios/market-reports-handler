@@ -7,7 +7,8 @@ Reads:  registry/games.json; reports/*/report.json, rankings.json and unify.json
 Writes: site/index.html, self-contained (the pictures are inside it), and site/site.json (what it holds).
 
 Pages, each at its own plain #address: summary, reports, report-<id>, games, game-<id>, art-report,
-next-steps, backgrounds (when documents/background-recommendations.md exists), method. Every figure on a page is either copied from a report (with its page), measured by
+next-steps, backgrounds (when documents/background-recommendations.md exists, with the pictures of
+documents/backgrounds/ that it names), method. Every figure on a page is either copied from a report (with its page), measured by
 Games-AI-art from pixels, or a reading; the page says which.
 
 Usage: python3 -I tools/build_site.py
@@ -71,12 +72,25 @@ def table(head, rows, cls=""):
 # ── a small Markdown reader, for the two written documents ───────────────────
 
 
+def picture(alt, path):
+    """A Markdown picture from documents/ (`![alt](backgrounds/x.webp)`), put inside the page as data."""
+    f = DOCS / path
+    if not f.is_file() or f.suffix.lower() not in (".webp", ".png", ".jpg", ".jpeg"):
+        return esc(alt, quote=False)
+    kind = {".jpg": "jpeg", ".jpeg": "jpeg"}.get(f.suffix.lower(), f.suffix.lower()[1:])
+    data = base64.b64encode(f.read_bytes()).decode()
+    return f'<img class="thumb" src="data:image/{kind};base64,{data}" alt="{esc(alt)}" loading="lazy">'
+
+
 def inline(text):
+    pics = []
+    text = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", lambda m: pics.append(picture(m.group(1), m.group(2))) or f"\x00{len(pics) - 1}\x00", text)
     text = esc(text, quote=False)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![*\w])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
-    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: link(m.group(2), m.group(1)), text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: link(m.group(2), m.group(1)), text)
+    return re.sub(r"\x00(\d+)\x00", lambda m: pics[int(m.group(1))], text)
 
 
 def markdown(text):

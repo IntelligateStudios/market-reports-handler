@@ -1,0 +1,290 @@
+{
+ "igt-cash-eruption": {
+  "game": [
+   {
+    "file": "igt-cash-eruption-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "art file",
+    "component": "bgd/bgd"
+   }
+  ],
+  "reels": {
+   "file": "igt-cash-eruption-reels.webp",
+   "width": 44,
+   "height": 120,
+   "from": "art file",
+   "component": "reel_background_spritesheet/reel_back_1"
+  }
+ },
+ "lnw-huff-n-even-more-puff-grand": {
+  "game": [
+   {
+    "file": "lnw-huff-n-even-more-puff-grand-game.webp",
+    "width": 150,
+    "height": 150,
+    "from": "art file",
+    "component": "background/bg_basegame"
+   }
+  ],
+  "reels": {
+   "file": "lnw-huff-n-even-more-puff-grand-reels.webp",
+   "width": 160,
+   "height": 94,
+   "from": "art file",
+   "component": "basegame/reel_frame"
+  }
+ },
+ "igt-triple-cash-eruption": {
+  "game": [
+   {
+    "file": "igt-triple-cash-eruption-game.webp",
+    "width": 217,
+    "height": 150,
+    "from": "art file",
+    "component": "default_land_landscape_webp80_jpg-0/baseGameBg"
+   }
+  ],
+  "reels": {
+   "file": "igt-triple-cash-eruption-reels.webp",
+   "width": 160,
+   "height": 82,
+   "from": "screen",
+   "component": null
+  }
+ },
+ "igt-cleopatra": {
+  "game": [
+   {
+    "file": "igt-cleopatra-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "art file",
+    "component": "backgroundBasegame/backgroundBasegame"
+   }
+  ],
+  "reels": {
+   "file": "igt-cleopatra-reels.webp",
+   "width": 160,
+   "height": 105,
+   "from": "art file",
+   "component": "frameII/reelsFrameBasegameBG"
+  }
+ },
+ "octoplay-fire-rail-express-hold-and-win": {
+  "game": [
+   {
+    "file": "octoplay-fire-rail-express-hold-and-win-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "screen",
+    "component": null
+   }
+  ],
+  "reels": {
+   "file": "octoplay-fire-rail-express-hold-and-win-reels.webp",
+   "width": 99,
+   "height": 120,
+   "from": "art file",
+   "component": "main-90-100-4096-0/slotBgNormal"
+  }
+ },
+ "ags-capital-gains": {
+  "game": [
+   {
+    "file": "ags-capital-gains-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "art file",
+    "component": "base_background_ls-2.25x/base_background_ls-2.25x"
+   }
+  ],
+  "reels": {
+   "file": "ags-capital-gains-reels.webp",
+   "width": 160,
+   "height": 88,
+   "from": "art file",
+   "component": "matrix_0-1x/MatrixBackground-reel_background"
+  }
+ },
+ "lnw-huff-n-puff-money-mansion": {
+  "game": [
+   {
+    "file": "lnw-huff-n-puff-money-mansion-game.webp",
+    "width": 150,
+    "height": 150,
+    "from": "art file",
+    "component": "background/MM_day_bg"
+   }
+  ],
+  "reels": {
+   "file": "lnw-huff-n-puff-money-mansion-reels.webp",
+   "width": 160,
+   "height": 105,
+   "from": "art file",
+   "component": "basegame/darkpatch"
+  }
+ },
+ "igt-money-gong-emperor": {
+  "game": [
+   {
+    "file": "igt-money-gong-emperor-game.webp",
+    "width": 240,
+    "height": 109,
+    "from": "art file",
+    "component": "76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg/76512634ad5e24bd264ae5a7d48701fc30b342c33ba3Background--Main--Landscape-jpg"
+   }
+  ],
+  "reels": {
+   "file": "igt-money-gong-emperor-reels.webp",
+   "width": 160,
+   "height": 93,
+   "from": "art file",
+   "component": "7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg/7651aa50488a2fbfdaa32554c05b121b5004969e1662Reel--Main--Background-jpg"
+  }
+ },
+ "octoplay-777-hot-reels-megacharged": {
+  "game": [
+   {
+    "file": "octoplay-777-hot-reels-megacharged-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "screen",
+    "component": null
+   }
+  ],
+  "reels": {
+   "file": "octoplay-777-hot-reels-megacharged-reels.webp",
+   "width": 63,
+   "height": 120,
+   "from": "art file",
+   "component": "main-90-100-4096-0/slotBg"
+  }
+ },
+ "lnw-huff-n-lots-of-goals": {
+  "game": [
+   {
+    "file": "lnw-huff-n-lots-of-goals-game.webp",
+    "width": 150,
+    "height": 150,
+    "from": "art file",
+    "component": "background/bg_basegame"
+   }
+  ],
+  "reels": {
+   "file": "lnw-huff-n-lots-of-goals-reels.webp",
+   "width": 160,
+   "height": 94,
+   "from": "art file",
+   "component": "basegame/reel_frame"
+  }
+ },
+ "igt-mystery-of-the-lamp-secret-bazaar": {
+  "game": [
+   {
+    "file": "igt-mystery-of-the-lamp-secret-bazaar-game.webp",
+    "width": 217,
+    "height": 150,
+    "from": "art file",
+    "component": "default_webp80_jpg-0.84264b/baseGameBg"
+   }
+  ],
+  "reels": {
+   "file": "igt-mystery-of-the-lamp-secret-bazaar-reels.webp",
+   "width": 160,
+   "height": 81,
+   "from": "screen",
+   "component": null
+  }
+ },
+ "octoplay-mega-cash-boost-hold-and-win": {
+  "game": [
+   {
+    "file": "octoplay-mega-cash-boost-hold-and-win-game.webp",
+    "width": 240,
+    "height": 135,
+    "from": "screen",
+    "component": null
+   }
+  ],
+  "reels": {
+   "file": "octoplay-mega-cash-boost-hold-and-win-reels.webp",
+   "width": 160,
+   "height": 93,
+   "from": "screen",
+   "component": null
+  }
+ },
+ "inspired-bigger-piggy-bank-superwheel": {
+  "game": [
+   {
+    "file": "inspired-bigger-piggy-bank-superwheel-game.webp",
+    "width": 150,
+    "height": 150,
+    "from": "art file",
+    "component": "backgroundStatic-0.75x/background"
+   }
+  ],
+  "reels": {
+   "file": "inspired-bigger-piggy-bank-superwheel-reels.webp",
+   "width": 160,
+   "height": 101,
+   "from": "art file",
+   "component": "bonusTransition03-0.75x/ReelBacking"
+  }
+ },
+ "octoplay-the-lucky-fella-hold-and-win": {
+  "game": [
+   {
+    "file": "octoplay-the-lucky-fella-hold-and-win-game.webp",
+    "width": 164,
+    "height": 150,
+    "from": "art file",
+    "component": "main-90-100-4096-0/bgNormal"
+   }
+  ],
+  "reels": {
+   "file": "octoplay-the-lucky-fella-hold-and-win-reels.webp",
+   "width": 160,
+   "height": 100,
+   "from": "art file",
+   "component": "main-90-100-4096-0/slotBg"
+  }
+ },
+ "octoplay-serpent-gold-hold-and-win": {
+  "game": [
+   {
+    "file": "octoplay-serpent-gold-hold-and-win-game.webp",
+    "width": 164,
+    "height": 150,
+    "from": "art file",
+    "component": "main-90-100-4096-1/bgNormal"
+   }
+  ],
+  "reels": {
+   "file": "octoplay-serpent-gold-hold-and-win-reels.webp",
+   "width": 154,
+   "height": 120,
+   "from": "art file",
+   "component": "main-90-100-4096-1/slotBgNormalLandscape"
+  }
+ },
+ "octoplay-super-cash-boost-big-bad-bonus": {
+  "game": [
+   {
+    "file": "octoplay-super-cash-boost-big-bad-bonus-game.webp",
+    "width": 164,
+    "height": 150,
+    "from": "art file",
+    "component": "main-90-100-4096-1/bgNormal"
+   }
+  ],
+  "reels": {
+   "file": "octoplay-super-cash-boost-big-bad-bonus-reels.webp",
+   "width": 160,
+   "height": 95,
+   "from": "art file",
+   "component": "main-90-100-4096-0/slotBackground"
+  }
+ }
+}

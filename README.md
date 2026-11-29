@@ -50,6 +50,7 @@ Python 3 with pdfplumber and Pillow; `pdftotext` and `pdftoppm` (poppler) when p
 | `tools/ledger.py block <game id> --reason "…"` | The game cannot be analysed, and why. |
 | `tools/ledger.py board <board id> [--dry-run]` | Joins a Miro board's games (`boards/<id>/board.json`) to the ledger as picks. |
 | `tools/close_game.sh <game id> <run id> <report address> <public game page> "<Title (Provider)>"` | Closes an analysed game: secrets grep, Games-AI-art README row, commit and push there, ledger `set demo` and `complete`, summary build, tests. `COMMIT_TRAILER` adds attribution lines. |
+| `tools/background_thumbs.py [--art ../Games-AI-art]` | Small pictures of each game's background and reel background (the art file, or a cut from the screen) into `documents/backgrounds/`, for the Backgrounds table. |
 | `tools/keep_work_scripts.py <scratch folder>` | Copies a session's scratch scripts into `work-scripts/` (new or changed only); stops on a session-key value. Run it before a session ends. |
 | `node tools/find_demo.js "<slotslaunch page>" [ms] [screenshot]` | Presses Free Play on a Slotslaunch page and prints the frames: the provider's frame is the demo link. |
 | `tools/ledger.py seed` | Takes in what the sibling repositories hold (run once, on 25 Nov 2026; safe to run again). |
