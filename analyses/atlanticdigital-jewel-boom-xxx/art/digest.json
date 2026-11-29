@@ -1,0 +1,596 @@
+{
+ "run": "2026-11-27-1509-atlanticdigital-jewel-boom-xxx",
+ "game": "Jewel Boom XXX",
+ "started": "2026-11-27T15:09:49.557Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 37,
+  "components": 820,
+  "spines": 10,
+  "fonts": 7
+ },
+ "units": [
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 1
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 5
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 3
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 2
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 7
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 2
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 3
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 12
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  }
+ ],
+ "measured": {
+  "brightness": 0.395,
+  "saturation": 0.546,
+  "contrast": 0.513,
+  "warm": 0.654,
+  "cool": 0.116,
+  "colourShare": 0.636,
+  "softEdge": 0.051,
+  "highlights": 0.08,
+  "palette": [
+   {
+    "hex": "#16100c",
+    "share": 0.22,
+    "name": "black"
+   },
+   {
+    "hex": "#453a2f",
+    "share": 0.126,
+    "name": "brown"
+   },
+   {
+    "hex": "#8e8880",
+    "share": 0.084,
+    "name": "grey"
+   },
+   {
+    "hex": "#7e500e",
+    "share": 0.06,
+    "name": "brown"
+   },
+   {
+    "hex": "#faf9f1",
+    "share": 0.051,
+    "name": "light yellow"
+   },
+   {
+    "hex": "#641108",
+    "share": 0.044,
+    "name": "dark red"
+   },
+   {
+    "hex": "#f8e89c",
+    "share": 0.036,
+    "name": "light gold"
+   },
+   {
+    "hex": "#c7c0b4",
+    "share": 0.031,
+    "name": "orange"
+   }
+  ],
+  "hues": {
+   "orange": 0.5,
+   "yellow": 0.153,
+   "red": 0.145,
+   "blue": 0.09
+  },
+  "lightFrom": {
+   "top-left": 59,
+   "top": 44,
+   "bottom-left": 26
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "warm and cool mixed",
+   "medium contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Provider interface (shared)": {
+   "brightness": 0.491,
+   "saturation": 0.343,
+   "contrast": 1.0,
+   "warm": 0.0,
+   "cool": 1.0,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.36,
+     "name": "light blue"
+    },
+    {
+     "hex": "#010205",
+     "share": 0.267,
+     "name": "black"
+    },
+    {
+     "hex": "#2262f9",
+     "share": 0.216,
+     "name": "blue"
+    },
+    {
+     "hex": "#224599",
+     "share": 0.075,
+     "name": "blue"
+    },
+    {
+     "hex": "#467af9",
+     "share": 0.04,
+     "name": "blue"
+    },
+    {
+     "hex": "#12244f",
+     "share": 0.036,
+     "name": "dark blue"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.343,
+   "saturation": 0.722,
+   "contrast": 0.506,
+   "warm": 0.609,
+   "cool": 0.264,
+   "palette": [
+    {
+     "hex": "#120a08",
+     "share": 0.168,
+     "name": "black"
+    },
+    {
+     "hex": "#5d0f06",
+     "share": 0.101,
+     "name": "dark red"
+    },
+    {
+     "hex": "#444045",
+     "share": 0.064,
+     "name": "grey"
+    },
+    {
+     "hex": "#d41a06",
+     "share": 0.046,
+     "name": "red"
+    },
+    {
+     "hex": "#0f2895",
+     "share": 0.04,
+     "name": "blue"
+    },
+    {
+     "hex": "#0e9210",
+     "share": 0.037,
+     "name": "green"
+    },
+    {
+     "hex": "#9e0ad1",
+     "share": 0.025,
+     "name": "purple"
+    },
+    {
+     "hex": "#f8f8f3",
+     "share": 0.021,
+     "name": "light yellow"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.41,
+   "saturation": 0.441,
+   "contrast": 0.799,
+   "warm": 0.403,
+   "cool": 0.087,
+   "palette": [
+    {
+     "hex": "#110e09",
+     "share": 0.351,
+     "name": "black"
+    },
+    {
+     "hex": "#fefefd",
+     "share": 0.178,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#560f07",
+     "share": 0.076,
+     "name": "dark red"
+    },
+    {
+     "hex": "#858381",
+     "share": 0.067,
+     "name": "grey"
+    },
+    {
+     "hex": "#055b04",
+     "share": 0.042,
+     "name": "dark green"
+    },
+    {
+     "hex": "#f8d306",
+     "share": 0.033,
+     "name": "gold"
+    },
+    {
+     "hex": "#059706",
+     "share": 0.017,
+     "name": "green"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.554,
+   "saturation": 0.693,
+   "contrast": 0.777,
+   "warm": 0.912,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#cb751a",
+     "share": 0.414,
+     "name": "orange"
+    },
+    {
+     "hex": "#fbc832",
+     "share": 0.29,
+     "name": "orange"
+    },
+    {
+     "hex": "#1f1d19",
+     "share": 0.13,
+     "name": "black"
+    },
+    {
+     "hex": "#eb9a25",
+     "share": 0.053,
+     "name": "orange"
+    },
+    {
+     "hex": "#73511d",
+     "share": 0.039,
+     "name": "brown"
+    },
+    {
+     "hex": "#fcfbed",
+     "share": 0.038,
+     "name": "light gold"
+    },
+    {
+     "hex": "#7c7b74",
+     "share": 0.017,
+     "name": "grey"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.394,
+   "saturation": 0.517,
+   "contrast": 0.49,
+   "warm": 0.772,
+   "cool": 0.077,
+   "palette": [
+    {
+     "hex": "#16110a",
+     "share": 0.277,
+     "name": "black"
+    },
+    {
+     "hex": "#473621",
+     "share": 0.158,
+     "name": "brown"
+    },
+    {
+     "hex": "#776a54",
+     "share": 0.105,
+     "name": "orange"
+    },
+    {
+     "hex": "#b49455",
+     "share": 0.082,
+     "name": "orange"
+    },
+    {
+     "hex": "#f6e89f",
+     "share": 0.058,
+     "name": "light gold"
+    },
+    {
+     "hex": "#7b570e",
+     "share": 0.052,
+     "name": "brown"
+    },
+    {
+     "hex": "#faf8e8",
+     "share": 0.044,
+     "name": "light gold"
+    },
+    {
+     "hex": "#a6a6a6",
+     "share": 0.019,
+     "name": "grey"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.544,
+   "saturation": 0.621,
+   "contrast": 0.606,
+   "warm": 0.964,
+   "cool": 0.026,
+   "palette": [
+    {
+     "hex": "#8f4d1a",
+     "share": 0.236,
+     "name": "brown"
+    },
+    {
+     "hex": "#c7862e",
+     "share": 0.195,
+     "name": "orange"
+    },
+    {
+     "hex": "#f7e26d",
+     "share": 0.16,
+     "name": "gold"
+    },
+    {
+     "hex": "#e9b63b",
+     "share": 0.123,
+     "name": "orange"
+    },
+    {
+     "hex": "#1c130f",
+     "share": 0.093,
+     "name": "black"
+    },
+    {
+     "hex": "#fcf9ea",
+     "share": 0.069,
+     "name": "light gold"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.386,
+   "saturation": 0.36,
+   "contrast": 0.423,
+   "warm": 0.452,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#271f1e",
+     "share": 0.322,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a2a09e",
+     "share": 0.168,
+     "name": "grey"
+    },
+    {
+     "hex": "#925f0c",
+     "share": 0.157,
+     "name": "brown"
+    },
+    {
+     "hex": "#6b6967",
+     "share": 0.105,
+     "name": "grey"
+    },
+    {
+     "hex": "#83091a",
+     "share": 0.07,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fbf9f7",
+     "share": 0.06,
+     "name": "light orange"
+    },
+    {
+     "hex": "#623c0d",
+     "share": 0.02,
+     "name": "brown"
+    },
+    {
+     "hex": "#e5d6c4",
+     "share": 0.017,
+     "name": "light orange"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.519,
+   "saturation": 0.662,
+   "contrast": 0.669,
+   "warm": 0.671,
+   "cool": 0.247,
+   "palette": [
+    {
+     "hex": "#ce771a",
+     "share": 0.159,
+     "name": "orange"
+    },
+    {
+     "hex": "#f9dd7d",
+     "share": 0.089,
+     "name": "gold"
+    },
+    {
+     "hex": "#f5f6f5",
+     "share": 0.073,
+     "name": "white"
+    },
+    {
+     "hex": "#9e1a09",
+     "share": 0.066,
+     "name": "red"
+    },
+    {
+     "hex": "#f7bb1b",
+     "share": 0.062,
+     "name": "orange"
+    },
+    {
+     "hex": "#362e20",
+     "share": 0.046,
+     "name": "brown"
+    },
+    {
+     "hex": "#16110e",
+     "share": 0.041,
+     "name": "black"
+    },
+    {
+     "hex": "#aacef4",
+     "share": 0.032,
+     "name": "light blue"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.535,
+   "saturation": 0.721,
+   "contrast": 0.776,
+   "warm": 0.912,
+   "cool": 0.051,
+   "palette": [
+    {
+     "hex": "#e7b92a",
+     "share": 0.332,
+     "name": "gold"
+    },
+    {
+     "hex": "#5d160c",
+     "share": 0.199,
+     "name": "dark red"
+    },
+    {
+     "hex": "#c26c1e",
+     "share": 0.099,
+     "name": "orange"
+    },
+    {
+     "hex": "#923615",
+     "share": 0.083,
+     "name": "brown"
+    },
+    {
+     "hex": "#f7f4f8",
+     "share": 0.043,
+     "name": "light purple"
+    },
+    {
+     "hex": "#f3da79",
+     "share": 0.043,
+     "name": "gold"
+    },
+    {
+     "hex": "#fdf33a",
+     "share": 0.042,
+     "name": "gold"
+    },
+    {
+     "hex": "#383329",
+     "share": 0.018,
+     "name": "brown"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 27 Nov 2026 (first reading) and 29 Nov 2026 (finished), one reader: from the run's 37 unit sheets and 10 motion sheets (every one opened), the ten skeletons drawn with Spine's own 4.1 runtime, the game's rules and paytable pages, the shipped skeleton files and 22 real screens of the demo in play (intro, base game, a diamond collected, the jackpot round to a MINI award, the paytable).",
+  "summary": "A classic three-reel stepper rebuilt as a jeweller's treasure machine: one gold cabinet with a chained chest on top, red sevens and blue bars on chrome drums, and a five-colour ladder of gem jackpots, all on a dark red backdrop of drifting coins with no place or character at all.",
+  "style": "Glossy casino-classic illustration with a 3D look. Everything is an object: extruded gold lettering, faceted gems, a rounded riveted cabinet, a domed chest. There is no character, creature or landscape; the theme is carried by materials (gold, ruby, cut diamond) and by marquee motifs (bulbs, neon, flames).",
+  "rendering": "Smooth gradient painting over 3D-rendered forms, with hard clean silhouettes and no line outlines. Coins and tumbling diamonds are true 3D renders shipped as frame sequences; flames and explosion shards are flat cartoon shapes; every glow is a separate soft picture on black.",
+  "colour": "Warm and dark with a strict code. Measured over the game's art: black-brown #16100c 22%, brown #453a2f 13%, grey #8e8880 8%, gold-brown #7e500e 6%, near-white #faf9f1 5%, dark red #641108 4%, light gold #f8e89c 4%; the greys and whites are the chrome drums and the grey light pages. Gold (#f3cc45, #cf8a2c) is the frame of everything, dark red (#83071a, #5a0702, #3d0706) is every ground and panel. Rank is told by hue: bars blue (#365c8b, #acd1f6), sevens red (#ab151c), and the same five colours order the jackpots (MINI blue, MINOR green, MAJOR magenta-purple, MEGA orange, MAX red) and reappear on the multipliers (2x blue, 3x green, 5x orange) and the win glows (BIG blue, HUGE green, MEGA red, DIAMOND magenta). The collectable diamond is the only cool, many-hued object (#5081d7, #9646c5, #f082f9).",
+  "lighting": "Objects are top-left lit with a bright yellow upper edge and an orange-brown lower edge on all gold. Light itself is a layer: each atlas has an alpha page of solid parts and a JPEG page of glows, neon outlines, sweeps and bursts added on top. The background's lights are grey and tinted in the rig; the win and jackpot lights are pre-coloured per tier.",
+  "ambience": "Old Vegas after dark, made rich: a lit sign, a gold machine, money in the air. Calm and dim between spins (the backdrop stays low: brightness 0.27 measured on the intro's backdrop painting), then neon, bulbs and coin heaps for a win.",
+  "shapes": "Rounded and heavy: pill-shaped plaques and bars, a barrel-fronted cabinet, a domed chest lid, round medallions, thick extruded letters. The sharp shapes are kept for value: gem facets, flames, star glints.",
+  "materials": "Polished yellow gold with rivets, beading and scrollwork; black lacquer plaques; ruby glass (sevens, wild lozenge); blue cut glass (bars); cut gemstones in six colours; chrome (the reel drums, the word sweeps); neon tube and marquee bulbs; flat cartoon fire; smoke and bokeh.",
+  "typography": "Display lettering is drawn, not typed: heavy extruded capitals with a two-tone face and a gold lower edge for WILD, BAR, the jackpot tiers, JACKPOT and the win titles, and a gold bitmap digit font with a brushed band for amounts. Live text uses Poppins (Medium, ExtraBold, Black) and Roboto Condensed Bold; the bottom bar and wrapper use Open Sans and Quicksand. Messages under the reels are gold Poppins capitals on a black pill.",
+  "motion": "Ten Spine rigs, all drawn for this report with Spine's own 4.1 runtime (nine 4.1.24 binaries and the button as JSON exported for 4.1 from 4.2.40): 235 animations, 226 of which show something at five sampled moments. The backdrop breathes in a 13.33 s loop under a rain of tumbling coins; the cabinet runs dotted lights down its pillars on a spin and along its rails on a win, lights a reel window with a sweep, and lights each jackpot plaque's neon in its colour. Each jackpot medallion has seven animations per tier (anticipate, land, nudge from above or below with a cone of its colour, collect to either side in a burst of gems, win). The chest has seven still fill states that grow, a collect flash per step, a heave that does not open it (win-fake) and an opening with blue-white beams. Win banners come in five levels and jackpot banners in five, each opened by a white flash that fills the screen and held in a breathing loop; paylines draw from left to right and light their three cells in turn. Organic motion is frame art inside the rigs (a 30-frame coin turn, 22-frame fire on the seven, a 22-frame shimmer on the bar, a 31-frame sparkle trail split over two pages, a 16-frame bulb trail), measured as 39 sequences of 384 frames.",
+  "variants": "One design, many colours. Five jackpot tiers share one medallion; three bars share one lozenge; three multipliers share one numeral style; every reel symbol has a painted blurred copy; the win tiers swap title, coin heap and glow colour on one rig; the logo comes wide, stacked and portrait. Desktop and mobile have separate atlases by the manifest (only desktop was loaded).",
+  "construction": "A WebGL client (which engine was not checked) on the Playzido platform (the wrapper shows 'Light & Wonder Spark') with nine Spine atlases, each split into a WebP page with alpha for solid parts and JPEG pages of light on black for additive and screen slots, plus three TexturePacker atlases (intro, game elements, controls), two bitmap fonts and loose WebP pictures for the rules page. 37 textures, 820 named parts. 1x1 'placeholder' parts mark where the client puts live values, strips and emitters. The reel is a chrome gradient band with symbol pictures over it; the symbol rig composes every symbol with its 2x, 3x or 5x tag as one of 32 skins. The rigs' headers name a sibling project's folder (jewel-boom-super-drop-art) for four of them (win-messages, reels-gold-pile, win-lines, pop-ups), so they were likely built with or from that project's rigs (inference); the symbol rig names a JewelBoom folder.",
+  "consistency": "Very tight. One gold, one dark red and one black plaque shape are reused for the cabinet, intro cards, pop-up, settings panel and message bar; the bulb-studded rim appears on the logo, the wild, the collector, the cards and the pop-up. The only parts outside the system are the monochrome white-on-black controls, which look like a shared kit (inference from the common_media folder).",
+  "takeaways": [
+   "A game can be all props. With no character and no painted place, the art budget goes into one cabinet, one chest, about ten symbols and a deep layer of light: a realistic scope for a classic-style game of ours.",
+   "Colour as rank, used everywhere: the same blue, green, purple, orange, red ladder orders bars against sevens, the multipliers, the five jackpots and the win titles. Decide such a ladder once per game and apply it to every tiered element.",
+   "Five jackpot symbols from one medallion: ring, inner disc, gem, word and glow as separate layers, recoloured per tier. Any tiered set (jackpots, multipliers, bars) should be built as one layered master.",
+   "Split solid art and light at export: an alpha page for parts, a JPEG page on black for everything additive. It keeps files small and makes every glow a layer an animator can time.",
+   "Blurred reel copies are painted assets, shipped smaller than the sharp ones, and blank stops have their own small picture: both make a stepper reel feel mechanical at almost no cost.",
+   "The chrome drum is one 304x430 gradient: the 'physical machine' feeling comes from a single stretched band and a frame with cut-out windows.",
+   "Frame sequences inside rigs for organic motion (a 30-frame coin turn, 22-frame fire, sparkle trails), rig motion for everything rigid. For AI-made art this is the practical split: generate stills and layers, render short loops for fire and coins.",
+   "Grey, tintable light elements for the backdrop (smoke, rays, dots) against pre-coloured ones for wins: reusable stock for ambience, bespoke colour where the moment matters.",
+   "Make the prop the progress meter: the chest grows through seven fill states as diamonds come in and has a heave that does not open it, so the collection reads on every spin without a bar or counter.",
+   "The feature is always in view: the chained chest and the jackpot ladder sit on the cabinet through every spin, so the base screen already advertises the bonus."
+  ]
+ },
+ "screens": [
+  {
+   "file": "02-main.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "main",
+   "screen": "Base game at rest",
+   "caption": "Base game at rest: the stacked logo at the top left, the chained chest on the cabinet with coin stacks, the MAX 1,000 plaque and the MEGA 200, MAJOR 100, MINOR 50, MINI 25 row, three chrome drums in the gold cabinet showing bars and a 5x tag, the message bar (ANY DIAMOND IN VIEW IS COLLECTED), the red gem heap at the foot, and the white-on-black controls at the right."
+  },
+  {
+   "file": "05-chest.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "feature",
+   "screen": "The chest opens",
+   "caption": "The diamond collected: the chest on the cabinet opens with blue-white beams and gold light, a crown and gems inside, while the message bar shows the line win (4)."
+  },
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro page",
+   "caption": "The intro page on the backdrop of tumbling diamond coins and red bokeh: the JEWEL BOOM XXX logo, three pay plaques (three wilds 500x on line 1, three wilds 250x, three blazing sevens 100x) and four gold-framed cards (3-REEL, 9 LINE STEPPER; WIN MULTIPLIERS ON EVERY REEL; COLLECTING A DIAMOND MAY TRIGGER THE JACKPOT ROUND; 5 FIXED JACKPOTS TO BE WON), PRESS ANYWHERE TO PLAY in white capitals. The Atlantic Digital A mark sits at the lower right."
+  }
+ ]
+}
