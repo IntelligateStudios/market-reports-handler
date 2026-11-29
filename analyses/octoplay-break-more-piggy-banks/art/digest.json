@@ -1,0 +1,651 @@
+{
+ "run": "2026-11-27-1521-octoplay-break-more-piggy-banks",
+ "game": "Break More Piggy Banks",
+ "started": "2026-11-27T15:21:56.722Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 33,
+  "components": 736,
+  "spines": 48,
+  "fonts": 3
+ },
+ "units": [
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 2
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 2
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 6
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 2
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 2
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 3
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 1
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 1
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 3
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 3
+  }
+ ],
+ "measured": {
+  "brightness": 0.494,
+  "saturation": 0.544,
+  "contrast": 0.712,
+  "warm": 0.566,
+  "cool": 0.332,
+  "colourShare": 0.765,
+  "softEdge": 0.066,
+  "highlights": 0.093,
+  "palette": [
+   {
+    "hex": "#dbb3a7",
+    "share": 0.113,
+    "name": "light red"
+   },
+   {
+    "hex": "#18130f",
+    "share": 0.094,
+    "name": "black"
+   },
+   {
+    "hex": "#561c16",
+    "share": 0.09,
+    "name": "dark red"
+   },
+   {
+    "hex": "#f6f3ed",
+    "share": 0.077,
+    "name": "light orange"
+   },
+   {
+    "hex": "#77b1ea",
+    "share": 0.053,
+    "name": "blue"
+   },
+   {
+    "hex": "#33373d",
+    "share": 0.052,
+    "name": "grey"
+   },
+   {
+    "hex": "#7e56b9",
+    "share": 0.029,
+    "name": "purple"
+   },
+   {
+    "hex": "#79e5fc",
+    "share": 0.025,
+    "name": "cyan"
+   }
+  ],
+  "hues": {
+   "red": 0.273,
+   "orange": 0.258,
+   "blue": 0.133,
+   "green": 0.114
+  },
+  "lightFrom": {
+   "top": 102,
+   "top-right": 43,
+   "top-left": 27
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "warm and cool mixed",
+   "high contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Provider interface (shared)": {
+   "brightness": 0.523,
+   "saturation": 0.96,
+   "contrast": 0.738,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#e48305",
+     "share": 0.505,
+     "name": "orange"
+    },
+    {
+     "hex": "#b13a02",
+     "share": 0.169,
+     "name": "brown"
+    },
+    {
+     "hex": "#fbd812",
+     "share": 0.168,
+     "name": "gold"
+    },
+    {
+     "hex": "#7f1002",
+     "share": 0.124,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fcec58",
+     "share": 0.028,
+     "name": "gold"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.485,
+   "saturation": 0.69,
+   "contrast": 0.605,
+   "warm": 0.68,
+   "cool": 0.137,
+   "palette": [
+    {
+     "hex": "#8c6849",
+     "share": 0.242,
+     "name": "orange"
+    },
+    {
+     "hex": "#75bf1d",
+     "share": 0.211,
+     "name": "green"
+    },
+    {
+     "hex": "#c49938",
+     "share": 0.152,
+     "name": "orange"
+    },
+    {
+     "hex": "#d507c6",
+     "share": 0.068,
+     "name": "magenta"
+    },
+    {
+     "hex": "#804517",
+     "share": 0.067,
+     "name": "brown"
+    },
+    {
+     "hex": "#170e0e",
+     "share": 0.034,
+     "name": "black"
+    },
+    {
+     "hex": "#e8c427",
+     "share": 0.023,
+     "name": "gold"
+    },
+    {
+     "hex": "#95e921",
+     "share": 0.017,
+     "name": "green"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.51,
+   "saturation": 0.718,
+   "contrast": 0.613,
+   "warm": 0.615,
+   "cool": 0.244,
+   "palette": [
+    {
+     "hex": "#893509",
+     "share": 0.161,
+     "name": "brown"
+    },
+    {
+     "hex": "#f2c00e",
+     "share": 0.151,
+     "name": "gold"
+    },
+    {
+     "hex": "#fdfcfb",
+     "share": 0.104,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ce8511",
+     "share": 0.085,
+     "name": "orange"
+    },
+    {
+     "hex": "#15060a",
+     "share": 0.044,
+     "name": "black"
+    },
+    {
+     "hex": "#6015b6",
+     "share": 0.043,
+     "name": "purple"
+    },
+    {
+     "hex": "#a928cd",
+     "share": 0.027,
+     "name": "purple"
+    },
+    {
+     "hex": "#49110f",
+     "share": 0.02,
+     "name": "dark red"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.505,
+   "saturation": 0.508,
+   "contrast": 0.93,
+   "warm": 0.996,
+   "cool": 0.001,
+   "palette": [
+    {
+     "hex": "#0c0302",
+     "share": 0.328,
+     "name": "black"
+    },
+    {
+     "hex": "#fdf6c7",
+     "share": 0.309,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f4e385",
+     "share": 0.102,
+     "name": "gold"
+    },
+    {
+     "hex": "#e7bf49",
+     "share": 0.069,
+     "name": "orange"
+    },
+    {
+     "hex": "#510f0e",
+     "share": 0.066,
+     "name": "dark red"
+    },
+    {
+     "hex": "#c48f19",
+     "share": 0.043,
+     "name": "orange"
+    },
+    {
+     "hex": "#a3141a",
+     "share": 0.03,
+     "name": "red"
+    },
+    {
+     "hex": "#694b30",
+     "share": 0.018,
+     "name": "brown"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.432,
+   "saturation": 0.746,
+   "contrast": 0.698,
+   "warm": 0.638,
+   "cool": 0.296,
+   "palette": [
+    {
+     "hex": "#f8d00f",
+     "share": 0.168,
+     "name": "gold"
+    },
+    {
+     "hex": "#4b2a32",
+     "share": 0.131,
+     "name": "dark red"
+    },
+    {
+     "hex": "#976325",
+     "share": 0.102,
+     "name": "brown"
+    },
+    {
+     "hex": "#160a17",
+     "share": 0.076,
+     "name": "black"
+    },
+    {
+     "hex": "#2b0c69",
+     "share": 0.053,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#8e34f2",
+     "share": 0.045,
+     "name": "purple"
+    },
+    {
+     "hex": "#fc0bc0",
+     "share": 0.042,
+     "name": "magenta"
+    },
+    {
+     "hex": "#0dc1fa",
+     "share": 0.042,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.471,
+   "saturation": 0.506,
+   "contrast": 0.777,
+   "warm": 0.483,
+   "cool": 0.427,
+   "palette": [
+    {
+     "hex": "#321813",
+     "share": 0.192,
+     "name": "dark red"
+    },
+    {
+     "hex": "#d7bdb6",
+     "share": 0.131,
+     "name": "light red"
+    },
+    {
+     "hex": "#7f2a21",
+     "share": 0.078,
+     "name": "red"
+    },
+    {
+     "hex": "#76b2e9",
+     "share": 0.076,
+     "name": "blue"
+    },
+    {
+     "hex": "#cf863e",
+     "share": 0.073,
+     "name": "orange"
+    },
+    {
+     "hex": "#333b3a",
+     "share": 0.072,
+     "name": "grey"
+    },
+    {
+     "hex": "#eeeae6",
+     "share": 0.052,
+     "name": "light orange"
+    },
+    {
+     "hex": "#74e6fc",
+     "share": 0.036,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.689,
+   "saturation": 0.366,
+   "contrast": 0.257,
+   "warm": 0.9,
+   "cool": 0.025,
+   "palette": [
+    {
+     "hex": "#dfaca3",
+     "share": 0.715,
+     "name": "light red"
+    },
+    {
+     "hex": "#b6774a",
+     "share": 0.127,
+     "name": "orange"
+    },
+    {
+     "hex": "#2afe01",
+     "share": 0.051,
+     "name": "green"
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.05,
+     "name": "light green"
+    },
+    {
+     "hex": "#703d0f",
+     "share": 0.029,
+     "name": "brown"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.358,
+   "saturation": 0.486,
+   "contrast": 0.59,
+   "warm": 0.746,
+   "cool": 0.199,
+   "palette": [
+    {
+     "hex": "#2a1f27",
+     "share": 0.313,
+     "name": "dark magenta"
+    },
+    {
+     "hex": "#7e2620",
+     "share": 0.198,
+     "name": "red"
+    },
+    {
+     "hex": "#d28f6b",
+     "share": 0.131,
+     "name": "orange"
+    },
+    {
+     "hex": "#734e4a",
+     "share": 0.102,
+     "name": "red"
+    },
+    {
+     "hex": "#b7543f",
+     "share": 0.077,
+     "name": "red"
+    },
+    {
+     "hex": "#f8fbfd",
+     "share": 0.047,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#e5b31c",
+     "share": 0.032,
+     "name": "gold"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.501,
+   "saturation": 0.701,
+   "contrast": 0.695,
+   "warm": 0.753,
+   "cool": 0.205,
+   "palette": [
+    {
+     "hex": "#e8b315",
+     "share": 0.133,
+     "name": "orange"
+    },
+    {
+     "hex": "#713613",
+     "share": 0.132,
+     "name": "brown"
+    },
+    {
+     "hex": "#f3dc58",
+     "share": 0.081,
+     "name": "gold"
+    },
+    {
+     "hex": "#6c48e3",
+     "share": 0.049,
+     "name": "blue"
+    },
+    {
+     "hex": "#0e0806",
+     "share": 0.043,
+     "name": "black"
+    },
+    {
+     "hex": "#fbf2e9",
+     "share": 0.032,
+     "name": "light orange"
+    },
+    {
+     "hex": "#63c209",
+     "share": 0.027,
+     "name": "green"
+    },
+    {
+     "hex": "#ad12cb",
+     "share": 0.024,
+     "name": "magenta"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.781,
+   "saturation": 0.263,
+   "contrast": 0.227,
+   "warm": 0.069,
+   "cool": 0.329,
+   "palette": [
+    {
+     "hex": "#fffeff",
+     "share": 0.545,
+     "name": "light purple"
+    },
+    {
+     "hex": "#cbbcf7",
+     "share": 0.119,
+     "name": "light purple"
+    },
+    {
+     "hex": "#844eb8",
+     "share": 0.118,
+     "name": "purple"
+    },
+    {
+     "hex": "#1f7ec9",
+     "share": 0.064,
+     "name": "blue"
+    },
+    {
+     "hex": "#c91fbc",
+     "share": 0.062,
+     "name": "magenta"
+    },
+    {
+     "hex": "#63acf2",
+     "share": 0.038,
+     "name": "blue"
+    },
+    {
+     "hex": "#f480e5",
+     "share": 0.025,
+     "name": "magenta"
+    },
+    {
+     "hex": "#f14be0",
+     "share": 0.018,
+     "name": "magenta"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, 27 Nov 2026, from the run's contact sheets (every unit outside the provider's shared interface opened), the game's own files (skeleton and font descriptors, rules text) and real screens of the capture and of played free-play sessions of the same link on 27 Nov 2026. One reader wrote all units; there were no sub-reviewers. Frame sequences were seen as the frames each sheet shows. No skeleton frame was drawn: the rigs are Spine 4.2.43 (one is 4.1.24).",
+  "summary": "A rich pig's country estate in lavender, pink and gold: a rose-marble reel board in a thin gold frame on a garden path, five smiling piggy banks above the reels waiting to crack, five quilted jackpot plates at the left, and a red velvet salon kept for the top-hatted Collector and the Hold & Win.",
+  "style": "Bright 3D-look cartoon in the manner of a family animation film. One caricature pig in a tailcoat and top hat owns the game; around him everything is a polished, plump, toy-like object. One motif brands everything: the pig's snout, on the royals, the coin's back, the frame's crest, the cushions, the cane and the statues.",
+  "rendering": "Smooth airbrushed volumes with hard cut edges for every object (soft edge: backdrops 0.013, reel board 0.055, Wild 0.057, piggy banks 0.068, jackpot plates 0.072, high symbols 0.094, the Collector 0.113), quilted leaf-pattern fills inside letters, plates and counters, and soft white light for every effect (bursts 0.886, glows 0.949). Lettering is flat two-tone with a thick outline.",
+  "colour": "Lavender purple, rose pink and grass green as the ground, gold as the money, and saturated enamel colours for whatever must be told apart. Measured over the art files: pale rose #dbb3a7 11% (the board and the path), near-black #18130f 9%, dark red #561c16 9% (the salon), near-white #f6f3ed 8% (effect sprites and haze), sky blue #77b1ea 5%, grey #33373d 5%, purple #7e56b9 3%, cyan #79e5fc 2%. The board is light (rose #dfaca3, brightness 0.69) under dark, saturated symbols. One five-colour scale (gold, red, green, violet, magenta) ranks the jackpot plates and rings the Jackpot Coins; the royals use a similar set. Money is purple here: banknotes, hat band and lavender share it.",
+  "lighting": "High afternoon sun in the garden, from the upper right, with pink-lit clouds and a pale bloom where the board sits; objects are lit from the top or upper right with warm core shadows and white glints. The salon reverses it: a dark red room lit from its tall glass doors, with yellow shafts across the floor.",
+  "ambience": "Carefree old money with a wink: a country house, a gramophone, cocktails with diamonds for ice, and piggy banks that keep smiling while they crack. Day in the garden for the base game; the plush salon for the intro and the Hold & Win.",
+  "shapes": "Round and fat throughout: piggy banks, coins, snouts, the shell sofa, the hills, inflated letters. The counter-shapes are the shield-like jackpot plates and the arched doors. Frames are thin with Art Nouveau scrolls at the corners and a snout crest on the top rail.",
+  "materials": "Polished gold, glazed ceramic, cut glass and gems, quilted satin, velvet, leather, wool cloth, brass, weathered stone, marble, lavender and grass.",
+  "typography": "Four voices. The logo: fat cartoon capitals, one colour per word (magenta, black, green) on a gold-framed wooden board. Jackpot names: black slab capitals with a gold rim. Feature captions and WILD: rounded yellow capitals with a dark violet outline. Win tiers: flared two-tone capitals in blue, magenta and yellow. Numbers are the provider's bitmap fonts: Ultra, black with a gold rim on coins, plates and win amounts and cream with a wine outline; and Korolev Blaze, cream with a gold edge. The low symbols are quilted inflated letters with a snout. Small interface text is the shell's Poppins (Regular, SemiBold, Bold).",
+  "motion": "All rigged motion is Spine: 48 skeletons in one bundle file, 47 in version 4.2.43 and one (Foregrounds) in 4.1.24. The largest are the Collector (144 bones, with loops named for the intro, the reel, the collect and each win tier), the intro's hall of doors (100), the backdrop effects (48, with a 50 s airship loop), the piggy bank (40 bones and 18 skins) and the big-win and total-win scenes (38 each). Beside them 21 frame sequences (442 frames): 172 frames of white glints that run over symbols and frames, 90 of a banknote and two diamonds turning, 83 of white bursts and reel anticipation, 67 of birds, a butterfly and sparkle on the mansion, 30 of the snout coin turning. Seen in play: reels of quilted letters and framed objects on the rose board; Golden Coins landing on edge and turning to show a number, then throwing a large turning snout coin up at the piggy bank over their reel; Wild money bags in stacks with gold win lines; the middle piggy bank flashing white and changing from blue with x2 to pink with x3. At spin 80 a bank burst in a yellow flash and left a heap of coins and diamonds; BONUS GAME came up over a shrunken board; the Collector stepped in front of the reels fanning purple banknotes and threw them up, the garden changed to the salon, and the Hold & Win ran with him reel-high on reel 1, pink lozenges in the empty cells, coins landing and sending snout coins up, a three-window SPINS counter lighting red, and his sum growing at his feet. The total (19.00) left him for the middle of the board and BIG WIN followed, with the Collector raising a glass in an arched gold window. No skeleton frame is shown in this report, because the project's renderer is written for Spine 3.7.",
+  "variants": "Two scenes: the garden as one tall picture, the salon as a left part with a patch for the right side; rigs carry skins normal and special. Each piggy bank exists in 18 paintings (six stages of cracking in three looks: gold, blue-violet for x2, pink for x3) with six shards per look. One character, with spare parts for a big-win pose and two pairs of glasses. Five jackpot plates from one shape in five colours, in two sizes; four Jackpot Coin faces from one coin. Landscape and portrait cuts for logo, counter, lettering and positions (only landscape at 1280x720 was captured).",
+  "construction": "Two packed 4096 px atlas pages hold 658 sprites, 442 of them animation frames, with five localised lettering files (en-GB), three loose textures and one skeleton bundle. The garden backdrop is a single 2750x2510 painting that covers landscape and portrait; the salon is 1375x2510 plus a 677x958 patch. The Collector and the high symbols are layered cut-outs on bones; coins are face, back and edge pictures flipped by a rig; the piggy bank is repainted per stage and broken into pre-cut shards. Every glint and burst is a white sprite or sequence tinted in the game. Paytable pictures, the one-line logo, the numeral fonts and the interface come from the provider's shared services.",
+  "consistency": "High. Gold scrollwork, the snout motif, the quilted fill and the same top-lit airbrushed finish run from the backdrop to the counter. Seams: the win-tier lettering and the yellow captions are flatter and more generic than the painted world; the white birds are plain silhouettes; and the Collector is drawn with more grit (cigar, heavy jaw, half-closed eyes) than the toy-like piggy banks beside him.",
+  "takeaways": [
+   "Put the mechanic on screen as an object with a face. Five piggy banks over five reels say, without a word, which reel is close and what a coin does; the multiplier is not a number on a meter but a change of the bank's whole look (gold, blue with sunglasses for x2, pink for x3).",
+   "Paint anticipation, not only results. One piggy bank is painted 18 times (six stages of cracks in three looks) although, as the rules state, the cracks do not change the odds. It is the kind of work image generation does well: one object, many controlled states.",
+   "A pale board is possible, twice. This game's rose marble (#dfaca3) and its sibling's cream both carry dark, saturated symbols cleanly and set the series apart from dark-cabinet slots. High symbols bring their own coloured tile; low symbols float.",
+   "Give each high symbol a ground that contrasts with its object (blue glass on purple, gold on blue, purple on green, gold on orange) and let the object break the frame: four symbols read at a glance from one frame design.",
+   "Theme the royals with one detail. A snout worked into 10, J, Q, K and A, plus an 18-frame white glint each, makes the cheapest symbols belong to the game.",
+   "One character can carry a game if he is built once at reel height: the Collector's 144-bone rig is the full-reel symbol, the intro figure and, by its animation names, the big-win presenter.",
+   "One tall backdrop instead of two: the garden is a single 2750x2510 painting, so landscape and portrait are crops of the same picture.",
+   "A sequel can keep the skeleton and change the skin. Against Break The Diamond Piggy (run 2026-11-27-0958): 535 of this game's 658 atlas sprite names are also in that game's atlas and 42 of its 48 skeleton names in its bundle; the royals and the piggy-bank drawings are reused (the banks recoloured blue and pink for x2 and x3), as are, by name, the coin, the particles and the win titles. New here: the place (estate instead of cruise ship), the palette (lavender and rose instead of white and pool blue), one character instead of two, the high symbols, the Wild, the jackpot plates and the reel frame. Dropped: the unlock ladder and the second bonus (48 skeletons against 64, 5 lettering files against 13)."
+  ]
+ },
+ "screens": [
+  {
+   "file": "04-main.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "main",
+   "screen": "Base game at rest",
+   "caption": "Base game at rest: 5x3 reels on a rose-marble board in a thin gold frame with a snout crest, five piggy banks above the reels (the middle one blue with x2), the five jackpot plates at the left, on the path of the lavender garden between trumpet statues."
+  },
+  {
+   "file": "05-base-01-coins-on-edge.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Golden Coins landing on edge",
+   "caption": "Two Golden Coins stand edge-on, the snout on their back, beside a stack of three Wild money bags; the middle piggy bank is now pink with x3."
+  },
+  {
+   "file": "12-bonus-01-bank-breaks.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "feature",
+   "screen": "A piggy bank breaks",
+   "caption": "The piggy bank over reel 1 has burst in a yellow-white flash: a heap of coins and blue diamonds sits in its place and the screen blooms."
+  },
+  {
+   "file": "00-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro screen",
+   "caption": "Intro: the Collector, a pig in a tailcoat and top hat with a cigar and a pig-headed cane, stands in the middle door of the red salon between the five jackpot plates and blue, pink and gold piggy banks marked x2 and x3; the logo above and the shell's START button."
+  }
+ ]
+}

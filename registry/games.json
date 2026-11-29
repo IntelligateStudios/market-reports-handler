@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T11:20:56Z",
+ "updated": "2026-11-29T11:34:59Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -4181,7 +4181,11 @@
    "providerKey": "octoplay",
    "type": "slot",
    "aliases": [],
-   "demo": null,
+   "demo": {
+    "url": "https://slotslaunch.com/octoplay/break-more-piggy-banks",
+    "from": "set by hand",
+    "at": "2026-11-29T11:34:59Z"
+   },
    "appearances": [
     {
      "report": "2026-11-25-eilers-fantini-us-online-game-performance-july",
@@ -4205,12 +4209,22 @@
      "page": 46
     }
    ],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-27-1521-octoplay-break-more-piggy-banks"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "running",
-     "started": "2026-11-27T15:17:36Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-27-1521-octoplay-break-more-piggy-banks",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/PG6nMTbRZe2uGWDmeAi5KS",
+     "completed": "2026-11-29T11:34:59Z",
+     "commit": "463a801",
+     "started": "2026-11-27T15:17:36Z"
     }
    },
    "added": "2026-11-25T16:50:31Z"
