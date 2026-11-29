@@ -28,7 +28,7 @@ The skill `.claude/skills/handle-market-report/SKILL.md` is the procedure. `docu
 | `documents/` | `method.md`, `art-report.md`, `next-steps.md`, `background-recommendations.md` with `background-data.json`. |
 | `boards/<YYYY-MM-DD>-<slug>/board.json` | A Miro board's games, typed in (see Boards). |
 | `work-scripts/` | Earlier sessions' and analysts' scratch scripts, kept for reference (its README). |
-| `site/index.html` | The summary report, generated. Pages: Summary, Reports (one per report), Games (one per game), Art of the leaders, Next steps in art, Backgrounds, Method. |
+| `site/index.html` | The summary report, generated. Pages: Summary, Reports (one per report), Games (one per game), Art of the leaders, Next steps in art, Backgrounds, Selected backgrounds, Method. |
 | `records/` | Dated records: what was asked, what was decided, how it was checked. |
 | `tools/`, `tests/` | The tools below and their tests. |
 
@@ -51,6 +51,7 @@ Python 3 with pdfplumber and Pillow; `pdftotext` and `pdftoppm` (poppler) when p
 | `tools/ledger.py board <board id> [--dry-run]` | Joins a Miro board's games (`boards/<id>/board.json`) to the ledger as picks. |
 | `tools/close_game.sh <game id> <run id> <report address> <public game page> "<Title (Provider)>"` | Closes an analysed game: secrets grep, Games-AI-art README row, commit and push there, ledger `set demo` and `complete`, summary build, tests. `COMMIT_TRAILER` adds attribution lines. |
 | `tools/background_thumbs.py [--art ../Games-AI-art]` | Small pictures of each game's background and reel background (the art file, or a cut from the screen) into `documents/backgrounds/`, for the Backgrounds table. |
+| `tools/selected_backgrounds.py [--slotcatalog-html <saved page>]` | The Selected backgrounds page (`documents/selected-backgrounds.md`) from `documents/selected-backgrounds.json`: each selected game's screens and background pictures, and its SlotCatalog screenshot. |
 | `tools/keep_work_scripts.py <scratch folder>` | Copies a session's scratch scripts into `work-scripts/` (new or changed only); stops on a session-key value. Run it before a session ends. |
 | `node tools/find_demo.js "<slotslaunch page>" [ms] [screenshot]` | Presses Free Play on a Slotslaunch page and prints the frames: the provider's frame is the demo link. |
 | `tools/ledger.py seed` | Takes in what the sibling repositories hold (run once, on 25 Nov 2026; safe to run again). |

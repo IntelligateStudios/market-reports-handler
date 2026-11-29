@@ -20,10 +20,10 @@ You are called again and again, often in a fresh container, sometimes after a re
 | `reports/<id>/` | Each market report: the PDF, page text and pictures, `rankings.json` as printed. |
 | `boards/<id>/board.json` | Each Miro board's games, typed in. |
 | `analyses/<game id>/art/` | A finished art run's digest. The run itself is in Games-AI-art `runs/<run id>/`. |
-| `documents/` | `art-report.md`, `next-steps.md`, `background-recommendations.md` (+ `background-data.json` and the pictures in `backgrounds/`), `method.md`. |
+| `documents/` | `art-report.md`, `next-steps.md`, `background-recommendations.md` (+ `background-data.json` and the pictures in `backgrounds/`), `selected-backgrounds.md` (+ `.json` and `selected-backgrounds/`), `method.md`. |
 | `site/index.html` | The summary report, built by `tools/build_site.py` and published at the address in README. |
 | `records/` | Dated records: what was asked in Roei's words, what was decided, how it was checked. |
-| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`. |
+| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`, `selected_backgrounds.py`. |
 | `work-scripts/` | The scratch scripts of earlier sessions and analysts, kept for reference; not tools. |
 
 ## Rules
@@ -49,6 +49,7 @@ You are called again and again, often in a fresh container, sometimes after a re
 - 25 Nov 2026: the handler itself, "take the 20 leading games … for each game that we haven't run our analysis yet … running our game-ai-art (our art project) on that game" (`records/2026-11-25-origin.md`).
 - 27 Nov 2026: board games before report games, "Enough with games from report for now, let's do the miro board games"; the board is done except what is blocked.
 - 29 Nov 2026: "Do Vortex" (the board's "Voltage Blitz"); then "Complete all what you can": every game that can still be analysed, one at a time, then the three documents rewritten over every analysed game. The order is in `records/2026-11-27-miro-board-games.md`.
+- 29 Nov 2026: a "Selected backgrounds" page of eleven games he named (relayed by another session; Roei here: "Yes"; `records/2026-11-29-selected-backgrounds.md`).
 - 29 Nov 2026: "Do all researches data and analysis and the artifact (htmls) and the ledger it self and everything else done here saved on our git? (Its ok to save videos or images on Google Drive and link to them)"; then "include professional Claude Md on the git and our skills so any future agent would find its way".
 
 ## Related repositories

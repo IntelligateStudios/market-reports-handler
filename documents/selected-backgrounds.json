@@ -1,0 +1,18 @@
+{
+ "title": "Selected backgrounds",
+ "asked": "Roei, 29 Nov 2026, relayed by another session and confirmed here (\"Yes\"); records/2026-11-29-selected-backgrounds.md",
+ "slotcatalogPage": "https://claude.ai/artifact/UgpY8krKnPP3Uf7YLE8DtX",
+ "games": [
+  {"asked": "Cash Eruption", "id": "igt-cash-eruption", "slotcatalog": {"row": 1, "url": "https://slotcatalog.com/en/slots/Cash-Eruption", "as": "Cash Eruption (IGT)"}},
+  {"asked": "Fire and Roses Gold Blitz", "id": "gamesglobal-fire-and-roses-gold-blitz-fortune-tower", "slotcatalog": {"row": 2, "url": "https://slotcatalog.com/en/slots/fire-and-roses-gold-blitz-fortune-tower", "as": "Fire and Roses Gold Blitz Fortune Tower (Triple Edge Studios)"}},
+  {"asked": "Coin Collect Piggy Patrons", "id": "gamesglobal-coin-collect-piggy-patrons", "slotcatalog": {"row": 3, "url": "https://slotcatalog.com/en/slots/coin-collect-piggy-patrons", "as": "Coin Collect: Piggy Patrons (All For One Studios)"}},
+  {"asked": "Seven's Fire Blitz Power", "id": "whitehat-7s-fire-blitz-power-force-5", "slotcatalog": null, "slotcatalogNote": "Not on SlotCatalog."},
+  {"asked": "The Junies Quest for Treasure", "id": "whitehat-the-goonies-quest-for-treasure-2", "art": {"game": "main-background/bg_main", "reels": "reel-board/app_back"}, "slotcatalog": {"row": 5, "url": "https://slotcatalog.com/en/slots/the-goonies-quest-for-treasure-2", "as": "The Goonies Quest for Treasure 2 (Blueprint)"}},
+  {"asked": "Gold Blitz Express", "id": "gamesglobal-gold-blitz-express", "slotcatalog": {"row": 6, "url": "https://slotcatalog.com/en/slots/gold-blitz-express", "as": "Gold Blitz Express (Fortune Factory Studios)"}},
+  {"asked": "Seven's Fire Blitz Hot Stepper", "id": "whitehat-7s-fire-blitz-hotstepper-2", "slotcatalog": null, "slotcatalogNote": "Not on SlotCatalog."},
+  {"asked": "Capital Gains", "id": "ags-capital-gains", "slotcatalog": {"row": 8, "url": "https://slotcatalog.com/en/slots/Capital-Gains", "as": "Capital Gains (AGS)"}},
+  {"asked": "Twelve Masks of Fire Drum", "id": "gamesglobal-12-masks-of-fire-drum-frenzy", "slotcatalog": {"row": 9, "url": "https://slotcatalog.com/en/slots/12-masks-of-fire-drums", "as": "12 Masks of Fire Drums (Gameburger Studios)", "other": "another game: SlotCatalog does not list Drum Frenzy"}},
+  {"asked": "Money Stacks", "id": "ags-money-stacks", "art": {"game": "anim_bg_land_0-1x/bg_land-000", "reels": "scene_MatrixBackground_0-1x/MatrixBackground-reel_backing_land"}, "slotcatalog": null, "slotcatalogNote": "SlotCatalog's Money Stacks is Pragmatic Play's, a different game: left out."},
+  {"asked": "Voltage Split Rapid", "id": null, "name": "Voltage Blitz Rapid", "provider": "Koala Games", "note": "Not analysed and not in the ledger; its sibling [Voltage Blitz Vortex](#game-koala-voltage-blitz) is analysed, and 1,287 of Vortex's 1,594 pictures are byte-identical in Rapid (Games-AI-art run 2026-11-29-1039).", "slotcatalog": {"row": 11, "url": "https://slotcatalog.com/en/slots/voltage-blitz-rapid", "as": "Voltage Blitz Rapid (Koala Games)"}}
+ ]
+}

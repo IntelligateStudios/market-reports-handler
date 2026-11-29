@@ -8,7 +8,8 @@ Writes: site/index.html, self-contained (the pictures are inside it), and site/s
 
 Pages, each at its own plain #address: summary, reports, report-<id>, games, game-<id>, art-report,
 next-steps, backgrounds (when documents/background-recommendations.md exists, with the pictures of
-documents/backgrounds/ that it names), method. Every figure on a page is either copied from a report (with its page), measured by
+documents/backgrounds/ that it names), selected-backgrounds (when documents/selected-backgrounds.md
+exists), method. Every figure on a page is either copied from a report (with its page), measured by
 Games-AI-art from pixels, or a reading; the page says which.
 
 Usage: python3 -I tools/build_site.py
@@ -393,6 +394,11 @@ def page_backgrounds():
     return "Backgrounds", '<div class="doc">' + markdown((DOCS / "background-recommendations.md").read_text()) + "</div>"
 
 
+def page_selected():
+    """The backgrounds of the games Roei selected (documents/selected-backgrounds.md, by tools/selected_backgrounds.py)."""
+    return "Selected backgrounds", '<div class="doc">' + markdown((DOCS / "selected-backgrounds.md").read_text()) + "</div>"
+
+
 def page_method():
     return "Method", markdown((ROOT / "documents" / "method.md").read_text())
 
@@ -412,6 +418,8 @@ def main():
     pages += [("art-report", *page_art_report(games, digests, leaders), "nav"), ("next-steps", *page_next_steps(games, digests, leaders), "nav")]
     if (DOCS / "background-recommendations.md").exists():
         pages.append(("backgrounds", *page_backgrounds(), "nav"))
+    if (DOCS / "selected-backgrounds.md").exists():
+        pages.append(("selected-backgrounds", *page_selected(), "nav"))
     pages.append(("method", *page_method(), "nav"))
 
     built = datetime.datetime.now(datetime.timezone.utc)
