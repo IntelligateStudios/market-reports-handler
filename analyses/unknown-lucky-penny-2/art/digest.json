@@ -1,0 +1,603 @@
+{
+ "run": "2026-11-28-2047-3oaks-lucky-penny-2",
+ "game": "Lucky Penny 2",
+ "started": "2026-11-28T20:47:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 80,
+  "components": 1074,
+  "spines": 33,
+  "fonts": 3
+ },
+ "units": [
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 6
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 11
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 3
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 2
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 2
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 14
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 14
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 6
+  },
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 1
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 1
+  }
+ ],
+ "measured": {
+  "brightness": 0.244,
+  "saturation": 0.69,
+  "contrast": 0.475,
+  "warm": 0.511,
+  "cool": 0.415,
+  "colourShare": 0.629,
+  "softEdge": 0.049,
+  "highlights": 0.03,
+  "palette": [
+   {
+    "hex": "#0c080e",
+    "share": 0.398,
+    "name": "black"
+   },
+   {
+    "hex": "#26126f",
+    "share": 0.121,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#f9c611",
+    "share": 0.072,
+    "name": "gold"
+   },
+   {
+    "hex": "#343124",
+    "share": 0.057,
+    "name": "brown"
+   },
+   {
+    "hex": "#4b33b5",
+    "share": 0.045,
+    "name": "blue"
+   },
+   {
+    "hex": "#577aef",
+    "share": 0.036,
+    "name": "blue"
+   },
+   {
+    "hex": "#e67f15",
+    "share": 0.033,
+    "name": "orange"
+   },
+   {
+    "hex": "#283192",
+    "share": 0.02,
+    "name": "blue"
+   }
+  ],
+  "hues": {
+   "blue": 0.283,
+   "orange": 0.275,
+   "purple": 0.206,
+   "yellow": 0.11
+  },
+  "lightFrom": {
+   "top": 95,
+   "bottom-left": 90,
+   "top-right": 63
+  },
+  "words": [
+   "dark",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast",
+   "hard-edged"
+  ]
+ },
+ "byComponent": {
+  "Backgrounds and environment": {
+   "brightness": 0.22,
+   "saturation": 0.737,
+   "contrast": 0.559,
+   "warm": 0.268,
+   "cool": 0.68,
+   "palette": [
+    {
+     "hex": "#141023",
+     "share": 0.397,
+     "name": "black"
+    },
+    {
+     "hex": "#300b78",
+     "share": 0.171,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#4930b2",
+     "share": 0.12,
+     "name": "blue"
+    },
+    {
+     "hex": "#597bef",
+     "share": 0.072,
+     "name": "blue"
+    },
+    {
+     "hex": "#9e5713",
+     "share": 0.064,
+     "name": "brown"
+    },
+    {
+     "hex": "#fcb608",
+     "share": 0.043,
+     "name": "orange"
+    },
+    {
+     "hex": "#e57a0c",
+     "share": 0.026,
+     "name": "orange"
+    },
+    {
+     "hex": "#8048c4",
+     "share": 0.021,
+     "name": "purple"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.342,
+   "saturation": 0.717,
+   "contrast": 0.537,
+   "warm": 0.651,
+   "cool": 0.247,
+   "palette": [
+    {
+     "hex": "#050603",
+     "share": 0.238,
+     "name": "black"
+    },
+    {
+     "hex": "#f7cf18",
+     "share": 0.136,
+     "name": "gold"
+    },
+    {
+     "hex": "#102c7a",
+     "share": 0.113,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#db9a0c",
+     "share": 0.079,
+     "name": "orange"
+    },
+    {
+     "hex": "#1a3f28",
+     "share": 0.059,
+     "name": "dark green"
+    },
+    {
+     "hex": "#7e1305",
+     "share": 0.041,
+     "name": "dark red"
+    },
+    {
+     "hex": "#d11d09",
+     "share": 0.036,
+     "name": "red"
+    },
+    {
+     "hex": "#25a519",
+     "share": 0.019,
+     "name": "green"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.333,
+   "saturation": 0.707,
+   "contrast": 0.537,
+   "warm": 0.816,
+   "cool": 0.149,
+   "palette": [
+    {
+     "hex": "#0b0602",
+     "share": 0.326,
+     "name": "black"
+    },
+    {
+     "hex": "#fde020",
+     "share": 0.105,
+     "name": "gold"
+    },
+    {
+     "hex": "#ed8e1a",
+     "share": 0.075,
+     "name": "orange"
+    },
+    {
+     "hex": "#9a120a",
+     "share": 0.071,
+     "name": "red"
+    },
+    {
+     "hex": "#d61d12",
+     "share": 0.056,
+     "name": "red"
+    },
+    {
+     "hex": "#4f320b",
+     "share": 0.039,
+     "name": "brown"
+    },
+    {
+     "hex": "#fcf8c9",
+     "share": 0.035,
+     "name": "light gold"
+    },
+    {
+     "hex": "#ee3d26",
+     "share": 0.016,
+     "name": "red"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.547,
+   "saturation": 0.837,
+   "contrast": 0.856,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#fde11c",
+     "share": 0.275,
+     "name": "gold"
+    },
+    {
+     "hex": "#720806",
+     "share": 0.233,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f8991a",
+     "share": 0.195,
+     "name": "orange"
+    },
+    {
+     "hex": "#a9160e",
+     "share": 0.095,
+     "name": "red"
+    },
+    {
+     "hex": "#fcf69e",
+     "share": 0.066,
+     "name": "light gold"
+    },
+    {
+     "hex": "#c16829",
+     "share": 0.05,
+     "name": "orange"
+    },
+    {
+     "hex": "#b78261",
+     "share": 0.032,
+     "name": "orange"
+    },
+    {
+     "hex": "#f8e459",
+     "share": 0.017,
+     "name": "gold"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.193,
+   "saturation": 0.702,
+   "contrast": 0.245,
+   "warm": 0.863,
+   "cool": 0.094,
+   "palette": [
+    {
+     "hex": "#0c0603",
+     "share": 0.633,
+     "name": "black"
+    },
+    {
+     "hex": "#e19916",
+     "share": 0.071,
+     "name": "orange"
+    },
+    {
+     "hex": "#fbe831",
+     "share": 0.062,
+     "name": "gold"
+    },
+    {
+     "hex": "#193b2f",
+     "share": 0.06,
+     "name": "dark green"
+    },
+    {
+     "hex": "#552f44",
+     "share": 0.059,
+     "name": "dark magenta"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.226,
+   "saturation": 0.515,
+   "contrast": 0.38,
+   "warm": 0.722,
+   "cool": 0.116,
+   "palette": [
+    {
+     "hex": "#090604",
+     "share": 0.603,
+     "name": "black"
+    },
+    {
+     "hex": "#492a1b",
+     "share": 0.077,
+     "name": "brown"
+    },
+    {
+     "hex": "#f5a11b",
+     "share": 0.046,
+     "name": "orange"
+    },
+    {
+     "hex": "#fbe816",
+     "share": 0.037,
+     "name": "gold"
+    },
+    {
+     "hex": "#855228",
+     "share": 0.023,
+     "name": "brown"
+    },
+    {
+     "hex": "#faef9e",
+     "share": 0.016,
+     "name": "light gold"
+    },
+    {
+     "hex": "#f1eeed",
+     "share": 0.015,
+     "name": "white"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.224,
+   "saturation": 0.702,
+   "contrast": 0.344,
+   "warm": 0.579,
+   "cool": 0.321,
+   "palette": [
+    {
+     "hex": "#060409",
+     "share": 0.532,
+     "name": "black"
+    },
+    {
+     "hex": "#f7c70e",
+     "share": 0.085,
+     "name": "gold"
+    },
+    {
+     "hex": "#552508",
+     "share": 0.046,
+     "name": "brown"
+    },
+    {
+     "hex": "#18144c",
+     "share": 0.043,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#ef1104",
+     "share": 0.026,
+     "name": "red"
+    },
+    {
+     "hex": "#342f7c",
+     "share": 0.021,
+     "name": "blue"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.186,
+   "saturation": 0.679,
+   "contrast": 0.251,
+   "warm": 0.542,
+   "cool": 0.43,
+   "palette": [
+    {
+     "hex": "#0a0204",
+     "share": 0.448,
+     "name": "black"
+    },
+    {
+     "hex": "#11297b",
+     "share": 0.316,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#ea9d1a",
+     "share": 0.044,
+     "name": "orange"
+    },
+    {
+     "hex": "#f8ed0f",
+     "share": 0.028,
+     "name": "gold"
+    },
+    {
+     "hex": "#441f1a",
+     "share": 0.018,
+     "name": "dark red"
+    },
+    {
+     "hex": "#00bbfe",
+     "share": 0.017,
+     "name": "cyan"
+    },
+    {
+     "hex": "#57317c",
+     "share": 0.017,
+     "name": "purple"
+    }
+   ]
+  },
+  "Logo and title": {
+   "brightness": 0.452,
+   "saturation": 0.897,
+   "contrast": 0.659,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#d0080d",
+     "share": 0.251,
+     "name": "red"
+    },
+    {
+     "hex": "#fae110",
+     "share": 0.237,
+     "name": "gold"
+    },
+    {
+     "hex": "#7c0b06",
+     "share": 0.18,
+     "name": "dark red"
+    },
+    {
+     "hex": "#eb9016",
+     "share": 0.087,
+     "name": "orange"
+    },
+    {
+     "hex": "#f8ea6e",
+     "share": 0.044,
+     "name": "gold"
+    },
+    {
+     "hex": "#1d0704",
+     "share": 0.042,
+     "name": "black"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.789,
+   "saturation": 0.293,
+   "contrast": 0.151,
+   "warm": 0.326,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.625,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ed6604",
+     "share": 0.198,
+     "name": "orange"
+    },
+    {
+     "hex": "#0b0907",
+     "share": 0.083,
+     "name": "black"
+    },
+    {
+     "hex": "#f3be07",
+     "share": 0.077,
+     "name": "gold"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, the run's single analyst, from all 59 unit sheets, the motion sheets, the 33 skeleton frames drawn by Spine's own 4.1 runtime and 15 real game screens of a played session (base game, bought Free Spins and Super Free Spins, an Epic Win); 28 Nov 2026.",
+  "summary": "A sunny Irish-luck cartoon: a friendly leprechaun beside a deep-blue 6x5 board of cut gems and gold-framed lucky props, in a painted forest that glows gold by day and turns violet by night for free spins, with the rainbow as the one magic sign of every big moment.",
+  "style": "Casual 3D-look cartoon in the family-animation manner 3 Oaks uses across its Lucky Penny games: one stout, grinning leprechaun; jewel-icon low symbols; toy-like props (purse, pipe, tankard, horseshoe) on coloured tiles for the high symbols; chunky rounded casino lettering for the logo, wins and numbers.",
+  "rendering": "Smooth painted gradients that read as a soft 3D render, no line outlines, gold rims as the edge everywhere; the backdrop is loose soft-focus painting kept low in detail. Every glow, ray, spark and rainbow is a separate additive layer (most rigs blend additively), so the painted art stays clean underneath.",
+  "colour": "Measured over the game's own art: dark (brightness 24%) and vivid (saturation 69%), warm 51% against cool 42%; black #0c080e 40% (the ground of additive parts and the board), dark blue #26126f 12%, gold #f9c611 7%, blues #4b33b5 and #577aef, orange #e67f15. Read: a three-way scheme of deep blue (board and night), gold and orange (sunset forest, rims, coins, lettering) and leprechaun green, with the full rainbow kept for the wild, the transition, the free-spins board glow and the win banners.",
+  "lighting": "Backlit scenes and top-lit objects: the forest blazes gold from its centre in the base game and glows pale blue at night; symbols, coins and letters take a top highlight; effects are emissive. Measured light directions over the parts: top 95, bottom-left 90, top-right 63.",
+  "ambience": "Warm, lucky and harmless: a storybook woodland at golden hour, a host who smiles and plays with a coin, and wins that rain gold. Free spins keep the place and change the hour, calm and enchanted.",
+  "shapes": "Round and soft: round coins, a round-bellied pot, a stout figure, rounded tiles and pills; the gems are the only crisp, faceted shapes and are kept small and symmetrical.",
+  "materials": "Polished gold above all (rims, coins, buckles, lettering), cut gemstones, enamel rings on the coins, felt and wool on the leprechaun, wood and foam on the tankard, plum cast metal on the pot, and light itself as rainbow.",
+  "typography": "Display lettering is drawn art: LUCKY PENNY 2 in fat, bouncing gold-and-red capitals with a dark-red extrusion; the same treatment for BIG, MEGA, EPIC, SUPER and MAX WIN in tier colours, for the free-spins words and for two bitmap numeral fonts. Running text is the game runner's Gilroy and the game's own Roboto Bold.",
+  "motion": "All 33 rigs are Spine 4.1.17 skeletons (32 binary, the feature-buy window as JSON), drawn here with Spine's own runtime. The character idles and does coin tricks; multiplier coins flip like tossed coins and land; symbols flash on a win and pop in gold smoke curls before the board tumbles and refills; rainbows swoop, sweep and rise from the pot on big wins; light shafts, fireflies and butterflies drift over the backdrop.",
+  "variants": "Base and free-spins versions of the backdrop (a recolour), the leprechaun's base and free-spins idles, free spins and super free spins (other coin values on the same cards, blue and red outlines), five levels of the total multiplier's rainbow, seven multiplier coin colours, BONUS and PLAY FEATURE buttons.",
+  "construction": "80 textures, 1,074 named sprites, 33 skeletons (893 sprites bound to them), 42 frame sequences of 596 frames, 3 typefaces. Rigs are one per element, each with its own atlas; symbols are separate rigs (el_one to el_nine, el_wild, el_scatter, el_multiplier) with still copies in one sheet. Several binaries carry source paths of other 3 Oaks projects (lucky_shilling, magic_clovers, goddess_of_egypt, sunlight_princess): rigs re-used from earlier games, by the files.",
+  "consistency": "High: one gold rim and one top light on every symbol, coin, button and plaque; the leprechaun's own parts reused for the scatter head and the buy window; the rainbow reserved for special moments. The only break is the plain flat UI of the board frame and plaques, which keeps the board quiet on purpose.",
+  "takeaways": [
+   "One signature motif carries the theme: the rainbow appears only on the wild, the transition, the free-spins board and the win banners, so it always means luck arriving. Keep a single magic sign and ration it.",
+   "Changing the hour, not the place, is a cheap and strong mode change: the free-spins backdrop is the base painting recoloured from sunset gold to moonlit violet.",
+   "Low symbols as small, symmetrical gems in identical gold bezels, high symbols as props breaking out of coloured tiles: the tile colour alone sorts the paytable at a glance on a busy 6x5 board.",
+   "Reuse a character's parts: the leprechaun's head is the scatter and his whole rig stands in the buy window, so one asset carries three jobs and stays on model.",
+   "Every light is a separate additive layer over clean painted art; that is what makes these simple pictures feel alive in motion, and it is what a generated still image does not give by itself.",
+   "Big wins are coins and colour, not detail: a gold-coin shower over large tier words reads instantly at any size."
+  ]
+ },
+ "screens": [
+  {
+   "file": "base-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "base",
+   "screen": "Base game at rest",
+   "caption": "The base game: the leprechaun standing at the left above the BONUS button and an empty win list, the logo and the win plaque above the 6x5 board of gems and framed props in the golden forest, spin and autoplay at the right."
+  },
+  {
+   "file": "intro-01.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Start card",
+   "caption": "The start card over the base backdrop: the LUCKY PENNY 2 x1000 logo, five multiplier coins (x3 green, x20 blue, x50 violet, x250 red, x1000 dark), the rainbow MYSTERY MULTIPLIER coin, WIN UP TO x20,000 and TAP ANYWHERE TO START!"
+  }
+ ]
+}
