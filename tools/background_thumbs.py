@@ -77,7 +77,7 @@ def pick_screens(screens, rest_file):
         label = "intro"
     rest = next((s for s in screens if s["file"].endswith(rest_file)), {"file": rest_file, "caption": "Base game at rest"})
     after = screens[screens.index(rest) + 1:] if rest in screens else screens
-    ok = lambda s: s is not rest and s.get("stage") in ("base", "spin", "win", "main") and not re.search(r"panel|menu", s.get("caption", ""), re.I)
+    ok = lambda s: s is not rest and (s.get("stage") or "").split(" ")[0] in ("base", "spin", "win", "main") and not re.search(r"panel|menu", s.get("caption", ""), re.I)
     inplay = [s for s in after if ok(s)] or [s for s in screens if ok(s)]
     play = next((s for s in inplay if not MOVING.search(s["file"] + " " + s.get("caption", ""))), inplay[0] if inplay else None)
     return (loading, label), rest, play

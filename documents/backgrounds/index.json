@@ -702,5 +702,269 @@
    "caption": "reel background, art file",
    "label": "art file"
   }
+ },
+ "playson-coin-strike": {
+  "loading": {
+   "file": "playson-coin-strike-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card: the logo, the Bonus Game (bonus symbols on three reels) and the Strike Bonus that collects all coins.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-coin-strike-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1827-playson-coin-strike/game-screens/02-base.webp",
+   "caption": "The 3x3 board with five lines, the four jackpot plates and the logo over the night storm.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-coin-strike-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-coin-landing.webp",
+   "caption": "A coin carrying 3.00 lands on the third reel with a lightning trail.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-coin-strike-game.webp",
+    "width": 150,
+    "height": 150,
+    "source": "background/background",
+    "caption": "game background, art file",
+    "label": "art file"
+   }
+  ],
+  "reels": {
+   "file": "playson-coin-strike-reels.webp",
+   "width": 160,
+   "height": 107,
+   "source": "reels/reels",
+   "caption": "reel background, art file",
+   "label": "art file"
+  }
+ },
+ "playson-coin-strike-2": {
+  "loading": {
+   "file": "playson-coin-strike-2-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card: the Strike Boost Feature (random multipliers, jackpots or more Bonus coins) and the Super Strike Coin that collects all coins, jackpots and Strike Coins.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-coin-strike-2-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1827-playson-coin-strike-2/game-screens/02-base.webp",
+   "caption": "The 3x4 board with eight lines, jackpot plates and the logo on a coin pile above, the BONUS buy button on the left.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-coin-strike-2-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-strike.webp",
+   "caption": "A Strike Coin lands: lightning bursts over the whole screen and the board lights up.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-coin-strike-2-game.webp",
+    "width": 173,
+    "height": 150,
+    "source": "background/background",
+    "caption": "game background, art file",
+    "label": "art file"
+   }
+  ],
+  "reels": {
+   "file": "playson-coin-strike-2-reels.webp",
+   "width": 154,
+   "height": 120,
+   "source": "reels/reels",
+   "caption": "reel background, art file",
+   "label": "art file"
+  }
+ },
+ "playson-coin-strike-xxl": {
+  "loading": {
+   "file": "playson-coin-strike-xxl-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card: the XXL logo on a lightning coin, the 3x5 Hold and Win board with GRAND 1000 coins; up to 5 Strike Coins in the Bonus Game.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-coin-strike-xxl-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1827-playson-coin-strike-xxl/game-screens/02-base.webp",
+   "caption": "The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightning in the sky.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-coin-strike-xxl-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-strike-coin.webp",
+   "caption": "A Strike Coin lands on the fifth reel in a blaze of lightning.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-coin-strike-xxl-game.webp",
+    "width": 173,
+    "height": 150,
+    "source": "background/background",
+    "caption": "game background, art file",
+    "label": "art file"
+   }
+  ],
+  "reels": {
+   "file": "playson-coin-strike-xxl-reels.webp",
+   "width": 122,
+   "height": 120,
+   "source": "reels/reels",
+   "caption": "reel background, art file",
+   "label": "art file"
+  }
+ },
+ "playson-king-of-the-sky": {
+  "loading": {
+   "file": "playson-king-of-the-sky-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card: the bald eagle over the logo and the two bonus modes, Golden Bonus (coins, multipliers, jackpots) and Eagle Bonus.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-king-of-the-sky-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1852-playson-king-of-the-sky/game-screens/02-base.webp",
+   "caption": "The 5x3 board of dark glass cells holding only coins and eagles, the eagle spread over the logo and the jackpot plates, storm clouds behind.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-king-of-the-sky-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-lightning.webp",
+   "caption": "A lightning bolt strikes from a MINI coin across the board; coins with values and eagles.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-king-of-the-sky-game.webp",
+    "width": 240,
+    "height": 135,
+    "source": "runs/2026-11-29-1852-playson-king-of-the-sky/game-screens/02-base.webp",
+    "caption": "game background, from the screen",
+    "label": "screen"
+   }
+  ],
+  "reels": {
+   "file": "playson-king-of-the-sky-reels.webp",
+   "width": 160,
+   "height": 105,
+   "source": "reels_bg/reels_bg",
+   "caption": "reel background, art file",
+   "label": "art file"
+  }
+ },
+ "playson-4-pots-riches": {
+  "loading": {
+   "file": "playson-4-pots-riches-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card: the logo, the glass SUPER POT heaped with gold and the three pots MULTI (violet), COLLECT (blue) and MYSTERY (red).",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-4-pots-riches-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1844-playson-4-pots-riches/game-screens/02-base.webp",
+   "caption": "The 5x3 board on a sunlit green valley, the three pots and the glass Super Pot above it, the jackpot plates SUPER to MINI and the logo on the left.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-4-pots-riches-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-leprechaun.webp",
+   "caption": "The leprechaun WILD lands stacked on the fourth reel.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-4-pots-riches-game.webp",
+    "width": 150,
+    "height": 150,
+    "source": "background/background",
+    "caption": "game background, art file",
+    "label": "art file"
+   }
+  ],
+  "reels": {
+   "file": "playson-4-pots-riches-reels.webp",
+   "width": 160,
+   "height": 81,
+   "source": "runs/2026-11-29-1844-playson-4-pots-riches/game-screens/02-base.webp",
+   "caption": "reel grid, from the screen",
+   "label": "screen"
+  }
+ },
+ "playson-sugar-teddy": {
+  "loading": {
+   "file": "playson-sugar-teddy-loading.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/01-intro.webp",
+   "caption": "The intro card on a rainbow swirl: the logo with x1000, the multiplier coins (x2 to x1000) and WIN UP TO x20,000.",
+   "label": "intro"
+  },
+  "rest": {
+   "file": "playson-sugar-teddy-rest.webp",
+   "width": 213,
+   "height": 120,
+   "source": "runs/2026-11-29-1907-playson-sugar-teddy/game-screens/02-base.webp",
+   "caption": "The 6x5 candy board in its candy-rope frame on violet, the blue gummy bear on a heap of gold at the left, a x20 multiplier coin and a blue bear scatter on the board.",
+   "label": null
+  },
+  "play": {
+   "file": "playson-sugar-teddy-play.webp",
+   "width": 213,
+   "height": 120,
+   "source": "game-screens/03-win.webp",
+   "caption": "Pink candies win anywhere on the board: they light up before they burst.",
+   "label": null
+  },
+  "game": [
+   {
+    "file": "playson-sugar-teddy-game.webp",
+    "width": 150,
+    "height": 150,
+    "source": "basegame_background/basegame_background",
+    "caption": "game background, art file",
+    "label": "art file"
+   }
+  ],
+  "reels": {
+   "file": "playson-sugar-teddy-reels.webp",
+   "width": 152,
+   "height": 120,
+   "source": "basescene_reels/basescene_reels",
+   "caption": "reel background, art file",
+   "label": "art file"
+  }
  }
 }
