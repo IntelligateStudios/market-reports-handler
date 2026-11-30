@@ -2,7 +2,7 @@ Written 27 Nov 2026 for Roei, who asked: "send another agent to create recommend
 
 This section covers five things for every game: the **game background** (the scene or field behind and around the reels), the **slot background** (the reel window: what sits behind the symbols), **how many elements** the background holds, **contrast** and **saturation**.
 
-**What it rests on.** The 16 of 57 leading slot games whose art analysis is finished: IGT 5, Octoplay 6, Light & Wonder 3, AGS 1 and Inspired 1. Games Global, Aristocrat and White Hat Studios are absent because their demos could not be opened. So this says what the leaders we could open do, not what the market does.
+**What it rests on.** The 16 of 57 leading slot games whose art analysis is finished: IGT 5, Octoplay 6, Light & Wonder 3, AGS 1 and Inspired 1. Games Global, Aristocrat and White Hat Studios are absent because their demos could not be opened. So this says what the leaders we could open do, not what the market does. The six Playson games of the Miro board are measured the same way in their own part, [Playson games from the Miro board](#backgrounds), and are not counted here.
 
 **The sort rule (ours).** Every table and list of games is in this order: each game stands at its rank in the most recent edition of the Eilers-Fantini report that ranks it in "Top Game Ranks – Slots" (by Theo Win Index). Games ranked in a newer edition come first; inside an edition, by that rank. The rank and the index are copied as the report states them. Each edition lists ranks 1 to 50; a game outside them is not ranked in that edition. Six games are ranked in the November 2026 edition; the other ten are not, and stand at their last ranked edition (October, September, August or July).
 
@@ -278,6 +278,115 @@ In the same order. Descriptions are read from the pictures named in the data fil
 - **[Serpent Gold Hold And Win](#game-octoplay-serpent-gold-hold-and-win)** (Octoplay; July edition, rank 17). A misty green rainforest with large leaves framing the corners and a bird at each side; a stone serpent head sits on the reel frame. 3 groups: misty forest, foreground leaves, two birds. **Reel window:** A dark brown carved stone panel with vines as dividers in a carved stone frame. **Feature mode:** Bonus: the same forest at dusk in orange and violet, with carved temple walls brought in at the sides around a larger board (seen in play, `14-bonus-02`). Measured on `03-main-01.webp`.
 - **[Super Cash Boost Big Bad Bonus](#game-octoplay-super-cash-boost-big-bad-bonus)** (Octoplay; July edition, rank 19). A storybook valley: fir woods and blue mountains under white clouds, with a dirt path through a meadow. The prize plates and the reels cover its middle. 5 groups: sky with clouds, mountains, fir woods, meadow and bushes, dirt path. **Reel window:** A dark brown panel with a faint snout emblem in a thin gold frame, with gold dividers. **Feature mode:** Read from the file `bgSpecial`, not seen in play: the same valley at sunset with the three houses built. Measured on `03-main-01.webp`.
 
+## Playson games from the Miro board
+
+Added 30 Nov 2026, asked in that day's session: "We have the part of miro board games - it's the playson". The six Playson games of the Miro board of reference games (`boards/2026-11-27-miro-reference-games`), in the board's order, analysed in Games-AI-art on 29 Nov 2026. They are picks from the board, not ranked in a market report: they have no Theo rank, and the recommendations and figures above, which rest on the sixteen ranked leaders, do not count them. They are measured and read exactly as the leaders are (Method), on each game's base-game screenshot `02-base`, and checked against the recommendations' targets below. "Market" is the board's own note.
+
+### What the board games' backgrounds are (read)
+
+| Game | Market | Game background | Elements | Reel window |
+| --- | --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | US/EU | Storm field: night sky | 3 | Opaque blue glass columns |
+| [Coin Strike 2](#game-playson-coin-strike-2) | US/EU | Storm field: night sky | 3 | Opaque blue glass columns |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | US/EU | Light only: burst and lightning | 3 | Opaque blue glass columns |
+| [King Of The Sky](#game-playson-king-of-the-sky) | US | Cloud field: storm clouds | 2 | Opaque dark blue glass cells |
+| [4 Pots Riches](#game-playson-4-pots-riches) | US/EU | Scene: green valley by day | 4 | Opaque cream tiles |
+| [Sugar Teddy](#game-playson-sugar-teddy) | US | Burst field: violet | 2 | Opaque dark violet columns |
+
+### How the board games' backgrounds are built
+
+The motion column repeats each run's own reading of its frames and files; this section looked at stills.
+
+| Game | Built as | Motion |
+| --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | One picture, lightning rig over it | Lightning flashes |
+| [Coin Strike 2](#game-playson-coin-strike-2) | One picture, lightning rig over it | Lightning strikes |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | One picture, burst and lightning rigs over it | Lightning strikes |
+| [King Of The Sky](#game-playson-king-of-the-sky) | Cloud layers on a rig | Cloud drift and thunder |
+| [4 Pots Riches](#game-playson-4-pots-riches) | One picture | Still |
+| [Sugar Teddy](#game-playson-sugar-teddy) | One picture, rays rig over it | Turning rays |
+
+### Board games: game background (measured)
+
+The last column is the base background art file's own brightness, contrast and saturation from the run's `art.json`.
+
+| Game | Brightness | Contrast | Saturation | Art file |
+| --- | --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | 0.03 | 0.05 | 0.95 | 0.13 · 0.00 · 0.88 |
+| [Coin Strike 2](#game-playson-coin-strike-2) | 0.07 | 0.11 | 0.96 | 0.07 · 0.10 · 0.95 |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | 0.11 | 0.28 | 0.92 | 0.07 · 0.10 · 0.95 |
+| [King Of The Sky](#game-playson-king-of-the-sky) | 0.35 | 0.40 | 0.55 | no single file |
+| [4 Pots Riches](#game-playson-4-pots-riches) | 0.39 | 0.47 | 0.85 | 0.31 · 0.57 · 0.88 |
+| [Sugar Teddy](#game-playson-sugar-teddy) | 0.14 | 0.07 | 0.97 | 0.14 · 0.09 · 0.98 |
+
+### Board games: reel window and symbols (measured)
+
+| Game | Window brightness | Window contrast | Window saturation | Symbols brightness | Symbols saturation |
+| --- | --- | --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | 0.08 | 0.30 | 0.92 | 0.55 | 0.70 |
+| [Coin Strike 2](#game-playson-coin-strike-2) | 0.08 | 0.28 | 0.96 | 0.57 | 0.65 |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | 0.07 | 0.12 | 0.97 | 0.54 | 0.78 |
+| [King Of The Sky](#game-playson-king-of-the-sky) | 0.18 | 0.07 | 0.74 | 0.34 | 0.67 |
+| [4 Pots Riches](#game-playson-4-pots-riches) | 0.86 | 0.17 | 0.26 | 0.60 | 0.60 |
+| [Sugar Teddy](#game-playson-sugar-teddy) | 0.06 | 0.02 | 0.98 | 0.41 | 0.85 |
+
+### Board games: contrast between regions (measured)
+
+Luminance ratio of the brighter region to the darker one; 1.00 is no difference.
+
+| Game | Symbols to window | Window to game background | Darker of the two |
+| --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | 5.08 | 1.52 | background |
+| [Coin Strike 2](#game-playson-coin-strike-2) | 5.46 | 1.37 | background |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | 6.09 | 1.07 | window |
+| [King Of The Sky](#game-playson-king-of-the-sky) | 2.93 | 2.12 | window |
+| [4 Pots Riches](#game-playson-4-pots-riches) | 1.65 | 3.45 | background |
+| [Sugar Teddy](#game-playson-sugar-teddy) | 5.27 | 1.70 | window |
+
+### Board games: feature mode (read, with the art files' measured brightness)
+
+| Game | Change | Seen | Base file brightness | Feature file brightness |
+| --- | --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | Unknown | not seen | 0.13 | – |
+| [Coin Strike 2](#game-playson-coin-strike-2) | Unknown | not seen | 0.07 | – |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | Unknown | not seen | 0.07 | – |
+| [King Of The Sky](#game-playson-king-of-the-sky) | Unknown | not seen | – | – |
+| [4 Pots Riches](#game-playson-4-pots-riches) | Unknown | not seen | 0.31 | – |
+| [Sugar Teddy](#game-playson-sugar-teddy) | Recolour | files | 0.14 | free spins 0.45; super free spins 0.49 |
+
+### Board games against the recommendations (measured and read)
+
+Each column is one recommendation's target as stated above: 1, window brightness 0.18 or less, contrast 0.17 or less and darker than the game background; 2, symbols to window 4:1 or more; 3, game background brightness 0.10 to 0.40 and darker than the symbols; 4, five groups of elements at most; 5, one hue saturated 0.9 or more at brightness 0.30 or less, or several hues at 0.45 to 0.75. The pattern applied in 5 follows the background type read above (a scene counts as several hues).
+
+| Game | 1. Window | 2. Symbols to window | 3. Game background | 4. Elements | 5. Saturation |
+| --- | --- | --- | --- | --- | --- |
+| [Coin Strike](#game-playson-coin-strike) | no (0.08, 0.30, lighter) | yes (5.08) | no (0.03) | yes (3) | yes (one hue, 0.95) |
+| [Coin Strike 2](#game-playson-coin-strike-2) | no (0.08, 0.28, lighter) | yes (5.46) | no (0.07) | yes (3) | yes (one hue, 0.96) |
+| [Coin Strike XXL](#game-playson-coin-strike-xxl) | yes (0.07, 0.12, darker) | yes (6.09) | yes (0.11) | yes (3) | yes (one hue, 0.92) |
+| [King Of The Sky](#game-playson-king-of-the-sky) | yes (0.18, 0.07, darker) | no (2.93) | no (0.35, symbols 0.34) | yes (2) | no (one hue, 0.55) |
+| [4 Pots Riches](#game-playson-4-pots-riches) | no (0.86, 0.17, lighter) | no (1.65) | yes (0.39) | yes (4) | no (several hues, 0.85) |
+| [Sugar Teddy](#game-playson-sugar-teddy) | yes (0.06, 0.02, darker) | yes (5.27) | yes (0.14) | yes (2) | yes (one hue, 0.97) |
+
+**Read across the six** (counts from the table above):
+
+- **Window (1):** 3 of 6 meet it in full ([Coin Strike XXL](#game-playson-coin-strike-xxl), [King Of The Sky](#game-playson-king-of-the-sky) and [Sugar Teddy](#game-playson-sugar-teddy)). Coin Strike and Coin Strike 2 keep the window dark (0.08) but lighter than their near-black sky, with a light-to-dark gradient inside each column, so their window contrast is high. [4 Pots Riches](#game-playson-4-pots-riches) does the opposite of the recommendation: a cream window (0.86), brighter than its symbols (0.60) and its scene (0.39).
+- **Symbols to window (2):** 4 of 6 reach 4:1 ([Coin Strike](#game-playson-coin-strike), [Coin Strike 2](#game-playson-coin-strike-2), [Coin Strike XXL](#game-playson-coin-strike-xxl) and [Sugar Teddy](#game-playson-sugar-teddy)).
+- **Game background (3):** 3 of 6 sit in 0.10 to 0.40 and darker than the symbols ([Coin Strike XXL](#game-playson-coin-strike-xxl), [4 Pots Riches](#game-playson-4-pots-riches) and [Sugar Teddy](#game-playson-sugar-teddy)); Coin Strike and Coin Strike 2 are darker still (0.03 and 0.07).
+- **Elements (4):** every one of the six holds two to four groups.
+- **Saturation (5):** 4 of 6 follow one of the two patterns ([Coin Strike](#game-playson-coin-strike), [Coin Strike 2](#game-playson-coin-strike-2), [Coin Strike XXL](#game-playson-coin-strike-xxl) and [Sugar Teddy](#game-playson-sugar-teddy)).
+- **Family look.** The three Coin Strike games share one dark blue field and one blue glass reel window; what changes from game to game is the light on the field (a violet burst, a blue burst with gold sparks, a cyan burst) and the board size. That this is one template re-lit per sequel is inference from the files and the screens.
+
+### The board games, one by one
+
+Descriptions are read from the pictures named in the data file (`boardGames`); the screenshot each measure used is named at the end of each note.
+
+- **[Coin Strike](#game-playson-coin-strike)** (Playson; Miro board, market US/EU as the board notes). A deep blue night field with a violet burst of rays behind the logo and white-blue lightning crackling across it at the left and right. No place is shown. 3 groups: deep blue night field, violet ray burst behind the logo, lightning strokes. **Reel window:** Three blue glass columns, darker at the middle and lighter towards their edges, in a silver bevelled frame with three blue light bars along the bottom. The coins bring their own gold disc; the fruit sit on the blue. **Feature mode:** Hold and Win was not seen in play. The files hold no second sky: a bonus reel panel (`reels_bonus_game`) and a blue back light (`back_light_bonus`) where the base game has a cyan one (`back_light_main`). That the bonus keeps the night field is inference from the files. The screenshot shows the five paylines drawn over the reels at rest; the window patches were placed off the lines. Measured on `02-base.webp`.
+- **[Coin Strike 2](#game-playson-coin-strike-2)** (Playson; Miro board, market US/EU as the board notes). The Coin Strike field: deep blue night with a blue burst, white-blue lightning strokes, and gold sparks around the logo and its coin heap. 3 groups: deep blue night field, blue burst behind the logo, lightning strokes. **Reel window:** Three blue glass columns of four rows in a silver bevelled frame with blue light bars along the bottom, as in Coin Strike. The coins bring their own gold disc; the fruit sit on the blue. **Feature mode:** Hold and Win was not seen in play. The files hold no second sky, only a blue back light for the bonus (`back_light_bonus`) and the gold bonus board frame (`reels_up`). That the bonus keeps the night field is inference from the files. The screenshot shows the eight paylines drawn over the reels at rest; the window patches were placed off the lines. Measured on `02-base.webp`.
+- **[Coin Strike XXL](#game-playson-coin-strike-xxl)** (Playson; Miro board, market US/EU as the board notes). A deep blue field lit by a bright cyan burst at the left behind the logo, with blue lightning running down both sides of the board. 3 groups: deep blue field, cyan burst behind the logo, lightning down the sides. **Reel window:** Three tall blue glass columns of five rows in a silver bevelled frame, lit by blue lightning on its edges. The coins bring their own gold disc. **Feature mode:** Hold and Win was not seen in play. Its start picture (`start_bonus_game`) shows a deep blue board of 3x5 cells in a gold frame, and the files hold a blue back light for the bonus (`back_light_bonus`). That the bonus keeps the field is inference from the files. Measured on `02-base.webp`.
+- **[King Of The Sky](#game-playson-king-of-the-sky)** (Playson; Miro board, market US as the board notes). Dark blue thunderclouds filling the whole screen, lit from inside, with the eagle spread above the logo at the top. 2 groups: storm clouds, the eagle above the logo. **Reel window:** Dark blue glass cells with thin light lines in a silver frame, with a soft blue glow around the board. Eagles, coins and the mystery orb bring their own tile or disc. **Feature mode:** No feature was seen in play, and the files hold no second background; a blue lightning network (`anticipation_bg_fx`) plays over the clouds before a win. The background has no single art file: the picture column shows the screen. Measured on `02-base.webp`.
+- **[4 Pots Riches](#game-playson-4-pots-riches)** (Playson; Miro board, market US/EU as the board notes). A sunlit Irish valley: a green meadow with a path running to hills under a blue sky, trees framing the left and right edges. 4 groups: blue sky with clouds, hills, green meadow with a path, trees at the edges. **Reel window:** Cream tiles with thin dividers in a wooden-edged frame under the three pots. The high symbols bring their own coloured tile (red, purple, blue); the letters sit on the cream. **Feature mode:** Hold and Win was not seen in play. The files hold a dark bonus board (`reels_master`, dark red and green cell backs) and an orange fire frame for it (`bonus_background`), but no second scene. That the valley stays is inference from the files. The only light reel window of the six: the window is brighter than the symbols and than the scene. Measured on `02-base.webp`.
+- **[Sugar Teddy](#game-playson-sugar-teddy)** (Playson; Miro board, market US as the board notes). A flat violet field with a soft magenta burst of rays in the middle, behind the board. 2 groups: violet field, magenta ray burst. **Reel window:** Dark violet cells in six columns of slightly different shades, in a red and gold candy-rope frame. Many symbols bring their own coloured tile (pink, red, green, blue). **Feature mode:** Free spins: the field changed to a diagonal rainbow from violet to red (`freespins_background`); super free spins: a rainbow swirl (`Super_Freespins_Background`). Read from the files; not seen in play. Measured on `02-base.webp`.
+
 ## Method and limits
 
 **Method, the same for all sixteen.**
@@ -296,6 +405,7 @@ In the same order. Descriptions are read from the pictures named in the data fil
 **Limits.**
 
 - **Sixteen games, five providers.** 41 leaders are not here, among them every game of Games Global, Aristocrat and White Hat Studios.
+- **The board games.** The six Playson games have one base-game screenshot each and no feature seen in play; their feature modes are read from the files.
 - **One frame.** A screenshot is one moment. Backgrounds that move ([Fire Rail Express](#game-octoplay-fire-rail-express-hold-and-win), [777 Hot Reels](#game-octoplay-777-hot-reels-megacharged) and [Mega Cash Boost](#game-octoplay-mega-cash-boost-hold-and-win)) measure differently from frame to frame. Screens are desktop landscape captures; portrait layouts were not measured.
 - **Boxes by eye.** Another choice of boxes moves the figures a little. A symbol core holds some window where the symbol is thin, which lowers the symbols-to-window ratio; a window patch can touch a symbol's glow.
 - **Few real screens.** [Huff N Even More Puff Grand](#game-lnw-huff-n-even-more-puff-grand) and [Money Gong Emperor](#game-igt-money-gong-emperor) have six real screens each and no feature in play. Features not seen in play, and read from the files instead: the free spins of [Capital Gains](#game-ags-capital-gains), and the feature backgrounds of [Huff N Puff Money Mansion](#game-lnw-huff-n-puff-money-mansion), [Huff N Lots Of Goals](#game-lnw-huff-n-lots-of-goals), [Mystery Of The Lamp](#game-igt-mystery-of-the-lamp-secret-bazaar) and [Super Cash Boost](#game-octoplay-super-cash-boost-big-bad-bonus).

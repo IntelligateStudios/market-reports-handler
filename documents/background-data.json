@@ -6029,5 +6029,1946 @@
     ]
    }
   }
- ]
+ ],
+ "boardGames": [
+  {
+   "id": "playson-coin-strike",
+   "name": "Coin Strike",
+   "provider": "Playson",
+   "run": "2026-11-29-1827-playson-coin-strike",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US/EU",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1827-playson-coin-strike/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       10,
+       170,
+       250,
+       600
+      ],
+      [
+       1010,
+       170,
+       1068,
+       600
+      ],
+      [
+       10,
+       0,
+       250,
+       130
+      ],
+      [
+       1250,
+       170,
+       1280,
+       600
+      ]
+     ],
+     "reelGrid": [
+      287,
+      162,
+      995,
+      590
+     ],
+     "cols": 3,
+     "rows": 3,
+     "reelWindowPatches": [
+      [
+       528,
+       165,
+       545,
+       178
+      ],
+      [
+       528,
+       575,
+       545,
+       588
+      ],
+      [
+       768,
+       300,
+       785,
+       318
+      ],
+      [
+       290,
+       300,
+       305,
+       318
+      ],
+      [
+       530,
+       440,
+       545,
+       452
+      ]
+     ],
+     "symbolCores": [
+      [
+       346,
+       198,
+       464,
+       269
+      ],
+      [
+       346,
+       340,
+       464,
+       412
+      ],
+      [
+       346,
+       483,
+       464,
+       554
+      ],
+      [
+       582,
+       198,
+       700,
+       269
+      ],
+      [
+       582,
+       340,
+       700,
+       412
+      ],
+      [
+       582,
+       483,
+       700,
+       554
+      ],
+      [
+       818,
+       198,
+       936,
+       269
+      ],
+      [
+       818,
+       340,
+       936,
+       412
+      ],
+      [
+       818,
+       483,
+       936,
+       554
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 172240,
+     "brightness": 0.034,
+     "contrast": 0.052,
+     "rmsContrast": 0.022,
+     "saturation": 0.953,
+     "relativeLuminance": 0.0046,
+     "meanColour": "#030632",
+     "meanHue": "black"
+    },
+    "reelWindow": {
+     "pixels": 1198,
+     "brightness": 0.081,
+     "contrast": 0.296,
+     "rmsContrast": 0.095,
+     "saturation": 0.922,
+     "relativeLuminance": 0.0329,
+     "meanColour": "#100b86",
+     "meanHue": "blue"
+    },
+    "symbols": {
+     "pixels": 75756,
+     "brightness": 0.546,
+     "contrast": 0.804,
+     "rmsContrast": 0.258,
+     "saturation": 0.704,
+     "relativeLuminance": 0.3711,
+     "meanColour": "#a4895a",
+     "meanHue": "orange"
+    },
+    "reelFieldInPlay": {
+     "pixels": 303024,
+     "brightness": 0.387,
+     "contrast": 0.857,
+     "rmsContrast": 0.294,
+     "saturation": 0.795,
+     "relativeLuminance": 0.2457,
+     "meanColour": "#695f72",
+     "meanHue": "grey"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 5.08,
+      "brightnessDifference": 0.465,
+      "saturationDifference": -0.218
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 1.52,
+      "brightnessDifference": 0.047,
+      "saturationDifference": -0.031,
+      "darker": "game background"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 7.71
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1827-playson-coin-strike/art.json",
+     "baseBackground": [
+      {
+       "component": "background/background",
+       "width": 2000,
+       "height": 2000,
+       "alpha": false,
+       "brightness": 0.13,
+       "saturation": 0.879,
+       "contrast": 0.0
+      }
+     ],
+     "featureBackground": {},
+     "reelBacking": {
+      "component": "reels/reels",
+      "width": 1080,
+      "height": 720,
+      "alpha": true,
+      "brightness": 0.11,
+      "saturation": 0.911,
+      "contrast": 0.322
+     },
+     "reelBackingFeature": {
+      "hold and win": {
+       "component": "faces-d-0/reels_bonus_game",
+       "width": 820,
+       "height": 500,
+       "alpha": true,
+       "brightness": 0.106,
+       "saturation": 0.955,
+       "contrast": 0.51
+      }
+     }
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "field",
+     "label": "Storm field: night sky",
+     "description": "A deep blue night field with a violet burst of rays behind the logo and white-blue lightning crackling across it at the left and right. No place is shown.",
+     "elements": [
+      "deep blue night field",
+      "violet ray burst behind the logo",
+      "lightning strokes"
+     ],
+     "elementCount": 3,
+     "layers": "One picture (the field and its burst), with the lightning strokes and glows on a Spine rig over it.",
+     "builtAs": "One picture, lightning rig over it",
+     "motion": "Lightning flashes (the run's reading of its motion sheet).",
+     "motionLabel": "Lightning flashes",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, coloured",
+     "label": "Opaque blue glass columns",
+     "description": "Three blue glass columns, darker at the middle and lighter towards their edges, in a silver bevelled frame with three blue light bars along the bottom. The coins bring their own gold disc; the fruit sit on the blue."
+    },
+    "featureMode": {
+     "kinds": [
+      "unknown"
+     ],
+     "seen": "not seen",
+     "description": "Hold and Win was not seen in play. The files hold no second sky: a bonus reel panel (`reels_bonus_game`) and a blue back light (`back_light_bonus`) where the base game has a cyan one (`back_light_main`). That the bonus keeps the night field is inference from the files."
+    },
+    "caveat": "The screenshot shows the five paylines drawn over the reels at rest; the window patches were placed off the lines.",
+    "picturesOpened": [
+     "runs/2026-11-29-1827-playson-coin-strike/game-screens/02-base",
+     "runs/2026-11-29-1827-playson-coin-strike/sheets/background",
+     "runs/2026-11-29-1827-playson-coin-strike/sheets/reels",
+     "runs/2026-11-29-1827-playson-coin-strike/previews/back_light_bonus",
+     "runs/2026-11-29-1827-playson-coin-strike/sheets/start_bonus_game"
+    ]
+   }
+  },
+  {
+   "id": "playson-coin-strike-2",
+   "name": "Coin Strike 2",
+   "provider": "Playson",
+   "run": "2026-11-29-1827-playson-coin-strike-2",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US/EU",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1827-playson-coin-strike-2/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       10,
+       200,
+       235,
+       320
+      ],
+      [
+       10,
+       440,
+       370,
+       600
+      ],
+      [
+       915,
+       200,
+       1068,
+       600
+      ],
+      [
+       10,
+       0,
+       370,
+       40
+      ],
+      [
+       1250,
+       200,
+       1280,
+       600
+      ]
+     ],
+     "reelGrid": [
+      388,
+      190,
+      890,
+      590
+     ],
+     "cols": 3,
+     "rows": 4,
+     "reelWindowPatches": [
+      [
+       562,
+       250,
+       578,
+       268
+      ],
+      [
+       728,
+       350,
+       745,
+       368
+      ],
+      [
+       394,
+       270,
+       410,
+       285
+      ],
+      [
+       875,
+       560,
+       888,
+       575
+      ],
+      [
+       562,
+       560,
+       578,
+       575
+      ]
+     ],
+     "symbolCores": [
+      [
+       430,
+       215,
+       514,
+       265
+      ],
+      [
+       430,
+       315,
+       514,
+       365
+      ],
+      [
+       430,
+       415,
+       514,
+       465
+      ],
+      [
+       430,
+       515,
+       514,
+       565
+      ],
+      [
+       597,
+       215,
+       681,
+       265
+      ],
+      [
+       597,
+       315,
+       681,
+       365
+      ],
+      [
+       597,
+       415,
+       681,
+       465
+      ],
+      [
+       597,
+       515,
+       681,
+       565
+      ],
+      [
+       764,
+       215,
+       848,
+       265
+      ],
+      [
+       764,
+       315,
+       848,
+       365
+      ],
+      [
+       764,
+       415,
+       848,
+       465
+      ],
+      [
+       764,
+       515,
+       848,
+       565
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 172200,
+     "brightness": 0.065,
+     "contrast": 0.113,
+     "rmsContrast": 0.044,
+     "saturation": 0.961,
+     "relativeLuminance": 0.0102,
+     "meanColour": "#030f46",
+     "meanHue": "blue"
+    },
+    "reelWindow": {
+     "pixels": 1269,
+     "brightness": 0.077,
+     "contrast": 0.28,
+     "rmsContrast": 0.127,
+     "saturation": 0.964,
+     "relativeLuminance": 0.0322,
+     "meanColour": "#110c6a",
+     "meanHue": "blue"
+    },
+    "symbols": {
+     "pixels": 50400,
+     "brightness": 0.57,
+     "contrast": 0.826,
+     "rmsContrast": 0.265,
+     "saturation": 0.645,
+     "relativeLuminance": 0.3988,
+     "meanColour": "#a68f68",
+     "meanHue": "orange"
+    },
+    "reelFieldInPlay": {
+     "pixels": 200800,
+     "brightness": 0.392,
+     "contrast": 0.873,
+     "rmsContrast": 0.311,
+     "saturation": 0.777,
+     "relativeLuminance": 0.2554,
+     "meanColour": "#6d6167",
+     "meanHue": "grey"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 5.46,
+      "brightnessDifference": 0.493,
+      "saturationDifference": -0.319
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 1.37,
+      "brightnessDifference": 0.012,
+      "saturationDifference": 0.003,
+      "darker": "game background"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 7.46
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1827-playson-coin-strike-2/art.json",
+     "baseBackground": [
+      {
+       "component": "background/background",
+       "width": 2650,
+       "height": 2300,
+       "alpha": false,
+       "brightness": 0.07,
+       "saturation": 0.953,
+       "contrast": 0.103
+      }
+     ],
+     "featureBackground": {},
+     "reelBacking": {
+      "component": "reels/reels",
+      "width": 934,
+      "height": 728,
+      "alpha": true,
+      "brightness": 0.088,
+      "saturation": 0.869,
+      "contrast": 0.026
+     },
+     "reelBackingFeature": {}
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "field",
+     "label": "Storm field: night sky",
+     "description": "The Coin Strike field: deep blue night with a blue burst, white-blue lightning strokes, and gold sparks around the logo and its coin heap.",
+     "elements": [
+      "deep blue night field",
+      "blue burst behind the logo",
+      "lightning strokes"
+     ],
+     "elementCount": 3,
+     "layers": "One picture, with blue and gold lightning strokes and glows on a Spine rig over it.",
+     "builtAs": "One picture, lightning rig over it",
+     "motion": "Lightning strikes across the sky (the run's reading of its motion sheet and screens).",
+     "motionLabel": "Lightning strikes",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, coloured",
+     "label": "Opaque blue glass columns",
+     "description": "Three blue glass columns of four rows in a silver bevelled frame with blue light bars along the bottom, as in Coin Strike. The coins bring their own gold disc; the fruit sit on the blue."
+    },
+    "featureMode": {
+     "kinds": [
+      "unknown"
+     ],
+     "seen": "not seen",
+     "description": "Hold and Win was not seen in play. The files hold no second sky, only a blue back light for the bonus (`back_light_bonus`) and the gold bonus board frame (`reels_up`). That the bonus keeps the night field is inference from the files."
+    },
+    "caveat": "The screenshot shows the eight paylines drawn over the reels at rest; the window patches were placed off the lines.",
+    "picturesOpened": [
+     "runs/2026-11-29-1827-playson-coin-strike-2/game-screens/02-base",
+     "runs/2026-11-29-1827-playson-coin-strike-2/sheets/background",
+     "runs/2026-11-29-1827-playson-coin-strike-2/sheets/reels_frame",
+     "runs/2026-11-29-1827-playson-coin-strike-2/sheets/reels_up"
+    ]
+   }
+  },
+  {
+   "id": "playson-coin-strike-xxl",
+   "name": "Coin Strike XXL",
+   "provider": "Playson",
+   "run": "2026-11-29-1827-playson-coin-strike-xxl",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US/EU",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1827-playson-coin-strike-xxl/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       1030,
+       10,
+       1100,
+       90
+      ],
+      [
+       1030,
+       200,
+       1068,
+       600
+      ],
+      [
+       1250,
+       200,
+       1280,
+       600
+      ],
+      [
+       10,
+       480,
+       100,
+       560
+      ],
+      [
+       330,
+       330,
+       410,
+       540
+      ]
+     ],
+     "reelGrid": [
+      427,
+      10,
+      1013,
+      595
+     ],
+     "cols": 3,
+     "rows": 5,
+     "reelWindowPatches": [
+      [
+       600,
+       40,
+       618,
+       60
+      ],
+      [
+       795,
+       160,
+       810,
+       180
+      ],
+      [
+       628,
+       240,
+       640,
+       260
+      ],
+      [
+       830,
+       480,
+       845,
+       500
+      ],
+      [
+       795,
+       470,
+       810,
+       490
+      ]
+     ],
+     "symbolCores": [
+      [
+       476,
+       39,
+       574,
+       98
+      ],
+      [
+       476,
+       156,
+       574,
+       215
+      ],
+      [
+       476,
+       273,
+       574,
+       332
+      ],
+      [
+       476,
+       390,
+       574,
+       449
+      ],
+      [
+       476,
+       507,
+       574,
+       566
+      ],
+      [
+       671,
+       39,
+       769,
+       98
+      ],
+      [
+       671,
+       156,
+       769,
+       215
+      ],
+      [
+       671,
+       273,
+       769,
+       332
+      ],
+      [
+       671,
+       390,
+       769,
+       449
+      ],
+      [
+       671,
+       507,
+       769,
+       566
+      ],
+      [
+       866,
+       39,
+       964,
+       98
+      ],
+      [
+       866,
+       156,
+       964,
+       215
+      ],
+      [
+       866,
+       273,
+       964,
+       332
+      ],
+      [
+       866,
+       390,
+       964,
+       449
+      ],
+      [
+       866,
+       507,
+       964,
+       566
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 56800,
+     "brightness": 0.112,
+     "contrast": 0.277,
+     "rmsContrast": 0.093,
+     "saturation": 0.916,
+     "relativeLuminance": 0.0276,
+     "meanColour": "#081c61",
+     "meanHue": "blue"
+    },
+    "reelWindow": {
+     "pixels": 1500,
+     "brightness": 0.069,
+     "contrast": 0.115,
+     "rmsContrast": 0.069,
+     "saturation": 0.97,
+     "relativeLuminance": 0.0222,
+     "meanColour": "#0d0976",
+     "meanHue": "blue"
+    },
+    "symbols": {
+     "pixels": 86730,
+     "brightness": 0.544,
+     "contrast": 0.894,
+     "rmsContrast": 0.288,
+     "saturation": 0.777,
+     "relativeLuminance": 0.3896,
+     "meanColour": "#be8437",
+     "meanHue": "orange"
+    },
+    "reelFieldInPlay": {
+     "pixels": 342810,
+     "brightness": 0.379,
+     "contrast": 0.879,
+     "rmsContrast": 0.307,
+     "saturation": 0.825,
+     "relativeLuminance": 0.2506,
+     "meanColour": "#765a68",
+     "meanHue": "magenta"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 6.09,
+      "brightnessDifference": 0.475,
+      "saturationDifference": -0.193
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 1.07,
+      "brightnessDifference": -0.043,
+      "saturationDifference": 0.054,
+      "darker": "reel window"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 5.66
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1827-playson-coin-strike-xxl/art.json",
+     "baseBackground": [
+      {
+       "component": "background/background",
+       "width": 2650,
+       "height": 2300,
+       "alpha": false,
+       "brightness": 0.069,
+       "saturation": 0.953,
+       "contrast": 0.103
+      }
+     ],
+     "featureBackground": {},
+     "reelBacking": {
+      "component": "reels/reels",
+      "width": 895,
+      "height": 879,
+      "alpha": true,
+      "brightness": 0.089,
+      "saturation": 0.869,
+      "contrast": 0.026
+     },
+     "reelBackingFeature": {}
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "lightOnly",
+     "label": "Light only: burst and lightning",
+     "description": "A deep blue field lit by a bright cyan burst at the left behind the logo, with blue lightning running down both sides of the board.",
+     "elements": [
+      "deep blue field",
+      "cyan burst behind the logo",
+      "lightning down the sides"
+     ],
+     "elementCount": 3,
+     "layers": "One picture, with the burst, light lines and lightning on two Spine rigs over it (the burst and the side lightning).",
+     "builtAs": "One picture, burst and lightning rigs over it",
+     "motion": "Lightning strikes down the sides (the run's reading of its motion sheet).",
+     "motionLabel": "Lightning strikes",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, coloured",
+     "label": "Opaque blue glass columns",
+     "description": "Three tall blue glass columns of five rows in a silver bevelled frame, lit by blue lightning on its edges. The coins bring their own gold disc."
+    },
+    "featureMode": {
+     "kinds": [
+      "unknown"
+     ],
+     "seen": "not seen",
+     "description": "Hold and Win was not seen in play. Its start picture (`start_bonus_game`) shows a deep blue board of 3x5 cells in a gold frame, and the files hold a blue back light for the bonus (`back_light_bonus`). That the bonus keeps the field is inference from the files."
+    },
+    "caveat": null,
+    "picturesOpened": [
+     "runs/2026-11-29-1827-playson-coin-strike-xxl/game-screens/02-base",
+     "runs/2026-11-29-1827-playson-coin-strike-xxl/sheets/background",
+     "runs/2026-11-29-1827-playson-coin-strike-xxl/sheets/reels_frame",
+     "runs/2026-11-29-1827-playson-coin-strike-xxl/sheets/reels_up",
+     "runs/2026-11-29-1827-playson-coin-strike-xxl/sheets/start_bonus_game"
+    ]
+   }
+  },
+  {
+   "id": "playson-king-of-the-sky",
+   "name": "King Of The Sky",
+   "provider": "Playson",
+   "run": "2026-11-29-1852-playson-king-of-the-sky",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1852-playson-king-of-the-sky/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       10,
+       200,
+       240,
+       600
+      ],
+      [
+       920,
+       240,
+       1068,
+       600
+      ],
+      [
+       10,
+       0,
+       300,
+       120
+      ],
+      [
+       1250,
+       200,
+       1280,
+       600
+      ],
+      [
+       380,
+       580,
+       630,
+       610
+      ]
+     ],
+     "reelGrid": [
+      370,
+      265,
+      910,
+      570
+     ],
+     "cols": 5,
+     "rows": 3,
+     "reelWindowPatches": [
+      [
+       380,
+       275,
+       460,
+       350
+      ],
+      [
+       600,
+       275,
+       690,
+       340
+      ],
+      [
+       820,
+       480,
+       900,
+       560
+      ],
+      [
+       380,
+       480,
+       460,
+       560
+      ],
+      [
+       600,
+       500,
+       690,
+       560
+      ]
+     ],
+     "symbolCores": [
+      [
+       397,
+       290,
+       451,
+       341
+      ],
+      [
+       397,
+       392,
+       451,
+       443
+      ],
+      [
+       397,
+       494,
+       451,
+       545
+      ],
+      [
+       505,
+       290,
+       559,
+       341
+      ],
+      [
+       505,
+       392,
+       559,
+       443
+      ],
+      [
+       505,
+       494,
+       559,
+       545
+      ],
+      [
+       613,
+       290,
+       667,
+       341
+      ],
+      [
+       613,
+       392,
+       667,
+       443
+      ],
+      [
+       613,
+       494,
+       667,
+       545
+      ],
+      [
+       721,
+       290,
+       775,
+       341
+      ],
+      [
+       721,
+       392,
+       775,
+       443
+      ],
+      [
+       721,
+       494,
+       775,
+       545
+      ],
+      [
+       829,
+       290,
+       883,
+       341
+      ],
+      [
+       829,
+       392,
+       883,
+       443
+      ],
+      [
+       829,
+       494,
+       883,
+       545
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 199580,
+     "brightness": 0.348,
+     "contrast": 0.398,
+     "rmsContrast": 0.116,
+     "saturation": 0.551,
+     "relativeLuminance": 0.1194,
+     "meanColour": "#415a8f",
+     "meanHue": "blue"
+    },
+    "reelWindow": {
+     "pixels": 30050,
+     "brightness": 0.176,
+     "contrast": 0.065,
+     "rmsContrast": 0.022,
+     "saturation": 0.739,
+     "relativeLuminance": 0.0298,
+     "meanColour": "#182f5b",
+     "meanHue": "blue"
+    },
+    "symbols": {
+     "pixels": 41310,
+     "brightness": 0.338,
+     "contrast": 0.795,
+     "rmsContrast": 0.269,
+     "saturation": 0.673,
+     "relativeLuminance": 0.184,
+     "meanColour": "#505760",
+     "meanHue": "grey"
+    },
+    "reelFieldInPlay": {
+     "pixels": 164700,
+     "brightness": 0.37,
+     "contrast": 0.816,
+     "rmsContrast": 0.279,
+     "saturation": 0.635,
+     "relativeLuminance": 0.2098,
+     "meanColour": "#586064",
+     "meanHue": "grey"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 2.93,
+      "brightnessDifference": 0.162,
+      "saturationDifference": -0.066
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 2.12,
+      "brightnessDifference": -0.172,
+      "saturationDifference": 0.188,
+      "darker": "reel window"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 1.38
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1852-playson-king-of-the-sky/art.json",
+     "baseBackground": [],
+     "featureBackground": {},
+     "reelBacking": {
+      "component": "reels_bg/reels_bg",
+      "width": 1203,
+      "height": 791,
+      "alpha": true,
+      "brightness": 0.18,
+      "saturation": 0.802,
+      "contrast": 0.202
+     },
+     "reelBackingFeature": {}
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "field",
+     "label": "Cloud field: storm clouds",
+     "description": "Dark blue thunderclouds filling the whole screen, lit from inside, with the eagle spread above the logo at the top.",
+     "elements": [
+      "storm clouds",
+      "the eagle above the logo"
+     ],
+     "elementCount": 2,
+     "layers": "No single picture: cloud layers (a base cloud and three single clouds) over a dark field, faded at the edges, on a Spine rig.",
+     "builtAs": "Cloud layers on a rig",
+     "motion": "Idle drift and thunder flashes in the clouds (the run's reading).",
+     "motionLabel": "Cloud drift and thunder",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, coloured",
+     "label": "Opaque dark blue glass cells",
+     "description": "Dark blue glass cells with thin light lines in a silver frame, with a soft blue glow around the board. Eagles, coins and the mystery orb bring their own tile or disc."
+    },
+    "featureMode": {
+     "kinds": [
+      "unknown"
+     ],
+     "seen": "not seen",
+     "description": "No feature was seen in play, and the files hold no second background; a blue lightning network (`anticipation_bg_fx`) plays over the clouds before a win."
+    },
+    "caveat": "The background has no single art file: the picture column shows the screen.",
+    "picturesOpened": [
+     "runs/2026-11-29-1852-playson-king-of-the-sky/game-screens/02-base",
+     "runs/2026-11-29-1852-playson-king-of-the-sky/sheets/background",
+     "runs/2026-11-29-1852-playson-king-of-the-sky/sheets/reels_bg",
+     "runs/2026-11-29-1852-playson-king-of-the-sky/sheets/anticipation_bg_fx"
+    ]
+   }
+  },
+  {
+   "id": "playson-4-pots-riches",
+   "name": "4 Pots Riches",
+   "provider": "Playson",
+   "run": "2026-11-29-1844-playson-4-pots-riches",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US/EU",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1844-playson-4-pots-riches/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       10,
+       200,
+       110,
+       600
+      ],
+      [
+       1010,
+       180,
+       1068,
+       600
+      ],
+      [
+       380,
+       10,
+       560,
+       60
+      ],
+      [
+       820,
+       10,
+       1060,
+       60
+      ],
+      [
+       1250,
+       200,
+       1280,
+       600
+      ]
+     ],
+     "reelGrid": [
+      387,
+      275,
+      1000,
+      585
+     ],
+     "cols": 5,
+     "rows": 3,
+     "reelWindowPatches": [
+      [
+       395,
+       285,
+       412,
+       300
+      ],
+      [
+       762,
+       285,
+       780,
+       300
+      ],
+      [
+       885,
+       285,
+       900,
+       300
+      ],
+      [
+       762,
+       490,
+       780,
+       505
+      ],
+      [
+       520,
+       490,
+       538,
+       505
+      ]
+     ],
+     "symbolCores": [
+      [
+       418,
+       301,
+       479,
+       352
+      ],
+      [
+       418,
+       404,
+       479,
+       456
+      ],
+      [
+       418,
+       507,
+       479,
+       559
+      ],
+      [
+       540,
+       301,
+       602,
+       352
+      ],
+      [
+       540,
+       404,
+       602,
+       456
+      ],
+      [
+       540,
+       507,
+       602,
+       559
+      ],
+      [
+       663,
+       301,
+       724,
+       352
+      ],
+      [
+       663,
+       404,
+       724,
+       456
+      ],
+      [
+       663,
+       507,
+       724,
+       559
+      ],
+      [
+       785,
+       301,
+       847,
+       352
+      ],
+      [
+       785,
+       404,
+       847,
+       456
+      ],
+      [
+       785,
+       507,
+       847,
+       559
+      ],
+      [
+       908,
+       301,
+       969,
+       352
+      ],
+      [
+       908,
+       404,
+       969,
+       456
+      ],
+      [
+       908,
+       507,
+       969,
+       559
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 97360,
+     "brightness": 0.39,
+     "contrast": 0.467,
+     "rmsContrast": 0.148,
+     "saturation": 0.854,
+     "relativeLuminance": 0.1723,
+     "meanColour": "#397342",
+     "meanHue": "green"
+    },
+    "reelWindow": {
+     "pixels": 1290,
+     "brightness": 0.858,
+     "contrast": 0.165,
+     "rmsContrast": 0.055,
+     "saturation": 0.259,
+     "relativeLuminance": 0.7161,
+     "meanColour": "#eddab0",
+     "meanHue": "orange"
+    },
+    "symbols": {
+     "pixels": 47585,
+     "brightness": 0.597,
+     "contrast": 0.724,
+     "rmsContrast": 0.244,
+     "saturation": 0.604,
+     "relativeLuminance": 0.4157,
+     "meanColour": "#ad9671",
+     "meanHue": "orange"
+    },
+    "reelFieldInPlay": {
+     "pixels": 190030,
+     "brightness": 0.642,
+     "contrast": 0.75,
+     "rmsContrast": 0.262,
+     "saturation": 0.53,
+     "relativeLuminance": 0.4763,
+     "meanColour": "#c29f7f",
+     "meanHue": "orange"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 1.65,
+      "brightnessDifference": -0.261,
+      "saturationDifference": 0.345
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 3.45,
+      "brightnessDifference": 0.468,
+      "saturationDifference": -0.595,
+      "darker": "game background"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 2.09
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1844-playson-4-pots-riches/art.json",
+     "baseBackground": [
+      {
+       "component": "background/background",
+       "width": 2500,
+       "height": 2500,
+       "alpha": false,
+       "brightness": 0.314,
+       "saturation": 0.884,
+       "contrast": 0.573
+      }
+     ],
+     "featureBackground": {},
+     "reelBacking": null,
+     "reelBackingFeature": {
+      "hold and win": {
+       "component": "bonus-0/res-img-bonus-reels_master",
+       "width": 1010,
+       "height": 852,
+       "alpha": true,
+       "brightness": 0.099,
+       "saturation": 0.966,
+       "contrast": 0.038
+      }
+     }
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "scene",
+     "label": "Scene: green valley by day",
+     "description": "A sunlit Irish valley: a green meadow with a path running to hills under a blue sky, trees framing the left and right edges.",
+     "elements": [
+      "blue sky with clouds",
+      "hills",
+      "green meadow with a path",
+      "trees at the edges"
+     ],
+     "elementCount": 4,
+     "layers": "One picture; a gold flare and a frame light are their own small rig (`main_background`).",
+     "builtAs": "One picture",
+     "motion": "Still; only the small gold flare above the pots idles (the run's reading).",
+     "motionLabel": "Still",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, light",
+     "label": "Opaque cream tiles",
+     "description": "Cream tiles with thin dividers in a wooden-edged frame under the three pots. The high symbols bring their own coloured tile (red, purple, blue); the letters sit on the cream."
+    },
+    "featureMode": {
+     "kinds": [
+      "unknown"
+     ],
+     "seen": "not seen",
+     "description": "Hold and Win was not seen in play. The files hold a dark bonus board (`reels_master`, dark red and green cell backs) and an orange fire frame for it (`bonus_background`), but no second scene. That the valley stays is inference from the files."
+    },
+    "caveat": "The only light reel window of the six: the window is brighter than the symbols and than the scene.",
+    "picturesOpened": [
+     "runs/2026-11-29-1844-playson-4-pots-riches/game-screens/02-base",
+     "runs/2026-11-29-1844-playson-4-pots-riches/sheets/background",
+     "runs/2026-11-29-1844-playson-4-pots-riches/sheets/main_background",
+     "runs/2026-11-29-1844-playson-4-pots-riches/sheets/bonus-0",
+     "runs/2026-11-29-1844-playson-4-pots-riches/sheets/bonus_background"
+    ]
+   }
+  },
+  {
+   "id": "playson-sugar-teddy",
+   "name": "Sugar Teddy",
+   "provider": "Playson",
+   "run": "2026-11-29-1907-playson-sugar-teddy",
+   "source": {
+    "board": "2026-11-27-miro-reference-games",
+    "market": "US",
+    "marketSource": "the board's own note"
+   },
+   "measured": {
+    "screenshot": {
+     "file": "runs/2026-11-29-1907-playson-sugar-teddy/game-screens/02-base.webp",
+     "width": 1280,
+     "height": 720
+    },
+    "boxes": {
+     "gameBackground": [
+      [
+       10,
+       250,
+       160,
+       600
+      ],
+      [
+       1060,
+       200,
+       1068,
+       600
+      ],
+      [
+       580,
+       10,
+       880,
+       40
+      ],
+      [
+       1250,
+       200,
+       1280,
+       600
+      ],
+      [
+       10,
+       10,
+       200,
+       120
+      ]
+     ],
+     "reelGrid": [
+      415,
+      120,
+      1040,
+      568
+     ],
+     "cols": 6,
+     "rows": 5,
+     "reelWindowPatches": [
+      [
+       625,
+       126,
+       640,
+       140
+      ],
+      [
+       730,
+       126,
+       745,
+       140
+      ],
+      [
+       835,
+       126,
+       850,
+       140
+      ],
+      [
+       523,
+       396,
+       538,
+       410
+      ],
+      [
+       627,
+       396,
+       642,
+       410
+      ],
+      [
+       420,
+       483,
+       435,
+       497
+      ]
+     ],
+     "symbolCores": [
+      [
+       441,
+       142,
+       493,
+       187
+      ],
+      [
+       441,
+       232,
+       493,
+       277
+      ],
+      [
+       441,
+       322,
+       493,
+       366
+      ],
+      [
+       441,
+       411,
+       493,
+       456
+      ],
+      [
+       441,
+       501,
+       493,
+       546
+      ],
+      [
+       545,
+       142,
+       597,
+       187
+      ],
+      [
+       545,
+       232,
+       597,
+       277
+      ],
+      [
+       545,
+       322,
+       597,
+       366
+      ],
+      [
+       545,
+       411,
+       597,
+       456
+      ],
+      [
+       545,
+       501,
+       597,
+       546
+      ],
+      [
+       649,
+       142,
+       701,
+       187
+      ],
+      [
+       649,
+       232,
+       701,
+       277
+      ],
+      [
+       649,
+       322,
+       701,
+       366
+      ],
+      [
+       649,
+       411,
+       701,
+       456
+      ],
+      [
+       649,
+       501,
+       701,
+       546
+      ],
+      [
+       754,
+       142,
+       806,
+       187
+      ],
+      [
+       754,
+       232,
+       806,
+       277
+      ],
+      [
+       754,
+       322,
+       806,
+       366
+      ],
+      [
+       754,
+       411,
+       806,
+       456
+      ],
+      [
+       754,
+       501,
+       806,
+       546
+      ],
+      [
+       858,
+       142,
+       910,
+       187
+      ],
+      [
+       858,
+       232,
+       910,
+       277
+      ],
+      [
+       858,
+       322,
+       910,
+       366
+      ],
+      [
+       858,
+       411,
+       910,
+       456
+      ],
+      [
+       858,
+       501,
+       910,
+       546
+      ],
+      [
+       962,
+       142,
+       1014,
+       187
+      ],
+      [
+       962,
+       232,
+       1014,
+       277
+      ],
+      [
+       962,
+       322,
+       1014,
+       366
+      ],
+      [
+       962,
+       411,
+       1014,
+       456
+      ],
+      [
+       962,
+       501,
+       1014,
+       546
+      ]
+     ]
+    },
+    "gameBackground": {
+     "pixels": 97600,
+     "brightness": 0.141,
+     "contrast": 0.068,
+     "rmsContrast": 0.027,
+     "saturation": 0.973,
+     "relativeLuminance": 0.0524,
+     "meanColour": "#6a048f",
+     "meanHue": "purple"
+    },
+    "reelWindow": {
+     "pixels": 1260,
+     "brightness": 0.061,
+     "contrast": 0.017,
+     "rmsContrast": 0.009,
+     "saturation": 0.98,
+     "relativeLuminance": 0.0102,
+     "meanColour": "#340134",
+     "meanHue": "black"
+    },
+    "symbols": {
+     "pixels": 69888,
+     "brightness": 0.413,
+     "contrast": 0.756,
+     "rmsContrast": 0.227,
+     "saturation": 0.849,
+     "relativeLuminance": 0.2671,
+     "meanColour": "#a9594d",
+     "meanHue": "red"
+    },
+    "reelFieldInPlay": {
+     "pixels": 280000,
+     "brightness": 0.263,
+     "contrast": 0.733,
+     "rmsContrast": 0.236,
+     "saturation": 0.899,
+     "relativeLuminance": 0.1501,
+     "meanColour": "#6f3548",
+     "meanHue": "red"
+    },
+    "between": {
+     "symbolsVsReelWindow": {
+      "ratio": 5.27,
+      "brightnessDifference": 0.352,
+      "saturationDifference": -0.131
+     },
+     "reelWindowVsGameBackground": {
+      "ratio": 1.7,
+      "brightnessDifference": -0.08,
+      "saturationDifference": 0.007,
+      "darker": "reel window"
+     },
+     "symbolsVsGameBackground": {
+      "ratio": 3.1
+     }
+    },
+    "artFiles": {
+     "source": "runs/2026-11-29-1907-playson-sugar-teddy/art.json",
+     "baseBackground": [
+      {
+       "component": "basegame_background/basegame_background",
+       "width": 2000,
+       "height": 2000,
+       "alpha": false,
+       "brightness": 0.139,
+       "saturation": 0.982,
+       "contrast": 0.091
+      }
+     ],
+     "featureBackground": {
+      "free spins": {
+       "component": "freespins_background/freespins_background",
+       "width": 2000,
+       "height": 2000,
+       "alpha": false,
+       "brightness": 0.449,
+       "saturation": 0.944,
+       "contrast": 0.647
+      },
+      "super free spins": {
+       "component": "BG/Super_Freespins_Background",
+       "width": 500,
+       "height": 500,
+       "alpha": true,
+       "brightness": 0.491,
+       "saturation": 0.929,
+       "contrast": 0.651
+      }
+     },
+     "reelBacking": {
+      "component": "basescene_reels/basescene_reels",
+      "width": 1018,
+      "height": 805,
+      "alpha": true,
+      "brightness": 0.106,
+      "saturation": 0.983,
+      "contrast": 0.413
+     },
+     "reelBackingFeature": {}
+    }
+   },
+   "read": {
+    "gameBackground": {
+     "type": "field",
+     "label": "Burst field: violet",
+     "description": "A flat violet field with a soft magenta burst of rays in the middle, behind the board.",
+     "elements": [
+      "violet field",
+      "magenta ray burst"
+     ],
+     "elementCount": 2,
+     "layers": "One picture of the field, with the rays and sparkles on a Spine rig (`BG`) that also changes the field for the free spins.",
+     "builtAs": "One picture, rays rig over it",
+     "motion": "The rays turn; the rig changes the base field to the free-spins one (the run's reading).",
+     "motionLabel": "Turning rays",
+     "motionSource": "the run's own reading (analysis/*.json); not checked by this section, which looked at stills"
+    },
+    "reelWindow": {
+     "type": "opaque, dark",
+     "label": "Opaque dark violet columns",
+     "description": "Dark violet cells in six columns of slightly different shades, in a red and gold candy-rope frame. Many symbols bring their own coloured tile (pink, red, green, blue)."
+    },
+    "featureMode": {
+     "kinds": [
+      "recolour"
+     ],
+     "seen": "files",
+     "description": "Free spins: the field changed to a diagonal rainbow from violet to red (`freespins_background`); super free spins: a rainbow swirl (`Super_Freespins_Background`). Read from the files; not seen in play."
+    },
+    "caveat": null,
+    "picturesOpened": [
+     "runs/2026-11-29-1907-playson-sugar-teddy/game-screens/02-base",
+     "runs/2026-11-29-1907-playson-sugar-teddy/sheets/BG",
+     "runs/2026-11-29-1907-playson-sugar-teddy/sheets/basescene_reels",
+     "runs/2026-11-29-1907-playson-sugar-teddy/previews/freespins_background"
+    ]
+   }
+  }
+ ],
+ "boardPart": {
+  "asked": "We have the part of miro board games - it's the playson",
+  "added": "2026-11-30",
+  "board": "2026-11-27-miro-reference-games",
+  "note": "Picks from the Miro board, not ranked in a market report: no Theo rank, not counted in the recommendations or the summary of the sixteen leaders. Measured and read by the same method; screenshot 02-base of each run.",
+  "againstRecommendations": {
+   "playson-coin-strike": {
+    "c1": false,
+    "c2": true,
+    "c3": false,
+    "c4": true,
+    "c5": true,
+    "p5": "one hue",
+    "sw": 5.08,
+    "darker": false
+   },
+   "playson-coin-strike-2": {
+    "c1": false,
+    "c2": true,
+    "c3": false,
+    "c4": true,
+    "c5": true,
+    "p5": "one hue",
+    "sw": 5.46,
+    "darker": false
+   },
+   "playson-coin-strike-xxl": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "p5": "one hue",
+    "sw": 6.09,
+    "darker": true
+   },
+   "playson-king-of-the-sky": {
+    "c1": true,
+    "c2": false,
+    "c3": false,
+    "c4": true,
+    "c5": false,
+    "p5": "one hue",
+    "sw": 2.93,
+    "darker": true
+   },
+   "playson-4-pots-riches": {
+    "c1": false,
+    "c2": false,
+    "c3": true,
+    "c4": true,
+    "c5": false,
+    "p5": "several hues",
+    "sw": 1.65,
+    "darker": false
+   },
+   "playson-sugar-teddy": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "p5": "one hue",
+    "sw": 5.27,
+    "darker": true
+   }
+  }
+ }
 }

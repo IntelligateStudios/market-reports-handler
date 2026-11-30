@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Pictures for the summary's Backgrounds table: each game's screens, background and reel background.
 
-    python3 -I tools/background_thumbs.py [--art ../Games-AI-art]
+    python3 -I tools/background_thumbs.py [--art ../Games-AI-art] [--only <game id>,...]
 
-Reads:  documents/background-data.json (each game's run, the base-game screenshot the measures were taken on, the
+Reads:  documents/background-data.json (each game of `games` and of `boardGames`: its run, the base-game screenshot the measures were taken on, the
         reel grid box, and `measured.artFiles`: the base background and reel backing art files by component), and in
         Games-AI-art runs/<run>/game-screens/index.json with its screens, and runs/<run>/components/<component>.png
         (cut from the run's textures by its `extract.py`).
 Writes: documents/backgrounds/<game id>-{loading,rest,play,game[-2],reels}.webp; documents/backgrounds/index.json
         (for each picture: its source file, caption and whether it is an art file, a screen or a cut from the screen);
         and, in documents/background-recommendations.md, the section "What the backgrounds are (read)" from its
-        heading to the end of its first table: the picture columns rebuilt, the three written columns kept.
+        heading to the end of its first table, and the section "What the board games' backgrounds are (read)" the
+        same way when the document has it: the picture columns rebuilt, the written columns kept.
+
+With --only, only the named games' pictures are made again; the other games keep their pictures and their entries
+in index.json (a run's components/ is not kept in git, so an older run's pictures cannot always be remade).
 
 The three screens are the ones each game's art report shows:
 - loading: the first screen named or captioned as loading or preloader, else the first intro screen ("intro");
@@ -45,6 +49,13 @@ INTRO = (
     " look darker and coloured, so the game probably tints them (inference)."
 )
 HEAD = "| Game | Rank | Loading screen | Base game at rest | Base game | Game background (picture) | Reel background (picture) | Game background | Elements | Reel window |"
+BOARD_HEADING = "### What the board games' backgrounds are (read)"
+BOARD_INTRO = (
+    "Each row shows the game as its art report does: the intro page (marked \"intro\"), the base game at rest (the"
+    " screenshot the measures below were taken on) and the base game in play; then the game's own background and reel"
+    " backing art files, as shipped, at small size (\"screen\" marks a cut from the at-rest screenshot)."
+)
+BOARD_HEAD = "| Game | Market | Loading screen | Base game at rest | Base game | Game background (picture) | Reel background (picture) | Game background | Elements | Reel window |"
 MOVING = re.compile(r"turning|spinning|in.motion|blur", re.I)
 
 
@@ -79,17 +90,17 @@ def cell(name, what, e):
     return f"![{name}: {alt}](backgrounds/{e['file']})" + (f" {e['label']}" if e.get("label") else "")
 
 
-def write_table(games, index):
+def write_table(index, heading=HEADING, intro=INTRO, header=HEAD):
     s = DOC.read_text()
-    start = s.index(HEADING)
-    head = re.search(r"^\| Game \| Rank \|.*\| Elements \| Reel window \|$", s[start:], re.M)
+    start = s.index(heading)
+    head = re.search(r"^\| Game \| [^|]+ \|.*\| Elements \| Reel window \|$", s[start:], re.M)
     if head is None:
-        raise SystemExit(f"No table under {HEADING!r} in {DOC.name}.")
+        raise SystemExit(f"No table under {heading!r} in {DOC.name}.")
     t0 = start + head.start()
     end = s.find("\n\n", t0)
     end = len(s) if end < 0 else end
     rows = s[t0:end].split("\n")[2:]
-    out = [HEADING, "", INTRO, "", HEAD, "| " + " | ".join(["---"] * 10) + " |"]
+    out = [heading, "", intro, "", header, "| " + " | ".join(["---"] * 10) + " |"]
     for row in rows:
         cells = [c.strip() for c in row.strip().strip("|").split("|")]
         m = re.match(r"\[([^\]]+)\]\(#game-([^)]+)\)", cells[0])
@@ -109,13 +120,25 @@ def write_table(games, index):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--art", default=str(ROOT.parent / "Games-AI-art"))
-    art = Path(ap.parse_args().art)
+    ap.add_argument("--only", default="", help="comma-separated game ids: remake only these games' pictures")
+    args = ap.parse_args()
+    art = Path(args.art)
+    only = set(filter(None, args.only.split(",")))
     OUT.mkdir(exist_ok=True)
-    for old in OUT.glob("*.webp"):
-        old.unlink()
-    games = json.loads(DATA.read_text())["games"]
+    data = json.loads(DATA.read_text())
+    games = data["games"] + data.get("boardGames", [])
     index, notes = {}, []
+    if only:
+        unknown = only - {g["id"] for g in games}
+        if unknown:
+            raise SystemExit(f"Not in {DATA.name}: {', '.join(sorted(unknown))}")
+        index = json.loads((OUT / "index.json").read_text())
+    for old in OUT.glob("*.webp"):
+        if not only or any(old.name.startswith(i + "-") and re.fullmatch(r"(loading|rest|play|game(-\d+)?|reels)", old.stem[len(i) + 1:]) for i in only):
+            old.unlink()
     for g in games:
+        if only and g["id"] not in only:
+            continue
         run = art / "runs" / g["run"]
         m = g["measured"]
         files = m.get("artFiles") or {}
@@ -156,7 +179,9 @@ def main():
             entry["reels"] = {**save(crop, REEL_BOX, OUT / f"{g['id']}-reels.webp"), "source": shot_file, "caption": "reel grid, from the screen", "label": "screen"}
         index[g["id"]] = entry
     (OUT / "index.json").write_text(json.dumps(index, indent=1) + "\n")
-    write_table(games, index)
+    write_table(index)
+    if BOARD_HEADING in DOC.read_text():
+        write_table(index, BOARD_HEADING, BOARD_INTRO, BOARD_HEAD)
     size = sum(p.stat().st_size for p in OUT.glob("*.webp"))
     print(f"{len(index)} games, {len(list(OUT.glob('*.webp')))} pictures, {size / 1024:.0f} KB in documents/backgrounds/; table rewritten.")
     for n in notes:

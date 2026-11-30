@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T17:42:41Z",
+ "updated": "2026-11-30T17:18:50Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -4813,13 +4813,21 @@
    "aliases": [],
    "demo": null,
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1844-playson-4-pots-riches"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container, the same case as Coin Strike. Slotslaunch has the game (4 Pots Riches: Hold and Win) and its Free Play opens Playson's own launch address (gameName=4_pots_riches_mob), but the client's first server call is answered 403 by Playson's edge: the service is not available from this location. Checked by the main session with one load. It needs a machine outside the United States, or a link from the product team.",
-     "at": "2026-11-27T21:05:04Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1844-playson-4-pots-riches",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/5pn7YwHicE11RGY9pYdRHu",
+     "completed": "2026-11-30T17:18:50Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",
@@ -4843,13 +4851,21 @@
     "at": "2026-11-27T15:22:15Z"
    },
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1827-playson-coin-strike"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container. Playson's own page answers a Cloudflare challenge (not attempted). Slotslaunch has the game (Coin Strike: Hold and Win, game 10262) and its Free Play opens Playson's own launch address, but the client's first server call is answered 403 by Playson's edge, 'This service is not available from your location or network', and the game shows 'Sorry, this game is not available in your country.' VegasSlotsOnline opens the same launch with the same answer. It needs a machine outside the United States, or a link from the product team.",
-     "at": "2026-11-27T20:58:01Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1827-playson-coin-strike",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/Fd1G3JLv4EAEEiko861C5g",
+     "completed": "2026-11-30T17:18:49Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",
@@ -4874,13 +4890,21 @@
     "at": "2026-11-27T15:22:15Z"
    },
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1827-playson-coin-strike-2"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container, the same case as Coin Strike. Slotslaunch has the game (Coin Strike 2: Hold and Win) and its Free Play opens Playson's own launch address (gameName=coin_strike_2), but the client's first server call is answered 403 by Playson's edge: the service is not available from this location. Checked by the main session with one load. It needs a machine outside the United States, or a link from the product team.",
-     "at": "2026-11-27T21:05:04Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1827-playson-coin-strike-2",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/LPxCMsCdTkL8iLNw9Xn7m9",
+     "completed": "2026-11-30T17:18:49Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",
@@ -4905,13 +4929,21 @@
     "at": "2026-11-27T15:22:15Z"
    },
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1827-playson-coin-strike-xxl"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container, the same case as Coin Strike. Slotslaunch has the game (Coin Strike XXL: Hold and Win) and its Free Play opens Playson's own launch address (gameName=coin_strike_xxl_mob), but the client's first server call is answered 403 by Playson's edge: the service is not available from this location. Checked by the main session with one load. It needs a machine outside the United States, or a link from the product team.",
-     "at": "2026-11-27T21:05:04Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1827-playson-coin-strike-xxl",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/CdbC3VejqnK1oN9SAim1Jf",
+     "completed": "2026-11-30T17:18:49Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",
@@ -4932,13 +4964,21 @@
    "aliases": [],
    "demo": null,
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1852-playson-king-of-the-sky"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container, the same case as Coin Strike. Slotslaunch lists it as 'King of the Sky: Hit the Bonus' (that this is the board's 'King of the sky' is inference: it is the only Playson title of that name there) and its Free Play opens Playson's own launch address (gameName=king_of_the_sky), but the client's first server call is answered 403 by Playson's edge: the service is not available from this location. Checked by the main session with one load. It needs a machine outside the United States, or a link from the product team.",
-     "at": "2026-11-27T21:05:19Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1852-playson-king-of-the-sky",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/Qug6QWHsPWGMUiQJ6JDSeL",
+     "completed": "2026-11-30T17:18:50Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",
@@ -4959,13 +4999,21 @@
    "aliases": [],
    "demo": null,
    "appearances": [],
-   "existing": [],
+   "existing": [
+    {
+     "kind": "art",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "run": "2026-11-29-1907-playson-sugar-teddy"
+    }
+   ],
    "analysis": {
     "art": {
-     "status": "blocked",
-     "reason": "27 Nov 2026: no public free-play demo opens from this container, the same case as Coin Strike. Slotslaunch has the game (Sugar Teddy) and its Free Play opens Playson's own launch address (gameName=sugar_teddy_mob), but the client's first server call is answered 403 by Playson's edge: the service is not available from this location. Checked by the main session with one load. It needs a machine outside the United States, or a link from the product team. Slotslaunch also lists a Sugar Teddy 2, another game.",
-     "at": "2026-11-27T21:05:04Z",
-     "run": null
+     "status": "complete",
+     "run": "2026-11-29-1907-playson-sugar-teddy",
+     "repo": "IntelligateStudios/Games-AI-art",
+     "report": "https://claude.ai/artifact/8q2k9d5u3VWVFhE8Gpv1XR",
+     "completed": "2026-11-30T17:18:50Z",
+     "commit": "666374b0"
     }
    },
    "added": "2026-11-27T15:22:15Z",

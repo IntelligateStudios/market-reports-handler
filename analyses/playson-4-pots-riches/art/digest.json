@@ -1,0 +1,667 @@
+{
+ "run": "2026-11-29-1844-playson-4-pots-riches",
+ "game": "4 Pots Riches",
+ "started": "2026-11-29T18:44:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 997,
+  "components": 7505,
+  "spines": 130,
+  "fonts": 12
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 6
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 14
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 17
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 9
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 18
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 1
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 7
+  },
+  {
+   "id": "other",
+   "title": "Other",
+   "units": 4
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 3
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 11
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 488
+  }
+ ],
+ "measured": {
+  "brightness": 0.496,
+  "saturation": 0.746,
+  "contrast": 0.48,
+  "warm": 0.503,
+  "cool": 0.333,
+  "colourShare": 0.826,
+  "softEdge": 0.252,
+  "highlights": 0.122,
+  "palette": [
+   {
+    "hex": "#071b12",
+    "share": 0.144,
+    "name": "black"
+   },
+   {
+    "hex": "#f29110",
+    "share": 0.124,
+    "name": "orange"
+   },
+   {
+    "hex": "#78a20d",
+    "share": 0.082,
+    "name": "green"
+   },
+   {
+    "hex": "#faf8f3",
+    "share": 0.07,
+    "name": "light yellow"
+   },
+   {
+    "hex": "#f7e289",
+    "share": 0.068,
+    "name": "light gold"
+   },
+   {
+    "hex": "#f9d71b",
+    "share": 0.05,
+    "name": "gold"
+   },
+   {
+    "hex": "#ee1808",
+    "share": 0.026,
+    "name": "red"
+   },
+   {
+    "hex": "#610f0c",
+    "share": 0.024,
+    "name": "dark red"
+   }
+  ],
+  "hues": {
+   "orange": 0.281,
+   "green": 0.255,
+   "yellow": 0.16,
+   "blue": 0.159
+  },
+  "lightFrom": {
+   "top": 219,
+   "top-right": 108,
+   "right": 88
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast",
+   "strong highlights"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.387,
+   "saturation": 0.797,
+   "contrast": 0.574,
+   "warm": 0.254,
+   "cool": 0.51,
+   "palette": [
+    {
+     "hex": "#07120b",
+     "share": 0.256,
+     "name": "black"
+    },
+    {
+     "hex": "#659909",
+     "share": 0.157,
+     "name": "green"
+    },
+    {
+     "hex": "#2b510c",
+     "share": 0.091,
+     "name": "dark green"
+    },
+    {
+     "hex": "#055bda",
+     "share": 0.085,
+     "name": "blue"
+    },
+    {
+     "hex": "#a3d114",
+     "share": 0.064,
+     "name": "green"
+    },
+    {
+     "hex": "#25a7e3",
+     "share": 0.051,
+     "name": "cyan"
+    },
+    {
+     "hex": "#03378c",
+     "share": 0.042,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#04274d",
+     "share": 0.016,
+     "name": "dark blue"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.546,
+   "saturation": 0.714,
+   "contrast": 0.402,
+   "warm": 0.57,
+   "cool": 0.349,
+   "palette": [
+    {
+     "hex": "#f7c415",
+     "share": 0.126,
+     "name": "gold"
+    },
+    {
+     "hex": "#f8f6f0",
+     "share": 0.1,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ae690b",
+     "share": 0.089,
+     "name": "brown"
+    },
+    {
+     "hex": "#e18114",
+     "share": 0.072,
+     "name": "orange"
+    },
+    {
+     "hex": "#37064d",
+     "share": 0.042,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#073f05",
+     "share": 0.042,
+     "name": "dark green"
+    },
+    {
+     "hex": "#06c8fa",
+     "share": 0.032,
+     "name": "cyan"
+    },
+    {
+     "hex": "#5d0403",
+     "share": 0.032,
+     "name": "dark red"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.616,
+   "saturation": 0.639,
+   "contrast": 0.496,
+   "warm": 0.62,
+   "cool": 0.14,
+   "palette": [
+    {
+     "hex": "#f3a713",
+     "share": 0.22,
+     "name": "orange"
+    },
+    {
+     "hex": "#fefefd",
+     "share": 0.212,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#da5c11",
+     "share": 0.079,
+     "name": "orange"
+    },
+    {
+     "hex": "#892a07",
+     "share": 0.074,
+     "name": "brown"
+    },
+    {
+     "hex": "#da1107",
+     "share": 0.035,
+     "name": "red"
+    },
+    {
+     "hex": "#0e390a",
+     "share": 0.031,
+     "name": "dark green"
+    },
+    {
+     "hex": "#fcea1f",
+     "share": 0.029,
+     "name": "gold"
+    },
+    {
+     "hex": "#f145fa",
+     "share": 0.021,
+     "name": "magenta"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.642,
+   "saturation": 0.752,
+   "contrast": 0.218,
+   "warm": 0.876,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#fdb307",
+     "share": 0.667,
+     "name": "orange"
+    },
+    {
+     "hex": "#f2dd9b",
+     "share": 0.153,
+     "name": "light gold"
+    },
+    {
+     "hex": "#000000",
+     "share": 0.124,
+     "name": "black"
+    },
+    {
+     "hex": "#ff600c",
+     "share": 0.038,
+     "name": "orange"
+    },
+    {
+     "hex": "#fed538",
+     "share": 0.016,
+     "name": "gold"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.591,
+   "saturation": 0.706,
+   "contrast": 0.374,
+   "warm": 0.738,
+   "cool": 0.178,
+   "palette": [
+    {
+     "hex": "#f58e0e",
+     "share": 0.201,
+     "name": "orange"
+    },
+    {
+     "hex": "#f7e38c",
+     "share": 0.152,
+     "name": "light gold"
+    },
+    {
+     "hex": "#072502",
+     "share": 0.099,
+     "name": "black"
+    },
+    {
+     "hex": "#f9da26",
+     "share": 0.088,
+     "name": "gold"
+    },
+    {
+     "hex": "#f3ecde",
+     "share": 0.075,
+     "name": "light orange"
+    },
+    {
+     "hex": "#ec3d0f",
+     "share": 0.047,
+     "name": "red"
+    },
+    {
+     "hex": "#5a050f",
+     "share": 0.035,
+     "name": "dark red"
+    },
+    {
+     "hex": "#b55b14",
+     "share": 0.024,
+     "name": "orange"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.471,
+   "saturation": 0.845,
+   "contrast": 0.374,
+   "warm": 0.835,
+   "cool": 0.082,
+   "palette": [
+    {
+     "hex": "#a67005",
+     "share": 0.283,
+     "name": "brown"
+    },
+    {
+     "hex": "#741c04",
+     "share": 0.228,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f9c04a",
+     "share": 0.139,
+     "name": "orange"
+    },
+    {
+     "hex": "#124610",
+     "share": 0.082,
+     "name": "dark green"
+    },
+    {
+     "hex": "#e79713",
+     "share": 0.043,
+     "name": "orange"
+    },
+    {
+     "hex": "#fefce4",
+     "share": 0.031,
+     "name": "light gold"
+    },
+    {
+     "hex": "#faf509",
+     "share": 0.018,
+     "name": "gold"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.523,
+   "saturation": 0.779,
+   "contrast": 0.5,
+   "warm": 0.768,
+   "cool": 0.189,
+   "palette": [
+    {
+     "hex": "#f19e32",
+     "share": 0.145,
+     "name": "orange"
+    },
+    {
+     "hex": "#fce288",
+     "share": 0.108,
+     "name": "light gold"
+    },
+    {
+     "hex": "#e80f08",
+     "share": 0.081,
+     "name": "red"
+    },
+    {
+     "hex": "#fce411",
+     "share": 0.075,
+     "name": "gold"
+    },
+    {
+     "hex": "#4f1811",
+     "share": 0.073,
+     "name": "dark red"
+    },
+    {
+     "hex": "#eb9d06",
+     "share": 0.041,
+     "name": "orange"
+    }
+   ]
+  },
+  "Other": {
+   "brightness": 0.634,
+   "saturation": 0.413,
+   "contrast": 0.403,
+   "warm": 0.349,
+   "cool": 0.556,
+   "palette": [
+    {
+     "hex": "#fdfdfc",
+     "share": 0.319,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#695d5b",
+     "share": 0.124,
+     "name": "grey"
+    },
+    {
+     "hex": "#295cd5",
+     "share": 0.067,
+     "name": "blue"
+    },
+    {
+     "hex": "#c8c4bf",
+     "share": 0.059,
+     "name": "grey"
+    },
+    {
+     "hex": "#ee3009",
+     "share": 0.031,
+     "name": "red"
+    },
+    {
+     "hex": "#920ef0",
+     "share": 0.029,
+     "name": "purple"
+    },
+    {
+     "hex": "#a61104",
+     "share": 0.017,
+     "name": "red"
+    },
+    {
+     "hex": "#f6eb0e",
+     "share": 0.015,
+     "name": "gold"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.324,
+   "saturation": 0.888,
+   "contrast": 0.565,
+   "warm": 0.19,
+   "cool": 0.571,
+   "palette": [
+    {
+     "hex": "#072425",
+     "share": 0.345,
+     "name": "black"
+    },
+    {
+     "hex": "#7b9f0e",
+     "share": 0.263,
+     "name": "green"
+    },
+    {
+     "hex": "#395d10",
+     "share": 0.155,
+     "name": "dark green"
+    },
+    {
+     "hex": "#023af1",
+     "share": 0.073,
+     "name": "blue"
+    },
+    {
+     "hex": "#ff1201",
+     "share": 0.037,
+     "name": "red"
+    },
+    {
+     "hex": "#1c7fef",
+     "share": 0.025,
+     "name": "blue"
+    },
+    {
+     "hex": "#fead08",
+     "share": 0.016,
+     "name": "orange"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.476,
+   "saturation": 0.86,
+   "contrast": 0.649,
+   "warm": 0.983,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#902c0d",
+     "share": 0.186,
+     "name": "red"
+    },
+    {
+     "hex": "#fce113",
+     "share": 0.151,
+     "name": "gold"
+    },
+    {
+     "hex": "#cc621e",
+     "share": 0.138,
+     "name": "orange"
+    },
+    {
+     "hex": "#cd120c",
+     "share": 0.128,
+     "name": "red"
+    },
+    {
+     "hex": "#f1aa19",
+     "share": 0.123,
+     "name": "orange"
+    },
+    {
+     "hex": "#170107",
+     "share": 0.087,
+     "name": "black"
+    },
+    {
+     "hex": "#fbe773",
+     "share": 0.064,
+     "name": "gold"
+    },
+    {
+     "hex": "#f92f30",
+     "share": 0.017,
+     "name": "red"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.318,
+   "saturation": 0.762,
+   "contrast": 0.466,
+   "warm": 0.413,
+   "cool": 0.536,
+   "palette": [
+    {
+     "hex": "#31144c",
+     "share": 0.424,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#f6b40d",
+     "share": 0.083,
+     "name": "orange"
+    },
+    {
+     "hex": "#670f08",
+     "share": 0.057,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a61a0a",
+     "share": 0.046,
+     "name": "red"
+    },
+    {
+     "hex": "#f6f7f4",
+     "share": 0.036,
+     "name": "light green"
+    },
+    {
+     "hex": "#170c06",
+     "share": 0.036,
+     "name": "black"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 90 game contact sheets and motion sheets, the skeleton frames, a 1280x720 free-play session of 29 Nov 2026 (intro, base game, 12 spins; the paytable did not open) and the measured game palette.",
+  "summary": "A sunny Irish luck slot: a 5x3 board of gold-framed tiles (horseshoe, harp, ale, pouch, royals) on a green valley, a grinning leprechaun as the wild, and above the board three enamel pots, blue COLLECT, violet MULTI and red MYSTERY, crowned by a glass Super Pot full of gold, all tied together by rainbows and flying coins.",
+  "style": "Glossy casual-game 3D-look painting with a cartoon character (the leprechaun) and a painted landscape backdrop; symbols sit on coloured tiles in gold frames; casino lettering in red and gold.",
+  "rendering": "Smooth painted render with hard silhouettes and glossy speculars; additive rainbow, sparkle and fire effects; long frame sequences of coin fountains and heaps; Spine 3.7 rigs.",
+  "colour": "Measured over the game's own art: warm 50% against cool 33%, orange 28%, green 26%, yellow 16%, blue 16% of hue: #f29110 orange 12%, #78a20d green 8%, near-black green #071b12 14%, light yellow #faf8f3 and light gold #f7e289 7% each, gold #f9d71b 5%, red #ee1808. Mid-tone (0.50), vivid (0.75), strong highlights. Each pot owns one hue (blue, violet, red), echoed on its coins and label.",
+  "lighting": "Bright daylight on the valley, objects top-lit (measured light from the top and top-right); gold and glass get strong speculars; rainbows and sparkles are emitted.",
+  "ambience": "Cheerful, sunny and generous: gold everywhere and rainbows on every win.",
+  "shapes": "Round pots and coins; square tiles in gold frames; the arc of the rainbow; the leprechaun's tall hat.",
+  "materials": "Gold coins and frames, coloured enamel cauldrons, clear glass, green felt, wood (logo plank), grass and sky.",
+  "typography": "A big red 4 and gold POTS RICHES on a plank; pot labels COLLECT, MULTI, MYSTERY on coloured ribbons; MAX WIN and TOTAL WIN in red with gold edges; gold-yellow digits with red-brown outlines.",
+  "motion": "Royals bounce; mid symbols glint; the leprechaun animates on a win; coins fly from the board to the pots, which fill, glow and pour; a rainbow beam activates a pot; the Super Pot fills.",
+  "variants": "Three pots by colour and one Super Pot; plain and multiplier wild; two buy cards.",
+  "construction": "Spine 3.7.94 rigs over atlas pages; large frame sequences for coin fountains (five collector pages); bitmap fonts; landscape and portrait loading pictures.",
+  "consistency": "Strong: the pot colours run through coins, labels and buy cards; gold and rainbow tie the feature art to the theme.",
+  "takeaways": [
+   "Put the feature meters on the screen as objects (pots that fill) instead of numbers.",
+   "Give each feature a colour and repeat it on its coin, its pot and its label.",
+   "A glass Super Pot above coloured pots reads instantly as the top prize.",
+   "A warm palette (measured 50% warm) on a green landscape keeps a luck theme sunny."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro",
+   "caption": "The intro card: the logo, the glass SUPER POT heaped with gold and the three pots MULTI (violet), COLLECT (blue) and MYSTERY (red)."
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "run": "2026-11-29-1907-playson-sugar-teddy",
+ "game": "Sugar Teddy",
+ "started": "2026-11-29T19:07:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 1176,
+  "components": 5250,
+  "spines": 119,
+  "fonts": 12
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 6
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 8
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 40
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 7
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 81
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 25
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 2
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 4
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 23
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 449
+  }
+ ],
+ "measured": {
+  "brightness": 0.457,
+  "saturation": 0.77,
+  "contrast": 0.537,
+  "warm": 0.502,
+  "cool": 0.299,
+  "colourShare": 0.841,
+  "softEdge": 0.15,
+  "highlights": 0.106,
+  "palette": [
+   {
+    "hex": "#f8cd0b",
+    "share": 0.103,
+    "name": "gold"
+   },
+   {
+    "hex": "#62057f",
+    "share": 0.096,
+    "name": "dark purple"
+   },
+   {
+    "hex": "#310a2d",
+    "share": 0.089,
+    "name": "black"
+   },
+   {
+    "hex": "#fcfbf9",
+    "share": 0.082,
+    "name": "light orange"
+   },
+   {
+    "hex": "#d98e0a",
+    "share": 0.065,
+    "name": "orange"
+   },
+   {
+    "hex": "#f31006",
+    "share": 0.042,
+    "name": "red"
+   },
+   {
+    "hex": "#700a05",
+    "share": 0.038,
+    "name": "dark red"
+   },
+   {
+    "hex": "#040802",
+    "share": 0.023,
+    "name": "black"
+   }
+  ],
+  "hues": {
+   "orange": 0.19,
+   "purple": 0.179,
+   "red": 0.16,
+   "yellow": 0.145
+  },
+  "lightFrom": {
+   "top": 187,
+   "top-left": 112,
+   "top-right": 98
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.545,
+   "saturation": 0.88,
+   "contrast": 0.479,
+   "warm": 0.636,
+   "cool": 0.26,
+   "palette": [
+    {
+     "hex": "#f9d006",
+     "share": 0.212,
+     "name": "gold"
+    },
+    {
+     "hex": "#f49318",
+     "share": 0.169,
+     "name": "orange"
+    },
+    {
+     "hex": "#28d512",
+     "share": 0.081,
+     "name": "green"
+    },
+    {
+     "hex": "#0296ea",
+     "share": 0.058,
+     "name": "blue"
+    },
+    {
+     "hex": "#0771a9",
+     "share": 0.052,
+     "name": "blue"
+    },
+    {
+     "hex": "#ed1308",
+     "share": 0.044,
+     "name": "red"
+    },
+    {
+     "hex": "#11120e",
+     "share": 0.031,
+     "name": "black"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.473,
+   "saturation": 0.596,
+   "contrast": 0.472,
+   "warm": 0.509,
+   "cool": 0.091,
+   "palette": [
+    {
+     "hex": "#390238",
+     "share": 0.339,
+     "name": "black"
+    },
+    {
+     "hex": "#fefdfd",
+     "share": 0.324,
+     "name": "light red"
+    },
+    {
+     "hex": "#8a026a",
+     "share": 0.109,
+     "name": "dark magenta"
+    },
+    {
+     "hex": "#970f06",
+     "share": 0.018,
+     "name": "red"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.528,
+   "saturation": 0.66,
+   "contrast": 0.474,
+   "warm": 0.348,
+   "cool": 0.281,
+   "palette": [
+    {
+     "hex": "#fefefe",
+     "share": 0.272,
+     "name": "white"
+    },
+    {
+     "hex": "#360534",
+     "share": 0.115,
+     "name": "black"
+    },
+    {
+     "hex": "#f9ca09",
+     "share": 0.067,
+     "name": "gold"
+    },
+    {
+     "hex": "#044be5",
+     "share": 0.058,
+     "name": "blue"
+    },
+    {
+     "hex": "#062799",
+     "share": 0.056,
+     "name": "blue"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.526,
+   "saturation": 0.762,
+   "contrast": 0.531,
+   "warm": 0.688,
+   "cool": 0.164,
+   "palette": [
+    {
+     "hex": "#e6980f",
+     "share": 0.264,
+     "name": "orange"
+    },
+    {
+     "hex": "#b6490b",
+     "share": 0.084,
+     "name": "brown"
+    },
+    {
+     "hex": "#fded56",
+     "share": 0.065,
+     "name": "gold"
+    },
+    {
+     "hex": "#fcdf1b",
+     "share": 0.054,
+     "name": "gold"
+    },
+    {
+     "hex": "#eeebdf",
+     "share": 0.052,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#110b0c",
+     "share": 0.041,
+     "name": "black"
+    },
+    {
+     "hex": "#680607",
+     "share": 0.039,
+     "name": "dark red"
+    },
+    {
+     "hex": "#be0607",
+     "share": 0.017,
+     "name": "red"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.457,
+   "saturation": 0.782,
+   "contrast": 0.578,
+   "warm": 0.563,
+   "cool": 0.155,
+   "palette": [
+    {
+     "hex": "#350336",
+     "share": 0.203,
+     "name": "black"
+    },
+    {
+     "hex": "#cf9506",
+     "share": 0.132,
+     "name": "orange"
+    },
+    {
+     "hex": "#f5af34",
+     "share": 0.103,
+     "name": "orange"
+    },
+    {
+     "hex": "#e1d7d6",
+     "share": 0.093,
+     "name": "light red"
+    },
+    {
+     "hex": "#a61009",
+     "share": 0.052,
+     "name": "red"
+    },
+    {
+     "hex": "#116d0a",
+     "share": 0.031,
+     "name": "dark green"
+    },
+    {
+     "hex": "#d6b955",
+     "share": 0.017,
+     "name": "gold"
+    },
+    {
+     "hex": "#f6dc11",
+     "share": 0.015,
+     "name": "gold"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.43,
+   "saturation": 0.588,
+   "contrast": 0.671,
+   "warm": 0.623,
+   "cool": 0.253,
+   "palette": [
+    {
+     "hex": "#190f10",
+     "share": 0.116,
+     "name": "black"
+    },
+    {
+     "hex": "#664748",
+     "share": 0.105,
+     "name": "red"
+    },
+    {
+     "hex": "#8c7c81",
+     "share": 0.083,
+     "name": "grey"
+    },
+    {
+     "hex": "#3b3336",
+     "share": 0.08,
+     "name": "grey"
+    },
+    {
+     "hex": "#4b1918",
+     "share": 0.072,
+     "name": "dark red"
+    },
+    {
+     "hex": "#facf0d",
+     "share": 0.052,
+     "name": "gold"
+    },
+    {
+     "hex": "#f3f2ee",
+     "share": 0.042,
+     "name": "light yellow"
+    },
+    {
+     "hex": "#dacbd0",
+     "share": 0.027,
+     "name": "light red"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.428,
+   "saturation": 0.798,
+   "contrast": 0.542,
+   "warm": 0.347,
+   "cool": 0.431,
+   "palette": [
+    {
+     "hex": "#ac0202",
+     "share": 0.139,
+     "name": "red"
+    },
+    {
+     "hex": "#0674f9",
+     "share": 0.138,
+     "name": "blue"
+    },
+    {
+     "hex": "#068508",
+     "share": 0.125,
+     "name": "dark green"
+    },
+    {
+     "hex": "#f5f7f6",
+     "share": 0.066,
+     "name": "white"
+    },
+    {
+     "hex": "#f41005",
+     "share": 0.063,
+     "name": "red"
+    },
+    {
+     "hex": "#0ce60f",
+     "share": 0.054,
+     "name": "green"
+    },
+    {
+     "hex": "#8a8a8a",
+     "share": 0.049,
+     "name": "grey"
+    },
+    {
+     "hex": "#082b0a",
+     "share": 0.038,
+     "name": "black"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.302,
+   "saturation": 0.918,
+   "contrast": 0.387,
+   "warm": 0.231,
+   "cool": 0.687,
+   "palette": [
+    {
+     "hex": "#620385",
+     "share": 0.379,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#bd01f7",
+     "share": 0.11,
+     "name": "purple"
+    },
+    {
+     "hex": "#fe0d04",
+     "share": 0.108,
+     "name": "red"
+    },
+    {
+     "hex": "#9402b4",
+     "share": 0.061,
+     "name": "purple"
+    },
+    {
+     "hex": "#fd8b05",
+     "share": 0.059,
+     "name": "orange"
+    },
+    {
+     "hex": "#ddee03",
+     "share": 0.049,
+     "name": "gold"
+    },
+    {
+     "hex": "#7a16fd",
+     "share": 0.045,
+     "name": "purple"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.526,
+   "saturation": 0.567,
+   "contrast": 0.873,
+   "warm": 0.684,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#fefefa",
+     "share": 0.265,
+     "name": "light gold"
+    },
+    {
+     "hex": "#660202",
+     "share": 0.194,
+     "name": "dark red"
+    },
+    {
+     "hex": "#030101",
+     "share": 0.135,
+     "name": "black"
+    },
+    {
+     "hex": "#fde80c",
+     "share": 0.118,
+     "name": "gold"
+    },
+    {
+     "hex": "#b90401",
+     "share": 0.114,
+     "name": "red"
+    },
+    {
+     "hex": "#fc9f04",
+     "share": 0.077,
+     "name": "orange"
+    },
+    {
+     "hex": "#fdfca2",
+     "share": 0.027,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fcfc61",
+     "share": 0.025,
+     "name": "gold"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.316,
+   "saturation": 0.764,
+   "contrast": 0.467,
+   "warm": 0.414,
+   "cool": 0.538,
+   "palette": [
+    {
+     "hex": "#31144c",
+     "share": 0.425,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#f6b40d",
+     "share": 0.083,
+     "name": "orange"
+    },
+    {
+     "hex": "#670f08",
+     "share": 0.057,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a61a0a",
+     "share": 0.046,
+     "name": "red"
+    },
+    {
+     "hex": "#170c06",
+     "share": 0.036,
+     "name": "black"
+    },
+    {
+     "hex": "#f6f8f5",
+     "share": 0.035,
+     "name": "light green"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 195 game contact sheets and motion sheets, the skeleton frames, a 1280x720 free-play session of 29 Nov 2026 (intro, base game, 12 spins, the paytable) and the measured game palette. The client titles itself \"Sugar Teddy x1000\".",
+  "summary": "A pay-anywhere candy cascade: glossy sweets on a 6x5 board in a red-gold candy-rope frame against violet, a translucent blue gummy bear on a heap of gold beside it, gummy-bear scatters and rainbow multiplier coins, with rainbow bursts for every big moment.",
+  "style": "Glossy casual candy painting, close to the cascade genre's look: shiny sweets, a jelly character with bright speculars, bubbly lettering and rainbow effects.",
+  "rendering": "Smooth glossy render with hard silhouettes; translucent jelly with strong speculars for the bears; additive rainbow bursts, sparkles and particles; Spine 3.7 rigs, the bear built from many separate body parts.",
+  "colour": "Measured over the game's own art: warm 50% against cool 30%, hues spread wide (orange 19%, purple 18%, red 16%, yellow 14%): gold #f8cd0b 10%, dark purple #62057f 10%, near-black plum #310a2d 9%, white #fcfbf9 8%, orange #d98e0a 7%, red #f31006 4%. Vivid (0.77), mid-tone (0.46), medium contrast. Violet holds the scene; candy colours and gold carry the eye; rainbow marks the free spins.",
+  "lighting": "Flat bright studio light with top-light speculars (measured light from the top); glows and rainbow bursts are emitted.",
+  "ambience": "Sweet, playful and loud.",
+  "shapes": "Round, bubbly shapes everywhere: candies, coins, the bear, rounded lettering; the rope frame's twisted edge.",
+  "materials": "Hard candy and jelly, translucent gummy, polished gold, violet glass, a red-gold candy-cane rope.",
+  "typography": "Bubbly orange-gold numerals with red outlines; FREE SPINS and SUPER FREE SPINS in gold and red; a rounded white alphabet for game messages; SUGAR in rainbow letters and TEDDY in gold.",
+  "motion": "Candies land, win and burst; the board collapses; coins fly to the bear, who catches and throws coins, breathes, blinks, jumps and runs; the gold heap grows; the backdrop turns from violet to rainbow for free spins.",
+  "variants": "The bear in blue, green and red; free spins and super free spins backdrops; multiplier coins in seven colours.",
+  "construction": "Spine 3.7.94 rigs over atlas pages; the bear rig of 65 bones over 117 parts; paytable boards drawn as stills; many bitmap fonts.",
+  "consistency": "Consistent candy world; the violet ground and red-gold frame stay fixed while symbols and effects bring the colour.",
+  "takeaways": [
+   "A jelly character beside the board, catching coins, gives a cascade game a personality without crowding the grid.",
+   "Hold the scene in one dark colour (violet) and let candies spread the hues: measured hues spread evenly across orange, purple, red and yellow.",
+   "Mark the feature mode by changing the backdrop (violet to rainbow) rather than the board.",
+   "Translucent jelly with strong speculars reads as candy at any size."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro",
+   "caption": "The intro card on a rainbow swirl: the logo with x1000, the multiplier coins (x2 to x1000) and WIN UP TO x20,000."
+  }
+ ]
+}

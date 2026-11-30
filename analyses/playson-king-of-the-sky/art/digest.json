@@ -1,0 +1,557 @@
+{
+ "run": "2026-11-29-1852-playson-king-of-the-sky",
+ "game": "King of the Sky",
+ "started": "2026-11-29T18:52:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 967,
+  "components": 5047,
+  "spines": 108,
+  "fonts": 12
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 5
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 10
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 10
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 493
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 7
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 4
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "units": 1
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 1
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 9
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 1
+  }
+ ],
+ "measured": {
+  "brightness": 0.406,
+  "saturation": 0.588,
+  "contrast": 0.516,
+  "warm": 0.217,
+  "cool": 0.763,
+  "colourShare": 0.814,
+  "softEdge": 0.254,
+  "highlights": 0.08,
+  "palette": [
+   {
+    "hex": "#1c2b49",
+    "share": 0.364,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#405981",
+    "share": 0.109,
+    "name": "blue"
+   },
+   {
+    "hex": "#1c89fc",
+    "share": 0.083,
+    "name": "blue"
+   },
+   {
+    "hex": "#6185ab",
+    "share": 0.061,
+    "name": "blue"
+   },
+   {
+    "hex": "#6bbcf6",
+    "share": 0.059,
+    "name": "blue"
+   },
+   {
+    "hex": "#f2f9f6",
+    "share": 0.054,
+    "name": "light green"
+   },
+   {
+    "hex": "#090708",
+    "share": 0.029,
+    "name": "black"
+   }
+  ],
+  "hues": {
+   "blue": 0.795,
+   "orange": 0.077,
+   "yellow": 0.049,
+   "cyan": 0.045
+  },
+  "lightFrom": {
+   "top": 93,
+   "top-left": 33,
+   "bottom-right": 31
+  },
+  "words": [
+   "mid-tone",
+   "saturated",
+   "cool",
+   "medium contrast"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.303,
+   "saturation": 0.538,
+   "contrast": 0.521,
+   "warm": 0.135,
+   "cool": 0.861,
+   "palette": [
+    {
+     "hex": "#1d2a47",
+     "share": 0.55,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#435a7c",
+     "share": 0.135,
+     "name": "blue"
+    },
+    {
+     "hex": "#6683a0",
+     "share": 0.069,
+     "name": "blue"
+    },
+    {
+     "hex": "#040509",
+     "share": 0.042,
+     "name": "black"
+    },
+    {
+     "hex": "#a5c0d0",
+     "share": 0.04,
+     "name": "blue"
+    },
+    {
+     "hex": "#b67d24",
+     "share": 0.031,
+     "name": "orange"
+    },
+    {
+     "hex": "#7fa4bf",
+     "share": 0.024,
+     "name": "blue"
+    },
+    {
+     "hex": "#eaeeec",
+     "share": 0.019,
+     "name": "white"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.642,
+   "saturation": 0.542,
+   "contrast": 0.442,
+   "warm": 0.443,
+   "cool": 0.465,
+   "palette": [
+    {
+     "hex": "#fafcf8",
+     "share": 0.193,
+     "name": "light green"
+    },
+    {
+     "hex": "#6bb3f9",
+     "share": 0.162,
+     "name": "blue"
+    },
+    {
+     "hex": "#f7d44a",
+     "share": 0.123,
+     "name": "gold"
+    },
+    {
+     "hex": "#e88d22",
+     "share": 0.086,
+     "name": "orange"
+    },
+    {
+     "hex": "#090d19",
+     "share": 0.062,
+     "name": "black"
+    },
+    {
+     "hex": "#fdf291",
+     "share": 0.045,
+     "name": "light gold"
+    },
+    {
+     "hex": "#1281fb",
+     "share": 0.041,
+     "name": "blue"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.467,
+   "saturation": 0.664,
+   "contrast": 0.722,
+   "warm": 0.428,
+   "cool": 0.554,
+   "palette": [
+    {
+     "hex": "#102a4c",
+     "share": 0.165,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#3c7cba",
+     "share": 0.109,
+     "name": "blue"
+    },
+    {
+     "hex": "#e59f14",
+     "share": 0.091,
+     "name": "orange"
+    },
+    {
+     "hex": "#164f85",
+     "share": 0.074,
+     "name": "blue"
+    },
+    {
+     "hex": "#eff5f2",
+     "share": 0.069,
+     "name": "light green"
+    },
+    {
+     "hex": "#3f1806",
+     "share": 0.064,
+     "name": "brown"
+    },
+    {
+     "hex": "#faeb66",
+     "share": 0.064,
+     "name": "gold"
+    },
+    {
+     "hex": "#b60807",
+     "share": 0.034,
+     "name": "red"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.327,
+   "saturation": 0.752,
+   "contrast": 0.461,
+   "warm": 0.407,
+   "cool": 0.53,
+   "palette": [
+    {
+     "hex": "#31144c",
+     "share": 0.418,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#f6b40d",
+     "share": 0.082,
+     "name": "orange"
+    },
+    {
+     "hex": "#670f08",
+     "share": 0.056,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f8f9f7",
+     "share": 0.048,
+     "name": "light green"
+    },
+    {
+     "hex": "#a61a0a",
+     "share": 0.045,
+     "name": "red"
+    },
+    {
+     "hex": "#170c06",
+     "share": 0.035,
+     "name": "black"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.556,
+   "saturation": 0.701,
+   "contrast": 0.513,
+   "warm": 0.153,
+   "cool": 0.843,
+   "palette": [
+    {
+     "hex": "#1c8efe",
+     "share": 0.423,
+     "name": "blue"
+    },
+    {
+     "hex": "#53c5fc",
+     "share": 0.128,
+     "name": "cyan"
+    },
+    {
+     "hex": "#ddf8f9",
+     "share": 0.077,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#122744",
+     "share": 0.068,
+     "name": "dark blue"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.483,
+   "saturation": 0.776,
+   "contrast": 0.581,
+   "warm": 0.398,
+   "cool": 0.594,
+   "palette": [
+    {
+     "hex": "#0864fd",
+     "share": 0.241,
+     "name": "blue"
+    },
+    {
+     "hex": "#c07b1d",
+     "share": 0.113,
+     "name": "orange"
+    },
+    {
+     "hex": "#0fa4f9",
+     "share": 0.094,
+     "name": "blue"
+    },
+    {
+     "hex": "#b00503",
+     "share": 0.078,
+     "name": "red"
+    },
+    {
+     "hex": "#f4dd45",
+     "share": 0.069,
+     "name": "gold"
+    },
+    {
+     "hex": "#0d264a",
+     "share": 0.067,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#6987fa",
+     "share": 0.061,
+     "name": "blue"
+    },
+    {
+     "hex": "#e9f6f6",
+     "share": 0.039,
+     "name": "light cyan"
+    }
+   ]
+  },
+  "Characters": {
+   "brightness": 0.509,
+   "saturation": 0.577,
+   "contrast": 0.397,
+   "warm": 0.2,
+   "cool": 0.743,
+   "palette": [
+    {
+     "hex": "#41a4fa",
+     "share": 0.319,
+     "name": "blue"
+    },
+    {
+     "hex": "#0d68f9",
+     "share": 0.2,
+     "name": "blue"
+    },
+    {
+     "hex": "#2e1f23",
+     "share": 0.168,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f2fefe",
+     "share": 0.111,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#a0eafd",
+     "share": 0.064,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#5e4447",
+     "share": 0.061,
+     "name": "red"
+    },
+    {
+     "hex": "#7cd3fb",
+     "share": 0.02,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.313,
+   "saturation": 0.601,
+   "contrast": 0.351,
+   "warm": 0.0,
+   "cool": 0.989,
+   "palette": [
+    {
+     "hex": "#2d477a",
+     "share": 0.776,
+     "name": "blue"
+    },
+    {
+     "hex": "#5f7faf",
+     "share": 0.165,
+     "name": "blue"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.484,
+   "saturation": 0.829,
+   "contrast": 0.888,
+   "warm": 0.978,
+   "cool": 0.022,
+   "palette": [
+    {
+     "hex": "#690603",
+     "share": 0.202,
+     "name": "dark red"
+    },
+    {
+     "hex": "#fcec5e",
+     "share": 0.187,
+     "name": "gold"
+    },
+    {
+     "hex": "#f1c51b",
+     "share": 0.14,
+     "name": "gold"
+    },
+    {
+     "hex": "#ae0704",
+     "share": 0.119,
+     "name": "red"
+    },
+    {
+     "hex": "#e60a06",
+     "share": 0.092,
+     "name": "red"
+    },
+    {
+     "hex": "#fefdc6",
+     "share": 0.051,
+     "name": "light gold"
+    },
+    {
+     "hex": "#030103",
+     "share": 0.025,
+     "name": "black"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.18,
+   "saturation": 0.802,
+   "contrast": 0.202,
+   "warm": 0.0,
+   "cool": 1.0,
+   "palette": [
+    {
+     "hex": "#09244a",
+     "share": 0.895,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#cacccd",
+     "share": 0.059,
+     "name": "grey"
+    },
+    {
+     "hex": "#374d6c",
+     "share": 0.03,
+     "name": "blue"
+    },
+    {
+     "hex": "#97999a",
+     "share": 0.016,
+     "name": "grey"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 48 game contact sheets and motion sheets, the skeleton frames, a 1280x720 free-play session of 29 Nov 2026 (intro, base game, 12 spins; no bonus came and the paytable did not open) and the measured game palette.",
+  "summary": "A storm-blue coin game ruled by a realistic bald eagle: a 5x3 board of dark glass cells that holds only gold coins and eagle tiles, under thunderclouds, with the eagle spread over the gold-and-chrome logo and blue lightning on every strike.",
+  "style": "Realistic painted wildlife (the eagle) set in a clean casino frame: steel-blue jackpot plates, dark glass cells and polished gold coins; no low symbols and no royals.",
+  "rendering": "Painted render with fine feather detail on the eagle; coins glossy gold; lightning, plasma and glows as additive sprites and frame sequences; a large Spine 3.7 rig for the eagle (171 bones).",
+  "colour": "Measured over the game's own art: the coolest of the six Playson games, blue 80% of hue, cool 76% against warm 22%: #1c2b49 dark blue 36%, #405981 blue 11%, #1c89fc blue 8%, #6185ab and #6bbcf6 blues 6% each, white #f2f9f6 5%. Saturated (0.59), mid-tone (0.41). Gold coins and the red-gold GRAND are the only warm notes.",
+  "lighting": "Storm light: clouds lit from within, lightning flashes, glowing cell frames; objects top-lit (measured light from the top).",
+  "ambience": "Majestic and tense: a raptor over a thunderstorm, with gold breaking through.",
+  "shapes": "A wide wingspan across the top; round coins; a strict grid of square cells.",
+  "materials": "Feathers, polished gold, blue glass, steel, cloud and lightning.",
+  "typography": "KING in gold and SKY in blue chrome; MAX WIN and TOTAL WIN in red with gold edges; MYSTERY JACKPOT and MYSTERY PRIZE lettered on coins; many bitmap digit sets in gold, red and blue.",
+  "motion": "The eagle levitates, attacks and anticipates; coins and eagles appear, fall, stick and multiply; mystery coins reveal; lightning and anticipation columns on reels; the background thunders.",
+  "variants": "Golden Bonus and Eagle Bonus (the intro); sticky and mystery states of coins and eagles; three buy tiers (BONUS, SUPER BONUS, ULTRA BONUS).",
+  "construction": "Spine 3.7.94 rigs over atlas pages; a 171-bone eagle; seven bitmap fonts; two loading pictures.",
+  "consistency": "Tight and restrained: one cool colour world, one character, gold as the only reward colour.",
+  "takeaways": [
+   "A coin-only board lets one realistic character carry the theme.",
+   "Spread the character across the top over the logo: a wingspan frames the whole game.",
+   "Keep the world almost all blue (measured 76% cool) so every gold coin is a reward.",
+   "Mystery states lettered on the coin itself read without extra UI."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro",
+   "caption": "The intro card: the bald eagle over the logo and the two bonus modes, Golden Bonus (coins, multipliers, jackpots) and Eagle Bonus."
+  }
+ ]
+}

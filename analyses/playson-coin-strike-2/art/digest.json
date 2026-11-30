@@ -1,0 +1,553 @@
+{
+ "run": "2026-11-29-1827-playson-coin-strike-2",
+ "game": "Coin Strike 2",
+ "started": "2026-11-29T18:27:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 1232,
+  "components": 6945,
+  "spines": 130,
+  "fonts": 12
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 5
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 74
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 9
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 9
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 35
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 20
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 1
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 8
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 455
+  }
+ ],
+ "measured": {
+  "brightness": 0.406,
+  "saturation": 0.798,
+  "contrast": 0.346,
+  "warm": 0.38,
+  "cool": 0.548,
+  "colourShare": 0.863,
+  "softEdge": 0.264,
+  "highlights": 0.074,
+  "palette": [
+   {
+    "hex": "#091287",
+    "share": 0.226,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#f3970f",
+    "share": 0.143,
+    "name": "orange"
+   },
+   {
+    "hex": "#060940",
+    "share": 0.122,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#0d77f8",
+    "share": 0.058,
+    "name": "blue"
+   },
+   {
+    "hex": "#f7f9f8",
+    "share": 0.045,
+    "name": "light green"
+   },
+   {
+    "hex": "#040313",
+    "share": 0.037,
+    "name": "black"
+   },
+   {
+    "hex": "#f35008",
+    "share": 0.03,
+    "name": "orange"
+   },
+   {
+    "hex": "#d2d0cb",
+    "share": 0.029,
+    "name": "grey"
+   }
+  ],
+  "hues": {
+   "blue": 0.53,
+   "orange": 0.294,
+   "yellow": 0.105,
+   "cyan": 0.035
+  },
+  "lightFrom": {
+   "top": 66,
+   "bottom": 25,
+   "right": 19
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.418,
+   "saturation": 0.767,
+   "contrast": 0.519,
+   "warm": 0.525,
+   "cool": 0.463,
+   "palette": [
+    {
+     "hex": "#f1c63a",
+     "share": 0.191,
+     "name": "gold"
+    },
+    {
+     "hex": "#050940",
+     "share": 0.184,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#081893",
+     "share": 0.157,
+     "name": "blue"
+    },
+    {
+     "hex": "#d38a28",
+     "share": 0.142,
+     "name": "orange"
+    },
+    {
+     "hex": "#b5a178",
+     "share": 0.051,
+     "name": "orange"
+    },
+    {
+     "hex": "#1253d8",
+     "share": 0.026,
+     "name": "blue"
+    },
+    {
+     "hex": "#f3e487",
+     "share": 0.02,
+     "name": "gold"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.616,
+   "saturation": 0.731,
+   "contrast": 0.339,
+   "warm": 0.559,
+   "cool": 0.281,
+   "palette": [
+    {
+     "hex": "#fb8b06",
+     "share": 0.297,
+     "name": "orange"
+    },
+    {
+     "hex": "#dad9d7",
+     "share": 0.174,
+     "name": "grey"
+    },
+    {
+     "hex": "#fc4e04",
+     "share": 0.122,
+     "name": "orange"
+    },
+    {
+     "hex": "#0d73f8",
+     "share": 0.118,
+     "name": "blue"
+    },
+    {
+     "hex": "#5484fa",
+     "share": 0.057,
+     "name": "blue"
+    },
+    {
+     "hex": "#fde515",
+     "share": 0.034,
+     "name": "gold"
+    },
+    {
+     "hex": "#f7c54a",
+     "share": 0.034,
+     "name": "orange"
+    },
+    {
+     "hex": "#9e9e9e",
+     "share": 0.02,
+     "name": "grey"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.143,
+   "saturation": 0.862,
+   "contrast": 0.068,
+   "warm": 0.027,
+   "cool": 0.973,
+   "palette": [
+    {
+     "hex": "#100e70",
+     "share": 0.801,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0602b1",
+     "share": 0.048,
+     "name": "blue"
+    },
+    {
+     "hex": "#041228",
+     "share": 0.034,
+     "name": "black"
+    },
+    {
+     "hex": "#66f0fb",
+     "share": 0.028,
+     "name": "cyan"
+    },
+    {
+     "hex": "#0accfa",
+     "share": 0.025,
+     "name": "cyan"
+    },
+    {
+     "hex": "#656f81",
+     "share": 0.021,
+     "name": "blue"
+    },
+    {
+     "hex": "#e29210",
+     "share": 0.019,
+     "name": "orange"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.532,
+   "saturation": 0.815,
+   "contrast": 0.49,
+   "warm": 0.687,
+   "cool": 0.303,
+   "palette": [
+    {
+     "hex": "#eab532",
+     "share": 0.364,
+     "name": "orange"
+    },
+    {
+     "hex": "#c05917",
+     "share": 0.116,
+     "name": "orange"
+    },
+    {
+     "hex": "#140e85",
+     "share": 0.078,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0e7df7",
+     "share": 0.069,
+     "name": "blue"
+    },
+    {
+     "hex": "#5f7ff8",
+     "share": 0.059,
+     "name": "blue"
+    },
+    {
+     "hex": "#fcec07",
+     "share": 0.047,
+     "name": "gold"
+    },
+    {
+     "hex": "#e78311",
+     "share": 0.042,
+     "name": "orange"
+    },
+    {
+     "hex": "#0718f5",
+     "share": 0.04,
+     "name": "blue"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.632,
+   "saturation": 0.63,
+   "contrast": 0.513,
+   "warm": 0.477,
+   "cool": 0.289,
+   "palette": [
+    {
+     "hex": "#fdfefe",
+     "share": 0.233,
+     "name": "light green"
+    },
+    {
+     "hex": "#f19c0f",
+     "share": 0.171,
+     "name": "orange"
+    },
+    {
+     "hex": "#f6cb3f",
+     "share": 0.085,
+     "name": "gold"
+    },
+    {
+     "hex": "#0761eb",
+     "share": 0.074,
+     "name": "blue"
+    },
+    {
+     "hex": "#0dbdfb",
+     "share": 0.045,
+     "name": "cyan"
+    },
+    {
+     "hex": "#0b0f4c",
+     "share": 0.04,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#392309",
+     "share": 0.037,
+     "name": "brown"
+    },
+    {
+     "hex": "#50d3fb",
+     "share": 0.025,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.594,
+   "saturation": 0.721,
+   "contrast": 0.438,
+   "warm": 0.479,
+   "cool": 0.403,
+   "palette": [
+    {
+     "hex": "#faa30c",
+     "share": 0.237,
+     "name": "orange"
+    },
+    {
+     "hex": "#12c0fe",
+     "share": 0.138,
+     "name": "cyan"
+    },
+    {
+     "hex": "#0f60fd",
+     "share": 0.13,
+     "name": "blue"
+    },
+    {
+     "hex": "#f6f7f5",
+     "share": 0.062,
+     "name": "light green"
+    },
+    {
+     "hex": "#a09f9f",
+     "share": 0.051,
+     "name": "grey"
+    },
+    {
+     "hex": "#80dffe",
+     "share": 0.03,
+     "name": "cyan"
+    },
+    {
+     "hex": "#d0d0d2",
+     "share": 0.027,
+     "name": "grey"
+    },
+    {
+     "hex": "#575451",
+     "share": 0.024,
+     "name": "grey"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.08,
+   "saturation": 0.95,
+   "contrast": 0.104,
+   "warm": 0.009,
+   "cool": 0.991,
+   "palette": [
+    {
+     "hex": "#071289",
+     "share": 0.555,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#040732",
+     "share": 0.428,
+     "name": "black"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.548,
+   "saturation": 0.773,
+   "contrast": 0.798,
+   "warm": 0.84,
+   "cool": 0.16,
+   "palette": [
+    {
+     "hex": "#fde536",
+     "share": 0.278,
+     "name": "gold"
+    },
+    {
+     "hex": "#7e0905",
+     "share": 0.213,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f6ad16",
+     "share": 0.105,
+     "name": "orange"
+    },
+    {
+     "hex": "#e3060a",
+     "share": 0.061,
+     "name": "red"
+    },
+    {
+     "hex": "#4f5f78",
+     "share": 0.058,
+     "name": "blue"
+    },
+    {
+     "hex": "#fdf189",
+     "share": 0.048,
+     "name": "light gold"
+    },
+    {
+     "hex": "#fef7cd",
+     "share": 0.029,
+     "name": "light gold"
+    },
+    {
+     "hex": "#b7140c",
+     "share": 0.025,
+     "name": "red"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.317,
+   "saturation": 0.764,
+   "contrast": 0.467,
+   "warm": 0.415,
+   "cool": 0.537,
+   "palette": [
+    {
+     "hex": "#31144c",
+     "share": 0.425,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#f6b40d",
+     "share": 0.084,
+     "name": "orange"
+    },
+    {
+     "hex": "#670f08",
+     "share": 0.057,
+     "name": "dark red"
+    },
+    {
+     "hex": "#a61a0a",
+     "share": 0.046,
+     "name": "red"
+    },
+    {
+     "hex": "#170c06",
+     "share": 0.036,
+     "name": "black"
+    },
+    {
+     "hex": "#f6f8f4",
+     "share": 0.035,
+     "name": "light green"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 161 game contact sheets and motion sheets, the skeleton frames, a 1280x720 free-play session of 29 Nov 2026 (intro, base game, 12 spins; the paytable did not open), the measured game palette, and a comparison by eye with the Coin Strike and Coin Strike XXL runs of the same day.",
+  "summary": "Coin Strike's electric fruit machine turned hotter: the same glossy doubled fruits on a 3x4 board under a lightning night, with fire added to the lightning, a fiery Super Strike Coin that collects everything, a coin pile under the logo and a three-card buy window from blue Random Strike to gold Super Strike.",
+  "style": "The Coin Strike style: glossy casual-game 3D-look painting of doubled classic fruit icons against an electric kit; this game adds fire (flame bursts on line wins, a fireball behind the Super Strike Coin, gold lightning frames).",
+  "rendering": "Smooth painted render, hard silhouettes, no outlines; additive frame sequences (fire, lightning, smoke, a turning coin) driven by Spine 3.7 rigs.",
+  "colour": "Measured over the game's own art: blue 53% of hue and orange 29%, cool 55% against warm 38%, the warmest of the three Coin Strike games: #091287 dark blue 23%, #f3970f orange 14%, #060940 dark blue 12%, #0d77f8 blue 6%, #f35008 orange 3%. Mid-tone (0.41), vivid (0.80). Jackpots colour-coded as in Coin Strike.",
+  "lighting": "Emitted: full-screen lightning strikes when a Strike Coin lands, lit reels, plasma orbs and fire; objects top-lit (measured light from the top).",
+  "ambience": "Explosive and lucky: the strike moments flood the screen with lightning.",
+  "shapes": "Round coins and orbs; rectangular boards, plates and buy cards; jagged lightning and flame tongues.",
+  "materials": "Glossy fruit, polished gold, lacquered jackpot plates, blue glass, plasma, fire and lightning.",
+  "typography": "Gold-yellow digits with dark outlines; card titles (RANDOM, HIGH, SUPER STRIKE) in white and blue chrome; BUY BONUS, BONUS GAME, MAX WIN and TOTAL WIN in bevelled gold.",
+  "motion": "Symbols play win glows and fire on a line win; Strike Coins and the Super Strike Coin have full state sets; lightning columns and gold lightning frames; a turning-coin sequence; the coin pile grows.",
+  "variants": "Three buy cards, blue to gold by tier; a Strike Coin and a fiery Super Strike Coin.",
+  "construction": "Spine 3.7.94 rigs over shared atlas pages; numbered frame sequences (smoke 00–29, turning coin 30–44); eighteen paytable pictures; bitmap fonts.",
+  "consistency": "Built from the Coin Strike kit (the same fruit, jackpots and many effects, compared by eye), with a new logo, a 3x4 board, fire, and the buy window's own cards.",
+  "takeaways": [
+   "Escalate a feature symbol by material: blue plasma Strike Coin, then a fiery gold Super Strike Coin.",
+   "Tier buy options by colour, cool blue for the cheap card to hot gold for the top one.",
+   "A full-screen lightning burst on the trigger symbol makes the moment without new board art.",
+   "Adding warm fire to a cool game shifts its measured balance (cool 55% here against 67% in Coin Strike) while keeping the brand."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro",
+   "caption": "The intro card: the Strike Boost Feature (random multipliers, jackpots or more Bonus coins) and the Super Strike Coin that collects all coins, jackpots and Strike Coins."
+  }
+ ]
+}

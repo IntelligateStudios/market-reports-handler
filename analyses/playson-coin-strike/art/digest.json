@@ -1,0 +1,534 @@
+{
+ "run": "2026-11-29-1827-playson-coin-strike",
+ "game": "Coin Strike",
+ "started": "2026-11-29T18:27:00.000Z",
+ "reader": "generic",
+ "counts": {
+  "textures": 960,
+  "components": 5160,
+  "spines": 120,
+  "fonts": 12
+ },
+ "units": [
+  {
+   "id": "logo",
+   "title": "Logo and title",
+   "units": 4
+  },
+  {
+   "id": "symbols",
+   "title": "Symbols",
+   "units": 14
+  },
+  {
+   "id": "reels",
+   "title": "Reel board",
+   "units": 8
+  },
+  {
+   "id": "effects",
+   "title": "Effects",
+   "units": 21
+  },
+  {
+   "id": "celebrations",
+   "title": "Win celebrations and banners",
+   "units": 7
+  },
+  {
+   "id": "backgrounds",
+   "title": "Backgrounds and environment",
+   "units": 1
+  },
+  {
+   "id": "ui",
+   "title": "Game interface",
+   "units": 5
+  },
+  {
+   "id": "typography",
+   "title": "Typography",
+   "units": 5
+  },
+  {
+   "id": "provider-ui",
+   "title": "Provider interface (shared)",
+   "units": 491
+  }
+ ],
+ "measured": {
+  "brightness": 0.356,
+  "saturation": 0.842,
+  "contrast": 0.332,
+  "warm": 0.323,
+  "cool": 0.668,
+  "colourShare": 0.955,
+  "softEdge": 0.211,
+  "highlights": 0.031,
+  "palette": [
+   {
+    "hex": "#1524c3",
+    "share": 0.244,
+    "name": "blue"
+   },
+   {
+    "hex": "#0c0e64",
+    "share": 0.184,
+    "name": "dark blue"
+   },
+   {
+    "hex": "#f69e0d",
+    "share": 0.109,
+    "name": "orange"
+   },
+   {
+    "hex": "#1171f7",
+    "share": 0.076,
+    "name": "blue"
+   },
+   {
+    "hex": "#f65606",
+    "share": 0.058,
+    "name": "orange"
+   },
+   {
+    "hex": "#05041e",
+    "share": 0.032,
+    "name": "black"
+   }
+  ],
+  "hues": {
+   "blue": 0.631,
+   "orange": 0.23,
+   "yellow": 0.064,
+   "red": 0.032
+  },
+  "lightFrom": {
+   "top": 42,
+   "right": 36,
+   "top-right": 34
+  },
+  "words": [
+   "mid-tone",
+   "vivid",
+   "warm and cool mixed",
+   "medium contrast"
+  ]
+ },
+ "byComponent": {
+  "Logo and title": {
+   "brightness": 0.385,
+   "saturation": 0.787,
+   "contrast": 0.489,
+   "warm": 0.267,
+   "cool": 0.726,
+   "palette": [
+    {
+     "hex": "#0d38f1",
+     "share": 0.179,
+     "name": "blue"
+    },
+    {
+     "hex": "#060965",
+     "share": 0.128,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0c18b0",
+     "share": 0.117,
+     "name": "blue"
+    },
+    {
+     "hex": "#d69b28",
+     "share": 0.114,
+     "name": "orange"
+    },
+    {
+     "hex": "#1b89f2",
+     "share": 0.06,
+     "name": "blue"
+    },
+    {
+     "hex": "#33bcf2",
+     "share": 0.051,
+     "name": "cyan"
+    },
+    {
+     "hex": "#f2d747",
+     "share": 0.046,
+     "name": "gold"
+    },
+    {
+     "hex": "#02011b",
+     "share": 0.032,
+     "name": "black"
+    }
+   ]
+  },
+  "Symbols": {
+   "brightness": 0.53,
+   "saturation": 0.841,
+   "contrast": 0.484,
+   "warm": 0.647,
+   "cool": 0.315,
+   "palette": [
+    {
+     "hex": "#f8a60a",
+     "share": 0.289,
+     "name": "orange"
+    },
+    {
+     "hex": "#fae953",
+     "share": 0.078,
+     "name": "gold"
+    },
+    {
+     "hex": "#c96b0b",
+     "share": 0.069,
+     "name": "orange"
+    },
+    {
+     "hex": "#0c71f7",
+     "share": 0.056,
+     "name": "blue"
+    },
+    {
+     "hex": "#92380a",
+     "share": 0.051,
+     "name": "brown"
+    },
+    {
+     "hex": "#082bf6",
+     "share": 0.041,
+     "name": "blue"
+    },
+    {
+     "hex": "#0dc6fc",
+     "share": 0.041,
+     "name": "cyan"
+    },
+    {
+     "hex": "#256507",
+     "share": 0.028,
+     "name": "dark green"
+    }
+   ]
+  },
+  "Reel board": {
+   "brightness": 0.189,
+   "saturation": 0.884,
+   "contrast": 0.341,
+   "warm": 0.032,
+   "cool": 0.968,
+   "palette": [
+    {
+     "hex": "#0e0e72",
+     "share": 0.68,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#0567ec",
+     "share": 0.099,
+     "name": "blue"
+    },
+    {
+     "hex": "#0712ee",
+     "share": 0.057,
+     "name": "blue"
+    },
+    {
+     "hex": "#08cafb",
+     "share": 0.04,
+     "name": "cyan"
+    },
+    {
+     "hex": "#67f0fb",
+     "share": 0.033,
+     "name": "cyan"
+    }
+   ]
+  },
+  "Effects": {
+   "brightness": 0.536,
+   "saturation": 0.871,
+   "contrast": 0.367,
+   "warm": 0.625,
+   "cool": 0.373,
+   "palette": [
+    {
+     "hex": "#fd6403",
+     "share": 0.428,
+     "name": "orange"
+    },
+    {
+     "hex": "#136ff8",
+     "share": 0.172,
+     "name": "blue"
+    },
+    {
+     "hex": "#f8a408",
+     "share": 0.114,
+     "name": "orange"
+    },
+    {
+     "hex": "#64affa",
+     "share": 0.082,
+     "name": "blue"
+    },
+    {
+     "hex": "#e7f8fd",
+     "share": 0.033,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#a9e2fc",
+     "share": 0.022,
+     "name": "light cyan"
+    },
+    {
+     "hex": "#0b2bf5",
+     "share": 0.018,
+     "name": "blue"
+    },
+    {
+     "hex": "#5569f9",
+     "share": 0.017,
+     "name": "blue"
+    }
+   ]
+  },
+  "Win celebrations and banners": {
+   "brightness": 0.472,
+   "saturation": 0.823,
+   "contrast": 0.57,
+   "warm": 0.631,
+   "cool": 0.356,
+   "palette": [
+    {
+     "hex": "#eab332",
+     "share": 0.291,
+     "name": "orange"
+    },
+    {
+     "hex": "#c45f19",
+     "share": 0.141,
+     "name": "orange"
+    },
+    {
+     "hex": "#0a0265",
+     "share": 0.117,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#5277f7",
+     "share": 0.083,
+     "name": "blue"
+    },
+    {
+     "hex": "#0816f5",
+     "share": 0.068,
+     "name": "blue"
+    },
+    {
+     "hex": "#cf1007",
+     "share": 0.049,
+     "name": "red"
+    },
+    {
+     "hex": "#fdeb0d",
+     "share": 0.04,
+     "name": "gold"
+    },
+    {
+     "hex": "#246101",
+     "share": 0.024,
+     "name": "dark green"
+    }
+   ]
+  },
+  "Backgrounds and environment": {
+   "brightness": 0.135,
+   "saturation": 0.876,
+   "contrast": 0.003,
+   "warm": 0.0,
+   "cool": 1.0,
+   "palette": [
+    {
+     "hex": "#1b24bb",
+     "share": 0.545,
+     "name": "blue"
+    },
+    {
+     "hex": "#0b0d4d",
+     "share": 0.373,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#161887",
+     "share": 0.06,
+     "name": "blue"
+    }
+   ]
+  },
+  "Game interface": {
+   "brightness": 0.406,
+   "saturation": 0.835,
+   "contrast": 0.398,
+   "warm": 0.601,
+   "cool": 0.322,
+   "palette": [
+    {
+     "hex": "#f10c01",
+     "share": 0.131,
+     "name": "red"
+    },
+    {
+     "hex": "#0f7103",
+     "share": 0.098,
+     "name": "dark green"
+    },
+    {
+     "hex": "#0e0269",
+     "share": 0.084,
+     "name": "dark blue"
+    },
+    {
+     "hex": "#9b0402",
+     "share": 0.077,
+     "name": "red"
+    },
+    {
+     "hex": "#8302b4",
+     "share": 0.053,
+     "name": "purple"
+    },
+    {
+     "hex": "#0574fa",
+     "share": 0.046,
+     "name": "blue"
+    },
+    {
+     "hex": "#f8fde8",
+     "share": 0.045,
+     "name": "light green"
+    },
+    {
+     "hex": "#40073a",
+     "share": 0.024,
+     "name": "dark magenta"
+    }
+   ]
+  },
+  "Typography": {
+   "brightness": 0.539,
+   "saturation": 0.854,
+   "contrast": 0.816,
+   "warm": 1.0,
+   "cool": 0.0,
+   "palette": [
+    {
+     "hex": "#fde538",
+     "share": 0.345,
+     "name": "gold"
+    },
+    {
+     "hex": "#7e0904",
+     "share": 0.28,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f7ab17",
+     "share": 0.132,
+     "name": "orange"
+    },
+    {
+     "hex": "#e3060a",
+     "share": 0.089,
+     "name": "red"
+    },
+    {
+     "hex": "#fef085",
+     "share": 0.055,
+     "name": "light gold"
+    },
+    {
+     "hex": "#b90f09",
+     "share": 0.028,
+     "name": "red"
+    }
+   ]
+  },
+  "Provider interface (shared)": {
+   "brightness": 0.326,
+   "saturation": 0.752,
+   "contrast": 0.462,
+   "warm": 0.408,
+   "cool": 0.529,
+   "palette": [
+    {
+     "hex": "#31144c",
+     "share": 0.419,
+     "name": "dark purple"
+    },
+    {
+     "hex": "#f6b40d",
+     "share": 0.082,
+     "name": "orange"
+    },
+    {
+     "hex": "#670f08",
+     "share": 0.056,
+     "name": "dark red"
+    },
+    {
+     "hex": "#f8f9f7",
+     "share": 0.048,
+     "name": "light green"
+    },
+    {
+     "hex": "#a61a0a",
+     "share": 0.046,
+     "name": "red"
+    },
+    {
+     "hex": "#170c06",
+     "share": 0.035,
+     "name": "black"
+    }
+   ]
+  }
+ },
+ "direction": {
+  "analyst": "Claude, alone (no sub-reviewers), from the run's 65 game contact sheets and motion sheets, the skeleton frames, a 1280x720 free-play session of 29 Nov 2026 (intro, base game, 12 spins, the paytable) and the measured game palette.",
+  "summary": "A classic fruit machine charged with electricity: glossy doubled fruits, bells, BARs and sevens on a steel-framed 3x3 board under a lightning-struck blue night, where everything that pays is a gold lightning coin and a blue plasma orb, crowned by four lacquered jackpot plates.",
+  "style": "Glossy casual-game 3D-look painting of classic fruit-machine icons (each symbol a pair of objects: two cherries pairs, two plums, two bells), set against a sci-fi electric kit of plasma orbs and lightning. Lettering (jackpots, wins, digits) is chunky bevelled casino type.",
+  "rendering": "Smooth painted render with hard silhouettes and no outlines; glossy speculars on fruit and gold. Effects are additive frame sequences (fire bursts, lightning arcs, plasma) swapped by Spine 3.7 rigs; symbols carry a warm glow sequence for their win.",
+  "colour": "Measured over the game's own art: blue owns it (blue 63% of hue, cool 67% against warm 32%): #1524c3 blue 24%, #0c0e64 dark blue 18%, #1171f7 blue 8%, near-black #05041e; the warm side is the orange-gold of coins, bells and digits (#f69e0d 11%, #f65606 6%). Vivid (saturation 0.84), mid-tone to dark (brightness 0.36). Jackpots are colour-coded: GRAND red, MAJOR green, MINOR blue, MINI violet.",
+  "lighting": "Emitted light rules: lightning in the sky, the lit middle reel, cyan paylines, plasma orbs and glows behind coins. Objects are lit from the top and right (measured light direction) with bright speculars.",
+  "ambience": "Bright, lucky and electric; a storm that feels festive rather than threatening.",
+  "shapes": "Round for everything of value (coins, orbs, fruit); rectangles with bevelled steel or gold frames for the board and plates; jagged lightning for energy.",
+  "materials": "Glossy fruit skins, polished gold (coins, bells, BAR plates), lacquered coloured plates in silver frames, blue glass reel panels, plasma and lightning.",
+  "typography": "Bevelled gold-to-yellow digits with a dark red outline for every value; jackpot names in gold capitals; BIG/MEGA/SUPER WIN in gold with red outlines. The platform's interface uses Roboto and Barlow Condensed (embedded web fonts).",
+  "motion": "Symbols play a one-second win glow; coins and the Strike Bonus orb have full state sets (appearance, fall, idle, disabled, win); lightning columns run over spinning reels; the coin pile grows in ten steps; the background flashes with lightning.",
+  "variants": "One art set; the bonus swaps the steel board frame for a gold one and adds a respin counter. Win banners have turbo versions.",
+  "construction": "Spine 3.7.94 rigs over atlas pages, several rigs sharing one atlas; frame sequences for fire, lightning and coins; bitmap fonts for values; one landscape and one portrait loading picture.",
+  "consistency": "Tight: two worlds (classic fruit and electric blue) kept apart by colour, the warm fruit and gold reading strongly against the blue scene. Coin Strike 2 and XXL reuse this kit (see their runs).",
+  "takeaways": [
+   "A classic fruit set made premium by doubling every symbol and painting it glossy.",
+   "Keep the scene in one cool colour so the warm symbols and gold coins pop: measured 67% cool against 32% warm.",
+   "Colour-code jackpots on lacquered plates that sit on top of the board, framing the logo.",
+   "Make the feature symbol a light source (plasma orb in a gold rim): the bonus reads as energy.",
+   "Effects as additive frame sequences on light rigs keep the board readable on a small screen."
+  ]
+ },
+ "screens": [
+  {
+   "file": "01-intro.webp",
+   "width": 420,
+   "height": 236,
+   "stage": "intro",
+   "screen": "Intro",
+   "caption": "The intro card: the logo, the Bonus Game (bonus symbols on three reels) and the Strike Bonus that collects all coins."
+  }
+ ]
+}
