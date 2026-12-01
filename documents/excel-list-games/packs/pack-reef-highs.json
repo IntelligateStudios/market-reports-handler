@@ -1,0 +1,14 @@
+{
+ "id": "pack-reef-highs",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a silver trident, a giant glowing pearl in an open shell, an armoured seahorse, a spiral conch shell with gold trim. Same art style, palette and lighting as the reference, blue sea glass and silver materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/reef.png"
+ ],
+ "made": "2026-12-01T16:37:38+00:00",
+ "files": [
+  "sources/generated/pack-reef-highs-1.png",
+  "sources/generated/pack-reef-highs-2.png"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack-sunforge-specials",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, in the same style and palette as the reference: a WILD symbol (an ornate molten-gold metal badge with the word WILD), a SCATTER symbol (a glowing emblem of the theme with the word BONUS), and a cash coin symbol (a thick gold coin with an embossed theme emblem and no number). Only the words WILD and BONUS, no logos.",
+ "references": [
+  "sources/base/sunforge.png"
+ ],
+ "made": "2026-12-01T16:38:16+00:00",
+ "files": [
+  "sources/generated/pack-sunforge-specials-1.png",
+  "sources/generated/pack-sunforge-specials-2.png"
+ ]
+}

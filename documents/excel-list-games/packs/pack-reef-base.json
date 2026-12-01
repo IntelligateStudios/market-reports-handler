@@ -1,0 +1,12 @@
+{
+ "id": "pack-reef-base",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering: a deep blue coral reef under a storm-lit sea surface: coral towers and kelp at the left and right, lightning flickering through the water surface at the top, blue light, the middle calm and darker. Dominant hue blue. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T16:36:53+00:00",
+ "files": [
+  "sources/generated/pack-reef-base-1.png",
+  "sources/generated/pack-reef-base-2.png"
+ ]
+}

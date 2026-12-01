@@ -1,0 +1,14 @@
+{
+ "id": "pack-sunforge-highs",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a heavy golden anvil, a glowing forge hammer, a stack of gold ingots, a sun-shaped gold medallion with a ruby. Same art style, palette and lighting as the reference, molten-gold metal materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/sunforge.png"
+ ],
+ "made": "2026-12-01T16:37:46+00:00",
+ "files": [
+  "sources/generated/pack-sunforge-highs-1.png",
+  "sources/generated/pack-sunforge-highs-2.png"
+ ]
+}

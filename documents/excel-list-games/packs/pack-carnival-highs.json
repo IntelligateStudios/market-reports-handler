@@ -1,0 +1,14 @@
+{
+ "id": "pack-carnival-highs",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a ringmaster's top hat with gold band, a pair of strongman dumbbells, a juggler's set of glowing pins, a golden circus ticket booth bell. Same art style, palette and lighting as the reference, red lacquer and brass materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/carnival.png"
+ ],
+ "made": "2026-12-01T16:37:37+00:00",
+ "files": [
+  "sources/generated/pack-carnival-highs-1.png",
+  "sources/generated/pack-carnival-highs-2.png"
+ ]
+}

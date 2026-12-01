@@ -1,0 +1,14 @@
+{
+ "id": "pack-carnival-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat front-facing opaque reel backing panel for a 5x3 slot grid, filling the whole image edge to edge with no scenery: five tall columns with thin dividers, made of red lacquer and brass in the red palette of the reference, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/carnival.png"
+ ],
+ "made": "2026-12-01T16:37:19+00:00",
+ "files": [
+  "sources/generated/pack-carnival-reels-1.png",
+  "sources/generated/pack-carnival-reels-2.png"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack-reef-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat front-facing opaque reel backing panel for a 5x3 slot grid, filling the whole image edge to edge with no scenery: five tall columns with thin dividers, made of blue sea glass and silver in the blue palette of the reference, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/reef.png"
+ ],
+ "made": "2026-12-01T16:37:22+00:00",
+ "files": [
+  "sources/generated/pack-reef-reels-1.png",
+  "sources/generated/pack-reef-reels-2.png"
+ ]
+}

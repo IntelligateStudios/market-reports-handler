@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, and three background families, `families`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, and three original packages by colour popularity, `packs`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -175,6 +175,25 @@ def main():
                 pic = f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})" if (ROOT / "documents" / c["thumb"]).exists() else "not drawn"
                 cells.append(f"{pic} {m['brightness']:.2f} / {m['saturation']:.2f}" + (" (redrawn)" if c.get("redrawn") else ""))
             md.append(f"| **{esc_cell(r['title'])}** | " + " | ".join(cells) + " |")
+    if data.get("packs"):
+        pk = data["packs"]["rows"]
+        counts = {"orange": 16, "red": 14, "blue": 13}
+        md += ["", "## Original packages by colour popularity", "",
+               "Input data: the edge-band hue measured on the 75 screenshots read (orange 16, red 14, blue 13, green 9, magenta 9) and the traits of the top third by Theo Win Index (edge brightness about 0.24, saturation about 0.68; a place with three groups of elements at the edges; a dark opaque reel window). "
+               "One original game per most popular hue, its theme named after no listed game; base background drawn first with no reference picture, the other four from that base. "
+               "Checks are measured: hue and edge brightness and saturation against the targets; reel background darker than the base; and resemblance, the colour-histogram distance (Bhattacharyya, 0 = same) from the base to the nearest of the 76 list screenshots, against how close the list's games are to each other (median nearest distance "
+               + f"{pk[0]['checks']['listMedianNearest']:.2f}). Colour is the only thing this measures; shapes and subjects were compared by eye on the contact sheets (read).", "",
+               "| Option | " + " | ".join(c["label"] for c in pk[0]["cells"]) + " | Checks |", "| --- |" + " --- |" * (len(pk[0]["cells"]) + 1)]
+        for r in pk:
+            ch = r["checks"]
+            ok = lambda b: "met" if b else "missed"
+            checks = (f"Hue {ch['hueMeasured']} (target {ch['hueTarget']}): {ok(ch['hueMeasured'] == ch['hueTarget'])}. "
+                      f"Edge brightness {ch['edgeBrightness']:.2f} (about 0.24): {ok(abs(ch['edgeBrightness'] - 0.24) <= 0.05)}. "
+                      f"Edge saturation {ch['edgeSaturation']:.2f} (about 0.68): {ok(abs(ch['edgeSaturation'] - 0.68) <= 0.08)}. "
+                      f"Reel {ch['reelBrightness']:.2f} against base {ch['baseBrightness']:.2f}: {ok(ch['reelBrightness'] < ch['baseBrightness'])}. "
+                      f"Nearest list game by colour: {esc_cell(ch['nearest']['game'])}, distance {ch['nearest']['distance']:.2f} (list median {ch['listMedianNearest']:.2f}).")
+            pics = [f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})" for c in r["cells"]]
+            md.append(f"| **{esc_cell(r['title'])}** ({r['hue']}, {counts.get(r['hue'], '')} games) | " + " | ".join(pics) + f" | {checks} |")
     for k, st in enumerate(data.get("extraSets", []), 2):
         md += ["", f"## Ten proposed backgrounds, set {k}: {st['title']}", "", st["why"], "",
                "Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.", ""]

@@ -1,0 +1,14 @@
+{
+ "id": "pack-reef-royals",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised character in blue sea glass and silver, each a different colour of the blue-led palette of the reference, glossy with a thin dark outline. Only these five characters, no other text, no logos.",
+ "references": [
+  "sources/base/reef.png"
+ ],
+ "made": "2026-12-01T16:37:54+00:00",
+ "files": [
+  "sources/generated/pack-reef-royals-1.png",
+  "sources/generated/pack-reef-royals-2.png"
+ ]
+}

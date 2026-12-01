@@ -5141,5 +5141,477 @@
     ]
    }
   ]
+ },
+ "packs": {
+  "rows": [
+   {
+    "key": "sunforge",
+    "title": "Sun Forge",
+    "hue": "orange",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/packs/pack-sunforge-base.webp",
+      "thumb": "excel-list-games/packs/pack-sunforge-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.239,
+        "contrast": 0.667,
+        "saturation": 0.558,
+        "meanColour": "#5b3720",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.223,
+        "contrast": 0.624,
+        "saturation": 0.599,
+        "meanColour": "#58331c",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering: a giant ancient foundry where molten gold is poured from the sun: stone furnaces and glowing crucibles at the left and right, chains and gears along the top, warm orange light, edge brightness moderate, the middle calm and darker. Dominant hue orange. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:36:55+00:00"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/packs/pack-sunforge-reels.webp",
+      "thumb": "excel-list-games/packs/pack-sunforge-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.205,
+        "contrast": 0.541,
+        "saturation": 0.66,
+        "meanColour": "#552e16",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.279,
+        "contrast": 0.665,
+        "saturation": 0.707,
+        "meanColour": "#713f1b",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing panel for a 5x3 slot grid, filling the whole image edge to edge with no scenery: five tall columns with thin dividers, made of molten-gold metal in the orange palette of the reference, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:28+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/packs/pack-sunforge-highs.webp",
+      "thumb": "excel-list-games/packs/pack-sunforge-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.197,
+        "contrast": 0.63,
+        "saturation": 0.407,
+        "meanColour": "#442f1e",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.118,
+        "contrast": 0.295,
+        "saturation": 0.29,
+        "meanColour": "#221d1a",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a heavy golden anvil, a glowing forge hammer, a stack of gold ingots, a sun-shaped gold medallion with a ruby. Same art style, palette and lighting as the reference, molten-gold metal materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:46+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/packs/pack-sunforge-royals.webp",
+      "thumb": "excel-list-games/packs/pack-sunforge-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.144,
+        "contrast": 0.542,
+        "saturation": 0.409,
+        "meanColour": "#362117",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.089,
+        "contrast": 0.165,
+        "saturation": 0.336,
+        "meanColour": "#211415",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised character in molten-gold metal, each a different colour of the orange-led palette of the reference, glossy with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:38:00+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/packs/pack-sunforge-specials.webp",
+      "thumb": "excel-list-games/packs/pack-sunforge-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.188,
+        "contrast": 0.64,
+        "saturation": 0.401,
+        "meanColour": "#422d1a",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.101,
+        "contrast": 0.361,
+        "saturation": 0.267,
+        "meanColour": "#201912",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, in the same style and palette as the reference: a WILD symbol (an ornate molten-gold metal badge with the word WILD), a SCATTER symbol (a glowing emblem of the theme with the word BONUS), and a cash coin symbol (a thick gold coin with an embossed theme emblem and no number). Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:38:16+00:00"
+     }
+    ],
+    "checks": {
+     "hueTarget": "orange",
+     "hueMeasured": "orange",
+     "edgeBrightness": 0.223,
+     "edgeSaturation": 0.599,
+     "reelBrightness": 0.205,
+     "baseBrightness": 0.239,
+     "nearest": {
+      "game": "4 Dragon Pots",
+      "key": "1x2-4-dragon-pots",
+      "distance": 0.373
+     },
+     "listMedianNearest": 0.164
+    }
+   },
+   {
+    "key": "carnival",
+    "title": "Crimson Carnival",
+    "hue": "red",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/packs/pack-carnival-base.webp",
+      "thumb": "excel-list-games/packs/pack-carnival-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.153,
+        "contrast": 0.32,
+        "saturation": 0.565,
+        "meanColour": "#431f1e",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.145,
+        "contrast": 0.367,
+        "saturation": 0.56,
+        "meanColour": "#3e1f1c",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering: an old-fashioned circus big top at night seen from inside: red and cream striped tent walls at the sides, string lights and trapeze rigging along the top, red spotlights, the middle calm and darker. Dominant hue red. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:36:54+00:00"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/packs/pack-carnival-reels.webp",
+      "thumb": "excel-list-games/packs/pack-carnival-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.134,
+        "contrast": 0.477,
+        "saturation": 0.844,
+        "meanColour": "#441a11",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.173,
+        "contrast": 0.481,
+        "saturation": 0.803,
+        "meanColour": "#4e2415",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing panel for a 5x3 slot grid, filling the whole image edge to edge with no scenery: five tall columns with thin dividers, made of red lacquer and brass in the red palette of the reference, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:19+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/packs/pack-carnival-highs.webp",
+      "thumb": "excel-list-games/packs/pack-carnival-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.169,
+        "contrast": 0.649,
+        "saturation": 0.416,
+        "meanColour": "#3a281f",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.116,
+        "contrast": 0.376,
+        "saturation": 0.329,
+        "meanColour": "#231c1b",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a ringmaster's top hat with gold band, a pair of strongman dumbbells, a juggler's set of glowing pins, a golden circus ticket booth bell. Same art style, palette and lighting as the reference, red lacquer and brass materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:37+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/packs/pack-carnival-royals.webp",
+      "thumb": "excel-list-games/packs/pack-carnival-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.107,
+        "contrast": 0.369,
+        "saturation": 0.38,
+        "meanColour": "#241918",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.074,
+        "contrast": 0.149,
+        "saturation": 0.368,
+        "meanColour": "#151214",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised character in red lacquer and brass, each a different colour of the red-led palette of the reference, glossy with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:53+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/packs/pack-carnival-specials.webp",
+      "thumb": "excel-list-games/packs/pack-carnival-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.178,
+        "contrast": 0.708,
+        "saturation": 0.63,
+        "meanColour": "#3a2b1e",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.091,
+        "contrast": 0.406,
+        "saturation": 0.621,
+        "meanColour": "#191715",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, in the same style and palette as the reference: a WILD symbol (an ornate red lacquer and brass badge with the word WILD), a SCATTER symbol (a glowing emblem of the theme with the word BONUS), and a cash coin symbol (a thick gold coin with an embossed theme emblem and no number). Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:38:10+00:00"
+     }
+    ],
+    "checks": {
+     "hueTarget": "red",
+     "hueMeasured": "red",
+     "edgeBrightness": 0.145,
+     "edgeSaturation": 0.56,
+     "reelBrightness": 0.134,
+     "baseBrightness": 0.153,
+     "nearest": {
+      "game": "Hot As Hades Power Combo",
+      "key": "gamesglobal-hot-as-hades-power-combo",
+      "distance": 0.265
+     },
+     "listMedianNearest": 0.164
+    }
+   },
+   {
+    "key": "reef",
+    "title": "Thunder Reef",
+    "hue": "blue",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/packs/pack-reef-base.webp",
+      "thumb": "excel-list-games/packs/pack-reef-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.258,
+        "contrast": 0.612,
+        "saturation": 0.876,
+        "meanColour": "#134b74",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.25,
+        "contrast": 0.667,
+        "saturation": 0.845,
+        "meanColour": "#184868",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering: a deep blue coral reef under a storm-lit sea surface: coral towers and kelp at the left and right, lightning flickering through the water surface at the top, blue light, the middle calm and darker. Dominant hue blue. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:36:53+00:00"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/packs/pack-reef-reels.webp",
+      "thumb": "excel-list-games/packs/pack-reef-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.358,
+        "contrast": 0.657,
+        "saturation": 0.848,
+        "meanColour": "#1b6990",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.451,
+        "contrast": 0.681,
+        "saturation": 0.759,
+        "meanColour": "#2c83a5",
+        "meanHue": "cyan"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing panel for a 5x3 slot grid, filling the whole image edge to edge with no scenery: five tall columns with thin dividers, made of blue sea glass and silver in the blue palette of the reference, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:22+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/packs/pack-reef-highs.webp",
+      "thumb": "excel-list-games/packs/pack-reef-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.206,
+        "contrast": 0.757,
+        "saturation": 0.671,
+        "meanColour": "#233749",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.116,
+        "contrast": 0.46,
+        "saturation": 0.72,
+        "meanColour": "#131f31",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred in its cell with space around it: a silver trident, a giant glowing pearl in an open shell, an armoured seahorse, a spiral conch shell with gold trim. Same art style, palette and lighting as the reference, blue sea glass and silver materials, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:38+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/packs/pack-reef-royals.webp",
+      "thumb": "excel-list-games/packs/pack-reef-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.14,
+        "contrast": 0.632,
+        "saturation": 0.64,
+        "meanColour": "#172638",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.1,
+        "contrast": 0.581,
+        "saturation": 0.629,
+        "meanColour": "#121a2a",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised character in blue sea glass and silver, each a different colour of the blue-led palette of the reference, glossy with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:37:54+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/packs/pack-reef-specials.webp",
+      "thumb": "excel-list-games/packs/pack-reef-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.17,
+        "contrast": 0.683,
+        "saturation": 0.769,
+        "meanColour": "#1d2f34",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.092,
+        "contrast": 0.454,
+        "saturation": 0.8,
+        "meanColour": "#111920",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, in the same style and palette as the reference: a WILD symbol (an ornate blue sea glass and silver badge with the word WILD), a SCATTER symbol (a glowing emblem of the theme with the word BONUS), and a cash coin symbol (a thick gold coin with an embossed theme emblem and no number). Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:38:09+00:00"
+     }
+    ],
+    "checks": {
+     "hueTarget": "blue",
+     "hueMeasured": "blue",
+     "edgeBrightness": 0.25,
+     "edgeSaturation": 0.845,
+     "reelBrightness": 0.358,
+     "baseBrightness": 0.258,
+     "nearest": {
+      "game": "Gold Blitz Express",
+      "key": "gamesglobal-gold-blitz-express",
+      "distance": 0.282
+     },
+     "listMedianNearest": 0.164
+    }
+   }
+  ]
  }
 }
