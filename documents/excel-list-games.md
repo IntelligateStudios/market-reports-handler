@@ -1,0 +1,479 @@
+The file game_list_top_performer_.xlsx Roei sent on 1 Dec 2026: one column, Game, 103 names in rows 2 to 169 with empty rows between, in the file's order. It gives no provider, rank or figure; providers are the ledger's, or for the eight new games as found on public pages.
+
+## What the backgrounds are (read)
+
+Each row shows the game's main screen, the base game. **Our frame** is a real screenshot from the game's art run in Games AI art or its capture in Intelligate HQ; **web** is a public screenshot, named with the page it came from (Sources, below). Game background, Elements and Reel window are read from that one screenshot, as on the Backgrounds page; Mood and colours is read too. Where no screenshot of the game's base game was found, the row says so and nothing is read.
+
+| Row | Game | Provider | Art analysis | Main screen | Game background | Elements | Reel window | Mood and colours |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | [Cash Eruption](#game-igt-cash-eruption) | IGT | complete | ![Cash Eruption: Base game at rest: the logo between the four prize meters (Grand red, Minor green, Major pink, Mini cyan), 5 reels of 3 rows on teal cells, ](excel-list-games/igt-cash-eruption-thumb.webp) our frame | Scene: temple hall | 4 | Opaque teal cells | Orange-red temple light against teal cells, warm and fiery |
+| 5 | [Fire And Roses Gold Blitz Fortune Tower](#game-gamesglobal-fire-and-roses-gold-blitz-fortune-tower) | Games Global | blocked | no screenshot found |  |  |  |  |
+| 6 | [Fire Rail Express Hold And Win](#game-octoplay-fire-rail-express-hold-and-win) | Octoplay | complete | ![Fire Rail Express Hold And Win: Base game: 3x3 reels in a gold frame on near-black, the four jackpot plaques (GRAND 500x, MAJOR 100x, MINOR 30x, MINI 15x), the ticket logo,](excel-list-games/octoplay-fire-rail-express-hold-and-win-thumb.webp) our frame | Split field: fire and postcards | 2 | Opaque near-black | Split warm red and violet postcards, dark around a gold train |
+| 9 | [Coin Collect Piggy Patrons](#game-gamesglobal-coin-collect-piggy-patrons) | Games Global | blocked | ![Coin Collect Piggy Patrons: Base game 1280x720: 5x3 reels in a gold frame before a green bank vault, three piggy characters (Mr Bond, Mr Bullion, Mr Penny) above, logo ](excel-list-games/gamesglobal-coin-collect-piggy-patrons-thumb.webp) web | Scene: green bank vault with cash stacks | 3 | Opaque green cells in a gold frame | Money green and gold, comic bankers |
+| 10 | [Money Gong Empress](#game-igt-money-gong-empress) | IGT | complete | ![Money Gong Empress: Base game at rest: the logo top left over the gold gong in its ring of red firecrackers, a red BONUS BUY button under it, 5 reels of 3 rows ](excel-list-games/igt-money-gong-empress-thumb.webp) our frame | Pattern field: purple damask | 2 | Opaque purple columns | Violet and gold, the Emperor's sister palette |
+| 11 | [7s Fire Blitz Power Force 5](#game-whitehat-7s-fire-blitz-power-force-5) | White Hat Studios | blocked | ![7s Fire Blitz Power Force 5: Base game: 5x3 fruit reels, Power Force 5 orbs above, jackpot panel, red background (spin landing a bonus trigger)](excel-list-games/whitehat-7s-fire-blitz-power-force-5-thumb.webp) web | Burst field: dark red rays | 2 | Opaque red-black columns | Fire red and gold, classic fruit heat |
+| 15 | [Frankensteins Fortune](#game-whitehat-frankensteins-fortune) | White Hat Studios | complete | ![Frankensteins Fortune: The base game: the 5x3 reels in a copper pipe frame, four jackpot plates above, the three brain jars at the left, the Express Bet panel at t](excel-list-games/whitehat-frankensteins-fortune-thumb.webp) our frame | Light only: green lab haze | 2 | Opaque near-black columns in a copper frame | Toxic green and copper, spooky-fun |
+| 20 | [Gold Blitz Express](#game-gamesglobal-gold-blitz-express) | Games Global | blocked | ![Gold Blitz Express: Base game 1894x819 (wide desktop): 6x4 reels (4096 ways) in a gold train-car frame with locomotive and wagon on top, Mega/Major/Minor/Mini j](excel-list-games/gamesglobal-gold-blitz-express-thumb.webp) web | Light only: blue night with sparks | 2 | Opaque dark blue cells in a gold train frame | Electric blue and gold |
+| 21 | [Triple Action 7s Fire Blitz](#game-whitehat-triple-action-7s-fire-blitz) | White Hat Studios | blocked | no screenshot found |  |  |  |  |
+| 22 | [7s Fire Blitz Hotstepper 2](#game-whitehat-7s-fire-blitz-hotstepper-2) | White Hat Studios | blocked | no screenshot found |  |  |  |  |
+| 23 | [Dark Waters 3 Power Combo The Cursed Voyage](#game-gamesglobal-dark-waters-3-power-combo-the-cursed-voyage) | Games Global | blocked | ![Dark Waters 3 Power Combo The Cursed Voyage: Base game: 6x4 reels (4096 ways), Giant/Golden/Stack Collect chests, jackpot ladder, pirate crew; footer reads DARK WATERS III POWER COMBO T](excel-list-games/gamesglobal-dark-waters-3-power-combo-the-cursed-voyage-thumb.webp) web | Light only: dark sea-green haze | 3 | Opaque near-black cells in a bone frame | Dark teal and bone, cursed pirate horror |
+| 25 | [Quick Hit Link 888](#game-lnw-quick-hit-link-888) | Light & Wonder | running | no screenshot found |  |  |  |  |
+| 27 | [Jewel Boom Xxx](#game-atlanticdigital-jewel-boom-xxx) | Atlantic Digital | complete | ![Jewel Boom Xxx: Base game at rest: the stacked logo at the top left, the chained chest on the cabinet with coin stacks, the MAX 1,000 plaque and the MEGA 20](excel-list-games/atlanticdigital-jewel-boom-xxx-thumb.webp) our frame | Light only: dark red bokeh | 2 | Opaque chrome drums in a gold cabinet | Deep red with gold and chrome, casino-floor glamour |
+| 28 | [Triple Cash Eruption](#game-igt-triple-cash-eruption) | IGT | complete | ![Triple Cash Eruption: Base game: 5 reels of 3 rows on teal cells in the temple; the three volcanoes MULTIPLIER, COLLECT, DOUBLE above; GRAND 2000.00, MAJOR 200.00](excel-list-games/igt-triple-cash-eruption-thumb.webp) our frame | Scene: ruined temple | 3 | Opaque teal cells | Teal cells in a dark ruined temple with a hot crack of light |
+| 29 | [Bigger Piggy Bank Superwheel](#game-inspired-bigger-piggy-bank-superwheel) | Inspired | complete | ![Bigger Piggy Bank Superwheel: Base game at rest: the 5x3 board in a thin gold frame before the vault door, the pink pig on top between the four prize panels (Grand 1000X,](excel-list-games/inspired-bigger-piggy-bank-superwheel-thumb.webp) our frame | Scene: bank hall | 4 | See-through dark tint | Night blue with gold, pink pigs; busy and bright |
+| 30 | [Break The Diamond Piggy](#game-octoplay-break-the-diamond-piggy) | Octoplay | complete | ![Break The Diamond Piggy: Base game at rest: 5x3 reels on a cream board in a thin gold frame, five golden piggy banks above the reels, the chained Diamond Piggy and t](excel-list-games/octoplay-break-the-diamond-piggy-thumb.webp) our frame | Scene: cruise-ship pool deck by day | 4 | Opaque cream columns | Sunny cream and turquoise, light holiday |
+| 31 | [Dancing Drums Tower](#game-lnw-dancing-drums-tower) | Light & Wonder | complete | ![Dancing Drums Tower: The base game as it opens: the drum tower with the four Fu Babies at the left, the open treasure bowl at the top centre between the GRAND $2](excel-list-games/lnw-dancing-drums-tower-thumb.webp) our frame | Pattern field: red lattice | 3 | Opaque dark red columns | Lucky red and gold, festive Chinese |
+| 32 | [Hypernova Megaways](#game-reelplay-hypernova-megaways) | Reel Play | blocked | ![Hypernova Megaways: base game: 6-reel Megaways grid with top reel, space background, bonus ladder and Hypernova Megaways logo](excel-list-games/reelplay-hypernova-megaways-thumb.webp) web | Split field: blue nebula and fire | 2 | Opaque dark navy cells with neon lines | Neon blue against orange, cosmic |
+| 33 | [Mega Eagle Power Combo](#game-gamesglobal-mega-eagle-power-combo) | Games Global | blocked | ![Mega Eagle Power Combo: base game: 5x3 reels, eagle and logo left, jackpot ladder, egg tokens above reels, canyon background, 1049x559](excel-list-games/gamesglobal-mega-eagle-power-combo-thumb.webp) web | Scene: canyon at sunset | 3 | Opaque cream cells | Orange canyon with jewel eggs, warm Americana |
+| 34 | [333 Boom Banks 2 Power Combo](#game-gamesglobal-333-boom-banks-2-power-combo) | Games Global | blocked | ![333 Boom Banks 2 Power Combo: Base game 1280x720 (game area about 860x630): 5x3 reels, Grand/Mega/Major/Maxi/Minor/Mini jackpots, logo and bonus wheel with three coloured](excel-list-games/gamesglobal-333-boom-banks-2-power-combo-thumb.webp) web | Scene: purple bank hall with a gold pile | 3 | Opaque dark navy columns | Purple and gold, vault riches (a streamer's webcam covers a corner) |
+| 36 | [12 Masks Of Fire Drum Frenzy](#game-gamesglobal-12-masks-of-fire-drum-frenzy) | Games Global | blocked | ![12 Masks Of Fire Drum Frenzy: base game: 5x3 reels, 20 lines, mask jackpot ladder and drums on yellow/orange tribal background](excel-list-games/gamesglobal-12-masks-of-fire-drum-frenzy-thumb.webp) web | Burst field: orange-yellow swirl | 2 | Opaque dark red cells | Hot yellow-orange and red, fiery |
+| 37 | [Capital Gains](#game-ags-capital-gains) | AGS | complete | ![Capital Gains: Base game at rest: the Money Charge Jackpots title and the four meters (Grand 10,000, Major 500, Minor 50, Mini 10) on the left with blue li](excel-list-games/ags-capital-gains-thumb.webp) our frame | Flat field | 1 | Opaque black | Money green and gold, plain and functional |
+| 40 | [Bison Ridge Power Combo](#game-gamesglobal-bison-ridge-power-combo) | Games Global | blocked | no screenshot found |  |  |  |  |
+| 41 | [Halloween Golden Winner Grand Chance](#game-inspired-halloween-golden-winner-grand-chance) | Inspired | none | no screenshot found |  |  |  |  |
+| 42 | [Hot As Hades Power Combo](#game-gamesglobal-hot-as-hades-power-combo) | Games Global | blocked | ![Hot As Hades Power Combo: Base game frame at 35.5 s of the official 1920x1080 video: 5x3 reels, three Cerberus heads, jackpot panel, lava background, info overlay on ](excel-list-games/gamesglobal-hot-as-hades-power-combo-thumb.webp) web | Scene: underworld lava cavern | 3 | Opaque dark maroon cells | Red-orange fire with purple dogs, comic hellish |
+| 46 | [Golden Winner Bonus Cherries](#game-inspired-golden-winner-bonus-cherries) | Inspired | none | ![Golden Winner Bonus Cherries: base game: 5x3 fruit reels, Pots/Reveal/Spins cherry meters, jackpot ladder, gold bars background](excel-list-games/inspired-golden-winner-bonus-cherries-thumb.webp) web | Burst field: orange-gold glow | 2 | Opaque dark red columns | Hot orange and gold, classic fruit |
+| 49 | [Money Stacks](#game-ags-money-stacks) | AGS | complete | ![Money Stacks: Base game at rest: the logo at the top left, three jackpot meters (150 for three 2X, 3,500 for three 3X, 40 for any three mixed), three silv](excel-list-games/ags-money-stacks-thumb.webp) our frame | Pattern field: banknote green with flying bills | 3 | Opaque silver reels (stepper drums) | Cash green and chrome, classic land-based stepper |
+| 53 | [Money Gong Emperor](#game-igt-money-gong-emperor) | IGT | complete | ![Money Gong Emperor: Base game at rest: the logo top left over the gold gong in its ring of firecrackers, 5 reels of 3 rows in a gold scroll frame with 243 WAYS ](excel-list-games/igt-money-gong-emperor-thumb.webp) our frame | Pattern field | 2 | Opaque dark red columns | Imperial red and gold, rich and festive |
+| 54 | [Piggy Prizes Lock And Spin Ghost Of Gambini](#game-greentube-piggy-prizes-lock-and-spin-ghost-of-gambini) | Greentube | none | ![Piggy Prizes Lock And Spin Ghost Of Gambini: Base game window (about 930x530 of 1280x720): 5x3 reels with coin, card and Gambini wild symbols, two piggy pots above ('Jackpots directly o](excel-list-games/greentube-piggy-prizes-lock-and-spin-ghost-of-gambini-thumb.webp) web | Scene: haunted mansion hall in blue and fire | 3 | Opaque near-black cells in a gold frame | Haunted blue with fire orange, comic spooky (frame cropped from a trailer) |
+| 61 | [12 Loaded Pots Drum Frenzy](#game-gamesglobal-12-loaded-pots-drum-frenzy) | Games Global | none | no screenshot found |  |  |  |  |
+| 62 | [3 Apex Treasures](#game-1x2-3-apex-treasures) | 1x2 Network | none | ![3 Apex Treasures: Base game: 5x3 reels with wilds and cash coins, eagle/wolf/bear meters above, 5 jackpots, forest background; frame at 13.6 s, cropped to the](excel-list-games/1x2-3-apex-treasures-thumb.webp) web | Scene: pine forest and river by day | 4 | Opaque dark wood-red cells in a gold frame | Fresh green and turquoise, wilderness |
+| 63 | [3x Ultra Diamond](#game-ags-3x-ultra-diamond) | AGS | none | ![3x Ultra Diamond: base game: 3x3 classic reels with 3X diamonds, BARs and 7s, jackpot panel, purple sparkle background](excel-list-games/ags-3x-ultra-diamond-thumb.webp) web | Light only: purple bokeh | 2 | Opaque silver reels (stepper drums) | Purple and chrome, classic diamond stepper |
+| 64 | [4 Dragon Pots](#game-1x2-4-dragon-pots) | 1x2 Network | none | ![4 Dragon Pots: Hold & Win bonus round (portrait mobile): 5x6 board with dragon coins, locked extra rows, jackpot panel; "4 DRAGON POTS" in the status bar](excel-list-games/1x2-4-dragon-pots-thumb.webp) web | Pattern field: red wave pattern | 1 | Opaque gold-orange cells (bonus board) | Red and gold, festive; picture shows the bonus board in portrait |
+| 65 | [4 Gold Carts](#game-kendoo-4-gold-cards) | Kendoo | complete | ![4 Gold Carts: The base game as it opens: logo and five jackpot panels at the left, the four carts over the EXPAND, POWER, COLLECT and MULTI labels, the 5x](excel-list-games/kendoo-4-gold-cards-thumb.webp) our frame | Scene: mine shaft glowing red | 3 | Opaque purple-brown cells | Fiery red-orange with jewel-coloured carts |
+| 66 | [4 Pots Riches](#game-playson-4-pots-riches) | Playson | complete | ![4 Pots Riches: The 5x3 board on a sunlit green valley, the three pots and the glass Super Pot above it, the jackpot plates SUPER to MINI and the logo on th](excel-list-games/playson-4-pots-riches-thumb.webp) our frame | Scene: green valley by day | 4 | Opaque cream tiles | Fresh green valley with gold pots, sunny |
+| 67 | [7s Fire Blitz Hot Stepper](#game-whitehat-7s-fire-blitz-hot-stepper) | White Hat Studios | none | ![7s Fire Blitz Hot Stepper: base game reels only: 3x3 fruit grid (cherries, orange, grapes, flaming 777), cropped, no background or UI, 590x400](excel-list-games/whitehat-7s-fire-blitz-hot-stepper-thumb.webp) web | Not visible (the picture is a crop of the reels) |  | Opaque black columns with orange edges | Black with hot fruit colours |
+| 68 | [7s Fire Blitz Power 5 Jackpot Royale Express](#game-whitehat-7s-fire-blitz-power-5-jackpot-royale-express) | White Hat Studios | none | ![7s Fire Blitz Power 5 Jackpot Royale Express: Base game reels, tight crop: 5x3 fruit symbols, cash orb, logo '7s FIRE BLITZ POWER 5'](excel-list-games/whitehat-7s-fire-blitz-power-5-jackpot-royale-express-thumb.webp) web | Not visible (the picture is a crop of the reels) |  | Opaque black columns, one red | Black and fire red with fruit |
+| 69 | [7s Fire Blitz X Cash](#game-whitehat-7s-fire-blitz-x-cash) | White Hat Studios | none | no screenshot found |  |  |  |  |
+| 70 | [88 Fortunes](#game-lnw-88-fortunes) | Light & Wonder | none | ![88 Fortunes: base game: 5x3 reels with gold symbols, jackpot meters, credits/gold symbol selector, 88 Fortunes logo](excel-list-games/lnw-88-fortunes-thumb.webp) web | Flat field: dark red with gold trim | 2 | Opaque dark green cells | Red, green and gold, land-based Asian |
+| 72 | [Almighty Mustang Express](#game-whitehat-almighty-mustang-express) | White Hat Studios | none | ![Almighty Mustang Express: base game: 5x3 reels with cash orbs, Bonus symbols, Minor/Grand/Major bar, train and logo left, Express Bet panel, 978x550](excel-list-games/whitehat-almighty-mustang-express-thumb.webp) web | Light only: magenta and blue smoke | 2 | Opaque dark cells in a copper frame | Magenta and gold, wild west railway |
+| 79 | [Big Money Frenzy Cash Gains](#game-whitehat-big-money-frenzy-cash-gains) | White Hat Studios | none | ![Big Money Frenzy Cash Gains: Base game: 6x4 reels plus horizontal top reel, cash coins, Mega/Major/Minor/Mini jackpots, green background, logo](excel-list-games/whitehat-big-money-frenzy-cash-gains-thumb.webp) web | Pattern field: banknote green | 1 | Opaque dark navy cells in a gold frame | Money green and gold |
+| 80 | [Bigger Piggy Bank](#game-inspired-bigger-piggy-bank) | Inspired | none | no screenshot found |  |  |  |  |
+| 82 | [Black Diamond Deluxe](#game-everi-black-diamond-deluxe) | Everi | none | no screenshot found |  |  |  |  |
+| 84 | [Blazing Bison Gold Blitz Ultimate Double X](#game-gamesglobal-blazing-bison-gold-blitz-ultimate-double-x) | Games Global | none | ![Blazing Bison Gold Blitz Ultimate Double X: Base game: 6-reel 6400-ways board in gold frame with Cash Multiplier arc on top, bison-head background, jackpot ladder left, Blitz Boost but](excel-list-games/gamesglobal-blazing-bison-gold-blitz-ultimate-double-x-thumb.webp) web | Scene: magenta sky with a bison head | 2 | Opaque dark purple columns in a gold frame | Hot magenta and orange with gold |
+| 86 | [Buffalo Triple Power](#game-aristocrat-buffalo-triple-power) | Aristocrat | none | no screenshot found |  |  |  |  |
+| 87 | [Candy Burst](#game-high5-candy-burst) | High 5 Games | none | no screenshot found |  |  |  |  |
+| 89 | [Cash Machine](#game-everi-cash-machine) | Everi | none | ![Cash Machine: base game: 3 reels in ornate green frames showing 5-0-blank, Cash Machine / Win What You See logo, Everi UI bar](excel-list-games/everi-cash-machine-thumb.webp) web | Light only: black with green glow | 1 | Opaque green and chrome drums | Black and money green, mechanical, minimal |
+| 92 | [Coin Strike](#game-playson-coin-strike) | Playson | complete | ![Coin Strike: The 3x3 board with five lines, the four jackpot plates and the logo over the night storm.](excel-list-games/playson-coin-strike-thumb.webp) our frame | Storm field: night sky | 3 | Opaque blue glass columns | Night blue storm with gold coins and lightning |
+| 93 | [Coin Strike 2](#game-playson-coin-strike-2) | Playson | complete | ![Coin Strike 2: The 3x4 board with eight lines, jackpot plates and the logo on a coin pile above, the BONUS buy button on the left.](excel-list-games/playson-coin-strike-2-thumb.webp) our frame | Storm field: night sky | 3 | Opaque blue glass columns | Night blue storm with gold coins and lightning |
+| 94 | [Coin Strike XXL](#game-playson-coin-strike-xxl) | Playson | complete | ![Coin Strike XXL: The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightni](excel-list-games/playson-coin-strike-xxl-thumb.webp) our frame | Light only: burst and lightning | 3 | Opaque blue glass columns | Blue burst and lightning, gold coins |
+| 98 | [Double Bubble](#game-roxor-double-bubble) | Roxor Gaming | none | ![Double Bubble: base game: 5x3 reels, Double Bubble logo, Bubble Line and BONUS bar, 680x511](excel-list-games/roxor-double-bubble-thumb.webp) web | Flat field: mint green | 1 | Opaque white cells | Mint and pink pastel, retro bingo-hall |
+| 99 | [Firework Fusion](#game-gamesglobal-firework-fusion) | Games Global | none | ![Firework Fusion: Base game, portrait/mobile 1080x1920: 5x3 reels, five firework characters with modifiers, jackpots, Collection Pot, multiplier bar](excel-list-games/gamesglobal-firework-fusion-thumb.webp) web | Light only: violet night with neon | 2 | Opaque violet cells with a neon edge | Violet and neon pink, party; portrait phone screen |
+| 100 | [Fortune Tiger](#game-pgsoft-fortune-tiger) | PG Soft | none | ![Fortune Tiger: base game: portrait 3x3 reels with tiger on the temple roof, a Wild win of 15.00; blurred red temple wall fills the 16:9 sides](excel-list-games/pgsoft-fortune-tiger-thumb.webp) web | Scene: red temple walls with petals | 3 | Opaque cream-gold cells | Red and green with gold, festive; portrait phone screen |
+| 101 | [Fourfold The Gold](#game-gamesglobal-fourfold-the-gold) | Games Global | none | ![Fourfold The Gold: Base game: 5x3 reels with gold clover coin wilds landing, prize bar (500x/5000x/50x/5x) above, logo, pot of gold and feature badges on purpl](excel-list-games/gamesglobal-fourfold-the-gold-thumb.webp) web | Light only: purple night with stars | 2 | Opaque dark violet columns | Purple and gold, Irish luck |
+| 102 | [Gates of Olympus](#game-pragmatic-gates-of-olympus) | Pragmatic Play | none | ![Gates of Olympus: Base game at rest](excel-list-games/pragmatic-gates-of-olympus-thumb.webp) our frame | Scene: temple of the gods in pink sky | 3 | Opaque dark purple columns in a gold frame | Pink-violet and gold, divine and bright |
+| 103 | [Hotter Than Blazes Respins](#game-igt-hotter-than-blazes-respins) | IGT | none | ![Hotter Than Blazes Respins: Base game on a land-based mechanical 3-reel cabinet: physical reels with flame-bordered strips (red/blue 7s, BARs, 'Three Times Hotter 3X' w](excel-list-games/igt-hotter-than-blazes-respins-thumb.webp) web | Not visible (photo of a land-casino mechanical machine) |  | Physical reel strips with flames on red | Neon red and pink, classic 7s |
+| 108 | [J Mania Chili Champs](#game-rubyplay-j-mania-chili-champs) | Ruby Play | none | no screenshot found |  |  |  |  |
+| 109 | [Jewel Boom Triple Drop](#game-atlanticdigital-jewel-boom-triple-drop) | Atlantic Digital | none | no screenshot found |  |  |  |  |
+| 110 | [Jin Ji Bao Xi Endless Treasure](#game-lnw-jin-ji-bao-xi-endless-treasure) | Light & Wonder | none | no screenshot found |  |  |  |  |
+| 111 | [King Of The Sky](#game-playson-king-of-the-sky) | Playson | complete | ![King Of The Sky: The 5x3 board of dark glass cells holding only coins and eagles, the eagle spread over the logo and the jackpot plates, storm clouds behind.](excel-list-games/playson-king-of-the-sky-thumb.webp) our frame | Cloud field: storm clouds | 2 | Opaque dark blue glass cells | Cold blue storm clouds with an eagle above the reels |
+| 112 | [King Richwin](#game-playtech-king-richwin) | Playtech | none | ![King Richwin: base game: 5x4 reels, jackpot bar, Rich Rows/Spins/Multis crowns, castle background, 900x582](excel-list-games/playtech-king-richwin-thumb.webp) web | Scene: castle garden by day | 3 | Opaque dark purple cells in a gold frame | Bright blue and green with purple, royal comedy |
+| 116 | [Lion Link Wealth Of The Dragon](#game-lnw-lion-link-wealth-of-the-dragon) | Light & Wonder | none | ![Lion Link Wealth Of The Dragon: Base game 1920x1080: 5x3 reels, golden dragon with orb, Grand/Mega/Major/Minor/Mini jackpots, logo; a bonus-orb strike effect crosses the re](excel-list-games/lnw-lion-link-wealth-of-the-dragon-thumb.webp) web | Scene: temple hall with a gold dragon | 3 | Opaque dark red columns in a gold frame | Red and gold, rich Asian |
+| 117 | [Locomotoro](#game-kendoo-locomoto) | Kendoo | complete | ![Locomotoro: The game as it opens: LOCOMO TORO logo and the four jackpot plates (Grand 1,000.00, Major 80.00, Minor 30.00, Mini 10.00 at bet 1.00) at the](excel-list-games/kendoo-locomoto-thumb.webp) our frame | Scene: desert canyon at dusk | 3 | Opaque dark purple cells | Purple dusk with a gold hero object, western and bold |
+| 118 | [Lucky Fire Blitz Power 5](#game-whitehat-lucky-fire-blitz-power-5) | White Hat Studios | none | ![Lucky Fire Blitz Power 5: base game: 5x3 reels with Asian symbols and a gold coin, Mini/Minor/Major/Grand jackpots, Power Play button, red ornamental background](excel-list-games/whitehat-lucky-fire-blitz-power-5-thumb.webp) web | Pattern field: red-orange lattice | 2 | Opaque dark green columns | Red-orange with jade green, lucky Asian |
+| 119 | [Lucky Penny 2](#game-unknown-lucky-penny-2) | 3 Oaks Gaming | complete | ![Lucky Penny 2: The base game: the leprechaun standing at the left above the BONUS button and an empty win list, the logo and the win plaque above the 6x5 b](excel-list-games/unknown-lucky-penny-2-thumb.webp) our frame | Burst field: orange light over a forest | 3 | Opaque dark blue cells | Hot orange against deep blue, high contrast |
+| 120 | [Lucky Penny 3 Pots: Super Wheel](#game-3oaks-lucky-penny-3-pots) | 3 Oaks Gaming | complete | ![Lucky Penny 3 Pots: Super Wheel: The base game after the start card: logo and the four jackpot panels (GRAND, MAJOR, MINOR, MINI) at the left, the pots standing on the 5x3 b](excel-list-games/3oaks-lucky-penny-3-pots-thumb.webp) our frame | Burst field: gold sunburst over a forest edge | 3 | Opaque cream tiles | Hot gold and orange, Irish luck, loud and sunny |
+| 125 | [Money Link Ultimate 8](#game-lnw-money-link-ultimate-8) | Light & Wonder | none | ![Money Link Ultimate 8: Base game: 6x3 reels in gold frame with coin (cash) symbols, flaming dragon-8 on the left, jackpot bar (Minor/Grand/Major/Mini) with 'Money ](excel-list-games/lnw-money-link-ultimate-8-thumb.webp) web | Scene: night sky with a fire dragon | 3 | Opaque dark red cells in a gold frame | Fire orange and red against night blue, Asian |
+| 126 | [More Magic Apple](#game-3oaks-more-magic-apples) | 3 Oaks Gaming | complete | ![More Magic Apple: The base game: the logo before the ripening apple at the top left, the four jackpot panels (GRAND 5,000.00, MAJOR 100.00, MINOR 50.00, MINI ](excel-list-games/3oaks-more-magic-apples-thumb.webp) our frame | Scene: enchanted forest by day | 4 | Opaque dark navy cells in a wooden frame | Fairy-tale greens with red apples, bright and friendly |
+| 128 | [Oink Oink Oink](#game-playtech-oink-oink-oink) | Playtech | none | ![Oink Oink Oink: base game: 5x3 reels, jackpot bar, Grunt/Snort/Squeek pigs, purple vault background, 900x582](excel-list-games/playtech-oink-oink-oink-thumb.webp) web | Light only: violet ring | 2 | Opaque dark purple cells | Violet and gold, money pigs |
+| 130 | [Pirots 4](#game-elk-pirots-4) | ELK Studios | none | ![Pirots 4: Base game: 6x6 CollectR grid in space frame, four parrot collectors, space background, title 'PIROTS 4' in top bar](excel-list-games/elk-pirots-4-thumb.webp) web | Scene: outer space with planets | 4 | See-through grid in a metal space frame | Deep blue space, red planet, cartoon sci-fi |
+| 132 | [Queens Of Ra Rising Coin Collect](#game-gamesglobal-queens-of-ra-rising-coin-collect) | Games Global | none | no screenshot found |  |  |  |  |
+| 133 | [Quick Hit Link Fire](#game-lnw-quick-hit-link-fire) | Light & Wonder | none | no screenshot found |  |  |  |  |
+| 134 | [Quick Hit Link Gems](#game-lnw-quick-hit-link-gems) | Light & Wonder | none | ![Quick Hit Link Gems: Base game on a land-based cabinet: 5x3 reels (bells, cherries, BARs, Quick Hit and 5R symbols) under the topper with the three firework $ fe](excel-list-games/lnw-quick-hit-link-gems-thumb.webp) web | Not visible (photo of a land-casino machine, cropped) |  | Opaque black cells in a green frame | Neon green, red and violet, classic Quick Hit |
+| 135 | [Rakin Bacon Triple Oink San Shen Zhu](#game-ags-rakin-bacon-triple-oink-san-shen-zhu) | AGS | none | ![Rakin Bacon Triple Oink San Shen Zhu: Base game (cash coins landed): 5x3 reels, three gold pigs (Extra Spins / Reels Grow / Multipliers), 4 jackpots, logo](excel-list-games/ags-rakin-bacon-triple-oink-san-shen-zhu-thumb.webp) web | Pattern field: red with gold pigs over the reels | 2 | Opaque dark blue cells in a gold frame | Red and gold against blue, loud, coins everywhere |
+| 137 | [Rising Rockets Emperor](#game-igt-rising-rockets-emperor) | IGT | none | ![Rising Rockets Emperor: base game: 5x3 reels, Grand/Major/Minor/Mini jackpot panel, three rocket meters, red fireworks background](excel-list-games/igt-rising-rockets-emperor-thumb.webp) web | Light only: red with fireworks | 2 | Opaque dark red window in a gold frame | Red and gold, festive Chinese |
+| 138 | [Rwb Gems](#game-designworks-rwb-gems) | Design Works Gaming | none | no screenshot found |  |  |  |  |
+| 139 | [Shark Pop Coin Collect](#game-gamesglobal-shark-pop-coin-collect) | Games Global | none | no screenshot found |  |  |  |  |
+| 140 | [Shimmering Sands Jackpot Royale Express](#game-whitehat-shimmering-sands-jackpot-royale-express) | White Hat Studios | none | no screenshot found |  |  |  |  |
+| 144 | [Sugar Rush 1000](#game-pragmatic-sugar-rush-1000) | Pragmatic Play | none | ![Sugar Rush 1000: base game: 7x7 candy grid in the candy-factory frame, Buy Free Spins panels, pink candyland background](excel-list-games/pragmatic-sugar-rush-1000-thumb.webp) web | Scene: candy factory in pastel pink | 4 | See-through pale pink window | Pastel pink and blue, sugary |
+| 145 | [Sugar Teddy](#game-playson-sugar-teddy) | Playson | complete | ![Sugar Teddy: The 6x5 candy board in its candy-rope frame on violet, the blue gummy bear on a heap of gold at the left, a x20 multiplier coin and a blue b](excel-list-games/playson-sugar-teddy-thumb.webp) our frame | Burst field: violet | 2 | Opaque dark violet columns | Violet candy, glossy and sweet |
+| 146 | [Super Ace](#game-jili-super-ace) | JILI | none | ![Super Ace: base game: 5x4 card-symbol grid, x1/x2/x3/x5 multiplier bar, SuperAce logo (portrait game in landscape frame)](excel-list-games/jili-super-ace-thumb.webp) web | Flat field: dark brown (portrait screen in black bars) | 1 | Opaque grey-white card cells | Muted brown and grey, card-table; portrait phone screen |
+| 147 | [Super Grand Link Express Hold And Win](#game-octoplay-super-grand-link-express-hold-and-win) | Octoplay | none | ![Super Grand Link Express Hold And Win: base game, mobile portrait: 5x3 fruit reels, Grand/Major/Minor/Mini plaques around gold train, logo, Super Bonus bar, purple background, 117](excel-list-games/octoplay-super-grand-link-express-hold-and-win-thumb.webp) web | Light only: violet with a gold train badge | 2 | Opaque near-black cells | Violet and gold, classic fruit; portrait phone screen |
+| 148 | [Super Hot Flaming Pots Mr Lee](#game-lnw-super-hot-flaming-pots-mr-lee) | Light & Wonder | none | ![Super Hot Flaming Pots Mr Lee: Base game, 5x3 reels (243 ways) with dumpling, star anise, onion, royals and Mr Lee wild on a dark-red board, three flaming pot meters along](excel-list-games/lnw-super-hot-flaming-pots-mr-lee-thumb.webp) web | Not visible (photo of a land-casino machine) |  | Opaque near-black columns under a flame strip | Black with hot red flames and pastel food symbols |
+| 149 | [Sweet Bonanza](#game-pragmatic-sweet-bonanza) | Pragmatic Play | none | ![Sweet Bonanza: Base game at rest](excel-list-games/pragmatic-sweet-bonanza-thumb.webp) our frame | Scene: candy land under a pastel sky | 4 | See-through white haze over the scene | Pastel pink and blue, sugary and light |
+| 151 | [Viva Fiesta](#game-redrake-viva-fiesta) | Red Rake Gaming | none | no screenshot found |  |  |  |  |
+| 152 | [Voltage Blitz Vortex](#game-koala-voltage-blitz) | Koala Games | complete | ![Voltage Blitz Vortex: The base game: four jackpot plates (GRAND €2,000, MAJOR €300, MINOR €100, MINI €50 at bet €2.00) and the logo under the dark power sphere, t](excel-list-games/koala-voltage-blitz-thumb.webp) our frame | Cloud field: blue storm clouds | 2 | Opaque near-black columns with neon edges | Electric blue, cool and dark, neon |
+| 153 | [Wanted Dead or a Wild](#game-hacksaw-wanted-dead-or-a-wild) | Hacksaw Gaming | none | ![Wanted Dead or a Wild: base game: 5x5 grid on wooden frame, desert sunset background, Wanted Dead or a Wild logo](excel-list-games/hacksaw-wanted-dead-or-a-wild-thumb.webp) web | Scene: desert sunset with a dead tree | 3 | Opaque dark wood cells | Burnt red and black, gritty western |
+| 154 | [Wheel Of Fortune Gold Spin Deluxe Triple Stars](#game-igt-wheel-of-fortune-gold-spin-deluxe-triple-stars) | IGT | none | no screenshot found |  |  |  |  |
+| 155 | [Wild Wagon](#game-bigbart-wild-wagon) | Big Bart Company | none | ![Wild Wagon: Base game at rest](excel-list-games/bigbart-wild-wagon-thumb.webp) our frame | Scene: desert railway by day | 4 | Opaque cream cells inside a boxcar | Dusty pink and sand, flat cartoon western |
+| 156 | [Wolf It Up Again](#game-inspired-wolf-it-up-again) | Inspired | none | ![Wolf It Up Again: Base game 1280x720: 5x3 reels with wolf, apple coin and royal symbols, Grand/Major/Minor/Mini jackpots on top, feature wheel left, cottage l](excel-list-games/inspired-wolf-it-up-again-thumb.webp) web | Scene: cottage and forest by day | 4 | Opaque green cells in a wooden frame | Bright green and red, fairy-tale cartoon |
+| 157 | [Wolf Prime Diamond X Up](#game-gamesglobal-wolf-prime-diamond-x-up) | Games Global | none | ![Wolf Prime Diamond X Up: base game: 5x4 reels with Collect wolves and coin symbols, jackpot ladder and X UP multiplier column, snowy mountain forest background](excel-list-games/gamesglobal-wolf-prime-diamond-x-up-thumb.webp) web | Scene: snowy mountains at night | 3 | See-through, symbols float on the scene | Icy blue and white, cold and clear |
+| 158 | [Wrappin Gold](#game-playngo-wrappin-gold) | Play'n GO | none | ![Wrappin Gold: base game: 5x3 reels in stone frame, pyramid night background, three sarcophagi feature meters and jackpots, Wrappin Gold logo](excel-list-games/playngo-wrappin-gold-thumb.webp) web | Scene: pyramids at night | 4 | Opaque sand-brown cells in a stone frame | Night blue and sand, comic Egypt |
+| 159 | [Zeus Power](#game-kendoo-zeus-power) | Kendoo | complete | ![Zeus Power: The game as it opens after the start card: the ZEUS POWER logo under the violet fist, the six jackpot plates (Royal 10,000.00, Grand 1,000.0](excel-list-games/kendoo-zeus-power-thumb.webp) our frame | Scene: temple colonnade at sunset | 3 | Opaque dark blue cells | Warm orange sky against cool blue reels |
+| 160 | [Zeus vs Hades POP](#game-pragmatic-zeus-vs-hades-pop) | Pragmatic Play | complete | ![Zeus vs Hades POP: Base game idle: the SNAP / BURST / SPARK jackpot bar, 3 reels of 5 rows, PLACE YOUR BETS!, spin with − / +, i, autoplay, speed, bet menu, me](excel-list-games/pragmatic-zeus-vs-hades-pop-thumb.webp) our frame | Split field: sky and fire | 2 | Opaque blue cells | Blue against red, a duel; portrait phone screen |
+| 161 | Voltage Blitz Rapid | RubyPlay | not in ledger | ![Voltage Blitz Rapid: base game: 3x3 grid with electric orb prizes, Grand/Major/Minor/Mini bar, RAPID logo, blue rune-ring night background, 2276x1219](excel-list-games/new-voltage-blitz-rapid-rubyplay-thumb.webp) web | Scene: rune ring in a blue sky | 3 | Opaque near-black columns with neon edges | Sky blue with electric orbs |
+| 162 | Voltage Blitz Rapid Boost | Koala Games | not in ledger | ![Voltage Blitz Rapid Boost: Frame at 15 s of trailer: 3x5 Hold & Win grid with plasma orbs mid-feature, Grand/Major/Minor/Mini jackpots, logo, rune-portal background](excel-list-games/new-voltage-blitz-rapid-boost-koala-games-thumb.webp) web | Scene: rune ring in a blue sky | 3 | Opaque violet cells with neon edges | Sky blue and violet, electric magic; picture shows the bonus grid |
+| 163 | Thunder Coins XXXL: Hold and Win | Playson | not in ledger | no screenshot found |  |  |  |  |
+| 164 | [Coin Strike XXL](#game-playson-coin-strike-xxl) | Playson | complete | ![Coin Strike XXL: The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightni](excel-list-games/playson-coin-strike-xxl-hold-and-win-thumb.webp) our frame | Light only: burst and lightning | 3 | Opaque blue glass columns | Blue burst and lightning, gold coins |
+| 165 | Pink Joker: Hold and Win | Playson | not in ledger | ![Pink Joker: Hold and Win: Hold and Win bonus round: 3x3 grid of coin/jackpot symbols with x3 multipliers, jackpot meters, Pink Joker logo, pink lightning background](excel-list-games/new-pink-joker-hold-and-win-thumb.webp) web | Light only: magenta lightning | 2 | Opaque magenta glass columns | Hot pink and gold, electric; picture shows the bonus round |
+| 166 | 3 Luxor Pots: Hold and Win | Playson | not in ledger | no screenshot found |  |  |  |  |
+| 167 | X1500 Sugar Teddy 2 |  | not in ledger | no screenshot found |  |  |  |  |
+| 168 | Multidiamond XXL: Spins+ | Playson | not in ledger | no screenshot found |  |  |  |  |
+| 169 | Golden Penny x1000: Super Wheel | Playson | not in ledger | no screenshot found |  |  |  |  |
+
+## Main screens (measured)
+
+Measured from pixels on the 640 px copy of each screenshot: the whole screen, and its edge band (the outer eighth of each side, mostly game background around the reels). Brightness and saturation run 0 to 1; contrast is the spread between the 5th and 95th brightness percentiles. Web screenshots are compressed and may be resized or cropped by their site, so these figures compare roughly, not exactly, with the Backgrounds page's.
+
+| Row | Game | Screen brightness | Screen contrast | Screen saturation | Edge brightness | Edge saturation | Edge mean colour |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | 0.28 | 0.74 | 0.81 | 0.19 | 0.81 | #522a12 (orange) |
+| 6 | Fire Rail Express Hold And Win | 0.28 | 0.75 | 0.73 | 0.23 | 0.73 | #603138 (red) |
+| 9 | Coin Collect Piggy Patrons | 0.29 | 0.80 | 0.71 | 0.25 | 0.67 | #2e472c (green) |
+| 10 | Money Gong Empress | 0.23 | 0.77 | 0.86 | 0.21 | 0.84 | #5f283f (magenta) |
+| 11 | 7s Fire Blitz Power Force 5 | 0.38 | 0.82 | 0.82 | 0.32 | 0.83 | #82471e (orange) |
+| 15 | Frankensteins Fortune | 0.33 | 0.74 | 0.73 | 0.43 | 0.76 | #407e53 (green) |
+| 20 | Gold Blitz Express | 0.27 | 0.81 | 0.81 | 0.14 | 0.88 | #152736 (blue) |
+| 23 | Dark Waters 3 Power Combo The Cursed Voyage | 0.23 | 0.81 | 0.63 | 0.14 | 0.57 | #19261c (green) |
+| 27 | Jewel Boom Xxx | 0.25 | 0.80 | 0.66 | 0.18 | 0.70 | #502623 (red) |
+| 28 | Triple Cash Eruption | 0.29 | 0.81 | 0.65 | 0.17 | 0.58 | #322939 (purple) |
+| 29 | Bigger Piggy Bank Superwheel | 0.32 | 0.89 | 0.64 | 0.30 | 0.60 | #514a52 (grey) |
+| 30 | Break The Diamond Piggy | 0.69 | 0.73 | 0.42 | 0.71 | 0.34 | #b6b8a0 (yellow) |
+| 31 | Dancing Drums Tower | 0.37 | 0.85 | 0.79 | 0.38 | 0.76 | #925634 (orange) |
+| 32 | Hypernova Megaways | 0.32 | 0.83 | 0.66 | 0.35 | 0.62 | #5c5663 (grey) |
+| 33 | Mega Eagle Power Combo | 0.39 | 0.81 | 0.66 | 0.32 | 0.66 | #903f44 (red) |
+| 34 | 333 Boom Banks 2 Power Combo | 0.27 | 0.90 | 0.40 | 0.15 | 0.20 | #282526 (grey) |
+| 36 | 12 Masks Of Fire Drum Frenzy | 0.47 | 0.79 | 0.81 | 0.49 | 0.85 | #c37023 (orange) |
+| 37 | Capital Gains | 0.26 | 0.81 | 0.67 | 0.16 | 0.52 | #15311c (green) |
+| 42 | Hot As Hades Power Combo | 0.31 | 0.73 | 0.65 | 0.23 | 0.62 | #593224 (orange) |
+| 46 | Golden Winner Bonus Cherries | 0.33 | 0.80 | 0.81 | 0.30 | 0.83 | #754521 (orange) |
+| 49 | Money Stacks | 0.41 | 0.93 | 0.48 | 0.32 | 0.54 | #365d3e (green) |
+| 53 | Money Gong Emperor | 0.23 | 0.77 | 0.89 | 0.21 | 0.88 | #702814 (red) |
+| 54 | Piggy Prizes Lock And Spin Ghost Of Gambini | 0.44 | 0.94 | 0.56 | 0.49 | 0.56 | #9e7466 (red) |
+| 62 | 3 Apex Treasures | 0.47 | 0.83 | 0.65 | 0.41 | 0.65 | #417859 (green) |
+| 63 | 3x Ultra Diamond | 0.21 | 0.88 | 0.43 | 0.04 | 0.22 | #0c0913 (black) |
+| 64 | 4 Dragon Pots | 0.38 | 0.65 | 0.70 | 0.34 | 0.64 | #8a4a2d (orange) |
+| 65 | 4 Gold Carts | 0.33 | 0.77 | 0.76 | 0.23 | 0.77 | #6d2e38 (red) |
+| 66 | 4 Pots Riches | 0.51 | 0.74 | 0.74 | 0.42 | 0.83 | #517748 (green) |
+| 67 | 7s Fire Blitz Hot Stepper | 0.22 | 0.76 | 0.69 | 0.20 | 0.69 | #512e21 (orange) |
+| 68 | 7s Fire Blitz Power 5 Jackpot Royale Express | 0.30 | 0.86 | 0.80 | 0.26 | 0.83 | #703919 (orange) |
+| 70 | 88 Fortunes | 0.22 | 0.77 | 0.58 | 0.10 | 0.28 | #29150a (black) |
+| 72 | Almighty Mustang Express | 0.33 | 0.84 | 0.71 | 0.22 | 0.75 | #5c2d3d (red) |
+| 79 | Big Money Frenzy Cash Gains | 0.34 | 0.74 | 0.66 | 0.37 | 0.71 | #446c2c (green) |
+| 84 | Blazing Bison Gold Blitz Ultimate Double X | 0.29 | 0.74 | 0.68 | 0.22 | 0.66 | #622946 (magenta) |
+| 89 | Cash Machine | 0.23 | 0.80 | 0.45 | 0.08 | 0.35 | #0f1713 (black) |
+| 92 | Coin Strike | 0.24 | 0.84 | 0.83 | 0.14 | 0.87 | #272139 (blue) |
+| 93 | Coin Strike 2 | 0.20 | 0.81 | 0.85 | 0.14 | 0.87 | #22213e (blue) |
+| 94 | Coin Strike XXL | 0.34 | 0.92 | 0.78 | 0.26 | 0.78 | #354368 (blue) |
+| 98 | Double Bubble | 0.73 | 0.79 | 0.24 | 0.69 | 0.24 | #a9b2aa (grey) |
+| 99 | Firework Fusion | 0.33 | 0.81 | 0.68 | 0.34 | 0.67 | #734b6b (magenta) |
+| 100 | Fortune Tiger | 0.35 | 0.61 | 0.59 | 0.30 | 0.60 | #614461 (magenta) |
+| 101 | Fourfold The Gold | 0.37 | 0.88 | 0.71 | 0.24 | 0.61 | #553465 (purple) |
+| 102 | Gates of Olympus | 0.39 | 0.80 | 0.58 | 0.47 | 0.51 | #937266 (orange) |
+| 103 | Hotter Than Blazes Respins | 0.24 | 0.79 | 0.77 | 0.23 | 0.77 | #792758 (magenta) |
+| 111 | King Of The Sky | 0.35 | 0.70 | 0.56 | 0.29 | 0.56 | #40496c (blue) |
+| 112 | King Richwin | 0.45 | 0.94 | 0.55 | 0.53 | 0.37 | #7c8b77 (grey) |
+| 116 | Lion Link Wealth Of The Dragon | 0.32 | 0.78 | 0.68 | 0.25 | 0.66 | #693627 (red) |
+| 117 | Locomotoro | 0.33 | 0.81 | 0.67 | 0.28 | 0.64 | #5e4060 (magenta) |
+| 118 | Lucky Fire Blitz Power 5 | 0.26 | 0.73 | 0.86 | 0.24 | 0.90 | #753110 (orange) |
+| 119 | Lucky Penny 2 | 0.40 | 0.69 | 0.74 | 0.44 | 0.70 | #9a6a30 (orange) |
+| 120 | Lucky Penny 3 Pots: Super Wheel | 0.50 | 0.78 | 0.71 | 0.45 | 0.70 | #9a702d (orange) |
+| 125 | Money Link Ultimate 8 | 0.33 | 0.83 | 0.71 | 0.28 | 0.68 | #5a4241 (red) |
+| 126 | More Magic Apple | 0.40 | 0.76 | 0.66 | 0.41 | 0.66 | #4d7547 (green) |
+| 128 | Oink Oink Oink | 0.24 | 0.88 | 0.73 | 0.15 | 0.82 | #33212d (magenta) |
+| 130 | Pirots 4 | 0.29 | 0.72 | 0.58 | 0.24 | 0.53 | #343c63 (blue) |
+| 134 | Quick Hit Link Gems | 0.30 | 0.79 | 0.63 | 0.30 | 0.69 | #694441 (red) |
+| 135 | Rakin Bacon Triple Oink San Shen Zhu | 0.30 | 0.85 | 0.84 | 0.17 | 0.85 | #58211e (red) |
+| 137 | Rising Rockets Emperor | 0.26 | 0.70 | 0.88 | 0.28 | 0.87 | #773e20 (orange) |
+| 144 | Sugar Rush 1000 | 0.58 | 0.78 | 0.45 | 0.52 | 0.43 | #8a7f9e (purple) |
+| 145 | Sugar Teddy | 0.26 | 0.72 | 0.89 | 0.21 | 0.90 | #791989 (magenta) |
+| 146 | Super Ace | 0.19 | 0.91 | 0.21 | 0.04 | 0.18 | #0f0908 (black) |
+| 147 | Super Grand Link Express Hold And Win | 0.31 | 0.84 | 0.69 | 0.27 | 0.71 | #593d52 (magenta) |
+| 148 | Super Hot Flaming Pots Mr Lee | 0.29 | 0.79 | 0.59 | 0.31 | 0.63 | #594e40 (orange) |
+| 149 | Sweet Bonanza | 0.65 | 0.74 | 0.47 | 0.67 | 0.45 | #aea9be (blue) |
+| 152 | Voltage Blitz Vortex | 0.21 | 0.68 | 0.84 | 0.22 | 0.79 | #28348c (blue) |
+| 153 | Wanted Dead or a Wild | 0.23 | 0.84 | 0.69 | 0.19 | 0.73 | #4a2d16 (orange) |
+| 155 | Wild Wagon | 0.53 | 0.63 | 0.43 | 0.50 | 0.44 | #987a7a (red) |
+| 156 | Wolf It Up Again | 0.45 | 0.78 | 0.62 | 0.45 | 0.57 | #777446 (yellow) |
+| 157 | Wolf Prime Diamond X Up | 0.33 | 0.86 | 0.59 | 0.26 | 0.62 | #36445f (blue) |
+| 158 | Wrappin Gold | 0.35 | 0.68 | 0.57 | 0.28 | 0.57 | #3c4964 (blue) |
+| 159 | Zeus Power | 0.50 | 0.83 | 0.65 | 0.51 | 0.62 | #bc7262 (red) |
+| 160 | Zeus vs Hades POP | 0.45 | 0.78 | 0.57 | 0.45 | 0.59 | #617693 (blue) |
+| 161 | Voltage Blitz Rapid | 0.38 | 0.79 | 0.73 | 0.42 | 0.73 | #3573b0 (blue) |
+| 162 | Voltage Blitz Rapid Boost | 0.47 | 0.78 | 0.73 | 0.55 | 0.69 | #4c96d7 (blue) |
+| 164 | Coin Strike XXL: Hold and Win | 0.34 | 0.92 | 0.78 | 0.26 | 0.78 | #354368 (blue) |
+| 165 | Pink Joker: Hold and Win | 0.40 | 0.81 | 0.75 | 0.27 | 0.82 | #8a314f (red) |
+
+## What the list shows (read and measured)
+
+Over the 75 games with a screenshot of their base game (Coin Strike XXL, listed twice, counted once):
+
+- **What the background is (read).** 31 are scenes (a place: temple, canyon, forest, vault, candy land), 14 are light only (a dark field with glow, bokeh, smoke or lightning), 8 pattern fields, 6 bursts, 4 flat fields, 3 split fields, 2 storm and 2 cloud fields; on 5 the background does not show (photos of land-casino machines and two tight crops).
+- **How many elements (read).** 26 games show 2 groups of background elements, 26 show 3, 12 show 4 and 6 show 1; none more than 4. The median is 3. In nearly every scene the elements sit at the sides and the top, and a hero object (pots, carts, a train, animals) stands over the reels.
+- **Reel window (read).** 70 of 75 are opaque; 5 are see-through (Sweet Bonanza, Sugar Rush 1000, Pirots 4, Wolf Prime Diamond X Up, Bigger Piggy Bank Superwheel). Of the opaque ones, 43 are dark (dark, near-black or black), 9 light (cream, white), the rest a mid tone of the theme.
+- **Brightness and colour (measured).** The edge band, mostly game background, has a median brightness of 0.28 (range 0.04 to 0.71) and a median saturation of 0.67 (0.18 to 0.90); the whole screen 0.33 and 0.68. The edge band's mean hue is orange on 16 games, red on 14, blue on 13, green and magenta on 9 each.
+- **Themes (read, by words in the readings).** Fire and heat 20, storm, electric and space 14, Asian luck 9, money and vaults 8, western and railway 7, daylight nature 7, candy 5, spooky 3.
+
+So the list's backgrounds are mostly a dark-to-mid, saturated, warm field or scene with three groups of elements kept to the edges, a hero object over the reels and an opaque dark reel window. The proposals below follow that, and each names the games it rests on.
+
+## Ten proposed backgrounds
+
+Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy.
+
+### 1. Ember temple hall
+
+Fire and heat is the list's most common direction (20 games), and the measured leaders of it are warm scenes lit from one hot source.
+
+**Background:** Inside a stone temple seen straight on: carved piers left and right, a stair across the bottom, two braziers; one hot glow behind the middle, the sides falling into dark red-brown.
+
+**Reel window:** Opaque, near-black with a thin gold edge, so fireballs and coins read on it.
+
+**Targets:** Edge brightness 0.20 to 0.30; saturation about 0.75; four element groups; warm orange-red hue.
+
+**Rests on:** Cash Eruption, Triple Cash Eruption, Hot As Hades Power Combo, 4 Gold Carts, 12 Masks Of Fire Drum Frenzy.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The interior of an ancient stone temple seen straight on, carved stone piers at the left and right, a wide stair across the bottom, two burning braziers, one hot orange glow behind the centre from a crack of lava light, the sides falling into deep red-brown shadow. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 2. Storm night over the reels
+
+Storm, electric and space is second (14 games), and the list's blue screens are nearly all this one idea; it suits hold-and-win coin games.
+
+**Background:** A night sky of heavy blue clouds, lightning forks at the two sides, a cold glow under where the reels sit.
+
+**Reel window:** Opaque, deep navy glass columns with a cyan edge.
+
+**Targets:** Edge brightness 0.15 to 0.25; saturation 0.7 to 0.85; two or three element groups; blue hue.
+
+**Rests on:** Coin Strike, Coin Strike 2, Coin Strike XXL, King Of The Sky, Voltage Blitz Vortex, Voltage Blitz Rapid, Gold Blitz Express.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A dramatic night sky of heavy dark blue storm clouds, bright lightning forks striking at the far left and far right, a soft cold cyan glow low in the centre, faint rain. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 3. Imperial red lattice
+
+Asian luck is a steady third (9 games); the list does it as a red pattern field with one ornament at a side, which keeps the reels clear.
+
+**Background:** A deep red wall of carved lattice and cloud motifs, a gold rail at the top, one ornament group (lanterns, a gong) at the left.
+
+**Reel window:** Opaque, dark red columns in a gold frame.
+
+**Targets:** Edge brightness 0.20 to 0.30; saturation 0.8 to 0.9 in one hue (red); two element groups.
+
+**Rests on:** Money Gong Emperor, Dancing Drums Tower, Lucky Fire Blitz Power 5, Rising Rockets Emperor, Lion Link Wealth Of The Dragon, 4 Dragon Pots.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A rich deep-red wall of carved Chinese lattice and auspicious cloud patterns, a gold carved rail along the top, a cluster of red paper lanterns and a golden gong at the far left, warm soft light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 4. Green vault of cash
+
+Money and vaults (8 games) is how the list's US-style games show value; a green field with cash at the edges is its common form.
+
+**Background:** A bank vault in money green: the round vault door half seen at one side, stacks of notes and coins at the bottom corners, a banknote pattern on the walls.
+
+**Reel window:** Opaque, dark navy or black cells in a gold frame.
+
+**Targets:** Edge brightness 0.25 to 0.35; saturation about 0.65; three element groups; green hue.
+
+**Rests on:** Money Stacks, Capital Gains, Big Money Frenzy Cash Gains, Coin Collect Piggy Patrons, 333 Boom Banks 2 Power Combo.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The inside of a grand bank vault in money green, the huge round steel vault door half visible at the right, stacks of banknotes and gold coins piled in the bottom corners, a faint banknote guilloche pattern on the walls, warm overhead light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 5. Sunset canyon railway
+
+Western and railway (7 games) carries several of the list's train and eagle games; the warm canyon is its strongest picture.
+
+**Background:** Red canyon walls at the sides under an orange-violet dusk sky, a railway trestle crossing low in the distance.
+
+**Reel window:** Opaque, cream or dark wood cells, the cream giving the one light window in a warm scene.
+
+**Targets:** Edge brightness 0.30 to 0.40; saturation about 0.7; three element groups; orange hue.
+
+**Rests on:** Mega Eagle Power Combo, Locomotoro, Wild Wagon, Wanted Dead or a Wild, Fire Rail Express Hold And Win, Almighty Mustang Express.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A desert canyon at sunset, tall red rock walls framing the left and right edges, an orange to violet dusk sky, a wooden railway trestle crossing low in the far distance, a few birds high at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 6. Violet neon night
+
+Light-only fields are the second most common kind (14 games), and violet is the list's usual colour for them: cheap to make, calm behind busy symbols.
+
+**Background:** No place: a violet night field with soft bokeh, a few neon streaks and a glow at the top centre.
+
+**Reel window:** Opaque, near-black columns with a magenta neon edge.
+
+**Targets:** Edge brightness 0.15 to 0.25; saturation 0.8 to 0.9 in one hue (violet); two element groups.
+
+**Rests on:** Firework Fusion, Oink Oink Oink, Fourfold The Gold, 3x Ultra Diamond, Super Grand Link Express Hold And Win, Sugar Teddy.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An abstract violet night background, soft out-of-focus bokeh lights, a few thin neon pink light streaks curving at the edges, a gentle glow at the top centre, deep purple falling to near black at the bottom. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 7. Golden sunburst
+
+Bursts (6 games) are how the list's luck and fruit games make heat without a scene; gold rays behind the reels frame them.
+
+**Background:** Gold and orange rays from behind the middle, dark foliage silhouettes at the corners.
+
+**Reel window:** Opaque, dark blue cells, the opposite hue to the gold.
+
+**Targets:** Edge brightness 0.35 to 0.45 (the brightest proposal); saturation 0.8; two element groups; orange-yellow hue.
+
+**Rests on:** Lucky Penny 3 Pots: Super Wheel, Lucky Penny 2, Golden Winner Bonus Cherries, 7s Fire Blitz Power Force 5, 12 Masks Of Fire Drum Frenzy.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A radiant golden sunburst of rays spreading from behind the centre, warm orange and yellow light, dark autumn foliage silhouettes in the four corners, sparkles drifting. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 8. Pastel candy land
+
+Candy (5 games) is the list's one light, pastel direction and carries two of its biggest titles; it is the exception to the dark window.
+
+**Background:** Candy hills, cream swirls and lollipops at the sides under a pastel pink and blue sky.
+
+**Reel window:** See-through, a white haze over the scene, as the candy leaders do; or opaque pale pink.
+
+**Targets:** Edge brightness 0.60 to 0.70; saturation 0.4 to 0.5; four element groups; pink hue.
+
+**Rests on:** Sweet Bonanza, Sugar Rush 1000, Sugar Teddy.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A whimsical candy land under a soft pastel pink and baby-blue sky, rolling hills of cream and frosting, giant lollipops and ice-cream cones at the left and right edges, fluffy pastel clouds. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 9. Enchanted daylight forest
+
+Daylight nature (7 games) is the list's fresh, green alternative and is under-used against the many dark warm screens.
+
+**Background:** A sunlit forest clearing: twisted trunks at the sides, a green canopy at the top, mossy rocks and fireflies at the bottom corners.
+
+**Reel window:** Opaque, dark navy cells in a wooden frame.
+
+**Targets:** Edge brightness 0.30 to 0.40; saturation about 0.7; four element groups; green hue.
+
+**Rests on:** More Magic Apple, 3 Apex Treasures, Wolf It Up Again, 4 Pots Riches.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An enchanted forest clearing in daylight, twisted old tree trunks at the left and right edges, a lush green canopy across the top, mossy rocks and glowing fireflies in the bottom corners, soft beams of sunlight. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+### 10. Haunted green laboratory
+
+Spooky is rare in the list (3 games) but each is a recent title with a strong look; a green-lit lab gives a seasonal option with one hue.
+
+**Background:** A dark laboratory: glass tubes and copper pipes at the sides, green haze, a faint arched window at the top.
+
+**Reel window:** Opaque, near-black columns in a copper frame.
+
+**Targets:** Edge brightness 0.15 to 0.25; saturation about 0.7; three element groups; green-teal hue.
+
+**Rests on:** Frankensteins Fortune, Dark Waters 3 Power Combo The Cursed Voyage, Piggy Prizes Lock And Spin Ghost Of Gambini.
+
+**Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A spooky but playful mad-scientist laboratory in deep teal darkness, tall glowing green glass tubes and copper pipes at the left and right edges, a faint gothic arched window at the top, drifting green haze. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
+
+**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+
+
+## Sources
+
+| Row | Game | Screenshot | Shows | From |
+| --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | our frame | Base game at rest: the logo between the four prize meters (Grand red, Minor green, Major pink, Mini cyan), 5 reels of 3 rows on teal cells, the orange bet-panel tab on the left, the green spin button on the right, torches at both sides, TOTAL BET 1.20, WIN, BALANCE 1000.00. | Games-AI-art run 2026-11-25-1658-igt-cash-eruption |
+| 5 | Fire And Roses Gold Blitz Fortune Tower | none | No public screenshot of the base game was found. |  |
+| 6 | Fire Rail Express Hold And Win | our frame | Base game: 3x3 reels in a gold frame on near-black, the four jackpot plaques (GRAND 500x, MAJOR 100x, MINOR 30x, MINI 15x), the ticket logo, the locomotive on a pile of coins, fire field left and purple postcards right; the shell's menu, autoplay, stake, BUY FEATURE and spin buttons. | Games-AI-art run 2026-11-26-1556-octoplay-fire-rail-express-hold-win |
+| 9 | Coin Collect Piggy Patrons | web | Base game 1280x720: 5x3 reels in a gold frame before a green bank vault, three piggy characters (Mr Bond, Mr Bullion, Mr Penny) above, logo and collect wheel left, cash and coin piles | [YouTube gameplay video (auto frame maxres2)](https://www.youtube.com/watch?v=_CJyCuvGwp0) |
+| 10 | Money Gong Empress | our frame | Base game at rest: the logo top left over the gold gong in its ring of red firecrackers, a red BONUS BUY button under it, 5 reels of 3 rows on purple columns in a gold scroll frame with 243 WAYS plaques and purple tassels, the Grand, Major, Maxi, Minor and Mini meters and the yellow Money Gong Prize meter between two gold pots (6 and 12 BONUS SPINS), round spin, auto and bet buttons on the right. On the reels: purple royals, gold fans on teal, gold lotuses on purple and a gold koi on blue. | Games-AI-art run 2026-11-27-0950-igt-money-gong-empress |
+| 11 | 7s Fire Blitz Power Force 5 | web | Base game: 5x3 fruit reels, Power Force 5 orbs above, jackpot panel, red background (spin landing a bonus trigger) | [White Hat Studios (provider site)](https://whitehatstudios.com/games/7s-fire-blitz-power-force-5) |
+| 15 | Frankensteins Fortune | our frame | The base game: the 5x3 reels in a copper pipe frame, four jackpot plates above, the three brain jars at the left, the Express Bet panel at the right, the laboratory behind. | Games-AI-art run 2026-11-27-1019-whitehat-frankensteins-fortune |
+| 20 | Gold Blitz Express | web | Base game 1894x819 (wide desktop): 6x4 reels (4096 ways) in a gold train-car frame with locomotive and wagon on top, Mega/Major/Minor/Mini jackpots and Bonus Buy left, Blitz Express Feature and Double Feature Chance right, blue light-streak background | [Irish Luck review (own capture)](https://www.irishluck.ie/slots/gold-blitz-express) |
+| 21 | Triple Action 7s Fire Blitz | none | No public screenshot of the base game was found. |  |
+| 22 | 7s Fire Blitz Hotstepper 2 | none | No public screenshot of the base game was found. |  |
+| 23 | Dark Waters 3 Power Combo The Cursed Voyage | web | Base game: 6x4 reels (4096 ways), Giant/Golden/Stack Collect chests, jackpot ladder, pirate crew; footer reads DARK WATERS III POWER COMBO THE CURSED VOYAGE | [Just For The Win (studio site)](https://www.justforthewin.com/dark-waters-3-power-combo) |
+| 25 | Quick Hit Link 888 | none | No public screenshot of the base game was found. |  |
+| 27 | Jewel Boom Xxx | our frame | Base game at rest: the stacked logo at the top left, the chained chest on the cabinet with coin stacks, the MAX 1,000 plaque and the MEGA 200, MAJOR 100, MINOR 50, MINI 25 row, three chrome drums in the gold cabinet showing bars and a 5x tag, the message bar (ANY DIAMOND IN VIEW IS COLLECTED), the red gem heap at the foot, and the white-on-black controls at the right. | Games-AI-art run 2026-11-27-1509-atlanticdigital-jewel-boom-xxx |
+| 28 | Triple Cash Eruption | our frame | Base game: 5 reels of 3 rows on teal cells in the temple; the three volcanoes MULTIPLIER, COLLECT, DOUBLE above; GRAND 2000.00, MAJOR 200.00, MINOR 50.00, MINI 20.00 at the left; BONUS BUY, spin, auto spin and bet controls at the right; BALANCE 1000.00, BET 2.00. | Games-AI-art run 2026-11-26-1019-igt-triple-cash-eruption |
+| 29 | Bigger Piggy Bank Superwheel | our frame | Base game at rest: the 5x3 board in a thin gold frame before the vault door, the pink pig on top between the four prize panels (Grand 1000X, Major 50X, Minor 25X, Mini 10X), the six-wedge wheel behind the board, the Super Wheel arc and red buttons along the top, Fortune Bet, stake, gamble and spin controls at the sides. | Games-AI-art run 2026-11-27-0438-inspired-bigger-piggy-bank-superwheel |
+| 30 | Break The Diamond Piggy | our frame | Base game at rest: 5x3 reels on a cream board in a thin gold frame, five golden piggy banks above the reels, the chained Diamond Piggy and the five jackpot plates at the left, the Piggy Progress clock counting 10, on the white pool deck. | Games-AI-art run 2026-11-27-0958-octoplay-break-the-diamond-piggy |
+| 31 | Dancing Drums Tower | our frame | The base game as it opens: the drum tower with the four Fu Babies at the left, the open treasure bowl at the top centre between the GRAND $20,000, MAJOR $1,600, MINOR $100.00 and MINI $50.00 plaques, the small logo at the top right, 5x3 reels of gold symbols on coloured tiles and royals on dark red columns, the round spin button, BUY PASS, menu and turbo buttons. Balance $1,000.00, bet $2.00. | Games-AI-art run 2026-11-27-1549-lnw-dancing-drums-tower |
+| 32 | Hypernova Megaways | web | base game: 6-reel Megaways grid with top reel, space background, bonus ladder and Hypernova Megaways logo | [FanDuel Research](https://www.fanduel.com/research/hypernova-megaways-fanduel-casino) |
+| 33 | Mega Eagle Power Combo | web | base game: 5x3 reels, eagle and logo left, jackpot ladder, egg tokens above reels, canyon background, 1049x559 | [FanDuel Research](https://www.fanduel.com/research/mega-eagle-power-combo-fanduel-casino) |
+| 34 | 333 Boom Banks 2 Power Combo | web | Base game 1280x720 (game area about 860x630): 5x3 reels, Grand/Mega/Major/Maxi/Minor/Mini jackpots, logo and bonus wheel with three coloured safes left, vault/gold background | [YouTube gameplay video (auto frame maxres3)](https://www.youtube.com/watch?v=KDAqURroL7M) |
+| 36 | 12 Masks Of Fire Drum Frenzy | web | base game: 5x3 reels, 20 lines, mask jackpot ladder and drums on yellow/orange tribal background | [FanDuel Research](https://www.fanduel.com/research/12-masks-of-fire-drum-frenzy-fanduel-casino) |
+| 37 | Capital Gains | our frame | Base game at rest: the Money Charge Jackpots title and the four meters (Grand 10,000, Major 500, Minor 50, Mini 10) on the left with blue lightning at their corners, the Capital Gains logo above a black 5x3 reel window with a green edge, the flat green banknote ground, and the dark console below. | Games-AI-art run 2026-11-26-1037-ags-capital-gains |
+| 40 | Bison Ridge Power Combo | none | No public screenshot of the base game was found. |  |
+| 41 | Halloween Golden Winner Grand Chance | none | No public screenshot of the base game was found. |  |
+| 42 | Hot As Hades Power Combo | web | Base game frame at 35.5 s of the official 1920x1080 video: 5x3 reels, three Cerberus heads, jackpot panel, lava background, info overlay on left | [Games Global CDN (official game video)](https://www.gamesglobal.com/) |
+| 46 | Golden Winner Bonus Cherries | web | base game: 5x3 fruit reels, Pots/Reveal/Spins cherry meters, jackpot ladder, gold bars background | [FanDuel Research](https://www.fanduel.com/research/new-casino-games-spotlight-golden-winner-bonus-cherries) |
+| 49 | Money Stacks | our frame | Base game at rest: the logo at the top left, three jackpot meters (150 for three 2X, 3,500 for three 3X, 40 for any three mixed), three silver reel drums in gold with green payline pips at both sides, the green guilloche field with drifting bills and a heap of banknote bundles, the dark bar with bet, win and balance, and the big blue spin button. | Games-AI-art run 2026-11-27-1548-ags-money-stacks |
+| 53 | Money Gong Emperor | our frame | Base game at rest: the logo top left over the gold gong in its ring of firecrackers, 5 reels of 3 rows in a gold scroll frame with 243 WAYS plaques and red tassels, the Grand, Major, Maxi, Minor and Mini meters and the yellow Money Gong Prize meter between two gold pots (6 and 12 BONUS SPINS), round spin, auto and bet buttons on the right. | Games-AI-art run 2026-11-26-1846-igt-money-gong-emperor |
+| 54 | Piggy Prizes Lock And Spin Ghost Of Gambini | web | Base game window (about 930x530 of 1280x720): 5x3 reels with coin, card and Gambini wild symbols, two piggy pots above ('Jackpots directly on reels!'), Grand/Major/Minor/Mini jackpots left, logo right, haunted-mansion staircase background | [YouTube promotional trailer 'Piggy Prizes' (auto frame maxres1)](https://www.youtube.com/watch?v=R76cohXNKSA) |
+| 61 | 12 Loaded Pots Drum Frenzy | none | The only picture found is of 12 Pots of Gold: Drum Frenzy, a sister game, so it is not used. |  |
+| 62 | 3 Apex Treasures | web | Base game: 5x3 reels with wilds and cash coins, eagle/wolf/bear meters above, 5 jackpots, forest background; frame at 13.6 s, cropped to the game window | [1X2 Network (provider site, promo video)](https://www.1x2network.com/games/3-apex-treasures/) |
+| 63 | 3x Ultra Diamond | web | base game: 3x3 classic reels with 3X diamonds, BARs and 7s, jackpot panel, purple sparkle background | [YouTube (player phone recording, frame)](https://www.youtube.com/watch?v=ckouK3y2zi8) |
+| 64 | 4 Dragon Pots | web | Hold & Win bonus round (portrait mobile): 5x6 board with dragon coins, locked extra rows, jackpot panel; "4 DRAGON POTS" in the status bar | [1x2 Network (provider site)](https://www.1x2network.com/games/4-dragon-pots) |
+| 65 | 4 Gold Carts | our frame | The base game as it opens: logo and five jackpot panels at the left, the four carts over the EXPAND, POWER, COLLECT and MULTI labels, the 5x3 board with a stack of Wilds. | Games-AI-art run 2026-11-27-2126-kendoo-4-gold-carts |
+| 66 | 4 Pots Riches | our frame | The 5x3 board on a sunlit green valley, the three pots and the glass Super Pot above it, the jackpot plates SUPER to MINI and the logo on the left. | Games-AI-art run 2026-11-29-1844-playson-4-pots-riches |
+| 67 | 7s Fire Blitz Hot Stepper | web | base game reels only: 3x3 fruit grid (cherries, orange, grapes, flaming 777), cropped, no background or UI, 590x400 | [White Hat Studios (provider site)](https://www.whitehatstudios.com/games/7s-fire-blitz-hotstepper) |
+| 68 | 7s Fire Blitz Power 5 Jackpot Royale Express | web | Base game reels, tight crop: 5x3 fruit symbols, cash orb, logo '7s FIRE BLITZ POWER 5' | [White Hat Studios (provider site)](https://whitehatstudios.com/games/7s-fire-blitz-power-5-jackpot-royale-express) |
+| 69 | 7s Fire Blitz X Cash | none | No public screenshot of the base game was found. |  |
+| 70 | 88 Fortunes | web | base game: 5x3 reels with gold symbols, jackpot meters, credits/gold symbol selector, 88 Fortunes logo | [LCB.org](https://lcb.org/games/88-fortunes) |
+| 72 | Almighty Mustang Express | web | base game: 5x3 reels with cash orbs, Bonus symbols, Minor/Grand/Major bar, train and logo left, Express Bet panel, 978x550 | [Blueprint Gaming (provider site)](https://blueprintgaming.com/games/almighty-mustang-express) |
+| 79 | Big Money Frenzy Cash Gains | web | Base game: 6x4 reels plus horizontal top reel, cash coins, Mega/Major/Minor/Mini jackpots, green background, logo | [SportsBoom](https://www.sportsboom.com/betting/casinos/games/slots/big-money-frenzy-cash-gains/) |
+| 80 | Bigger Piggy Bank | none | No public screenshot of the base game was found. |  |
+| 82 | Black Diamond Deluxe | none | No public screenshot of the base game was found. |  |
+| 84 | Blazing Bison Gold Blitz Ultimate Double X | web | Base game: 6-reel 6400-ways board in gold frame with Cash Multiplier arc on top, bison-head background, jackpot ladder left, Blitz Boost button, full UI | [YouTube gameplay video thumbnail](https://www.youtube.com/watch?v=L_moPabW2FQ) |
+| 86 | Buffalo Triple Power | none | Only a promo slide was found (a cabinet in a marketing picture), not the base game. |  |
+| 87 | Candy Burst | none | No public screenshot of the base game was found. |  |
+| 89 | Cash Machine | web | base game: 3 reels in ornate green frames showing 5-0-blank, Cash Machine / Win What You See logo, Everi UI bar | [FanDuel Research](https://www.fanduel.com/research/new-casino-games-spotlight-cash-machine) |
+| 92 | Coin Strike | our frame | The 3x3 board with five lines, the four jackpot plates and the logo over the night storm. | Games-AI-art run 2026-11-29-1827-playson-coin-strike |
+| 93 | Coin Strike 2 | our frame | The 3x4 board with eight lines, jackpot plates and the logo on a coin pile above, the BONUS buy button on the left. | Games-AI-art run 2026-11-29-1827-playson-coin-strike-2 |
+| 94 | Coin Strike XXL | our frame | The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightning in the sky. | Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl |
+| 98 | Double Bubble | web | base game: 5x3 reels, Double Bubble logo, Bubble Line and BONUS bar, 680x511 | [lcb.org](https://lcb.org/games/double-bubble) |
+| 99 | Firework Fusion | web | Base game, portrait/mobile 1080x1920: 5x3 reels, five firework characters with modifiers, jackpots, Collection Pot, multiplier bar | [Slingshot Studios (studio site)](https://www.slingshotstudios.com/fireworkfusion/) |
+| 100 | Fortune Tiger | web | base game: portrait 3x3 reels with tiger on the temple roof, a Wild win of 15.00; blurred red temple wall fills the 16:9 sides | [YouTube ("Fortune Tiger by PG Soft Slot Features" video frame)](https://www.youtube.com/watch?v=PLSZ0Gak99w) |
+| 101 | Fourfold The Gold | web | Base game: 5x3 reels with gold clover coin wilds landing, prize bar (500x/5000x/50x/5x) above, logo, pot of gold and feature badges on purple sky background, 25 lines | [YouTube gameplay video thumbnail](https://www.youtube.com/watch?v=yKV2TXbuvN4) |
+| 102 | Gates of Olympus | our frame | Base game at rest | Intelligate HQ competitor GDD run 2026-11-22-1215-pragmatic-gates-of-olympus |
+| 103 | Hotter Than Blazes Respins | web | Base game on a land-based mechanical 3-reel cabinet: physical reels with flame-bordered strips (red/blue 7s, BARs, 'Three Times Hotter 3X' wild), 5 lines, button panel below. Photo of a cabinet, not a digital render. | [YouTube gameplay video thumbnail](https://www.youtube.com/watch?v=Prz-hMFmrHY) |
+| 108 | J Mania Chili Champs | none | No public screenshot of the base game was found. |  |
+| 109 | Jewel Boom Triple Drop | none | No public screenshot of the base game was found. |  |
+| 110 | Jin Ji Bao Xi Endless Treasure | none | No public screenshot of the base game was found. |  |
+| 111 | King Of The Sky | our frame | The 5x3 board of dark glass cells holding only coins and eagles, the eagle spread over the logo and the jackpot plates, storm clouds behind. | Games-AI-art run 2026-11-29-1852-playson-king-of-the-sky |
+| 112 | King Richwin | web | base game: 5x4 reels, jackpot bar, Rich Rows/Spins/Multis crowns, castle background, 900x582 | [demoslot.com](https://demoslot.com/king-richwin/) |
+| 116 | Lion Link Wealth Of The Dragon | web | Base game 1920x1080: 5x3 reels, golden dragon with orb, Grand/Mega/Major/Minor/Mini jackpots, logo; a bonus-orb strike effect crosses the reels | [Light & Wonder iGaming (provider site)](https://igaming.lnw.com/games/lion-link-wealth-of-the-dragon-2/) |
+| 117 | Locomotoro | our frame | The game as it opens: LOCOMO TORO logo and the four jackpot plates (Grand 1,000.00, Major 80.00, Minor 30.00, Mini 10.00 at bet 1.00) at the left, the golden bull-train breaking out of the top over the 5x3 reels, purple mesas behind, gold coin heaps either side. | Games-AI-art run 2026-11-28-1826-kendoo-locomotoro |
+| 118 | Lucky Fire Blitz Power 5 | web | base game: 5x3 reels with Asian symbols and a gold coin, Mini/Minor/Major/Grand jackpots, Power Play button, red ornamental background | [iGaming Today](https://www.igamingtoday.com/lucky-fire-blitz-power-5-slot-review/) |
+| 119 | Lucky Penny 2 | our frame | The base game: the leprechaun standing at the left above the BONUS button and an empty win list, the logo and the win plaque above the 6x5 board of gems and framed props in the golden forest, spin and autoplay at the right. | Games-AI-art run 2026-11-28-2047-3oaks-lucky-penny-2 |
+| 120 | Lucky Penny 3 Pots: Super Wheel | our frame | The base game after the start card: logo and the four jackpot panels (GRAND, MAJOR, MINOR, MINI) at the left, the pots standing on the 5x3 board with the wheel behind them, bonus coins (5.00, MINOR, 10.00) and stacked leprechaun Wilds on the cream reels. | Games-AI-art run 2026-11-28-1022-3oaks-lucky-penny-3-pots-super-wheel |
+| 125 | Money Link Ultimate 8 | web | Base game: 6x3 reels in gold frame with coin (cash) symbols, flaming dragon-8 on the left, jackpot bar (Minor/Grand/Major/Mini) with 'Money Link Ultimate 8' logo, sky background, online UI | [YouTube gameplay video thumbnail](https://www.youtube.com/watch?v=oOttZF7dxXQ) |
+| 126 | More Magic Apple | our frame | The base game: the logo before the ripening apple at the top left, the four jackpot panels (GRAND 5,000.00, MAJOR 100.00, MINOR 50.00, MINI 20.00 at bet 1.00) under it, the 5x4 board in a wooden frame on the forest; red and gold bonus apples with values, the princess, the Evil Queen, three WILDs and the castle scatter. | Games-AI-art run 2026-11-29-0808-3oaks-more-magic-apple |
+| 128 | Oink Oink Oink | web | base game: 5x3 reels, jackpot bar, Grunt/Snort/Squeek pigs, purple vault background, 900x582 | [demoslot.com](https://demoslot.com/oink-oink-oink/) |
+| 130 | Pirots 4 | web | Base game: 6x6 CollectR grid in space frame, four parrot collectors, space background, title 'PIROTS 4' in top bar | [OLBG](https://www.olbg.com/slots/games/pirots-4) |
+| 132 | Queens Of Ra Rising Coin Collect | none | No public screenshot of the base game was found. |  |
+| 133 | Quick Hit Link Fire | none | No public screenshot of the base game was found. |  |
+| 134 | Quick Hit Link Gems | web | Base game on a land-based cabinet: 5x3 reels (bells, cherries, BARs, Quick Hit and 5R symbols) under the topper with the three firework $ features (Extra Spins, Reels Up, Firecracker Quick Hits). A YouTuber's face and a caption cover the lower left. | [YouTube gameplay video thumbnail](https://www.youtube.com/watch?v=-6DrnfEEJAo) |
+| 135 | Rakin Bacon Triple Oink San Shen Zhu | web | Base game (cash coins landed): 5x3 reels, three gold pigs (Extra Spins / Reels Grow / Multipliers), 4 jackpots, logo | [AGS Interactive (provider site)](https://interactive.playags.com/game/rakin-bacon-triple-oink-san-shen-zhu/) |
+| 137 | Rising Rockets Emperor | web | base game: 5x3 reels, Grand/Major/Minor/Mini jackpot panel, three rocket meters, red fireworks background | [FanDuel Research](https://www.fanduel.com/research/rising-rockets-emperor-fanduel-casino) |
+| 138 | Rwb Gems | none | No public screenshot of the base game was found. |  |
+| 139 | Shark Pop Coin Collect | none | No public screenshot of the base game was found. |  |
+| 140 | Shimmering Sands Jackpot Royale Express | none | No public screenshot of the base game was found. |  |
+| 144 | Sugar Rush 1000 | web | base game: 7x7 candy grid in the candy-factory frame, Buy Free Spins panels, pink candyland background | [YouTube (SlotCatalog channel video frame)](https://www.youtube.com/watch?v=M84O-LSADNo) |
+| 145 | Sugar Teddy | our frame | The 6x5 candy board in its candy-rope frame on violet, the blue gummy bear on a heap of gold at the left, a x20 multiplier coin and a blue bear scatter on the board. | Games-AI-art run 2026-11-29-1907-playson-sugar-teddy |
+| 146 | Super Ace | web | base game: 5x4 card-symbol grid, x1/x2/x3/x5 multiplier bar, SuperAce logo (portrait game in landscape frame) | [LCB.org](https://lcb.org/games/super-ace) |
+| 147 | Super Grand Link Express Hold And Win | web | base game, mobile portrait: 5x3 fruit reels, Grand/Major/Minor/Mini plaques around gold train, logo, Super Bonus bar, purple background, 1170x1987 | [Octoplay (provider site)](https://www.octoplay.com/games/super-grand-link-express-hold-and-win) |
+| 148 | Super Hot Flaming Pots Mr Lee | web | Base game, 5x3 reels (243 ways) with dumpling, star anise, onion, royals and Mr Lee wild on a dark-red board, three flaming pot meters along the top edge, Cash/Win/Bet bar | [YouTube gameplay video 'Super Hot Flaming Pots: Mr. Lee Slot Machine at Isle Casino Waterloo' (auto frame maxres1)](https://www.youtube.com/watch?v=K7AdXNWrp6c) |
+| 149 | Sweet Bonanza | our frame | Base game at rest | Intelligate HQ competitor GDD run 2026-11-20-1143-pragmatic-sweet-bonanza |
+| 151 | Viva Fiesta | none | No public screenshot of the base game was found. |  |
+| 152 | Voltage Blitz Vortex | our frame | The base game: four jackpot plates (GRAND €2,000, MAJOR €300, MINOR €100, MINI €50 at bet €2.00) and the logo under the dark power sphere, the 3x3 board of gems and bells with the violet orb glowing below reel 2, BUY FEATURE at the left, the gold spin ring at the right and the shell bar below. | Games-AI-art run 2026-11-29-1039-koala-voltage-blitz-vortex |
+| 153 | Wanted Dead or a Wild | web | base game: 5x5 grid on wooden frame, desert sunset background, Wanted Dead or a Wild logo | [LCB.org](https://lcb.org/games/wanted-dead-or-a-wild) |
+| 154 | Wheel Of Fortune Gold Spin Deluxe Triple Stars | none | No public screenshot of the base game was found. |  |
+| 155 | Wild Wagon | our frame | Base game at rest | Intelligate HQ competitor GDD run 2026-11-24-1056-bigbart-wild-wagon |
+| 156 | Wolf It Up Again | web | Base game 1280x720: 5x3 reels with wolf, apple coin and royal symbols, Grand/Major/Minor/Mini jackpots on top, feature wheel left, cottage landscape background | [YouTube gameplay video (auto frame maxres2)](https://www.youtube.com/watch?v=97Anq7Lftk4) |
+| 157 | Wolf Prime Diamond X Up | web | base game: 5x4 reels with Collect wolves and coin symbols, jackpot ladder and X UP multiplier column, snowy mountain forest background | [YouTube ("Wolf Prime Diamond XUP / Game Trailer" frame)](https://www.youtube.com/watch?v=-ArFvx7Dl1s) |
+| 158 | Wrappin Gold | web | base game: 5x3 reels in stone frame, pyramid night background, three sarcophagi feature meters and jackpots, Wrappin Gold logo | [LCB.org](https://lcb.org/games/wrappin-gold) |
+| 159 | Zeus Power | our frame | The game as it opens after the start card: the ZEUS POWER logo under the violet fist, the six jackpot plates (Royal 10,000.00, Grand 1,000.00, Major 80.00, Midi 40.00, Minor 20.00, Mini 10.00 at bet 1.00) at the left, Zeus stacked on reel 2, blue lightning orbs with values and MAJOR on reel 1, the sunset colonnade behind the 5x4 reels. | Games-AI-art run 2026-11-28-1954-kendoo-zeus-power |
+| 160 | Zeus vs Hades POP | our frame | Base game idle: the SNAP / BURST / SPARK jackpot bar, 3 reels of 5 rows, PLACE YOUR BETS!, spin with − / +, i, autoplay, speed, bet menu, menu; CREDIT $100,000.00, BET $2.00. | Games-AI-art run 2026-11-24-1733-pragmatic-zeus-vs-hades-pop |
+| 161 | Voltage Blitz Rapid | web | base game: 3x3 grid with electric orb prizes, Grand/Major/Minor/Mini bar, RAPID logo, blue rune-ring night background, 2276x1219 | [Koala Games (provider site)](https://koalagames.com/games/voltage-blitz-rapid/) |
+| 162 | Voltage Blitz Rapid Boost | web | Frame at 15 s of trailer: 3x5 Hold & Win grid with plasma orbs mid-feature, Grand/Major/Minor/Mini jackpots, logo, rune-portal background | [Koala Games (provider site, official trailer)](https://koalagames.com/games/voltage-blitz-rapid-boost/) |
+| 163 | Thunder Coins XXXL: Hold and Win | none | No public screenshot of the base game was found. |  |
+| 164 | Coin Strike XXL: Hold and Win | our frame | The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightning in the sky. | Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl |
+| 165 | Pink Joker: Hold and Win | web | Hold and Win bonus round: 3x3 grid of coin/jackpot symbols with x3 multipliers, jackpot meters, Pink Joker logo, pink lightning background | [PokerListings](https://www.pokerlistings.com/online-slots/free/pink-joker-hold-and-win) |
+| 166 | 3 Luxor Pots: Hold and Win | none | No public screenshot of the base game was found. |  |
+| 167 | X1500 Sugar Teddy 2 | none | No public screenshot of the base game was found. |  |
+| 168 | Multidiamond XXL: Spins+ | none | No public screenshot of the base game was found. |  |
+| 169 | Golden Penny x1000: Super Wheel | none | No public screenshot of the base game was found. |  |

@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""The "Excel list games" page: every game of the Excel list of top performers, its main screen and its background.
+
+    python3 -I tools/excel_list_games.py [--shots <folder of original screenshots>]
+
+Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
+        its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
+        reading of its screenshot, `read`, written by whoever looked at it, and the recommendations, `proposals`);
+        registry/games.json (ledger id, provider and art status of each game).
+        With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
+Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
+        and the measures are taken on) and <key>-thumb.webp (240 px wide); always, the `measured` part of each game
+        in documents/excel-list-games.json (from the 640 px copy) and documents/excel-list-games.md, the page
+        build_site.py shows.
+
+Measured on the whole screenshot and on its edge band (the outer eighth of each side, where the game background
+shows around the reels on most screens), with the definitions of tools/measure.py in Games-AI-art: brightness is the
+mean luma, contrast the spread between the 5th and 95th luma percentiles, saturation the mean HSV saturation.
+"""
+import argparse
+import colorsys
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+BOARD = ROOT / "boards" / "2026-12-01-excel-list-games" / "board.json"
+DATA = ROOT / "documents" / "excel-list-games.json"
+OUT = ROOT / "documents" / "excel-list-games"
+PAGE = ROOT / "documents" / "excel-list-games.md"
+LEDGER = ROOT / "registry" / "games.json"
+WIDE, THUMB = 640, 240
+HUES = [(15, "red"), (45, "orange"), (70, "yellow"), (160, "green"), (200, "cyan"), (255, "blue"), (290, "purple"), (335, "magenta"), (360, "red")]
+
+
+def hue_name(rgb):
+    r, g, b = [v / 255 for v in rgb]
+    h, l, s = colorsys.rgb_to_hls(r, g, b)
+    if l < 0.12:
+        return "black"
+    if s < 0.12:
+        return "white" if l > 0.85 else "grey"
+    for lim, n in HUES:
+        if h * 360 <= lim:
+            return n
+    return "red"
+
+
+def stats(p):
+    lum = (0.2126 * p[:, 0] + 0.7152 * p[:, 1] + 0.0722 * p[:, 2]) / 255
+    mx, mn = p.max(1) / 255, p.min(1) / 255
+    sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1e-9), 0)
+    o = np.sort(lum)
+    m = p.mean(0)
+    return {
+        "brightness": round(float(lum.mean()), 3),
+        "contrast": round(float(o[int(0.95 * (len(o) - 1))] - o[int(0.05 * (len(o) - 1))]), 3),
+        "saturation": round(float(sat.mean()), 3),
+        "meanColour": "#%02x%02x%02x" % tuple(int(round(v)) for v in m),
+        "meanHue": hue_name(m),
+    }
+
+
+def measure(path):
+    a = np.asarray(Image.open(path).convert("RGB"), dtype=np.float64)
+    h, w = a.shape[:2]
+    by, bx = max(1, h // 8), max(1, w // 8)
+    mask = np.zeros((h, w), bool)
+    mask[:by], mask[-by:], mask[:, :bx], mask[:, -bx:] = True, True, True, True
+    return {"width": w, "height": h, "screen": stats(a.reshape(-1, 3)), "edgeBand": stats(a[mask])}
+
+
+def save(img, width, path):
+    img = img.convert("RGB")
+    if img.width > width:
+        img = img.resize((width, round(img.height * width / img.width)), Image.LANCZOS)
+    img.save(path, "WEBP", quality=74, method=6)
+
+
+def esc_cell(text):
+    return str(text or "").replace("|", "/").replace("\n", " ")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shots")
+    args = ap.parse_args()
+    board = json.loads(BOARD.read_text())
+    data = json.loads(DATA.read_text()) if DATA.exists() else {"games": {}, "proposals": []}
+    ledger = {g["id"]: g for g in json.loads(LEDGER.read_text())["games"]}
+    OUT.mkdir(parents=True, exist_ok=True)
+    for e in board["games"]:
+        sc = e.get("screen") or {}
+        key = e["key"]
+        if args.shots and sc.get("original"):
+            img = Image.open(Path(args.shots) / sc["original"])
+            save(img, WIDE, OUT / f"{key}.webp")
+            save(img, THUMB, OUT / f"{key}-thumb.webp")
+        if (OUT / f"{key}.webp").exists():
+            data["games"].setdefault(key, {})["measured"] = measure(OUT / f"{key}.webp")
+    DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+
+    f2 = lambda v: "%.2f" % v
+    md = [
+        board["about"],
+        "",
+        "## What the backgrounds are (read)",
+        "",
+        "Each row shows the game's main screen, the base game. **Our frame** is a real screenshot from the game's art run in"
+        " Games AI art or its capture in Intelligate HQ; **web** is a public screenshot, named with the page it came from"
+        " (Sources, below). Game background, Elements and Reel window are read from that one screenshot, as on the"
+        " Backgrounds page; Mood and colours is read too. Where no screenshot of the game's base game was found, the row"
+        " says so and nothing is read.",
+        "",
+        "| Row | Game | Provider | Art analysis | Main screen | Game background | Elements | Reel window | Mood and colours |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for e in board["games"]:
+        key, sc = e["key"], e.get("screen") or {}
+        g = ledger.get(e.get("id") or "")
+        name = g["name"] if g else e["game"]
+        link = f"[{esc_cell(name)}](#game-{g['id']})" if g else esc_cell(name)
+        status = g["analysis"]["art"]["status"] if g else "not in ledger"
+        r = data["games"].get(key, {}).get("read") or {}
+        pic = f"![{esc_cell(name)}: {esc_cell(sc.get('shows', 'main screen'))[:140]}](excel-list-games/{key}-thumb.webp) {sc.get('kind', '')}" if (OUT / f"{key}-thumb.webp").exists() else "no screenshot found"
+        md.append(
+            f"| {e['row']} | {link} | {esc_cell(g['provider'] if g and g['provider'] else e.get('provider'))} | {status} | {pic} | "
+            f"{esc_cell(r.get('background', ''))} | {r.get('elements', '') if r else ''} | {esc_cell(r.get('reelWindow', ''))} | {esc_cell(r.get('mood', ''))} |"
+        )
+    md += [
+        "",
+        "## Main screens (measured)",
+        "",
+        "Measured from pixels on the 640 px copy of each screenshot: the whole screen, and its edge band (the outer eighth of"
+        " each side, mostly game background around the reels). Brightness and saturation run 0 to 1; contrast is the spread"
+        " between the 5th and 95th brightness percentiles. Web screenshots are compressed and may be resized or cropped by"
+        " their site, so these figures compare roughly, not exactly, with the Backgrounds page's.",
+        "",
+        "| Row | Game | Screen brightness | Screen contrast | Screen saturation | Edge brightness | Edge saturation | Edge mean colour |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for e in board["games"]:
+        m = data["games"].get(e["key"], {}).get("measured")
+        if not m:
+            continue
+        s, b = m["screen"], m["edgeBand"]
+        md.append(f"| {e['row']} | {esc_cell(e['game'])} | {f2(s['brightness'])} | {f2(s['contrast'])} | {f2(s['saturation'])} | {f2(b['brightness'])} | {f2(b['saturation'])} | {b['meanColour']} ({b['meanHue']}) |")
+    if data.get("summary"):
+        md += ["", "## What the list shows (read and measured)", ""] + data["summary"]
+    if data.get("proposals"):
+        md += ["", "## Ten proposed backgrounds", "", data.get("proposalsIntro", ""), ""]
+        for i, p in enumerate(data["proposals"], 1):
+            md += [f"### {i}. {p['title']}", ""]
+            if p.get("picture") and (ROOT / "documents" / p["picture"]).exists():
+                md += [f"![{esc_cell(p['title'])}, generated]({p['picture']})", ""]
+            md += [p["why"], "", f"**Background:** {p['background']}", "", f"**Reel window:** {p['reelWindow']}", "", f"**Targets:** {p['targets']}", "", f"**Rests on:** {p['restsOn']}", ""]
+            if p.get("prompt"):
+                md += [f"**Generation prompt:** {p['prompt']}", ""]
+            md += [f"**Picture:** {p.get('pictureNote', 'not generated yet')}", ""]
+    md += ["", "## Sources", "", "| Row | Game | Screenshot | Shows | From |", "| --- | --- | --- | --- | --- |"]
+    for e in board["games"]:
+        sc = e.get("screen") or {}
+        src = sc.get("source", "")
+        if sc.get("page"):
+            src = f"[{esc_cell(src or 'page')}]({sc['page']})"
+        md.append(f"| {e['row']} | {esc_cell(e['game'])} | {sc.get('kind', 'none')} | {esc_cell(sc.get('shows', ''))} | {src} |")
+    PAGE.write_text("\n".join(md) + "\n")
+    print(f"{PAGE.relative_to(ROOT)}: {len(board['games'])} games, {sum(1 for e in board['games'] if (OUT / (e['key'] + '-thumb.webp')).exists())} screenshots.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

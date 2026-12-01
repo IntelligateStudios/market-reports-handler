@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T17:18:50Z",
+ "updated": "2026-12-01T14:07:09Z",
  "games": [
   {
    "id": "1x2-3-apex-treasures",
@@ -32,7 +32,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 62,
+     "screen": {
+      "file": "documents/excel-list-games/1x2-3-apex-treasures.webp",
+      "kind": "web",
+      "source": "1X2 Network (provider site, promo video)",
+      "page": "https://www.1x2network.com/games/3-apex-treasures/"
+     }
+    }
+   ]
   },
   {
    "id": "1x2-4-dragon-pots",
@@ -64,7 +77,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 64,
+     "screen": {
+      "file": "documents/excel-list-games/1x2-4-dragon-pots.webp",
+      "kind": "web",
+      "source": "1x2 Network (provider site)",
+      "page": "https://www.1x2network.com/games/4-dragon-pots"
+     }
+    }
+   ]
   },
   {
    "id": "3oaks-lucky-penny-3-pots",
@@ -105,6 +131,16 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU",
      "note": "Written on the board as \"Lucky penny 3 pots\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 120,
+     "screen": {
+      "file": "documents/excel-list-games/3oaks-lucky-penny-3-pots.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-28-1022-3oaks-lucky-penny-3-pots-super-wheel"
+     }
     }
    ]
   },
@@ -147,6 +183,16 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "EU",
      "note": "Written on the board as \"More magic Apples\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 126,
+     "screen": {
+      "file": "documents/excel-list-games/3oaks-more-magic-apples.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-0808-3oaks-more-magic-apple"
+     }
     }
    ],
    "notes": "The board writes 'More magic Apples'; 3 Oaks' title is More Magic Apple, its only apple title with 'More' (other titles: Magic Apple, Magic Apple 2, Super Magic Apple, Lucky Apple x1000/x2500). Match by title and provider, 29 Nov 2026."
@@ -181,7 +227,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 63,
+     "screen": {
+      "file": "documents/excel-list-games/ags-3x-ultra-diamond.webp",
+      "kind": "web",
+      "source": "YouTube (player phone recording, frame)",
+      "page": "https://www.youtube.com/watch?v=ckouK3y2zi8"
+     }
+    }
+   ]
   },
   {
    "id": "ags-boo-bucks-bonus-wheel",
@@ -288,7 +347,19 @@
      "started": "2026-11-26T10:33:11Z"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 37,
+     "screen": {
+      "file": "documents/excel-list-games/ags-capital-gains.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-26-1037-ags-capital-gains"
+     }
+    }
+   ]
   },
   {
    "id": "ags-money-stacks",
@@ -329,7 +400,19 @@
      "started": "2026-11-27T15:18:19Z"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 49,
+     "screen": {
+      "file": "documents/excel-list-games/ags-money-stacks.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-1548-ags-money-stacks"
+     }
+    }
+   ]
   },
   {
    "id": "ags-rakin-bacon-triple-oink-san-shen-zhu",
@@ -368,7 +451,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 135,
+     "screen": {
+      "file": "documents/excel-list-games/ags-rakin-bacon-triple-oink-san-shen-zhu.webp",
+      "kind": "web",
+      "source": "AGS Interactive (provider site)",
+      "page": "https://interactive.playags.com/game/rakin-bacon-triple-oink-san-shen-zhu/"
+     }
+    }
+   ]
   },
   {
    "id": "ags-rakin-bacon-triple-oink-soda-fountain-fortunes",
@@ -450,7 +546,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 86
+    }
+   ]
   },
   {
    "id": "aristocrat-lightning-link-high-stakes",
@@ -661,7 +764,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 109
+    }
+   ]
   },
   {
    "id": "atlanticdigital-jewel-boom-xxx",
@@ -702,7 +812,19 @@
      "started": "2026-11-27T15:04:34Z"
     }
    },
-   "added": "2026-11-27T09:48:23Z"
+   "added": "2026-11-27T09:48:23Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 27,
+     "screen": {
+      "file": "documents/excel-list-games/atlanticdigital-jewel-boom-xxx.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-1509-atlanticdigital-jewel-boom-xxx"
+     }
+    }
+   ]
   },
   {
    "id": "bigbart-wild-wagon",
@@ -728,7 +850,19 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 155,
+     "screen": {
+      "file": "documents/excel-list-games/bigbart-wild-wagon.webp",
+      "kind": "our frame",
+      "source": "Intelligate HQ competitor GDD run 2026-11-24-1056-bigbart-wild-wagon"
+     }
+    }
+   ]
   },
   {
    "id": "bragg-almighty-dragon",
@@ -803,7 +937,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:24Z"
+   "added": "2026-11-27T10:42:24Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 138
+    }
+   ]
   },
   {
    "id": "elk-pirots-4",
@@ -828,7 +969,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 130,
+     "screen": {
+      "file": "documents/excel-list-games/elk-pirots-4.webp",
+      "kind": "web",
+      "source": "OLBG",
+      "page": "https://www.olbg.com/slots/games/pirots-4"
+     }
+    }
+   ]
   },
   {
    "id": "everi-black-diamond-deluxe",
@@ -853,7 +1007,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 82
+    }
+   ]
   },
   {
    "id": "everi-cash-machine",
@@ -878,7 +1039,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 89,
+     "screen": {
+      "file": "documents/excel-list-games/everi-cash-machine.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/new-casino-games-spotlight-cash-machine"
+     }
+    }
+   ]
   },
   {
    "id": "everi-cash-machine-jackpots",
@@ -1208,7 +1382,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 61
+    }
+   ]
   },
   {
    "id": "gamesglobal-12-masks-of-fire-drum-frenzy",
@@ -1271,7 +1452,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 36,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-12-masks-of-fire-drum-frenzy.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/12-masks-of-fire-drum-frenzy-fanduel-casino"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-333-boom-banks-2-power-combo",
@@ -1299,7 +1493,20 @@
      "run": null
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 34,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-333-boom-banks-2-power-combo.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video (auto frame maxres3)",
+      "page": "https://www.youtube.com/watch?v=KDAqURroL7M"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-bison-ridge-power-combo",
@@ -1327,7 +1534,14 @@
      "run": null
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 40
+    }
+   ]
   },
   {
    "id": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x",
@@ -1359,7 +1573,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 84,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-blazing-bison-gold-blitz-ultimate-double-x.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video thumbnail",
+      "page": "https://www.youtube.com/watch?v=L_moPabW2FQ"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-coin-collect-piggy-patrons",
@@ -1415,7 +1642,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 9,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-coin-collect-piggy-patrons.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video (auto frame maxres2)",
+      "page": "https://www.youtube.com/watch?v=_CJyCuvGwp0"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage",
@@ -1464,7 +1704,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 23,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-dark-waters-3-power-combo-the-cursed-voyage.webp",
+      "kind": "web",
+      "source": "Just For The Win (studio site)",
+      "page": "https://www.justforthewin.com/dark-waters-3-power-combo"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-fire-and-roses-gold-blitz-fortune-tower",
@@ -1513,7 +1766,14 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 5
+    }
+   ]
   },
   {
    "id": "gamesglobal-firework-fusion",
@@ -1545,7 +1805,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 99,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-firework-fusion.webp",
+      "kind": "web",
+      "source": "Slingshot Studios (studio site)",
+      "page": "https://www.slingshotstudios.com/fireworkfusion/"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-fourfold-the-gold",
@@ -1570,7 +1843,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 101,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-fourfold-the-gold.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video thumbnail",
+      "page": "https://www.youtube.com/watch?v=yKV2TXbuvN4"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-gold-blitz-express",
@@ -1626,7 +1912,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 20,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-gold-blitz-express.webp",
+      "kind": "web",
+      "source": "Irish Luck review (own capture)",
+      "page": "https://www.irishluck.ie/slots/gold-blitz-express"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-hot-as-hades-power-combo",
@@ -1668,7 +1967,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 42,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-hot-as-hades-power-combo.webp",
+      "kind": "web",
+      "source": "Games Global CDN (official game video)",
+      "page": "https://www.gamesglobal.com/"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-kings-of-crystals-3-power-combo",
@@ -1756,7 +2068,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 33,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-mega-eagle-power-combo.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/mega-eagle-power-combo-fanduel-casino"
+     }
+    }
+   ]
   },
   {
    "id": "gamesglobal-queens-of-ra-rising-coin-collect",
@@ -1781,7 +2106,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 132
+    }
+   ]
   },
   {
    "id": "gamesglobal-rome-fight-for-gold-the-tigers-rage",
@@ -1855,7 +2187,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:24Z"
+   "added": "2026-11-27T10:42:24Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 139
+    }
+   ]
   },
   {
    "id": "gamesglobal-wolf-prime-diamond-x-up",
@@ -1894,7 +2233,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:24Z"
+   "added": "2026-11-27T10:42:24Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 157,
+     "screen": {
+      "file": "documents/excel-list-games/gamesglobal-wolf-prime-diamond-x-up.webp",
+      "kind": "web",
+      "source": "YouTube (\"Wolf Prime Diamond XUP | Game Trailer\" frame)",
+      "page": "https://www.youtube.com/watch?v=-ArFvx7Dl1s"
+     }
+    }
+   ]
   },
   {
    "id": "gamingrealms-cash-eruption-slingo",
@@ -1972,7 +2324,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 54,
+     "screen": {
+      "file": "documents/excel-list-games/greentube-piggy-prizes-lock-and-spin-ghost-of-gambini.webp",
+      "kind": "web",
+      "source": "YouTube promotional trailer 'Piggy Prizes' (auto frame maxres1)",
+      "page": "https://www.youtube.com/watch?v=R76cohXNKSA"
+     }
+    }
+   ]
   },
   {
    "id": "greentube-starlight-jackpots-bison-rush",
@@ -2046,7 +2411,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 153,
+     "screen": {
+      "file": "documents/excel-list-games/hacksaw-wanted-dead-or-a-wild.webp",
+      "kind": "web",
+      "source": "LCB.org",
+      "page": "https://lcb.org/games/wanted-dead-or-a-wild"
+     }
+    }
+   ]
   },
   {
    "id": "high5-candy-burst",
@@ -2071,7 +2449,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 87
+    }
+   ]
   },
   {
    "id": "igt-blackjack",
@@ -2191,7 +2576,19 @@
      "started": "2026-11-25T16:55:41Z"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 2,
+     "screen": {
+      "file": "documents/excel-list-games/igt-cash-eruption.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-25-1658-igt-cash-eruption"
+     }
+    }
+   ]
   },
   {
    "id": "igt-cash-eruption-high-stakes",
@@ -2355,7 +2752,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:24Z"
+   "added": "2026-11-27T10:42:24Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 103,
+     "screen": {
+      "file": "documents/excel-list-games/igt-hotter-than-blazes-respins.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video thumbnail",
+      "page": "https://www.youtube.com/watch?v=Prz-hMFmrHY"
+     }
+    }
+   ]
   },
   {
    "id": "igt-magic-treasures-dragon",
@@ -2499,7 +2909,19 @@
     }
    },
    "added": "2026-11-25T16:50:31Z",
-   "notes": "Real screens of the base game only: the staging server closed every session within about a minute, so no win, paytable or feature is on a screen. All art files loaded and are read."
+   "notes": "Real screens of the base game only: the staging server closed every session within about a minute, so no win, paytable or feature is on a screen. All art files loaded and are read.",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 53,
+     "screen": {
+      "file": "documents/excel-list-games/igt-money-gong-emperor.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-26-1846-igt-money-gong-emperor"
+     }
+    }
+   ]
   },
   {
    "id": "igt-money-gong-empress",
@@ -2540,7 +2962,19 @@
      "started": "2026-11-27T09:48:39Z"
     }
    },
-   "added": "2026-11-27T09:48:17Z"
+   "added": "2026-11-27T09:48:17Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 10,
+     "screen": {
+      "file": "documents/excel-list-games/igt-money-gong-empress.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-0950-igt-money-gong-empress"
+     }
+    }
+   ]
   },
   {
    "id": "igt-mystery-of-the-lamp-desert-veil",
@@ -2659,7 +3093,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 137,
+     "screen": {
+      "file": "documents/excel-list-games/igt-rising-rockets-emperor.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/rising-rockets-emperor-fanduel-casino"
+     }
+    }
+   ]
   },
   {
    "id": "igt-triple-cash-eruption",
@@ -2741,7 +3188,19 @@
      "started": "2026-11-26T10:10:47Z"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 28,
+     "screen": {
+      "file": "documents/excel-list-games/igt-triple-cash-eruption.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-26-1019-igt-triple-cash-eruption"
+     }
+    }
+   ]
   },
   {
    "id": "igt-wheel-of-fortune-gold-spin-deluxe-triple-stars",
@@ -2773,7 +3232,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 154
+    }
+   ]
   },
   {
    "id": "inout-chicken-road",
@@ -2843,7 +3309,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 80
+    }
+   ]
   },
   {
    "id": "inspired-bigger-piggy-bank-superwheel",
@@ -2891,7 +3364,19 @@
      "started": "2026-11-27T04:26:08Z"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 29,
+     "screen": {
+      "file": "documents/excel-list-games/inspired-bigger-piggy-bank-superwheel.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-0438-inspired-bigger-piggy-bank-superwheel"
+     }
+    }
+   ]
   },
   {
    "id": "inspired-bigger-piggy-halloween-bank",
@@ -2948,7 +3433,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:23Z"
+   "added": "2026-11-27T09:48:23Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 46,
+     "screen": {
+      "file": "documents/excel-list-games/inspired-golden-winner-bonus-cherries.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/new-casino-games-spotlight-golden-winner-bonus-cherries"
+     }
+    }
+   ]
   },
   {
    "id": "inspired-halloween-golden-winner-grand-chance",
@@ -2973,7 +3471,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 41
+    }
+   ]
   },
   {
    "id": "inspired-wolf-it-up-again",
@@ -3026,7 +3531,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 156,
+     "screen": {
+      "file": "documents/excel-list-games/inspired-wolf-it-up-again.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video (auto frame maxres2)",
+      "page": "https://www.youtube.com/watch?v=97Anq7Lftk4"
+     }
+    }
+   ]
   },
   {
    "id": "internal-craps",
@@ -3082,7 +3600,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 146,
+     "screen": {
+      "file": "documents/excel-list-games/jili-super-ace.webp",
+      "kind": "web",
+      "source": "LCB.org",
+      "page": "https://lcb.org/games/super-ace"
+     }
+    }
+   ]
   },
   {
    "id": "kendoo-4-gold-cards",
@@ -3122,6 +3653,16 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU"
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 65,
+     "screen": {
+      "file": "documents/excel-list-games/kendoo-4-gold-cards.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-2126-kendoo-4-gold-carts"
+     }
     }
    ],
    "notes": "The studio's Miro board writes this game '4 Gold Cards'; Kendoo's title is 4 Gold Carts, and the board's own picture under that heading shows the 4 GOLD CARTS opening card (the analyst's reading, 27 Nov 2026)."
@@ -3164,6 +3705,16 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU"
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 117,
+     "screen": {
+      "file": "documents/excel-list-games/kendoo-locomoto.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-28-1826-kendoo-locomotoro"
+     }
     }
    ]
   },
@@ -3203,6 +3754,16 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU"
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 159,
+     "screen": {
+      "file": "documents/excel-list-games/kendoo-zeus-power.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-28-1954-kendoo-zeus-power"
+     }
     }
    ]
   },
@@ -3244,6 +3805,47 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "note": "The board gives no market note for this game."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 152,
+     "screen": {
+      "file": "documents/excel-list-games/koala-voltage-blitz.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1039-koala-voltage-blitz-vortex"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koala-voltage-blitz-rapid-boost",
+   "name": "Voltage Blitz Rapid Boost",
+   "provider": "Koala",
+   "providerKey": "koala",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 162,
+     "note": "Written in the file as \"Voltage Blitz® Rapid Boost - Koala Games\".",
+     "screen": {
+      "file": "documents/excel-list-games/new-voltage-blitz-rapid-boost-koala-games.webp",
+      "kind": "web",
+      "source": "Koala Games (provider site, official trailer)",
+      "page": "https://koalagames.com/games/voltage-blitz-rapid-boost/"
+     }
     }
    ]
   },
@@ -3298,7 +3900,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 70,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-88-fortunes.webp",
+      "kind": "web",
+      "source": "LCB.org",
+      "page": "https://lcb.org/games/88-fortunes"
+     }
+    }
+   ]
   },
   {
    "id": "lnw-dancing-drums-tower",
@@ -3353,7 +3968,19 @@
      "started": "2026-11-27T15:49:55Z"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 31,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-dancing-drums-tower.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-1549-lnw-dancing-drums-tower"
+     }
+    }
+   ]
   },
   {
    "id": "lnw-huff-n-even-more-puff-grand",
@@ -3817,7 +4444,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 110
+    }
+   ]
   },
   {
    "id": "lnw-lion-link-wealth-of-the-dragon",
@@ -3863,7 +4497,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 116,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-lion-link-wealth-of-the-dragon.webp",
+      "kind": "web",
+      "source": "Light & Wonder iGaming (provider site)",
+      "page": "https://igaming.lnw.com/games/lion-link-wealth-of-the-dragon-2/"
+     }
+    }
+   ]
   },
   {
    "id": "lnw-money-link-ultimate-8",
@@ -3909,7 +4556,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 125,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-money-link-ultimate-8.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video thumbnail",
+      "page": "https://www.youtube.com/watch?v=oOttZF7dxXQ"
+     }
+    }
+   ]
   },
   {
    "id": "lnw-quick-hit-link-888",
@@ -3943,7 +4603,14 @@
      "run": null
     }
    },
-   "added": "2026-11-27T09:48:23Z"
+   "added": "2026-11-27T09:48:23Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 25
+    }
+   ]
   },
   {
    "id": "lnw-quick-hit-link-fire",
@@ -3989,7 +4656,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 133
+    }
+   ]
   },
   {
    "id": "lnw-quick-hit-link-gems",
@@ -4014,7 +4688,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 134,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-quick-hit-link-gems.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video thumbnail",
+      "page": "https://www.youtube.com/watch?v=-6DrnfEEJAo"
+     }
+    }
+   ]
   },
   {
    "id": "lnw-super-hot-flaming-pots-mr-lee",
@@ -4046,7 +4733,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:23Z"
+   "added": "2026-11-27T09:48:23Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 148,
+     "screen": {
+      "file": "documents/excel-list-games/lnw-super-hot-flaming-pots-mr-lee.webp",
+      "kind": "web",
+      "source": "YouTube gameplay video 'Super Hot Flaming Pots: Mr. Lee Slot Machine at Isle Casino Waterloo' (auto frame maxres1)",
+      "page": "https://www.youtube.com/watch?v=K7AdXNWrp6c"
+     }
+    }
+   ]
   },
   {
    "id": "octoplay-3-blazing-chilis-hold-and-win",
@@ -4326,7 +5026,19 @@
      "started": "2026-11-27T09:52:41Z"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 30,
+     "screen": {
+      "file": "documents/excel-list-games/octoplay-break-the-diamond-piggy.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-0958-octoplay-break-the-diamond-piggy"
+     }
+    }
+   ]
   },
   {
    "id": "octoplay-fire-rail-express-hold-and-win",
@@ -4401,7 +5113,19 @@
      "started": "2026-11-26T15:49:58Z"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 6,
+     "screen": {
+      "file": "documents/excel-list-games/octoplay-fire-rail-express-hold-and-win.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-26-1556-octoplay-fire-rail-express-hold-win"
+     }
+    }
+   ]
   },
   {
    "id": "octoplay-freedom-250x-boost-hold-and-win",
@@ -4705,7 +5429,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 147,
+     "screen": {
+      "file": "documents/excel-list-games/octoplay-super-grand-link-express-hold-and-win.webp",
+      "kind": "web",
+      "source": "Octoplay (provider site)",
+      "page": "https://www.octoplay.com/games/super-grand-link-express-hold-and-win"
+     }
+    }
+   ]
   },
   {
    "id": "octoplay-the-lucky-fella-hold-and-win",
@@ -4777,7 +5514,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 100,
+     "screen": {
+      "file": "documents/excel-list-games/pgsoft-fortune-tiger.webp",
+      "kind": "web",
+      "source": "YouTube (\"Fortune Tiger by PG Soft Slot Features\" video frame)",
+      "page": "https://www.youtube.com/watch?v=PLSZ0Gak99w"
+     }
+    }
+   ]
   },
   {
    "id": "playngo-wrappin-gold",
@@ -4802,7 +5552,44 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:24Z"
+   "added": "2026-11-27T10:42:24Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 158,
+     "screen": {
+      "file": "documents/excel-list-games/playngo-wrappin-gold.webp",
+      "kind": "web",
+      "source": "LCB.org",
+      "page": "https://lcb.org/games/wrappin-gold"
+     }
+    }
+   ]
+  },
+  {
+   "id": "playson-3-luxor-pots-hold-and-win",
+   "name": "3 Luxor Pots: Hold and Win",
+   "provider": "Playson",
+   "providerKey": "playson",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 166
+    }
+   ]
   },
   {
    "id": "playson-4-pots-riches",
@@ -4835,6 +5622,16 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU"
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 66,
+     "screen": {
+      "file": "documents/excel-list-games/playson-4-pots-riches.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1844-playson-4-pots-riches"
+     }
     }
    ]
   },
@@ -4874,6 +5671,16 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU",
      "note": "Heading on the board: \"Coin Strike series\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 92,
+     "screen": {
+      "file": "documents/excel-list-games/playson-coin-strike.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike"
+     }
     }
    ]
   },
@@ -4913,6 +5720,16 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU",
      "note": "Heading on the board: \"Coin Strike series\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 93,
+     "screen": {
+      "file": "documents/excel-list-games/playson-coin-strike-2.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-2"
+     }
     }
    ]
   },
@@ -4922,7 +5739,9 @@
    "provider": "Playson",
    "providerKey": "playson",
    "type": "slot",
-   "aliases": [],
+   "aliases": [
+    "Coin Strike XXL: Hold and Win"
+   ],
    "demo": {
     "url": "https://playson.com/game/coin-strike-xxl-hold-and-win",
     "from": "boards/2026-11-27-miro-reference-games",
@@ -4952,6 +5771,52 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU",
      "note": "Heading on the board: \"Coin Strike series\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 94,
+     "screen": {
+      "file": "documents/excel-list-games/playson-coin-strike-xxl.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl"
+     }
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 164,
+     "note": "Written in the file as \"Coin Strike XXL: Hold and Win\", the title the game's own client shows; the same game as row 94.",
+     "screen": {
+      "file": "documents/excel-list-games/playson-coin-strike-xxl-hold-and-win.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl"
+     },
+     "as": "Coin Strike XXL: Hold and Win"
+    }
+   ]
+  },
+  {
+   "id": "playson-golden-penny-x1000-super-wheel",
+   "name": "Golden Penny x1000: Super Wheel",
+   "provider": "Playson",
+   "providerKey": "playson",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 169
     }
    ]
   },
@@ -4987,6 +5852,70 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US",
      "note": "Written on the board as \"King of the sky\"."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 111,
+     "screen": {
+      "file": "documents/excel-list-games/playson-king-of-the-sky.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1852-playson-king-of-the-sky"
+     }
+    }
+   ]
+  },
+  {
+   "id": "playson-multidiamond-xxl-spins",
+   "name": "Multidiamond XXL: Spins+",
+   "provider": "Playson",
+   "providerKey": "playson",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 168
+    }
+   ]
+  },
+  {
+   "id": "playson-pink-joker-hold-and-win",
+   "name": "Pink Joker: Hold and Win",
+   "provider": "Playson",
+   "providerKey": "playson",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 165,
+     "screen": {
+      "file": "documents/excel-list-games/new-pink-joker-hold-and-win.webp",
+      "kind": "web",
+      "source": "PokerListings",
+      "page": "https://www.pokerlistings.com/online-slots/free/pink-joker-hold-and-win"
+     }
     }
    ]
   },
@@ -5021,6 +5950,40 @@
     {
      "board": "2026-11-27-miro-reference-games",
      "market": "US"
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 145,
+     "screen": {
+      "file": "documents/excel-list-games/playson-sugar-teddy.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-29-1907-playson-sugar-teddy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "playson-thunder-coins-xxxl-hold-and-win",
+   "name": "Thunder Coins XXXL: Hold and Win",
+   "provider": "Playson",
+   "providerKey": "playson",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 163
     }
    ]
   },
@@ -5093,7 +6056,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 112,
+     "screen": {
+      "file": "documents/excel-list-games/playtech-king-richwin.webp",
+      "kind": "web",
+      "source": "demoslot.com",
+      "page": "https://demoslot.com/king-richwin/"
+     }
+    }
+   ]
   },
   {
    "id": "playtech-oink-oink-oink",
@@ -5132,7 +6108,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 128,
+     "screen": {
+      "file": "documents/excel-list-games/playtech-oink-oink-oink.webp",
+      "kind": "web",
+      "source": "demoslot.com",
+      "page": "https://demoslot.com/oink-oink-oink/"
+     }
+    }
+   ]
   },
   {
    "id": "pragmatic-big-bass-bonanza",
@@ -5189,7 +6178,19 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 102,
+     "screen": {
+      "file": "documents/excel-list-games/pragmatic-gates-of-olympus.webp",
+      "kind": "our frame",
+      "source": "Intelligate HQ competitor GDD run 2026-11-22-1215-pragmatic-gates-of-olympus"
+     }
+    }
+   ]
   },
   {
    "id": "pragmatic-sugar-rush-1000",
@@ -5213,7 +6214,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 144,
+     "screen": {
+      "file": "documents/excel-list-games/pragmatic-sugar-rush-1000.webp",
+      "kind": "web",
+      "source": "YouTube (SlotCatalog channel video frame)",
+      "page": "https://www.youtube.com/watch?v=M84O-LSADNo"
+     }
+    }
+   ]
   },
   {
    "id": "pragmatic-sweet-bonanza",
@@ -5247,7 +6261,19 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 149,
+     "screen": {
+      "file": "documents/excel-list-games/pragmatic-sweet-bonanza.webp",
+      "kind": "our frame",
+      "source": "Intelligate HQ competitor GDD run 2026-11-20-1143-pragmatic-sweet-bonanza"
+     }
+    }
+   ]
   },
   {
    "id": "pragmatic-zeus-vs-hades-pop",
@@ -5284,7 +6310,19 @@
      "miro": "https://miro.com/app/board/uXjVEJmer50=/"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 160,
+     "screen": {
+      "file": "documents/excel-list-games/pragmatic-zeus-vs-hades-pop.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-24-1733-pragmatic-zeus-vs-hades-pop"
+     }
+    }
+   ]
   },
   {
    "id": "redrake-viva-fiesta",
@@ -5309,7 +6347,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 151
+    }
+   ]
   },
   {
    "id": "reelplay-10000-wonders-10k-ways",
@@ -5432,7 +6477,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 32,
+     "screen": {
+      "file": "documents/excel-list-games/reelplay-hypernova-megaways.webp",
+      "kind": "web",
+      "source": "FanDuel Research",
+      "page": "https://www.fanduel.com/research/hypernova-megaways-fanduel-casino"
+     }
+    }
+   ]
   },
   {
    "id": "roxor-double-bubble",
@@ -5456,7 +6514,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:38:13Z"
+   "added": "2026-11-25T16:38:13Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 98,
+     "screen": {
+      "file": "documents/excel-list-games/roxor-double-bubble.webp",
+      "kind": "web",
+      "source": "lcb.org",
+      "page": "https://lcb.org/games/double-bubble"
+     }
+    }
+   ]
   },
   {
    "id": "rubyplay-j-mania-chili-champs",
@@ -5481,7 +6552,45 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T10:42:25Z"
+   "added": "2026-11-27T10:42:25Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 108
+    }
+   ]
+  },
+  {
+   "id": "rubyplay-voltage-blitz-rapid",
+   "name": "Voltage Blitz Rapid",
+   "provider": "Ruby Play",
+   "providerKey": "rubyplay",
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 161,
+     "note": "Written in the file as \"Voltage Blitz® Rapid - RubyPlay\".",
+     "screen": {
+      "file": "documents/excel-list-games/new-voltage-blitz-rapid-rubyplay.webp",
+      "kind": "web",
+      "source": "Koala Games (provider site)",
+      "page": "https://koalagames.com/games/voltage-blitz-rapid/"
+     }
+    }
+   ]
   },
   {
    "id": "spribe-aviator",
@@ -5592,9 +6701,43 @@
      "board": "2026-11-27-miro-reference-games",
      "market": "US/EU",
      "note": "The board's note: \"Most GGR comes from Turkey\". The board names no provider for this game."
+    },
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 119,
+     "screen": {
+      "file": "documents/excel-list-games/unknown-lucky-penny-2.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-28-2047-3oaks-lucky-penny-2"
+     }
     }
    ],
    "notes": "The Miro board names no provider for this game. Slotslaunch lists it in 3 Oaks Gaming's catalogue as 'Lucky Penny 2 Demo Slot by 3 Oaks Gaming' (https://slotslaunch.com/3-oaks-gaming/lucky-penny-2), read by the Lucky Penny 3 Pots analyst on 27 Nov 2026."
+  },
+  {
+   "id": "unknown-x1500-sugar-teddy-2",
+   "name": "X1500 Sugar Teddy 2",
+   "provider": null,
+   "providerKey": null,
+   "type": "slot",
+   "aliases": [],
+   "demo": null,
+   "appearances": [],
+   "existing": [],
+   "analysis": {
+    "art": {
+     "status": "none"
+    }
+   },
+   "added": "2026-12-01T14:07:09Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 167
+    }
+   ]
   },
   {
    "id": "whitehat-7s-fire-blitz-hot-stepper",
@@ -5666,7 +6809,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 67,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-7s-fire-blitz-hot-stepper.webp",
+      "kind": "web",
+      "source": "White Hat Studios (provider site)",
+      "page": "https://www.whitehatstudios.com/games/7s-fire-blitz-hotstepper"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-7s-fire-blitz-hotstepper-2",
@@ -5750,7 +6906,14 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 22
+    }
+   ]
   },
   {
    "id": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express",
@@ -5789,7 +6952,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 68,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-7s-fire-blitz-power-5-jackpot-royale-express.webp",
+      "kind": "web",
+      "source": "White Hat Studios (provider site)",
+      "page": "https://whitehatstudios.com/games/7s-fire-blitz-power-5-jackpot-royale-express"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-7s-fire-blitz-power-force-5",
@@ -5852,7 +7028,20 @@
      "run": null
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 11,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-7s-fire-blitz-power-force-5.webp",
+      "kind": "web",
+      "source": "White Hat Studios (provider site)",
+      "page": "https://whitehatstudios.com/games/7s-fire-blitz-power-force-5"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-7s-fire-blitz-x-cash",
@@ -5884,7 +7073,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-27T09:48:23Z"
+   "added": "2026-11-27T09:48:23Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 69
+    }
+   ]
   },
   {
    "id": "whitehat-almighty-mustang-express",
@@ -5930,7 +7126,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 72,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-almighty-mustang-express.webp",
+      "kind": "web",
+      "source": "Blueprint Gaming (provider site)",
+      "page": "https://blueprintgaming.com/games/almighty-mustang-express"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-bankin-bacon-pigs-might-fly-jackpot-royale-express",
@@ -6008,7 +7217,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 79,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-big-money-frenzy-cash-gains.webp",
+      "kind": "web",
+      "source": "SportsBoom",
+      "page": "https://www.sportsboom.com/betting/casinos/games/slots/big-money-frenzy-cash-gains/"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-frankensteins-fortune",
@@ -6049,7 +7271,19 @@
      "started": "2026-11-27T10:15:41Z"
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 15,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-frankensteins-fortune.webp",
+      "kind": "our frame",
+      "source": "Games-AI-art run 2026-11-27-1019-whitehat-frankensteins-fortune"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-lucky-fire-blitz-power-5",
@@ -6081,7 +7315,20 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 118,
+     "screen": {
+      "file": "documents/excel-list-games/whitehat-lucky-fire-blitz-power-5.webp",
+      "kind": "web",
+      "source": "iGaming Today",
+      "page": "https://www.igamingtoday.com/lucky-fire-blitz-power-5-slot-review/"
+     }
+    }
+   ]
   },
   {
    "id": "whitehat-shimmering-sands-jackpot-royale-express",
@@ -6106,7 +7353,14 @@
      "status": "none"
     }
    },
-   "added": "2026-11-25T16:50:31Z"
+   "added": "2026-11-25T16:50:31Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 140
+    }
+   ]
   },
   {
    "id": "whitehat-the-goonies-megaways-quest-for-treasure-jack",
@@ -6256,7 +7510,14 @@
      "run": null
     }
    },
-   "added": "2026-11-27T09:48:18Z"
+   "added": "2026-11-27T09:48:18Z",
+   "picks": [
+    {
+     "board": "2026-12-01-excel-list-games",
+     "kind": "excel",
+     "row": 21
+    }
+   ]
   }
  ]
 }

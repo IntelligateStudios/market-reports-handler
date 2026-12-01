@@ -1,0 +1,2442 @@
+{
+ "games": {
+  "igt-cash-eruption": {
+   "read": {
+    "mood": "Orange-red temple light against teal cells, warm and fiery",
+    "background": "Scene: temple hall",
+    "elements": 4,
+    "elementList": [
+     "back wall of stone blocks",
+     "stepped piers left and right",
+     "stair across the bottom",
+     "two torches"
+    ],
+    "reelWindow": "Opaque teal cells",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.276,
+     "contrast": 0.739,
+     "saturation": 0.805,
+     "meanColour": "#664024",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.19,
+     "contrast": 0.638,
+     "saturation": 0.815,
+     "meanColour": "#522a12",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "octoplay-fire-rail-express-hold-and-win": {
+   "read": {
+    "mood": "Split warm red and violet postcards, dark around a gold train",
+    "background": "Split field: fire and postcards",
+    "elements": 2,
+    "elementList": [
+     "fire field with sparks",
+     "purple postcard collage"
+    ],
+    "reelWindow": "Opaque near-black",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.277,
+     "contrast": 0.749,
+     "saturation": 0.734,
+     "meanColour": "#6d3d37",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.234,
+     "contrast": 0.741,
+     "saturation": 0.732,
+     "meanColour": "#603138",
+     "meanHue": "red"
+    }
+   }
+  },
+  "gamesglobal-coin-collect-piggy-patrons": {
+   "read": {
+    "background": "Scene: green bank vault with cash stacks",
+    "elements": 3,
+    "elementList": [
+     "green vault wall",
+     "stacks of cash and coins at the sides",
+     "three pig characters over the reels"
+    ],
+    "reelWindow": "Opaque green cells in a gold frame",
+    "mood": "Money green and gold, comic bankers"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.287,
+     "contrast": 0.799,
+     "saturation": 0.714,
+     "meanColour": "#3e4f32",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.249,
+     "contrast": 0.718,
+     "saturation": 0.671,
+     "meanColour": "#2e472c",
+     "meanHue": "green"
+    }
+   }
+  },
+  "igt-money-gong-empress": {
+   "read": {
+    "background": "Pattern field: purple damask",
+    "elements": 2,
+    "elementList": [
+     "purple patterned wall",
+     "gong medallion and fan pattern at the left"
+    ],
+    "reelWindow": "Opaque purple columns",
+    "mood": "Violet and gold, the Emperor's sister palette"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.232,
+     "contrast": 0.771,
+     "saturation": 0.856,
+     "meanColour": "#6a2c48",
+     "meanHue": "magenta"
+    },
+    "edgeBand": {
+     "brightness": 0.209,
+     "contrast": 0.792,
+     "saturation": 0.844,
+     "meanColour": "#5f283f",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "whitehat-7s-fire-blitz-power-force-5": {
+   "read": {
+    "background": "Burst field: dark red rays",
+    "elements": 2,
+    "elementList": [
+     "dark red rays",
+     "five power orbs over the reels"
+    ],
+    "reelWindow": "Opaque red-black columns",
+    "mood": "Fire red and gold, classic fruit heat"
+   },
+   "measured": {
+    "width": 640,
+    "height": 367,
+    "screen": {
+     "brightness": 0.379,
+     "contrast": 0.825,
+     "saturation": 0.821,
+     "meanColour": "#965725",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.315,
+     "contrast": 0.808,
+     "saturation": 0.827,
+     "meanColour": "#82471e",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "whitehat-frankensteins-fortune": {
+   "read": {
+    "background": "Light only: green lab haze",
+    "elements": 2,
+    "elementList": [
+     "teal-green haze",
+     "lab tubes holding the feature meters at the left"
+    ],
+    "reelWindow": "Opaque near-black columns in a copper frame",
+    "mood": "Toxic green and copper, spooky-fun"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.33,
+     "contrast": 0.738,
+     "saturation": 0.733,
+     "meanColour": "#3a5e3e",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.431,
+     "contrast": 0.628,
+     "saturation": 0.756,
+     "meanColour": "#407e53",
+     "meanHue": "green"
+    }
+   }
+  },
+  "gamesglobal-gold-blitz-express": {
+   "read": {
+    "background": "Light only: blue night with sparks",
+    "elements": 2,
+    "elementList": [
+     "deep blue ground",
+     "gold train over the reels"
+    ],
+    "reelWindow": "Opaque dark blue cells in a gold train frame",
+    "mood": "Electric blue and gold"
+   },
+   "measured": {
+    "width": 640,
+    "height": 277,
+    "screen": {
+     "brightness": 0.265,
+     "contrast": 0.805,
+     "saturation": 0.811,
+     "meanColour": "#364651",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.141,
+     "contrast": 0.601,
+     "saturation": 0.883,
+     "meanColour": "#152736",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage": {
+   "read": {
+    "background": "Light only: dark sea-green haze",
+    "elements": 3,
+    "elementList": [
+     "dark teal haze",
+     "ghost pirate crew over the jackpots",
+     "skull-and-bone frame"
+    ],
+    "reelWindow": "Opaque near-black cells in a bone frame",
+    "mood": "Dark teal and bone, cursed pirate horror"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.231,
+     "contrast": 0.815,
+     "saturation": 0.626,
+     "meanColour": "#393d29",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.136,
+     "contrast": 0.524,
+     "saturation": 0.567,
+     "meanColour": "#19261c",
+     "meanHue": "green"
+    }
+   }
+  },
+  "atlanticdigital-jewel-boom-xxx": {
+   "read": {
+    "background": "Light only: dark red bokeh",
+    "elements": 2,
+    "elementList": [
+     "dark maroon ground",
+     "red and orange bokeh lights"
+    ],
+    "reelWindow": "Opaque chrome drums in a gold cabinet",
+    "mood": "Deep red with gold and chrome, casino-floor glamour"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.249,
+     "contrast": 0.803,
+     "saturation": 0.664,
+     "meanColour": "#5d382f",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.183,
+     "contrast": 0.799,
+     "saturation": 0.698,
+     "meanColour": "#502623",
+     "meanHue": "red"
+    }
+   }
+  },
+  "igt-triple-cash-eruption": {
+   "read": {
+    "mood": "Teal cells in a dark ruined temple with a hot crack of light",
+    "background": "Scene: ruined temple",
+    "elements": 3,
+    "elementList": [
+     "carved pillars left and right",
+     "broken wall with lava light",
+     "cobbled floor"
+    ],
+    "reelWindow": "Opaque teal cells",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.286,
+     "contrast": 0.813,
+     "saturation": 0.653,
+     "meanColour": "#4e474a",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.173,
+     "contrast": 0.766,
+     "saturation": 0.584,
+     "meanColour": "#322939",
+     "meanHue": "purple"
+    }
+   }
+  },
+  "inspired-bigger-piggy-bank-superwheel": {
+   "read": {
+    "mood": "Night blue with gold, pink pigs; busy and bright",
+    "background": "Scene: bank hall",
+    "elements": 4,
+    "elementList": [
+     "navy walls",
+     "tall windows left and right",
+     "round vault door",
+     "starry band with the Super Wheel"
+    ],
+    "reelWindow": "See-through dark tint",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.324,
+     "contrast": 0.892,
+     "saturation": 0.644,
+     "meanColour": "#5a5054",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.297,
+     "contrast": 0.918,
+     "saturation": 0.603,
+     "meanColour": "#514a52",
+     "meanHue": "grey"
+    }
+   }
+  },
+  "octoplay-break-the-diamond-piggy": {
+   "read": {
+    "background": "Scene: cruise-ship pool deck by day",
+    "elements": 4,
+    "elementList": [
+     "deck and loungers",
+     "palms",
+     "pool and fountain",
+     "white ship railings"
+    ],
+    "reelWindow": "Opaque cream columns",
+    "mood": "Sunny cream and turquoise, light holiday"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.685,
+     "contrast": 0.734,
+     "saturation": 0.418,
+     "meanColour": "#bead92",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.713,
+     "contrast": 0.696,
+     "saturation": 0.341,
+     "meanColour": "#b6b8a0",
+     "meanHue": "yellow"
+    }
+   }
+  },
+  "lnw-dancing-drums-tower": {
+   "read": {
+    "background": "Pattern field: red lattice",
+    "elements": 3,
+    "elementList": [
+     "red lattice wall",
+     "gold rail at the top",
+     "three children on drums at the left"
+    ],
+    "reelWindow": "Opaque dark red columns",
+    "mood": "Lucky red and gold, festive Chinese"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.372,
+     "contrast": 0.854,
+     "saturation": 0.789,
+     "meanColour": "#8f552f",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.379,
+     "contrast": 0.868,
+     "saturation": 0.762,
+     "meanColour": "#925634",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "reelplay-hypernova-megaways": {
+   "read": {
+    "background": "Split field: blue nebula and fire",
+    "elements": 2,
+    "elementList": [
+     "blue space at the left",
+     "orange fire at the right"
+    ],
+    "reelWindow": "Opaque dark navy cells with neon lines",
+    "mood": "Neon blue against orange, cosmic"
+   },
+   "measured": {
+    "width": 640,
+    "height": 315,
+    "screen": {
+     "brightness": 0.323,
+     "contrast": 0.826,
+     "saturation": 0.66,
+     "meanColour": "#54515c",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.347,
+     "contrast": 0.819,
+     "saturation": 0.623,
+     "meanColour": "#5c5663",
+     "meanHue": "grey"
+    }
+   }
+  },
+  "gamesglobal-mega-eagle-power-combo": {
+   "read": {
+    "background": "Scene: canyon at sunset",
+    "elements": 3,
+    "elementList": [
+     "red canyon walls",
+     "orange sky",
+     "eagle at the left"
+    ],
+    "reelWindow": "Opaque cream cells",
+    "mood": "Orange canyon with jewel eggs, warm Americana"
+   },
+   "measured": {
+    "width": 640,
+    "height": 341,
+    "screen": {
+     "brightness": 0.39,
+     "contrast": 0.812,
+     "saturation": 0.655,
+     "meanColour": "#99564b",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.316,
+     "contrast": 0.541,
+     "saturation": 0.663,
+     "meanColour": "#903f44",
+     "meanHue": "red"
+    }
+   }
+  },
+  "gamesglobal-333-boom-banks-2-power-combo": {
+   "read": {
+    "background": "Scene: purple bank hall with a gold pile",
+    "elements": 3,
+    "elementList": [
+     "purple hall with columns",
+     "gold coin pile at the bottom",
+     "prize wheel and vaults at the left"
+    ],
+    "reelWindow": "Opaque dark navy columns",
+    "mood": "Purple and gold, vault riches (a streamer's webcam covers a corner)"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.273,
+     "contrast": 0.904,
+     "saturation": 0.395,
+     "meanColour": "#4a4543",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.148,
+     "contrast": 0.755,
+     "saturation": 0.203,
+     "meanColour": "#282526",
+     "meanHue": "grey"
+    }
+   }
+  },
+  "gamesglobal-12-masks-of-fire-drum-frenzy": {
+   "read": {
+    "background": "Burst field: orange-yellow swirl",
+    "elements": 2,
+    "elementList": [
+     "orange swirl rays",
+     "drums at the left"
+    ],
+    "reelWindow": "Opaque dark red cells",
+    "mood": "Hot yellow-orange and red, fiery"
+   },
+   "measured": {
+    "width": 640,
+    "height": 337,
+    "screen": {
+     "brightness": 0.465,
+     "contrast": 0.791,
+     "saturation": 0.814,
+     "meanColour": "#b86a2e",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.488,
+     "contrast": 0.726,
+     "saturation": 0.854,
+     "meanColour": "#c37023",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "ags-capital-gains": {
+   "read": {
+    "background": "Flat field",
+    "elements": 1,
+    "elementList": [
+     "green field with light pools"
+    ],
+    "reelWindow": "Opaque black",
+    "mood": "Money green and gold, plain and functional",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.256,
+     "contrast": 0.809,
+     "saturation": 0.667,
+     "meanColour": "#2d4a29",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.163,
+     "contrast": 0.573,
+     "saturation": 0.521,
+     "meanColour": "#15311c",
+     "meanHue": "green"
+    }
+   }
+  },
+  "gamesglobal-hot-as-hades-power-combo": {
+   "read": {
+    "background": "Scene: underworld lava cavern",
+    "elements": 3,
+    "elementList": [
+     "lava glow",
+     "rocky cave",
+     "three Cerberus heads over the reels"
+    ],
+    "reelWindow": "Opaque dark maroon cells",
+    "mood": "Red-orange fire with purple dogs, comic hellish"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.307,
+     "contrast": 0.734,
+     "saturation": 0.654,
+     "meanColour": "#744630",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.225,
+     "contrast": 0.603,
+     "saturation": 0.619,
+     "meanColour": "#593224",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "inspired-golden-winner-bonus-cherries": {
+   "read": {
+    "background": "Burst field: orange-gold glow",
+    "elements": 2,
+    "elementList": [
+     "orange glow",
+     "three cherry feature icons over the reels"
+    ],
+    "reelWindow": "Opaque dark red columns",
+    "mood": "Hot orange and gold, classic fruit"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.334,
+     "contrast": 0.797,
+     "saturation": 0.807,
+     "meanColour": "#7e4d29",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.299,
+     "contrast": 0.73,
+     "saturation": 0.827,
+     "meanColour": "#754521",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "ags-money-stacks": {
+   "read": {
+    "background": "Pattern field: banknote green with flying bills",
+    "elements": 3,
+    "elementList": [
+     "green banknote guilloche",
+     "flying dollar bills",
+     "stacks of cash at the bottom"
+    ],
+    "reelWindow": "Opaque silver reels (stepper drums)",
+    "mood": "Cash green and chrome, classic land-based stepper"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.411,
+     "contrast": 0.925,
+     "saturation": 0.478,
+     "meanColour": "#587057",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.324,
+     "contrast": 0.716,
+     "saturation": 0.54,
+     "meanColour": "#365d3e",
+     "meanHue": "green"
+    }
+   }
+  },
+  "igt-money-gong-emperor": {
+   "read": {
+    "mood": "Imperial red and gold, rich and festive",
+    "background": "Pattern field",
+    "elements": 2,
+    "elementList": [
+     "red wave-scale pattern",
+     "round ring for the gong"
+    ],
+    "reelWindow": "Opaque dark red columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.229,
+     "contrast": 0.77,
+     "saturation": 0.889,
+     "meanColour": "#762c16",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.212,
+     "contrast": 0.787,
+     "saturation": 0.878,
+     "meanColour": "#702814",
+     "meanHue": "red"
+    }
+   }
+  },
+  "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini": {
+   "read": {
+    "background": "Scene: haunted mansion hall in blue and fire",
+    "elements": 3,
+    "elementList": [
+     "blue mansion stairway",
+     "candles and flames at the bottom",
+     "two piggy banks over the reels"
+    ],
+    "reelWindow": "Opaque near-black cells in a gold frame",
+    "mood": "Haunted blue with fire orange, comic spooky (frame cropped from a trailer)"
+   },
+   "measured": {
+    "width": 640,
+    "height": 392,
+    "screen": {
+     "brightness": 0.439,
+     "contrast": 0.94,
+     "saturation": 0.564,
+     "meanColour": "#8b6a5f",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.486,
+     "contrast": 0.847,
+     "saturation": 0.557,
+     "meanColour": "#9e7466",
+     "meanHue": "red"
+    }
+   }
+  },
+  "1x2-3-apex-treasures": {
+   "read": {
+    "background": "Scene: pine forest and river by day",
+    "elements": 4,
+    "elementList": [
+     "pine trees",
+     "river",
+     "green meadow",
+     "three animal totems over the reels"
+    ],
+    "reelWindow": "Opaque dark wood-red cells in a gold frame",
+    "mood": "Fresh green and turquoise, wilderness"
+   },
+   "measured": {
+    "width": 640,
+    "height": 366,
+    "screen": {
+     "brightness": 0.475,
+     "contrast": 0.826,
+     "saturation": 0.649,
+     "meanColour": "#638269",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.415,
+     "contrast": 0.752,
+     "saturation": 0.65,
+     "meanColour": "#417859",
+     "meanHue": "green"
+    }
+   }
+  },
+  "ags-3x-ultra-diamond": {
+   "read": {
+    "background": "Light only: purple bokeh",
+    "elements": 2,
+    "elementList": [
+     "purple ground",
+     "violet light dots"
+    ],
+    "reelWindow": "Opaque silver reels (stepper drums)",
+    "mood": "Purple and chrome, classic diamond stepper"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.211,
+     "contrast": 0.884,
+     "saturation": 0.429,
+     "meanColour": "#3d3247",
+     "meanHue": "purple"
+    },
+    "edgeBand": {
+     "brightness": 0.042,
+     "contrast": 0.175,
+     "saturation": 0.22,
+     "meanColour": "#0c0913",
+     "meanHue": "black"
+    }
+   }
+  },
+  "1x2-4-dragon-pots": {
+   "read": {
+    "background": "Pattern field: red wave pattern",
+    "elements": 1,
+    "elementList": [
+     "red Chinese wave pattern"
+    ],
+    "reelWindow": "Opaque gold-orange cells (bonus board)",
+    "mood": "Red and gold, festive; picture shows the bonus board in portrait"
+   },
+   "measured": {
+    "width": 640,
+    "height": 1490,
+    "screen": {
+     "brightness": 0.384,
+     "contrast": 0.654,
+     "saturation": 0.701,
+     "meanColour": "#98572d",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.336,
+     "contrast": 0.619,
+     "saturation": 0.638,
+     "meanColour": "#8a4a2d",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "kendoo-4-gold-cards": {
+   "read": {
+    "background": "Scene: mine shaft glowing red",
+    "elements": 3,
+    "elementList": [
+     "timbered mine walls",
+     "red-orange glow",
+     "four ore carts over the reels"
+    ],
+    "reelWindow": "Opaque purple-brown cells",
+    "mood": "Fiery red-orange with jewel-coloured carts"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.326,
+     "contrast": 0.773,
+     "saturation": 0.763,
+     "meanColour": "#884541",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.235,
+     "contrast": 0.679,
+     "saturation": 0.773,
+     "meanColour": "#6d2e38",
+     "meanHue": "red"
+    }
+   }
+  },
+  "playson-4-pots-riches": {
+   "read": {
+    "mood": "Fresh green valley with gold pots, sunny",
+    "background": "Scene: green valley by day",
+    "elements": 4,
+    "elementList": [
+     "blue sky with clouds",
+     "hills",
+     "green meadow with a path",
+     "trees at the edges"
+    ],
+    "reelWindow": "Opaque cream tiles",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.505,
+     "contrast": 0.743,
+     "saturation": 0.744,
+     "meanColour": "#7e8750",
+     "meanHue": "yellow"
+    },
+    "edgeBand": {
+     "brightness": 0.423,
+     "contrast": 0.656,
+     "saturation": 0.829,
+     "meanColour": "#517748",
+     "meanHue": "green"
+    }
+   }
+  },
+  "whitehat-7s-fire-blitz-hot-stepper": {
+   "read": {
+    "background": "Not visible (the picture is a crop of the reels)",
+    "elements": "",
+    "elementList": [],
+    "reelWindow": "Opaque black columns with orange edges",
+    "mood": "Black with hot fruit colours"
+   },
+   "measured": {
+    "width": 590,
+    "height": 400,
+    "screen": {
+     "brightness": 0.223,
+     "contrast": 0.762,
+     "saturation": 0.687,
+     "meanColour": "#5b3124",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.205,
+     "contrast": 0.71,
+     "saturation": 0.693,
+     "meanColour": "#512e21",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "whitehat-7s-fire-blitz-power-5-jackpot-royale-express": {
+   "read": {
+    "background": "Not visible (the picture is a crop of the reels)",
+    "elements": "",
+    "elementList": [],
+    "reelWindow": "Opaque black columns, one red",
+    "mood": "Black and fire red with fruit"
+   },
+   "measured": {
+    "width": 640,
+    "height": 415,
+    "screen": {
+     "brightness": 0.298,
+     "contrast": 0.862,
+     "saturation": 0.798,
+     "meanColour": "#77441c",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.26,
+     "contrast": 0.832,
+     "saturation": 0.834,
+     "meanColour": "#703919",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "lnw-88-fortunes": {
+   "read": {
+    "background": "Flat field: dark red with gold trim",
+    "elements": 2,
+    "elementList": [
+     "red cabinet panel",
+     "gold trim and side meters"
+    ],
+    "reelWindow": "Opaque dark green cells",
+    "mood": "Red, green and gold, land-based Asian"
+   },
+   "measured": {
+    "width": 640,
+    "height": 481,
+    "screen": {
+     "brightness": 0.224,
+     "contrast": 0.771,
+     "saturation": 0.582,
+     "meanColour": "#5f3215",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.097,
+     "contrast": 0.596,
+     "saturation": 0.275,
+     "meanColour": "#29150a",
+     "meanHue": "black"
+    }
+   }
+  },
+  "whitehat-almighty-mustang-express": {
+   "read": {
+    "background": "Light only: magenta and blue smoke",
+    "elements": 2,
+    "elementList": [
+     "magenta-blue smoke",
+     "steam locomotive at the left"
+    ],
+    "reelWindow": "Opaque dark cells in a copper frame",
+    "mood": "Magenta and gold, wild west railway"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.333,
+     "contrast": 0.836,
+     "saturation": 0.712,
+     "meanColour": "#784d41",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.219,
+     "contrast": 0.738,
+     "saturation": 0.753,
+     "meanColour": "#5c2d3d",
+     "meanHue": "red"
+    }
+   }
+  },
+  "whitehat-big-money-frenzy-cash-gains": {
+   "read": {
+    "background": "Pattern field: banknote green",
+    "elements": 1,
+    "elementList": [
+     "green guilloche pattern"
+    ],
+    "reelWindow": "Opaque dark navy cells in a gold frame",
+    "mood": "Money green and gold"
+   },
+   "measured": {
+    "width": 640,
+    "height": 340,
+    "screen": {
+     "brightness": 0.343,
+     "contrast": 0.745,
+     "saturation": 0.663,
+     "meanColour": "#535d2e",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.372,
+     "contrast": 0.747,
+     "saturation": 0.709,
+     "meanColour": "#446c2c",
+     "meanHue": "green"
+    }
+   }
+  },
+  "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x": {
+   "read": {
+    "background": "Scene: magenta sky with a bison head",
+    "elements": 2,
+    "elementList": [
+     "magenta-orange sky",
+     "giant bison head above the reels"
+    ],
+    "reelWindow": "Opaque dark purple columns in a gold frame",
+    "mood": "Hot magenta and orange with gold"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.292,
+     "contrast": 0.744,
+     "saturation": 0.68,
+     "meanColour": "#7c3c4c",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.217,
+     "contrast": 0.595,
+     "saturation": 0.657,
+     "meanColour": "#622946",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "everi-cash-machine": {
+   "read": {
+    "background": "Light only: black with green glow",
+    "elements": 1,
+    "elementList": [
+     "black ground lit green at the top"
+    ],
+    "reelWindow": "Opaque green and chrome drums",
+    "mood": "Black and money green, mechanical, minimal"
+   },
+   "measured": {
+    "width": 640,
+    "height": 303,
+    "screen": {
+     "brightness": 0.23,
+     "contrast": 0.803,
+     "saturation": 0.452,
+     "meanColour": "#28412e",
+     "meanHue": "green"
+    },
+    "edgeBand": {
+     "brightness": 0.082,
+     "contrast": 0.434,
+     "saturation": 0.347,
+     "meanColour": "#0f1713",
+     "meanHue": "black"
+    }
+   }
+  },
+  "playson-coin-strike": {
+   "read": {
+    "mood": "Night blue storm with gold coins and lightning",
+    "background": "Storm field: night sky",
+    "elements": 3,
+    "elementList": [
+     "deep blue night field",
+     "violet ray burst behind the logo",
+     "lightning strokes"
+    ],
+    "reelWindow": "Opaque blue glass columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.24,
+     "contrast": 0.845,
+     "saturation": 0.831,
+     "meanColour": "#3d3b56",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.142,
+     "contrast": 0.814,
+     "saturation": 0.87,
+     "meanColour": "#272139",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "playson-coin-strike-2": {
+   "read": {
+    "mood": "Night blue storm with gold coins and lightning",
+    "background": "Storm field: night sky",
+    "elements": 3,
+    "elementList": [
+     "deep blue night field",
+     "blue burst behind the logo",
+     "lightning strokes"
+    ],
+    "reelWindow": "Opaque blue glass columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.205,
+     "contrast": 0.811,
+     "saturation": 0.852,
+     "meanColour": "#343252",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.138,
+     "contrast": 0.796,
+     "saturation": 0.871,
+     "meanColour": "#22213e",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "playson-coin-strike-xxl": {
+   "read": {
+    "mood": "Blue burst and lightning, gold coins",
+    "background": "Light only: burst and lightning",
+    "elements": 3,
+    "elementList": [
+     "deep blue field",
+     "cyan burst behind the logo",
+     "lightning down the sides"
+    ],
+    "reelWindow": "Opaque blue glass columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.336,
+     "contrast": 0.92,
+     "saturation": 0.776,
+     "meanColour": "#515475",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.263,
+     "contrast": 0.899,
+     "saturation": 0.779,
+     "meanColour": "#354368",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "roxor-double-bubble": {
+   "read": {
+    "background": "Flat field: mint green",
+    "elements": 1,
+    "elementList": [
+     "mint green with bubbles"
+    ],
+    "reelWindow": "Opaque white cells",
+    "mood": "Mint and pink pastel, retro bingo-hall"
+   },
+   "measured": {
+    "width": 640,
+    "height": 481,
+    "screen": {
+     "brightness": 0.734,
+     "contrast": 0.786,
+     "saturation": 0.236,
+     "meanColour": "#bcbbb6",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.689,
+     "contrast": 0.83,
+     "saturation": 0.237,
+     "meanColour": "#a9b2aa",
+     "meanHue": "grey"
+    }
+   }
+  },
+  "gamesglobal-firework-fusion": {
+   "read": {
+    "background": "Light only: violet night with neon",
+    "elements": 2,
+    "elementList": [
+     "violet night",
+     "firework rockets over the reels"
+    ],
+    "reelWindow": "Opaque violet cells with a neon edge",
+    "mood": "Violet and neon pink, party; portrait phone screen"
+   },
+   "measured": {
+    "width": 640,
+    "height": 1138,
+    "screen": {
+     "brightness": 0.332,
+     "contrast": 0.815,
+     "saturation": 0.68,
+     "meanColour": "#6e4b6c",
+     "meanHue": "magenta"
+    },
+    "edgeBand": {
+     "brightness": 0.336,
+     "contrast": 0.811,
+     "saturation": 0.672,
+     "meanColour": "#734b6b",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "pgsoft-fortune-tiger": {
+   "read": {
+    "background": "Scene: red temple walls with petals",
+    "elements": 3,
+    "elementList": [
+     "red temple walls",
+     "green roof tiles",
+     "falling petals"
+    ],
+    "reelWindow": "Opaque cream-gold cells",
+    "mood": "Red and green with gold, festive; portrait phone screen"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.349,
+     "contrast": 0.614,
+     "saturation": 0.594,
+     "meanColour": "#7c4e5a",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.298,
+     "contrast": 0.577,
+     "saturation": 0.605,
+     "meanColour": "#614461",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "gamesglobal-fourfold-the-gold": {
+   "read": {
+    "background": "Light only: purple night with stars",
+    "elements": 2,
+    "elementList": [
+     "purple starry ground",
+     "pot of gold at the left"
+    ],
+    "reelWindow": "Opaque dark violet columns",
+    "mood": "Purple and gold, Irish luck"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.369,
+     "contrast": 0.879,
+     "saturation": 0.706,
+     "meanColour": "#7e555b",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.245,
+     "contrast": 0.753,
+     "saturation": 0.61,
+     "meanColour": "#553465",
+     "meanHue": "purple"
+    }
+   }
+  },
+  "pragmatic-gates-of-olympus": {
+   "read": {
+    "background": "Scene: temple of the gods in pink sky",
+    "elements": 3,
+    "elementList": [
+     "white columns and fire bowls",
+     "pink-violet sky",
+     "Zeus standing at the right"
+    ],
+    "reelWindow": "Opaque dark purple columns in a gold frame",
+    "mood": "Pink-violet and gold, divine and bright"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.387,
+     "contrast": 0.796,
+     "saturation": 0.576,
+     "meanColour": "#7e5c53",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.472,
+     "contrast": 0.847,
+     "saturation": 0.511,
+     "meanColour": "#937266",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "igt-hotter-than-blazes-respins": {
+   "read": {
+    "background": "Not visible (photo of a land-casino mechanical machine)",
+    "elements": "",
+    "elementList": [],
+    "reelWindow": "Physical reel strips with flames on red",
+    "mood": "Neon red and pink, classic 7s"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.241,
+     "contrast": 0.788,
+     "saturation": 0.769,
+     "meanColour": "#752a58",
+     "meanHue": "magenta"
+    },
+    "edgeBand": {
+     "brightness": 0.235,
+     "contrast": 0.692,
+     "saturation": 0.765,
+     "meanColour": "#792758",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "playson-king-of-the-sky": {
+   "read": {
+    "mood": "Cold blue storm clouds with an eagle above the reels",
+    "background": "Cloud field: storm clouds",
+    "elements": 2,
+    "elementList": [
+     "storm clouds",
+     "the eagle above the logo"
+    ],
+    "reelWindow": "Opaque dark blue glass cells",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.348,
+     "contrast": 0.701,
+     "saturation": 0.561,
+     "meanColour": "#4d5979",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.289,
+     "contrast": 0.486,
+     "saturation": 0.556,
+     "meanColour": "#40496c",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "playtech-king-richwin": {
+   "read": {
+    "background": "Scene: castle garden by day",
+    "elements": 3,
+    "elementList": [
+     "white castle",
+     "green hedges",
+     "blue sky"
+    ],
+    "reelWindow": "Opaque dark purple cells in a gold frame",
+    "mood": "Bright blue and green with purple, royal comedy"
+   },
+   "measured": {
+    "width": 640,
+    "height": 414,
+    "screen": {
+     "brightness": 0.454,
+     "contrast": 0.942,
+     "saturation": 0.549,
+     "meanColour": "#807262",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.526,
+     "contrast": 0.955,
+     "saturation": 0.368,
+     "meanColour": "#7c8b77",
+     "meanHue": "grey"
+    }
+   }
+  },
+  "lnw-lion-link-wealth-of-the-dragon": {
+   "read": {
+    "background": "Scene: temple hall with a gold dragon",
+    "elements": 3,
+    "elementList": [
+     "dark red hall",
+     "golden dragon at the left",
+     "coins on the floor"
+    ],
+    "reelWindow": "Opaque dark red columns in a gold frame",
+    "mood": "Red and gold, rich Asian"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.321,
+     "contrast": 0.78,
+     "saturation": 0.681,
+     "meanColour": "#824735",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.249,
+     "contrast": 0.668,
+     "saturation": 0.662,
+     "meanColour": "#693627",
+     "meanHue": "red"
+    }
+   }
+  },
+  "kendoo-locomoto": {
+   "read": {
+    "background": "Scene: desert canyon at dusk",
+    "elements": 3,
+    "elementList": [
+     "violet canyon rocks",
+     "dusk sky",
+     "golden bull locomotive over the reels"
+    ],
+    "reelWindow": "Opaque dark purple cells",
+    "mood": "Purple dusk with a gold hero object, western and bold"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.334,
+     "contrast": 0.814,
+     "saturation": 0.671,
+     "meanColour": "#714d59",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.283,
+     "contrast": 0.76,
+     "saturation": 0.643,
+     "meanColour": "#5e4060",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "whitehat-lucky-fire-blitz-power-5": {
+   "read": {
+    "background": "Pattern field: red-orange lattice",
+    "elements": 2,
+    "elementList": [
+     "orange lattice",
+     "gold ring around the reels"
+    ],
+    "reelWindow": "Opaque dark green columns",
+    "mood": "Red-orange with jade green, lucky Asian"
+   },
+   "measured": {
+    "width": 640,
+    "height": 304,
+    "screen": {
+     "brightness": 0.258,
+     "contrast": 0.732,
+     "saturation": 0.858,
+     "meanColour": "#643c17",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.239,
+     "contrast": 0.618,
+     "saturation": 0.895,
+     "meanColour": "#753110",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "unknown-lucky-penny-2": {
+   "read": {
+    "background": "Burst field: orange light over a forest",
+    "elements": 3,
+    "elementList": [
+     "orange glow",
+     "autumn trees",
+     "leprechaun standing at the left"
+    ],
+    "reelWindow": "Opaque dark blue cells",
+    "mood": "Hot orange against deep blue, high contrast"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.398,
+     "contrast": 0.689,
+     "saturation": 0.745,
+     "meanColour": "#836045",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.44,
+     "contrast": 0.661,
+     "saturation": 0.702,
+     "meanColour": "#9a6a30",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "3oaks-lucky-penny-3-pots": {
+   "read": {
+    "background": "Burst field: gold sunburst over a forest edge",
+    "elements": 3,
+    "elementList": [
+     "gold light burst",
+     "dark trees at the sides",
+     "three giant prize pots over the reels"
+    ],
+    "reelWindow": "Opaque cream tiles",
+    "mood": "Hot gold and orange, Irish luck, loud and sunny"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.504,
+     "contrast": 0.782,
+     "saturation": 0.711,
+     "meanColour": "#a57d3c",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.454,
+     "contrast": 0.779,
+     "saturation": 0.701,
+     "meanColour": "#9a702d",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "lnw-money-link-ultimate-8": {
+   "read": {
+    "background": "Scene: night sky with a fire dragon",
+    "elements": 3,
+    "elementList": [
+     "dark blue-green night sky",
+     "fire-breathing black dragon at the left",
+     "mountains"
+    ],
+    "reelWindow": "Opaque dark red cells in a gold frame",
+    "mood": "Fire orange and red against night blue, Asian"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.325,
+     "contrast": 0.827,
+     "saturation": 0.714,
+     "meanColour": "#754c38",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.279,
+     "contrast": 0.798,
+     "saturation": 0.677,
+     "meanColour": "#5a4241",
+     "meanHue": "red"
+    }
+   }
+  },
+  "3oaks-more-magic-apples": {
+   "read": {
+    "background": "Scene: enchanted forest by day",
+    "elements": 4,
+    "elementList": [
+     "green canopy",
+     "twisted tree trunks",
+     "mossy rocks",
+     "fireflies"
+    ],
+    "reelWindow": "Opaque dark navy cells in a wooden frame",
+    "mood": "Fairy-tale greens with red apples, bright and friendly"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.402,
+     "contrast": 0.758,
+     "saturation": 0.662,
+     "meanColour": "#616a54",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.413,
+     "contrast": 0.664,
+     "saturation": 0.662,
+     "meanColour": "#4d7547",
+     "meanHue": "green"
+    }
+   }
+  },
+  "playtech-oink-oink-oink": {
+   "read": {
+    "background": "Light only: violet ring",
+    "elements": 2,
+    "elementList": [
+     "dark violet ground",
+     "glowing violet ring",
+     "three pig meters at the left"
+    ],
+    "reelWindow": "Opaque dark purple cells",
+    "mood": "Violet and gold, money pigs"
+   },
+   "measured": {
+    "width": 640,
+    "height": 414,
+    "screen": {
+     "brightness": 0.242,
+     "contrast": 0.882,
+     "saturation": 0.733,
+     "meanColour": "#513937",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.147,
+     "contrast": 0.853,
+     "saturation": 0.817,
+     "meanColour": "#33212d",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "elk-pirots-4": {
+   "read": {
+    "background": "Scene: outer space with planets",
+    "elements": 4,
+    "elementList": [
+     "starfield",
+     "red planet",
+     "asteroids",
+     "blue nebula"
+    ],
+    "reelWindow": "See-through grid in a metal space frame",
+    "mood": "Deep blue space, red planet, cartoon sci-fi"
+   },
+   "measured": {
+    "width": 640,
+    "height": 388,
+    "screen": {
+     "brightness": 0.287,
+     "contrast": 0.721,
+     "saturation": 0.576,
+     "meanColour": "#3f4870",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.239,
+     "contrast": 0.674,
+     "saturation": 0.526,
+     "meanColour": "#343c63",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "lnw-quick-hit-link-gems": {
+   "read": {
+    "background": "Not visible (photo of a land-casino machine, cropped)",
+    "elements": "",
+    "elementList": [],
+    "reelWindow": "Opaque black cells in a green frame",
+    "mood": "Neon green, red and violet, classic Quick Hit"
+   },
+   "measured": {
+    "width": 640,
+    "height": 359,
+    "screen": {
+     "brightness": 0.298,
+     "contrast": 0.79,
+     "saturation": 0.633,
+     "meanColour": "#6a4445",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.296,
+     "contrast": 0.763,
+     "saturation": 0.687,
+     "meanColour": "#694441",
+     "meanHue": "red"
+    }
+   }
+  },
+  "ags-rakin-bacon-triple-oink-san-shen-zhu": {
+   "read": {
+    "background": "Pattern field: red with gold pigs over the reels",
+    "elements": 2,
+    "elementList": [
+     "dark red field",
+     "three gold pig statues over the reels"
+    ],
+    "reelWindow": "Opaque dark blue cells in a gold frame",
+    "mood": "Red and gold against blue, loud, coins everywhere"
+   },
+   "measured": {
+    "width": 640,
+    "height": 359,
+    "screen": {
+     "brightness": 0.298,
+     "contrast": 0.855,
+     "saturation": 0.84,
+     "meanColour": "#784325",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.174,
+     "contrast": 0.688,
+     "saturation": 0.849,
+     "meanColour": "#58211e",
+     "meanHue": "red"
+    }
+   }
+  },
+  "igt-rising-rockets-emperor": {
+   "read": {
+    "background": "Light only: red with fireworks",
+    "elements": 2,
+    "elementList": [
+     "dark red ground",
+     "firework bursts at the right"
+    ],
+    "reelWindow": "Opaque dark red window in a gold frame",
+    "mood": "Red and gold, festive Chinese"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.264,
+     "contrast": 0.702,
+     "saturation": 0.875,
+     "meanColour": "#7c3621",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.283,
+     "contrast": 0.716,
+     "saturation": 0.87,
+     "meanColour": "#773e20",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "pragmatic-sugar-rush-1000": {
+   "read": {
+    "background": "Scene: candy factory in pastel pink",
+    "elements": 4,
+    "elementList": [
+     "candy machines",
+     "pink sky",
+     "cream drips",
+     "jelly blocks"
+    ],
+    "reelWindow": "See-through pale pink window",
+    "mood": "Pastel pink and blue, sugary"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.58,
+     "contrast": 0.778,
+     "saturation": 0.448,
+     "meanColour": "#a68cac",
+     "meanHue": "purple"
+    },
+    "edgeBand": {
+     "brightness": 0.516,
+     "contrast": 0.841,
+     "saturation": 0.432,
+     "meanColour": "#8a7f9e",
+     "meanHue": "purple"
+    }
+   }
+  },
+  "playson-sugar-teddy": {
+   "read": {
+    "mood": "Violet candy, glossy and sweet",
+    "background": "Burst field: violet",
+    "elements": 2,
+    "elementList": [
+     "violet field",
+     "magenta ray burst"
+    ],
+    "reelWindow": "Opaque dark violet columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.259,
+     "contrast": 0.717,
+     "saturation": 0.893,
+     "meanColour": "#782c76",
+     "meanHue": "magenta"
+    },
+    "edgeBand": {
+     "brightness": 0.209,
+     "contrast": 0.593,
+     "saturation": 0.902,
+     "meanColour": "#791989",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "jili-super-ace": {
+   "read": {
+    "background": "Flat field: dark brown (portrait screen in black bars)",
+    "elements": 1,
+    "elementList": [
+     "dark brown table"
+    ],
+    "reelWindow": "Opaque grey-white card cells",
+    "mood": "Muted brown and grey, card-table; portrait phone screen"
+   },
+   "measured": {
+    "width": 640,
+    "height": 481,
+    "screen": {
+     "brightness": 0.192,
+     "contrast": 0.906,
+     "saturation": 0.209,
+     "meanColour": "#333031",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.04,
+     "contrast": 0.157,
+     "saturation": 0.184,
+     "meanColour": "#0f0908",
+     "meanHue": "black"
+    }
+   }
+  },
+  "octoplay-super-grand-link-express-hold-and-win": {
+   "read": {
+    "background": "Light only: violet with a gold train badge",
+    "elements": 2,
+    "elementList": [
+     "violet ground",
+     "gold locomotive emblem over the reels"
+    ],
+    "reelWindow": "Opaque near-black cells",
+    "mood": "Violet and gold, classic fruit; portrait phone screen"
+   },
+   "measured": {
+    "width": 640,
+    "height": 1087,
+    "screen": {
+     "brightness": 0.307,
+     "contrast": 0.838,
+     "saturation": 0.689,
+     "meanColour": "#684746",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.267,
+     "contrast": 0.832,
+     "saturation": 0.709,
+     "meanColour": "#593d52",
+     "meanHue": "magenta"
+    }
+   }
+  },
+  "lnw-super-hot-flaming-pots-mr-lee": {
+   "read": {
+    "background": "Not visible (photo of a land-casino machine)",
+    "elements": "",
+    "elementList": [],
+    "reelWindow": "Opaque near-black columns under a flame strip",
+    "mood": "Black with hot red flames and pastel food symbols"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.294,
+     "contrast": 0.79,
+     "saturation": 0.594,
+     "meanColour": "#674443",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.31,
+     "contrast": 0.853,
+     "saturation": 0.627,
+     "meanColour": "#594e40",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "pragmatic-sweet-bonanza": {
+   "read": {
+    "background": "Scene: candy land under a pastel sky",
+    "elements": 4,
+    "elementList": [
+     "candy hills and cream",
+     "ice-cream cones",
+     "pastel clouds",
+     "lollipops"
+    ],
+    "reelWindow": "See-through white haze over the scene",
+    "mood": "Pastel pink and blue, sugary and light"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.646,
+     "contrast": 0.736,
+     "saturation": 0.473,
+     "meanColour": "#afa1af",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.671,
+     "contrast": 0.665,
+     "saturation": 0.448,
+     "meanColour": "#aea9be",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "koala-voltage-blitz": {
+   "read": {
+    "background": "Cloud field: blue storm clouds",
+    "elements": 2,
+    "elementList": [
+     "night-blue clouds",
+     "electric glow under the reels"
+    ],
+    "reelWindow": "Opaque near-black columns with neon edges",
+    "mood": "Electric blue, cool and dark, neon"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.208,
+     "contrast": 0.68,
+     "saturation": 0.836,
+     "meanColour": "#263189",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.218,
+     "contrast": 0.674,
+     "saturation": 0.792,
+     "meanColour": "#28348c",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "hacksaw-wanted-dead-or-a-wild": {
+   "read": {
+    "background": "Scene: desert sunset with a dead tree",
+    "elements": 3,
+    "elementList": [
+     "red sunset sky",
+     "dead tree silhouette",
+     "wooden saloon frame"
+    ],
+    "reelWindow": "Opaque dark wood cells",
+    "mood": "Burnt red and black, gritty western"
+   },
+   "measured": {
+    "width": 640,
+    "height": 481,
+    "screen": {
+     "brightness": 0.235,
+     "contrast": 0.837,
+     "saturation": 0.688,
+     "meanColour": "#4e3924",
+     "meanHue": "orange"
+    },
+    "edgeBand": {
+     "brightness": 0.193,
+     "contrast": 0.745,
+     "saturation": 0.727,
+     "meanColour": "#4a2d16",
+     "meanHue": "orange"
+    }
+   }
+  },
+  "bigbart-wild-wagon": {
+   "read": {
+    "background": "Scene: desert railway by day",
+    "elements": 4,
+    "elementList": [
+     "boxcars left and right",
+     "desert mesas",
+     "sky with clouds and sun",
+     "rail track"
+    ],
+    "reelWindow": "Opaque cream cells inside a boxcar",
+    "mood": "Dusty pink and sand, flat cartoon western"
+   },
+   "measured": {
+    "width": 640,
+    "height": 260,
+    "screen": {
+     "brightness": 0.532,
+     "contrast": 0.627,
+     "saturation": 0.435,
+     "meanColour": "#a58177",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.504,
+     "contrast": 0.622,
+     "saturation": 0.441,
+     "meanColour": "#987a7a",
+     "meanHue": "red"
+    }
+   }
+  },
+  "inspired-wolf-it-up-again": {
+   "read": {
+    "background": "Scene: cottage and forest by day",
+    "elements": 4,
+    "elementList": [
+     "red-roofed cottage",
+     "green trees",
+     "blue sky",
+     "apples over the reels"
+    ],
+    "reelWindow": "Opaque green cells in a wooden frame",
+    "mood": "Bright green and red, fairy-tale cartoon"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.445,
+     "contrast": 0.776,
+     "saturation": 0.625,
+     "meanColour": "#787444",
+     "meanHue": "yellow"
+    },
+    "edgeBand": {
+     "brightness": 0.446,
+     "contrast": 0.837,
+     "saturation": 0.568,
+     "meanColour": "#777446",
+     "meanHue": "yellow"
+    }
+   }
+  },
+  "gamesglobal-wolf-prime-diamond-x-up": {
+   "read": {
+    "background": "Scene: snowy mountains at night",
+    "elements": 3,
+    "elementList": [
+     "snowy peaks",
+     "frozen waterfall",
+     "night sky"
+    ],
+    "reelWindow": "See-through, symbols float on the scene",
+    "mood": "Icy blue and white, cold and clear"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.328,
+     "contrast": 0.856,
+     "saturation": 0.595,
+     "meanColour": "#475474",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.262,
+     "contrast": 0.819,
+     "saturation": 0.622,
+     "meanColour": "#36445f",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "playngo-wrappin-gold": {
+   "read": {
+    "background": "Scene: pyramids at night",
+    "elements": 4,
+    "elementList": [
+     "pyramids",
+     "night sky",
+     "palms",
+     "three mummy statues over the reels"
+    ],
+    "reelWindow": "Opaque sand-brown cells in a stone frame",
+    "mood": "Night blue and sand, comic Egypt"
+   },
+   "measured": {
+    "width": 640,
+    "height": 481,
+    "screen": {
+     "brightness": 0.347,
+     "contrast": 0.681,
+     "saturation": 0.572,
+     "meanColour": "#5b575c",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.283,
+     "contrast": 0.653,
+     "saturation": 0.566,
+     "meanColour": "#3c4964",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "kendoo-zeus-power": {
+   "read": {
+    "background": "Scene: temple colonnade at sunset",
+    "elements": 3,
+    "elementList": [
+     "columns at the sides",
+     "orange sunset sky",
+     "steps"
+    ],
+    "reelWindow": "Opaque dark blue cells",
+    "mood": "Warm orange sky against cool blue reels"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.5,
+     "contrast": 0.827,
+     "saturation": 0.645,
+     "meanColour": "#a17773",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.505,
+     "contrast": 0.631,
+     "saturation": 0.622,
+     "meanColour": "#bc7262",
+     "meanHue": "red"
+    }
+   }
+  },
+  "pragmatic-zeus-vs-hades-pop": {
+   "read": {
+    "background": "Split field: sky and fire",
+    "elements": 2,
+    "elementList": [
+     "blue sky (Zeus)",
+     "red fire (Hades) at the bottom"
+    ],
+    "reelWindow": "Opaque blue cells",
+    "mood": "Blue against red, a duel; portrait phone screen"
+   },
+   "measured": {
+    "width": 640,
+    "height": 960,
+    "screen": {
+     "brightness": 0.445,
+     "contrast": 0.782,
+     "saturation": 0.574,
+     "meanColour": "#6c7188",
+     "meanHue": "grey"
+    },
+    "edgeBand": {
+     "brightness": 0.454,
+     "contrast": 0.75,
+     "saturation": 0.587,
+     "meanColour": "#617693",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "new-voltage-blitz-rapid-rubyplay": {
+   "read": {
+    "background": "Scene: rune ring in a blue sky",
+    "elements": 3,
+    "elementList": [
+     "blue sky",
+     "rune stone ring",
+     "clouds"
+    ],
+    "reelWindow": "Opaque near-black columns with neon edges",
+    "mood": "Sky blue with electric orbs"
+   },
+   "measured": {
+    "width": 640,
+    "height": 343,
+    "screen": {
+     "brightness": 0.375,
+     "contrast": 0.791,
+     "saturation": 0.73,
+     "meanColour": "#3b659a",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.417,
+     "contrast": 0.705,
+     "saturation": 0.73,
+     "meanColour": "#3573b0",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "new-voltage-blitz-rapid-boost-koala-games": {
+   "read": {
+    "background": "Scene: rune ring in a blue sky",
+    "elements": 3,
+    "elementList": [
+     "blue sky",
+     "rune stone ring",
+     "clouds"
+    ],
+    "reelWindow": "Opaque violet cells with neon edges",
+    "mood": "Sky blue and violet, electric magic; picture shows the bonus grid"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.467,
+     "contrast": 0.781,
+     "saturation": 0.727,
+     "meanColour": "#5779c3",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.546,
+     "contrast": 0.733,
+     "saturation": 0.695,
+     "meanColour": "#4c96d7",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "playson-coin-strike-xxl-hold-and-win": {
+   "read": {
+    "mood": "Blue burst and lightning, gold coins",
+    "background": "Light only: burst and lightning",
+    "elements": 3,
+    "elementList": [
+     "deep blue field",
+     "cyan burst behind the logo",
+     "lightning down the sides"
+    ],
+    "reelWindow": "Opaque blue glass columns",
+    "from": "the Backgrounds page"
+   },
+   "measured": {
+    "width": 640,
+    "height": 360,
+    "screen": {
+     "brightness": 0.336,
+     "contrast": 0.92,
+     "saturation": 0.776,
+     "meanColour": "#515475",
+     "meanHue": "blue"
+    },
+    "edgeBand": {
+     "brightness": 0.263,
+     "contrast": 0.899,
+     "saturation": 0.779,
+     "meanColour": "#354368",
+     "meanHue": "blue"
+    }
+   }
+  },
+  "new-pink-joker-hold-and-win": {
+   "read": {
+    "background": "Light only: magenta lightning",
+    "elements": 2,
+    "elementList": [
+     "dark magenta ground",
+     "pink lightning"
+    ],
+    "reelWindow": "Opaque magenta glass columns",
+    "mood": "Hot pink and gold, electric; picture shows the bonus round"
+   },
+   "measured": {
+    "width": 640,
+    "height": 285,
+    "screen": {
+     "brightness": 0.4,
+     "contrast": 0.813,
+     "saturation": 0.75,
+     "meanColour": "#ad5169",
+     "meanHue": "red"
+    },
+    "edgeBand": {
+     "brightness": 0.274,
+     "contrast": 0.703,
+     "saturation": 0.823,
+     "meanColour": "#8a314f",
+     "meanHue": "red"
+    }
+   }
+  }
+ },
+ "proposals": [
+  {
+   "title": "Ember temple hall",
+   "why": "Fire and heat is the list's most common direction (20 games), and the measured leaders of it are warm scenes lit from one hot source.",
+   "background": "Inside a stone temple seen straight on: carved piers left and right, a stair across the bottom, two braziers; one hot glow behind the middle, the sides falling into dark red-brown.",
+   "reelWindow": "Opaque, near-black with a thin gold edge, so fireballs and coins read on it.",
+   "targets": "Edge brightness 0.20 to 0.30; saturation about 0.75; four element groups; warm orange-red hue.",
+   "restsOn": "Cash Eruption, Triple Cash Eruption, Hot As Hades Power Combo, 4 Gold Carts, 12 Masks Of Fire Drum Frenzy.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The interior of an ancient stone temple seen straight on, carved stone piers at the left and right, a wide stair across the bottom, two burning braziers, one hot orange glow behind the centre from a crack of lava light, the sides falling into deep red-brown shadow. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Storm night over the reels",
+   "why": "Storm, electric and space is second (14 games), and the list's blue screens are nearly all this one idea; it suits hold-and-win coin games.",
+   "background": "A night sky of heavy blue clouds, lightning forks at the two sides, a cold glow under where the reels sit.",
+   "reelWindow": "Opaque, deep navy glass columns with a cyan edge.",
+   "targets": "Edge brightness 0.15 to 0.25; saturation 0.7 to 0.85; two or three element groups; blue hue.",
+   "restsOn": "Coin Strike, Coin Strike 2, Coin Strike XXL, King Of The Sky, Voltage Blitz Vortex, Voltage Blitz Rapid, Gold Blitz Express.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A dramatic night sky of heavy dark blue storm clouds, bright lightning forks striking at the far left and far right, a soft cold cyan glow low in the centre, faint rain. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Imperial red lattice",
+   "why": "Asian luck is a steady third (9 games); the list does it as a red pattern field with one ornament at a side, which keeps the reels clear.",
+   "background": "A deep red wall of carved lattice and cloud motifs, a gold rail at the top, one ornament group (lanterns, a gong) at the left.",
+   "reelWindow": "Opaque, dark red columns in a gold frame.",
+   "targets": "Edge brightness 0.20 to 0.30; saturation 0.8 to 0.9 in one hue (red); two element groups.",
+   "restsOn": "Money Gong Emperor, Dancing Drums Tower, Lucky Fire Blitz Power 5, Rising Rockets Emperor, Lion Link Wealth Of The Dragon, 4 Dragon Pots.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A rich deep-red wall of carved Chinese lattice and auspicious cloud patterns, a gold carved rail along the top, a cluster of red paper lanterns and a golden gong at the far left, warm soft light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Green vault of cash",
+   "why": "Money and vaults (8 games) is how the list's US-style games show value; a green field with cash at the edges is its common form.",
+   "background": "A bank vault in money green: the round vault door half seen at one side, stacks of notes and coins at the bottom corners, a banknote pattern on the walls.",
+   "reelWindow": "Opaque, dark navy or black cells in a gold frame.",
+   "targets": "Edge brightness 0.25 to 0.35; saturation about 0.65; three element groups; green hue.",
+   "restsOn": "Money Stacks, Capital Gains, Big Money Frenzy Cash Gains, Coin Collect Piggy Patrons, 333 Boom Banks 2 Power Combo.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The inside of a grand bank vault in money green, the huge round steel vault door half visible at the right, stacks of banknotes and gold coins piled in the bottom corners, a faint banknote guilloche pattern on the walls, warm overhead light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Sunset canyon railway",
+   "why": "Western and railway (7 games) carries several of the list's train and eagle games; the warm canyon is its strongest picture.",
+   "background": "Red canyon walls at the sides under an orange-violet dusk sky, a railway trestle crossing low in the distance.",
+   "reelWindow": "Opaque, cream or dark wood cells, the cream giving the one light window in a warm scene.",
+   "targets": "Edge brightness 0.30 to 0.40; saturation about 0.7; three element groups; orange hue.",
+   "restsOn": "Mega Eagle Power Combo, Locomotoro, Wild Wagon, Wanted Dead or a Wild, Fire Rail Express Hold And Win, Almighty Mustang Express.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A desert canyon at sunset, tall red rock walls framing the left and right edges, an orange to violet dusk sky, a wooden railway trestle crossing low in the far distance, a few birds high at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Violet neon night",
+   "why": "Light-only fields are the second most common kind (14 games), and violet is the list's usual colour for them: cheap to make, calm behind busy symbols.",
+   "background": "No place: a violet night field with soft bokeh, a few neon streaks and a glow at the top centre.",
+   "reelWindow": "Opaque, near-black columns with a magenta neon edge.",
+   "targets": "Edge brightness 0.15 to 0.25; saturation 0.8 to 0.9 in one hue (violet); two element groups.",
+   "restsOn": "Firework Fusion, Oink Oink Oink, Fourfold The Gold, 3x Ultra Diamond, Super Grand Link Express Hold And Win, Sugar Teddy.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An abstract violet night background, soft out-of-focus bokeh lights, a few thin neon pink light streaks curving at the edges, a gentle glow at the top centre, deep purple falling to near black at the bottom. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Golden sunburst",
+   "why": "Bursts (6 games) are how the list's luck and fruit games make heat without a scene; gold rays behind the reels frame them.",
+   "background": "Gold and orange rays from behind the middle, dark foliage silhouettes at the corners.",
+   "reelWindow": "Opaque, dark blue cells, the opposite hue to the gold.",
+   "targets": "Edge brightness 0.35 to 0.45 (the brightest proposal); saturation 0.8; two element groups; orange-yellow hue.",
+   "restsOn": "Lucky Penny 3 Pots: Super Wheel, Lucky Penny 2, Golden Winner Bonus Cherries, 7s Fire Blitz Power Force 5, 12 Masks Of Fire Drum Frenzy.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A radiant golden sunburst of rays spreading from behind the centre, warm orange and yellow light, dark autumn foliage silhouettes in the four corners, sparkles drifting. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Pastel candy land",
+   "why": "Candy (5 games) is the list's one light, pastel direction and carries two of its biggest titles; it is the exception to the dark window.",
+   "background": "Candy hills, cream swirls and lollipops at the sides under a pastel pink and blue sky.",
+   "reelWindow": "See-through, a white haze over the scene, as the candy leaders do; or opaque pale pink.",
+   "targets": "Edge brightness 0.60 to 0.70; saturation 0.4 to 0.5; four element groups; pink hue.",
+   "restsOn": "Sweet Bonanza, Sugar Rush 1000, Sugar Teddy.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A whimsical candy land under a soft pastel pink and baby-blue sky, rolling hills of cream and frosting, giant lollipops and ice-cream cones at the left and right edges, fluffy pastel clouds. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Enchanted daylight forest",
+   "why": "Daylight nature (7 games) is the list's fresh, green alternative and is under-used against the many dark warm screens.",
+   "background": "A sunlit forest clearing: twisted trunks at the sides, a green canopy at the top, mossy rocks and fireflies at the bottom corners.",
+   "reelWindow": "Opaque, dark navy cells in a wooden frame.",
+   "targets": "Edge brightness 0.30 to 0.40; saturation about 0.7; four element groups; green hue.",
+   "restsOn": "More Magic Apple, 3 Apex Treasures, Wolf It Up Again, 4 Pots Riches.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An enchanted forest clearing in daylight, twisted old tree trunks at the left and right edges, a lush green canopy across the top, mossy rocks and glowing fireflies in the bottom corners, soft beams of sunlight. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  },
+  {
+   "title": "Haunted green laboratory",
+   "why": "Spooky is rare in the list (3 games) but each is a recent title with a strong look; a green-lit lab gives a seasonal option with one hue.",
+   "background": "A dark laboratory: glass tubes and copper pipes at the sides, green haze, a faint arched window at the top.",
+   "reelWindow": "Opaque, near-black columns in a copper frame.",
+   "targets": "Edge brightness 0.15 to 0.25; saturation about 0.7; three element groups; green-teal hue.",
+   "restsOn": "Frankensteins Fortune, Dark Waters 3 Power Combo The Cursed Voyage, Piggy Prizes Lock And Spin Ghost Of Gambini.",
+   "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A spooky but playful mad-scientist laboratory in deep teal darkness, tall glowing green glass tubes and copper pipes at the left and right edges, a faint gothic arched window at the top, drifting green haze. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+   "pictureNote": "not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)"
+  }
+ ],
+ "summary": [
+  "Over the 75 games with a screenshot of their base game (Coin Strike XXL, listed twice, counted once):",
+  "",
+  "- **What the background is (read).** 31 are scenes (a place: temple, canyon, forest, vault, candy land), 14 are light only (a dark field with glow, bokeh, smoke or lightning), 8 pattern fields, 6 bursts, 4 flat fields, 3 split fields, 2 storm and 2 cloud fields; on 5 the background does not show (photos of land-casino machines and two tight crops).",
+  "- **How many elements (read).** 26 games show 2 groups of background elements, 26 show 3, 12 show 4 and 6 show 1; none more than 4. The median is 3. In nearly every scene the elements sit at the sides and the top, and a hero object (pots, carts, a train, animals) stands over the reels.",
+  "- **Reel window (read).** 70 of 75 are opaque; 5 are see-through (Sweet Bonanza, Sugar Rush 1000, Pirots 4, Wolf Prime Diamond X Up, Bigger Piggy Bank Superwheel). Of the opaque ones, 43 are dark (dark, near-black or black), 9 light (cream, white), the rest a mid tone of the theme.",
+  "- **Brightness and colour (measured).** The edge band, mostly game background, has a median brightness of 0.28 (range 0.04 to 0.71) and a median saturation of 0.67 (0.18 to 0.90); the whole screen 0.33 and 0.68. The edge band's mean hue is orange on 16 games, red on 14, blue on 13, green and magenta on 9 each.",
+  "- **Themes (read, by words in the readings).** Fire and heat 20, storm, electric and space 14, Asian luck 9, money and vaults 8, western and railway 7, daylight nature 7, candy 5, spooky 3.",
+  "",
+  "So the list's backgrounds are mostly a dark-to-mid, saturated, warm field or scene with three groups of elements kept to the edges, a hero object over the reels and an opaque dark reel window. The proposals below follow that, and each names the games it rests on."
+ ],
+ "proposalsIntro": "Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy."
+}

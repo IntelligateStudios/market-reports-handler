@@ -9,7 +9,8 @@ Writes: site/index.html, self-contained (the pictures are inside it), and site/s
 Pages, each at its own plain #address: summary, reports, report-<id>, games, game-<id>, art-report,
 next-steps, backgrounds (when documents/background-recommendations.md exists, with the pictures of
 documents/backgrounds/ that it names), selected-backgrounds (when documents/selected-backgrounds.md
-exists), method. Every figure on a page is either copied from a report (with its page), measured by
+exists), excel-list-games (when documents/excel-list-games.md exists, with the pictures of
+documents/excel-list-games/ that it names), method. Every figure on a page is either copied from a report (with its page), measured by
 Games-AI-art from pixels, or a reading; the page says which.
 
 Usage: python3 -I tools/build_site.py
@@ -245,9 +246,16 @@ def page_summary(ledger, games, reports, digests, leaders):
         order = {L.norm(e["game"]): i for i, e in enumerate(b["games"])}
         place = lambda g: min([order.get(L.norm(n), 999) for n in [g["name"], *g.get("aliases", [])]])
         rows = []
+        excel = b.get("kind") == "excel"
         for g in sorted(picked, key=place):
             k = next(k for k in g["picks"] if k["board"] == b["id"])
-            rows.append([game_link(g), esc(g["provider"] or "") or '<span class="muted">not named</span>', source_cell(g), esc(k.get("market", "")), pill(g["analysis"]["art"]["status"]), art_links(g) or '<span class="muted">—</span>'])
+            third = esc(str(k.get("row", ""))) if excel else esc(k.get("market", ""))
+            rows.append([game_link(g), esc(g["provider"] or "") or '<span class="muted">not named</span>', source_cell(g), third, pill(g["analysis"]["art"]["status"]), art_links(g) or '<span class="muted">—</span>'])
+        if excel:
+            out.append(f'<h3>From the {esc(b["title"])}</h3>')
+            out.append(f'<p class="note">{esc(b["about"])} Their main screens and backgrounds are on the page <a href="#excel-list-games">Excel list games</a>.</p>')
+            out.append(table(["Game", "Provider", "Source", "Row in the file", "Art analysis", "Open"], rows))
+            continue
         out.append(f'<h3>From the {esc(b["title"])}</h3>')
         out.append(f'<p class="note">Games the studio picked on {link(b["url"], "its Miro board", "ext")}, read {day(b["read"])}. They are analysed once, like the leaders. The market is the board\'s own note, not a report\'s figure.</p>')
         out.append(table(["Game", "Provider", "Source", "Market, as the board notes", "Art analysis", "Open"], rows))
@@ -312,7 +320,7 @@ def page_game(g, digests, reports):
         where = {"gdd": "PRD and GDD run", "research": "Web research run", "art": "Art run"}[e["kind"]]
         existing.append(f'{where} <code>{esc(e["run"])}</code> in {esc(e["repo"])}' + (f' (as "{esc(e["as"])}")' if e.get("as") else ""))
     demo = (g.get("demo") or {}).get("url")
-    picks = "<br>".join(f'Miro board <code>{esc(k["board"])}</code>' + (f', market as the board notes: {esc(k["market"])}' if k.get("market") else "") + (f'. {esc(k["note"])}' if k.get("note") else "") for k in g.get("picks", []))
+    picks = "<br>".join(("Excel list" if k.get("kind") == "excel" else "Miro board") + f' <code>{esc(k["board"])}</code>' + (f', row {esc(str(k["row"]))}' if k.get("row") else "") + (f', market as the board notes: {esc(k["market"])}' if k.get("market") else "") + (f'. {esc(k["note"])}' if k.get("note") else "") for k in g.get("picks", []))
     out = [kv([("Provider", esc(g["provider"] or "")), ("Type", esc(g["type"])), ("Source", source_cell(g)), ("Picked on", picks), ("Also written", esc(", ".join(g.get("aliases", [])))), ("Ledger id", f'<code>{esc(g["id"])}</code>'), ("Demo", link(demo, "The provider's free-play demo", "ext") if demo else ""), ("On record", "<br>".join(existing)), ("Notes", esc(g.get("notes", "")))])]
     out.append("<h3>In the market reports</h3>")
     if g["appearances"]:
@@ -399,6 +407,11 @@ def page_selected():
     return "Selected backgrounds", '<div class="doc">' + markdown((DOCS / "selected-backgrounds.md").read_text()) + "</div>"
 
 
+def page_excel():
+    """The backgrounds of the games of the Excel list (documents/excel-list-games.md, by tools/excel_list_games.py)."""
+    return "Excel list games", '<div class="doc">' + markdown((DOCS / "excel-list-games.md").read_text()) + "</div>"
+
+
 def page_method():
     return "Method", markdown((ROOT / "documents" / "method.md").read_text())
 
@@ -420,6 +433,8 @@ def main():
         pages.append(("backgrounds", *page_backgrounds(), "nav"))
     if (DOCS / "selected-backgrounds.md").exists():
         pages.append(("selected-backgrounds", *page_selected(), "nav"))
+    if (DOCS / "excel-list-games.md").exists():
+        pages.append(("excel-list-games", *page_excel(), "nav"))
     pages.append(("method", *page_method(), "nav"))
 
     built = datetime.datetime.now(datetime.timezone.utc)

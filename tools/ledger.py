@@ -13,7 +13,9 @@ Commands (python3 -I tools/ledger.py <command> …):
   unify <report id> [--top 20] [--dry-run]
                                        match the report's ranked games to the ledger, add the new ones, and fix
                                        the report's leaders; stops, writing nothing, on a name it cannot place
-  board <board id> [--dry-run]         join the games a board names (boards/<id>/board.json) as picks to analyse
+  board <board id> [--dry-run]         join the games a board names (boards/<id>/board.json) as picks to analyse;
+                                       a list given as a file ("kind": "excel") is joined the same way, its source
+                                       named "Excel list", each pick keeping its row and main-screen screenshot
   queue [--json]                       leaders of any report, then board picks, whose art analysis is not complete
   start <game id> [--run <run id>]     an art run has begun
   complete <game id> --run <run dir> --report <url> [--drive <url>] [--miro <url>] [--commit <sha>]
@@ -343,8 +345,10 @@ def sources_of(game):
     out = []
     if game["appearances"]:
         out.append("Market report")
-    if game.get("picks"):
+    if any(k.get("kind") != "excel" for k in game.get("picks", [])):
         out.append("Miro board")
+    if any(k.get("kind") == "excel" for k in game.get("picks", [])):
+        out.append("Excel list")
     kinds = {e["kind"] for e in game["existing"]}
     if "gdd" in kinds:
         out.append("Intelligate HQ")
@@ -353,6 +357,15 @@ def sources_of(game):
     if not out and "art" in kinds:
         out.append("Games AI art")
     return out
+
+
+def screen_of(entry):
+    """What a list's pick keeps of its main-screen screenshot: where the copy is, what kind and where it came from."""
+    sc = entry.get("screen") or {}
+    if not sc.get("original"):
+        return None
+    out = {"file": f"documents/excel-list-games/{entry['key']}.webp", "kind": sc.get("kind"), "source": sc.get("source"), "page": sc.get("page")}
+    return {k: v for k, v in out.items() if v}
 
 
 def cmd_board(args):
@@ -389,7 +402,8 @@ def cmd_board(args):
                 ledger["games"].append(game)
         elif norm(e["game"]) not in names_of(game):
             game["aliases"].append(e["game"])
-        pick = {"board": args.board, "market": e.get("market"), "note": e.get("note")}
+        pick = {"board": args.board, "kind": board.get("kind"), "row": e.get("row"), "market": e.get("market"),
+                "note": e.get("note"), "screen": screen_of(e)}
         if norm(e["game"]) != norm(game["name"]):
             pick["as"] = e["game"]
         game.setdefault("picks", []).append({k: v for k, v in pick.items() if v})

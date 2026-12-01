@@ -1,0 +1,1482 @@
+{
+ "id": "2026-12-01-excel-list-games",
+ "kind": "excel",
+ "title": "Excel list of top performers",
+ "url": null,
+ "read": "2026-12-01",
+ "about": "The file game_list_top_performer_.xlsx Roei sent on 1 Dec 2026: one column, Game, 103 names in rows 2 to 169 with empty rows between, in the file's order. It gives no provider, rank or figure; providers are the ledger's, or for the eight new games as found on public pages.",
+ "games": [
+  {
+   "row": 2,
+   "game": "Cash Eruption",
+   "is": "igt-cash-eruption",
+   "key": "igt-cash-eruption",
+   "id": "igt-cash-eruption",
+   "screen": {
+    "original": "igt-cash-eruption.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-25-1658-igt-cash-eruption",
+    "shows": "Base game at rest: the logo between the four prize meters (Grand red, Minor green, Major pink, Mini cyan), 5 reels of 3 rows on teal cells, the orange bet-panel tab on the left, the green spin button on the right, torches at both sides, TOTAL BET 1.20, WIN, BALANCE 1000.00."
+   }
+  },
+  {
+   "row": 5,
+   "game": "Fire And Roses Gold Blitz Fortune Tower",
+   "is": "gamesglobal-fire-and-roses-gold-blitz-fortune-tower",
+   "key": "gamesglobal-fire-and-roses-gold-blitz-fortune-tower",
+   "id": "gamesglobal-fire-and-roses-gold-blitz-fortune-tower",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 6,
+   "game": "Fire Rail Express Hold And Win",
+   "is": "octoplay-fire-rail-express-hold-and-win",
+   "key": "octoplay-fire-rail-express-hold-and-win",
+   "id": "octoplay-fire-rail-express-hold-and-win",
+   "screen": {
+    "original": "octoplay-fire-rail-express-hold-and-win.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-26-1556-octoplay-fire-rail-express-hold-win",
+    "shows": "Base game: 3x3 reels in a gold frame on near-black, the four jackpot plaques (GRAND 500x, MAJOR 100x, MINOR 30x, MINI 15x), the ticket logo, the locomotive on a pile of coins, fire field left and purple postcards right; the shell's menu, autoplay, stake, BUY FEATURE and spin buttons."
+   }
+  },
+  {
+   "row": 9,
+   "game": "Coin Collect Piggy Patrons",
+   "is": "gamesglobal-coin-collect-piggy-patrons",
+   "key": "gamesglobal-coin-collect-piggy-patrons",
+   "id": "gamesglobal-coin-collect-piggy-patrons",
+   "screen": {
+    "original": "gamesglobal-coin-collect-piggy-patrons.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video (auto frame maxres2)",
+    "page": "https://www.youtube.com/watch?v=_CJyCuvGwp0",
+    "image": "https://i.ytimg.com/vi/_CJyCuvGwp0/maxres2.jpg",
+    "shows": "Base game 1280x720: 5x3 reels in a gold frame before a green bank vault, three piggy characters (Mr Bond, Mr Bullion, Mr Penny) above, logo and collect wheel left, cash and coin piles",
+    "verified": true,
+    "note": "Title bar reads 'ALL FOR ONE Studios | Coin Collect: Piggy Patrons' (not the Extra Bank edition). Clean frame, no overlay."
+   }
+  },
+  {
+   "row": 10,
+   "game": "Money Gong Empress",
+   "is": "igt-money-gong-empress",
+   "key": "igt-money-gong-empress",
+   "id": "igt-money-gong-empress",
+   "screen": {
+    "original": "igt-money-gong-empress.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-0950-igt-money-gong-empress",
+    "shows": "Base game at rest: the logo top left over the gold gong in its ring of red firecrackers, a red BONUS BUY button under it, 5 reels of 3 rows on purple columns in a gold scroll frame with 243 WAYS plaques and purple tassels, the Grand, Major, Maxi, Minor and Mini meters and the yellow Money Gong Prize meter between two gold pots (6 and 12 BONUS SPINS), round spin, auto and bet buttons on the right. On the reels: purple royals, gold fans on teal, gold lotuses on purple and a gold koi on blue."
+   }
+  },
+  {
+   "row": 11,
+   "game": "7s Fire Blitz Power Force 5",
+   "is": "whitehat-7s-fire-blitz-power-force-5",
+   "key": "whitehat-7s-fire-blitz-power-force-5",
+   "id": "whitehat-7s-fire-blitz-power-force-5",
+   "screen": {
+    "original": "whitehat-7s-fire-blitz-power-force-5.png",
+    "kind": "web",
+    "source": "White Hat Studios (provider site)",
+    "page": "https://whitehatstudios.com/games/7s-fire-blitz-power-force-5",
+    "image": "https://whsv2dev.s3.eu-west-2.amazonaws.com/public/games/26b46ab9-15c9-4d25-9bc6-12ed1299edd0/1780415132_r4HxrqPjm2_Screenshot-2026-06-02-174358.png",
+    "shows": "Base game: 5x3 fruit reels, Power Force 5 orbs above, jackpot panel, red background (spin landing a bonus trigger)",
+    "verified": true,
+    "note": "Image is the full-size original of the 690x400 screenshot shown on the provider's game page. A second screenshot there is the Power Force bonus intro, not kept."
+   }
+  },
+  {
+   "row": 15,
+   "game": "Frankensteins Fortune",
+   "is": "whitehat-frankensteins-fortune",
+   "key": "whitehat-frankensteins-fortune",
+   "id": "whitehat-frankensteins-fortune",
+   "screen": {
+    "original": "whitehat-frankensteins-fortune.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-1019-whitehat-frankensteins-fortune",
+    "shows": "The base game: the 5x3 reels in a copper pipe frame, four jackpot plates above, the three brain jars at the left, the Express Bet panel at the right, the laboratory behind."
+   }
+  },
+  {
+   "row": 20,
+   "game": "Gold Blitz Express",
+   "is": "gamesglobal-gold-blitz-express",
+   "key": "gamesglobal-gold-blitz-express",
+   "id": "gamesglobal-gold-blitz-express",
+   "screen": {
+    "original": "gamesglobal-gold-blitz-express.jpg",
+    "kind": "web",
+    "source": "Irish Luck review (own capture)",
+    "page": "https://www.irishluck.ie/slots/gold-blitz-express",
+    "image": "https://cdn.irishluck.ie/1774957297/gold-blitz-express-slot-game-review.jpg",
+    "shows": "Base game 1894x819 (wide desktop): 6x4 reels (4096 ways) in a gold train-car frame with locomotive and wagon on top, Mega/Major/Minor/Mini jackpots and Bonus Buy left, Blitz Express Feature and Double Feature Chance right, blue light-streak background",
+    "verified": true,
+    "note": "Footer reads Gold Blitz Express. Small 'Irishluck' watermark at bottom right. A cleaner 880x495 base-game shot also exists at https://assets.aboutslots.com/uploads/assets/gold_blitz_express_fortune_factory_studios_casino_slot_base_game_b1360b288b.jpg (aboutslots.com) but carries a large translucent watermark across the reels."
+   }
+  },
+  {
+   "row": 21,
+   "game": "Triple Action 7s Fire Blitz",
+   "is": "whitehat-triple-action-7s-fire-blitz",
+   "key": "whitehat-triple-action-7s-fire-blitz",
+   "id": "whitehat-triple-action-7s-fire-blitz",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 22,
+   "game": "7s Fire Blitz Hotstepper 2",
+   "is": "whitehat-7s-fire-blitz-hotstepper-2",
+   "key": "whitehat-7s-fire-blitz-hotstepper-2",
+   "id": "whitehat-7s-fire-blitz-hotstepper-2",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 23,
+   "game": "Dark Waters 3 Power Combo The Cursed Voyage",
+   "is": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage",
+   "key": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage",
+   "id": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage",
+   "screen": {
+    "original": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage.jpg",
+    "kind": "web",
+    "source": "Just For The Win (studio site)",
+    "page": "https://www.justforthewin.com/dark-waters-3-power-combo",
+    "image": "https://static.wixstatic.com/media/77a669_c04e133cb9fc4ddc8fcc41146c3bd9b0~mv2.jpg",
+    "shows": "Base game: 6x4 reels (4096 ways), Giant/Golden/Stack Collect chests, jackpot ladder, pirate crew; footer reads DARK WATERS III POWER COMBO THE CURSED VOYAGE",
+    "verified": true,
+    "note": "1280x720."
+   }
+  },
+  {
+   "row": 25,
+   "game": "Quick Hit Link 888",
+   "is": "lnw-quick-hit-link-888",
+   "key": "lnw-quick-hit-link-888",
+   "id": "lnw-quick-hit-link-888",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 27,
+   "game": "Jewel Boom Xxx",
+   "is": "atlanticdigital-jewel-boom-xxx",
+   "key": "atlanticdigital-jewel-boom-xxx",
+   "id": "atlanticdigital-jewel-boom-xxx",
+   "screen": {
+    "original": "atlanticdigital-jewel-boom-xxx.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-1509-atlanticdigital-jewel-boom-xxx",
+    "shows": "Base game at rest: the stacked logo at the top left, the chained chest on the cabinet with coin stacks, the MAX 1,000 plaque and the MEGA 200, MAJOR 100, MINOR 50, MINI 25 row, three chrome drums in the gold cabinet showing bars and a 5x tag, the message bar (ANY DIAMOND IN VIEW IS COLLECTED), the red gem heap at the foot, and the white-on-black controls at the right."
+   }
+  },
+  {
+   "row": 28,
+   "game": "Triple Cash Eruption",
+   "is": "igt-triple-cash-eruption",
+   "key": "igt-triple-cash-eruption",
+   "id": "igt-triple-cash-eruption",
+   "screen": {
+    "original": "igt-triple-cash-eruption.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-26-1019-igt-triple-cash-eruption",
+    "shows": "Base game: 5 reels of 3 rows on teal cells in the temple; the three volcanoes MULTIPLIER, COLLECT, DOUBLE above; GRAND 2000.00, MAJOR 200.00, MINOR 50.00, MINI 20.00 at the left; BONUS BUY, spin, auto spin and bet controls at the right; BALANCE 1000.00, BET 2.00."
+   }
+  },
+  {
+   "row": 29,
+   "game": "Bigger Piggy Bank Superwheel",
+   "is": "inspired-bigger-piggy-bank-superwheel",
+   "key": "inspired-bigger-piggy-bank-superwheel",
+   "id": "inspired-bigger-piggy-bank-superwheel",
+   "screen": {
+    "original": "inspired-bigger-piggy-bank-superwheel.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-0438-inspired-bigger-piggy-bank-superwheel",
+    "shows": "Base game at rest: the 5x3 board in a thin gold frame before the vault door, the pink pig on top between the four prize panels (Grand 1000X, Major 50X, Minor 25X, Mini 10X), the six-wedge wheel behind the board, the Super Wheel arc and red buttons along the top, Fortune Bet, stake, gamble and spin controls at the sides."
+   }
+  },
+  {
+   "row": 30,
+   "game": "Break The Diamond Piggy",
+   "is": "octoplay-break-the-diamond-piggy",
+   "key": "octoplay-break-the-diamond-piggy",
+   "id": "octoplay-break-the-diamond-piggy",
+   "screen": {
+    "original": "octoplay-break-the-diamond-piggy.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-0958-octoplay-break-the-diamond-piggy",
+    "shows": "Base game at rest: 5x3 reels on a cream board in a thin gold frame, five golden piggy banks above the reels, the chained Diamond Piggy and the five jackpot plates at the left, the Piggy Progress clock counting 10, on the white pool deck."
+   }
+  },
+  {
+   "row": 31,
+   "game": "Dancing Drums Tower",
+   "is": "lnw-dancing-drums-tower",
+   "key": "lnw-dancing-drums-tower",
+   "id": "lnw-dancing-drums-tower",
+   "screen": {
+    "original": "lnw-dancing-drums-tower.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-1549-lnw-dancing-drums-tower",
+    "shows": "The base game as it opens: the drum tower with the four Fu Babies at the left, the open treasure bowl at the top centre between the GRAND $20,000, MAJOR $1,600, MINOR $100.00 and MINI $50.00 plaques, the small logo at the top right, 5x3 reels of gold symbols on coloured tiles and royals on dark red columns, the round spin button, BUY PASS, menu and turbo buttons. Balance $1,000.00, bet $2.00."
+   }
+  },
+  {
+   "row": 32,
+   "game": "Hypernova Megaways",
+   "is": "reelplay-hypernova-megaways",
+   "key": "reelplay-hypernova-megaways",
+   "id": "reelplay-hypernova-megaways",
+   "screen": {
+    "original": "reelplay-hypernova-megaways.webp",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/hypernova-megaways-fanduel-casino",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/6d3f073f1984727a3c35832d401684851a007144-984x484.webp",
+    "shows": "base game: 6-reel Megaways grid with top reel, space background, bonus ladder and Hypernova Megaways logo",
+    "verified": true,
+    "note": "984x484, landscape. LCB screenshot was a paytable overlay and was discarded."
+   }
+  },
+  {
+   "row": 33,
+   "game": "Mega Eagle Power Combo",
+   "is": "gamesglobal-mega-eagle-power-combo",
+   "key": "gamesglobal-mega-eagle-power-combo",
+   "id": "gamesglobal-mega-eagle-power-combo",
+   "screen": {
+    "original": "gamesglobal-mega-eagle-power-combo.jpg",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/mega-eagle-power-combo-fanduel-casino",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/aadda73cfdfb4d2e6cebcf637ff74703d61398af-1049x559.webp",
+    "shows": "base game: 5x3 reels, eagle and logo left, jackpot ladder, egg tokens above reels, canyon background, 1049x559",
+    "verified": true,
+    "note": "File is JPEG data despite the .webp URL, saved as .jpg. Captured from a mobile/landscape client (soft video-frame quality). Second near-identical frame: 8a6a1fb7...-1046x556.webp."
+   }
+  },
+  {
+   "row": 34,
+   "game": "333 Boom Banks 2 Power Combo",
+   "is": "gamesglobal-333-boom-banks-2-power-combo",
+   "key": "gamesglobal-333-boom-banks-2-power-combo",
+   "id": "gamesglobal-333-boom-banks-2-power-combo",
+   "screen": {
+    "original": "gamesglobal-333-boom-banks-2-power-combo.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video (auto frame maxres3)",
+    "page": "https://www.youtube.com/watch?v=KDAqURroL7M",
+    "image": "https://i.ytimg.com/vi/KDAqURroL7M/maxres3.jpg",
+    "shows": "Base game 1280x720 (game area about 860x630): 5x3 reels, Grand/Mega/Major/Maxi/Minor/Mini jackpots, logo and bonus wheel with three coloured safes left, vault/gold background",
+    "verified": true,
+    "note": "Game title bar reads '333 Boom Banks 2 POWER COMBO'. Shown inside a UK operator frame, with the streamer's webcam over the lower-right corner (covers part of the background beside reel 5)."
+   }
+  },
+  {
+   "row": 36,
+   "game": "12 Masks Of Fire Drum Frenzy",
+   "is": "gamesglobal-12-masks-of-fire-drum-frenzy",
+   "key": "gamesglobal-12-masks-of-fire-drum-frenzy",
+   "id": "gamesglobal-12-masks-of-fire-drum-frenzy",
+   "screen": {
+    "original": "gamesglobal-12-masks-of-fire-drum-frenzy.jpg",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/12-masks-of-fire-drum-frenzy-fanduel-casino",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/f773402669b9713e6a199a767f85bfac1cc7d6bd-4172x2196.webp",
+    "shows": "base game: 5x3 reels, 20 lines, mask jackpot ladder and drums on yellow/orange tribal background",
+    "verified": true,
+    "note": "Logo on screen reads 12 Masks of Fire Drum Frenzy. Served as JPEG despite .webp URL; 4172x2196."
+   }
+  },
+  {
+   "row": 37,
+   "game": "Capital Gains",
+   "is": "ags-capital-gains",
+   "key": "ags-capital-gains",
+   "id": "ags-capital-gains",
+   "screen": {
+    "original": "ags-capital-gains.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-26-1037-ags-capital-gains",
+    "shows": "Base game at rest: the Money Charge Jackpots title and the four meters (Grand 10,000, Major 500, Minor 50, Mini 10) on the left with blue lightning at their corners, the Capital Gains logo above a black 5x3 reel window with a green edge, the flat green banknote ground, and the dark console below."
+   }
+  },
+  {
+   "row": 40,
+   "game": "Bison Ridge Power Combo",
+   "is": "gamesglobal-bison-ridge-power-combo",
+   "key": "gamesglobal-bison-ridge-power-combo",
+   "id": "gamesglobal-bison-ridge-power-combo",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 41,
+   "game": "Halloween Golden Winner Grand Chance",
+   "is": "inspired-halloween-golden-winner-grand-chance",
+   "key": "inspired-halloween-golden-winner-grand-chance",
+   "id": "inspired-halloween-golden-winner-grand-chance",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 42,
+   "game": "Hot As Hades Power Combo",
+   "is": "gamesglobal-hot-as-hades-power-combo",
+   "key": "gamesglobal-hot-as-hades-power-combo",
+   "id": "gamesglobal-hot-as-hades-power-combo",
+   "screen": {
+    "original": "gamesglobal-hot-as-hades-power-combo.jpg",
+    "kind": "web",
+    "source": "Games Global CDN (official game video)",
+    "page": "https://www.gamesglobal.com/",
+    "image": "https://cdne-clientzone-prod-westeurope-001-asbsg9hncsd5gvfk.a03.azurefd.net/public/games/HotAsHadesPowerCombo/video.mp4",
+    "shows": "Base game frame at 35.5 s of the official 1920x1080 video: 5x3 reels, three Cerberus heads, jackpot panel, lava background, info overlay on left",
+    "verified": true,
+    "note": "Frame taken with ffmpeg from the video. The video URL was not linked from a page: it was reached by following the CDN naming pattern Games Global uses on its own site (public/games/<Name>/video.mp4). Say so if that matters. The 'Power Combo' info box covers the lower jackpots."
+   }
+  },
+  {
+   "row": 46,
+   "game": "Golden Winner Bonus Cherries",
+   "is": "inspired-golden-winner-bonus-cherries",
+   "key": "inspired-golden-winner-bonus-cherries",
+   "id": "inspired-golden-winner-bonus-cherries",
+   "screen": {
+    "original": "inspired-golden-winner-bonus-cherries.jpg",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/new-casino-games-spotlight-golden-winner-bonus-cherries",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/9e96e6cc056a0155ef382fc51e32c5dd43e90998-1015x571.webp",
+    "shows": "base game: 5x3 fruit reels, Pots/Reveal/Spins cherry meters, jackpot ladder, gold bars background",
+    "verified": true,
+    "note": "Footer label reads GOLDEN WINNER BONUS CHERRIES. Served as JPEG, 1015x571."
+   }
+  },
+  {
+   "row": 49,
+   "game": "Money Stacks",
+   "is": "ags-money-stacks",
+   "key": "ags-money-stacks",
+   "id": "ags-money-stacks",
+   "screen": {
+    "original": "ags-money-stacks.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-1548-ags-money-stacks",
+    "shows": "Base game at rest: the logo at the top left, three jackpot meters (150 for three 2X, 3,500 for three 3X, 40 for any three mixed), three silver reel drums in gold with green payline pips at both sides, the green guilloche field with drifting bills and a heap of banknote bundles, the dark bar with bet, win and balance, and the big blue spin button."
+   }
+  },
+  {
+   "row": 53,
+   "game": "Money Gong Emperor",
+   "is": "igt-money-gong-emperor",
+   "key": "igt-money-gong-emperor",
+   "id": "igt-money-gong-emperor",
+   "screen": {
+    "original": "igt-money-gong-emperor.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-26-1846-igt-money-gong-emperor",
+    "shows": "Base game at rest: the logo top left over the gold gong in its ring of firecrackers, 5 reels of 3 rows in a gold scroll frame with 243 WAYS plaques and red tassels, the Grand, Major, Maxi, Minor and Mini meters and the yellow Money Gong Prize meter between two gold pots (6 and 12 BONUS SPINS), round spin, auto and bet buttons on the right."
+   }
+  },
+  {
+   "row": 54,
+   "game": "Piggy Prizes Lock And Spin Ghost Of Gambini",
+   "is": "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini",
+   "key": "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini",
+   "id": "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini",
+   "screen": {
+    "original": "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini.jpg",
+    "kind": "web",
+    "source": "YouTube promotional trailer 'Piggy Prizes' (auto frame maxres1)",
+    "page": "https://www.youtube.com/watch?v=R76cohXNKSA",
+    "image": "https://i.ytimg.com/vi/R76cohXNKSA/maxres1.jpg",
+    "shows": "Base game window (about 930x530 of 1280x720): 5x3 reels with coin, card and Gambini wild symbols, two piggy pots above ('Jackpots directly on reels!'), Grand/Major/Minor/Mini jackpots left, logo right, haunted-mansion staircase background",
+    "verified": true,
+    "note": "In-game frame inset in a trailer composite: the game window is scaled down and framed by flames, with a large Gambini character and the logo added beside it on the right. Logo in-game reads Piggy Prizes Lock & Spin Ghost of Gambini. Crop the window for the game's own frame."
+   }
+  },
+  {
+   "row": 61,
+   "game": "12 Loaded Pots Drum Frenzy",
+   "is": "gamesglobal-12-loaded-pots-drum-frenzy",
+   "key": "gamesglobal-12-loaded-pots-drum-frenzy",
+   "id": "gamesglobal-12-loaded-pots-drum-frenzy",
+   "screen": {
+    "kind": "none",
+    "shows": "The only picture found is of 12 Pots of Gold: Drum Frenzy, a sister game, so it is not used."
+   }
+  },
+  {
+   "row": 62,
+   "game": "3 Apex Treasures",
+   "is": "1x2-3-apex-treasures",
+   "key": "1x2-3-apex-treasures",
+   "id": "1x2-3-apex-treasures",
+   "screen": {
+    "original": "1x2-3-apex-treasures.jpg",
+    "kind": "web",
+    "source": "1X2 Network (provider site, promo video)",
+    "page": "https://www.1x2network.com/games/3-apex-treasures/",
+    "image": "https://www.1x2network.com/wp-content/uploads/2026/02/3-Apex-Treasures-Promo-Video.mp4",
+    "shows": "Base game: 5x3 reels with wilds and cash coins, eagle/wolf/bear meters above, 5 jackpots, forest background; frame at 13.6 s, cropped to the game window",
+    "verified": true,
+    "note": "The promo video's logo reads '3 Apex Treasures POT RUSH'; the provider page is titled '3 Apex Treasures'. Video is 1534x864, crop 1280x733."
+   }
+  },
+  {
+   "row": 63,
+   "game": "3x Ultra Diamond",
+   "is": "ags-3x-ultra-diamond",
+   "key": "ags-3x-ultra-diamond",
+   "id": "ags-3x-ultra-diamond",
+   "screen": {
+    "original": "ags-3x-ultra-diamond.jpg",
+    "kind": "web",
+    "source": "YouTube (player phone recording, frame)",
+    "page": "https://www.youtube.com/watch?v=ckouK3y2zi8",
+    "image": "https://i.ytimg.com/vi/ckouK3y2zi8/maxres2.jpg",
+    "shows": "base game: 3x3 classic reels with 3X diamonds, BARs and 7s, jackpot panel, purple sparkle background",
+    "verified": true,
+    "note": "YouTube auto frame 1280x720 of a phone screen recording (Android status bar and side controls visible). AGS mark top right of the game. A Juwa sweepstakes copy also exists (video 2BN6jZ1n9Tk) but was not used."
+   }
+  },
+  {
+   "row": 64,
+   "game": "4 Dragon Pots",
+   "is": "1x2-4-dragon-pots",
+   "key": "1x2-4-dragon-pots",
+   "id": "1x2-4-dragon-pots",
+   "screen": {
+    "original": "1x2-4-dragon-pots.png",
+    "kind": "web",
+    "source": "1x2 Network (provider site)",
+    "page": "https://www.1x2network.com/games/4-dragon-pots",
+    "image": "https://www.1x2network.com/wp-content/uploads/2026/02/Screenshot-2026-03-31-at-14.28.02.png",
+    "shows": "Hold & Win bonus round (portrait mobile): 5x6 board with dragon coins, locked extra rows, jackpot panel; \"4 DRAGON POTS\" in the status bar",
+    "verified": true,
+    "note": "Bonus screen, not the base game: the only in-game shot found. 788x1835 portrait. Provider page also has a separate base_game_background PNG (background only, no reels)."
+   }
+  },
+  {
+   "row": 65,
+   "game": "4 Gold Carts",
+   "is": "kendoo-4-gold-cards",
+   "key": "kendoo-4-gold-cards",
+   "id": "kendoo-4-gold-cards",
+   "screen": {
+    "original": "kendoo-4-gold-cards.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-27-2126-kendoo-4-gold-carts",
+    "shows": "The base game as it opens: logo and five jackpot panels at the left, the four carts over the EXPAND, POWER, COLLECT and MULTI labels, the 5x3 board with a stack of Wilds."
+   }
+  },
+  {
+   "row": 66,
+   "game": "4 Pots Riches",
+   "is": "playson-4-pots-riches",
+   "key": "playson-4-pots-riches",
+   "id": "playson-4-pots-riches",
+   "screen": {
+    "original": "playson-4-pots-riches.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1844-playson-4-pots-riches",
+    "shows": "The 5x3 board on a sunlit green valley, the three pots and the glass Super Pot above it, the jackpot plates SUPER to MINI and the logo on the left."
+   }
+  },
+  {
+   "row": 67,
+   "game": "7s Fire Blitz Hot Stepper",
+   "is": "whitehat-7s-fire-blitz-hot-stepper",
+   "key": "whitehat-7s-fire-blitz-hot-stepper",
+   "id": "whitehat-7s-fire-blitz-hot-stepper",
+   "screen": {
+    "original": "whitehat-7s-fire-blitz-hot-stepper.png",
+    "kind": "web",
+    "source": "White Hat Studios (provider site)",
+    "page": "https://www.whitehatstudios.com/games/7s-fire-blitz-hotstepper",
+    "image": "https://whsv2dev.s3.eu-west-2.amazonaws.com/public/games/7f663cf0-70fe-4899-ab32-aab4c3681b56/0x400/1732116471_vkTXwo1LTP_Screenshot-2024-11-20-160922.png",
+    "shows": "base game reels only: 3x3 fruit grid (cherries, orange, grapes, flaming 777), cropped, no background or UI, 590x400",
+    "verified": false,
+    "note": "Provider's own screenshot but cropped to the reels: no background, logo or UI, and under 600 px. White Hat lists two pages, '7s Fire Blitz Hotstepper' and \"7's Fire Blitz Hot Stepper\", with the same Game ID WHS_7sFireBlitzHotStepper, so they are taken as one game. Its paytable crop is at .../0x400/1732116445_05AypxYl1A_image_2024_11_20T15_12_48_198Z-1.png. No full main screen found."
+   }
+  },
+  {
+   "row": 68,
+   "game": "7s Fire Blitz Power 5 Jackpot Royale Express",
+   "is": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express",
+   "key": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express",
+   "id": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express",
+   "screen": {
+    "original": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express.png",
+    "kind": "web",
+    "source": "White Hat Studios (provider site)",
+    "page": "https://whitehatstudios.com/games/7s-fire-blitz-power-5-jackpot-royale-express",
+    "image": "https://whsv2dev.s3.eu-west-2.amazonaws.com/public/games/963ea204-f9d2-431e-a7cb-9da6e838fde5/1743159040_r73TQjtAP8_Screenshot-2025-03-28-100522.png",
+    "shows": "Base game reels, tight crop: 5x3 fruit symbols, cash orb, logo '7s FIRE BLITZ POWER 5'",
+    "verified": false,
+    "note": "Screenshot is from the Jackpot Royale Express game's own page, but the crop shows only the reels and the base '7s Fire Blitz Power 5' logo; no Jackpot Royale Express panel or side background is visible, so it may be the base game's art. Other screenshot there is the paytable."
+   }
+  },
+  {
+   "row": 69,
+   "game": "7s Fire Blitz X Cash",
+   "is": "whitehat-7s-fire-blitz-x-cash",
+   "key": "whitehat-7s-fire-blitz-x-cash",
+   "id": "whitehat-7s-fire-blitz-x-cash",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 70,
+   "game": "88 Fortunes",
+   "is": "lnw-88-fortunes",
+   "key": "lnw-88-fortunes",
+   "id": "lnw-88-fortunes",
+   "screen": {
+    "original": "lnw-88-fortunes.jpg",
+    "kind": "web",
+    "source": "LCB.org",
+    "page": "https://lcb.org/games/88-fortunes",
+    "image": "https://a1.lcb.org/system/modules/game/images/attachments/000/405/486/original/88_fortunes1.jpg",
+    "shows": "base game: 5x3 reels with gold symbols, jackpot meters, credits/gold symbol selector, 88 Fortunes logo",
+    "verified": true,
+    "note": "680x511. LCB lists provider as Shuffle Master (an L&W brand). Two characters on the top banner appear pixelated in the source."
+   }
+  },
+  {
+   "row": 72,
+   "game": "Almighty Mustang Express",
+   "is": "whitehat-almighty-mustang-express",
+   "key": "whitehat-almighty-mustang-express",
+   "id": "whitehat-almighty-mustang-express",
+   "screen": {
+    "original": "whitehat-almighty-mustang-express.jpg",
+    "kind": "web",
+    "source": "Blueprint Gaming (provider site)",
+    "page": "https://blueprintgaming.com/games/almighty-mustang-express",
+    "image": "https://bpgwebsite.s3.eu-west-2.amazonaws.com/public/games/7b539c70-dcc5-4634-9adc-6b1378668733/0x550/120825080014_jUtQtddfQKQBzKsnalID.jpg",
+    "shows": "base game: 5x3 reels with cash orbs, Bonus symbols, Minor/Grand/Major bar, train and logo left, Express Bet panel, 978x550",
+    "verified": true,
+    "note": "Provider's own gallery. Listed under Blueprint Gaming; White Hat Studios attribution as in the job list was not checked on this page. Sequel 'Almighty Mustang Express 2' is a different game."
+   }
+  },
+  {
+   "row": 79,
+   "game": "Big Money Frenzy Cash Gains",
+   "is": "whitehat-big-money-frenzy-cash-gains",
+   "key": "whitehat-big-money-frenzy-cash-gains",
+   "id": "whitehat-big-money-frenzy-cash-gains",
+   "screen": {
+    "original": "whitehat-big-money-frenzy-cash-gains.png",
+    "kind": "web",
+    "source": "SportsBoom",
+    "page": "https://www.sportsboom.com/betting/casinos/games/slots/big-money-frenzy-cash-gains/",
+    "image": "https://assets.sportsboom.com/Big_Money_Frenzy_Cash_Gains_b88bc352e8.png",
+    "shows": "Base game: 6x4 reels plus horizontal top reel, cash coins, Mega/Major/Minor/Mini jackpots, green background, logo",
+    "verified": true,
+    "note": "1054x560. White Hat Studios also lists the game on its site (whitehatstudios.com/games/big-money-frenzy-cash-gains)."
+   }
+  },
+  {
+   "row": 80,
+   "game": "Bigger Piggy Bank",
+   "is": "inspired-bigger-piggy-bank",
+   "key": "inspired-bigger-piggy-bank",
+   "id": "inspired-bigger-piggy-bank",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 82,
+   "game": "Black Diamond Deluxe",
+   "is": "everi-black-diamond-deluxe",
+   "key": "everi-black-diamond-deluxe",
+   "id": "everi-black-diamond-deluxe",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 84,
+   "game": "Blazing Bison Gold Blitz Ultimate Double X",
+   "is": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x",
+   "key": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x",
+   "id": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x",
+   "screen": {
+    "original": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video thumbnail",
+    "page": "https://www.youtube.com/watch?v=L_moPabW2FQ",
+    "image": "https://i.ytimg.com/vi/L_moPabW2FQ/maxresdefault.jpg",
+    "shows": "Base game: 6-reel 6400-ways board in gold frame with Cash Multiplier arc on top, bison-head background, jackpot ladder left, Blitz Boost button, full UI",
+    "verified": true,
+    "note": "1280x720 thumbnail; game footer reads 'FORTUNE FACTORY STUDIOS Blazing Bison Gold Blitz Ultimate DOUBLE X'. Opened and checked."
+   }
+  },
+  {
+   "row": 86,
+   "game": "Buffalo Triple Power",
+   "is": "aristocrat-buffalo-triple-power",
+   "key": "aristocrat-buffalo-triple-power",
+   "id": "aristocrat-buffalo-triple-power",
+   "screen": {
+    "kind": "none",
+    "shows": "Only a promo slide was found (a cabinet in a marketing picture), not the base game."
+   }
+  },
+  {
+   "row": 87,
+   "game": "Candy Burst",
+   "is": "high5-candy-burst",
+   "key": "high5-candy-burst",
+   "id": "high5-candy-burst",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 89,
+   "game": "Cash Machine",
+   "is": "everi-cash-machine",
+   "key": "everi-cash-machine",
+   "id": "everi-cash-machine",
+   "screen": {
+    "original": "everi-cash-machine.webp",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/new-casino-games-spotlight-cash-machine",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/629b869a3a117c6ccb87cdc8517eb642e84240a1-1240x588.webp",
+    "shows": "base game: 3 reels in ornate green frames showing 5-0-blank, Cash Machine / Win What You See logo, Everi UI bar",
+    "verified": true,
+    "note": "1240x588. LCB has a \"Cash Machine\" by OpenBet, a different game - not used."
+   }
+  },
+  {
+   "row": 92,
+   "game": "Coin Strike",
+   "is": "playson-coin-strike",
+   "key": "playson-coin-strike",
+   "id": "playson-coin-strike",
+   "screen": {
+    "original": "playson-coin-strike.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike",
+    "shows": "The 3x3 board with five lines, the four jackpot plates and the logo over the night storm."
+   }
+  },
+  {
+   "row": 93,
+   "game": "Coin Strike 2",
+   "is": "playson-coin-strike-2",
+   "key": "playson-coin-strike-2",
+   "id": "playson-coin-strike-2",
+   "screen": {
+    "original": "playson-coin-strike-2.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-2",
+    "shows": "The 3x4 board with eight lines, jackpot plates and the logo on a coin pile above, the BONUS buy button on the left."
+   }
+  },
+  {
+   "row": 94,
+   "game": "Coin Strike XXL",
+   "is": "playson-coin-strike-xxl",
+   "key": "playson-coin-strike-xxl",
+   "id": "playson-coin-strike-xxl",
+   "screen": {
+    "original": "playson-coin-strike-xxl.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl",
+    "shows": "The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightning in the sky."
+   }
+  },
+  {
+   "row": 98,
+   "game": "Double Bubble",
+   "is": "roxor-double-bubble",
+   "key": "roxor-double-bubble",
+   "id": "roxor-double-bubble",
+   "screen": {
+    "original": "roxor-double-bubble.jpg",
+    "kind": "web",
+    "source": "lcb.org",
+    "page": "https://lcb.org/games/double-bubble",
+    "image": "https://a1.lcb.org/system/modules/game/images/attachments/000/172/120/original/DoubleBubble.jpg",
+    "shows": "base game: 5x3 reels, Double Bubble logo, Bubble Line and BONUS bar, 680x511",
+    "verified": true,
+    "note": "Desktop demo frame of the original Gamesys/Roxor Double Bubble; older client UI."
+   }
+  },
+  {
+   "row": 99,
+   "game": "Firework Fusion",
+   "is": "gamesglobal-firework-fusion",
+   "key": "gamesglobal-firework-fusion",
+   "id": "gamesglobal-firework-fusion",
+   "screen": {
+    "original": "gamesglobal-firework-fusion.jpg",
+    "kind": "web",
+    "source": "Slingshot Studios (studio site)",
+    "page": "https://www.slingshotstudios.com/fireworkfusion/",
+    "image": "https://www.slingshotstudios.com/wp-content/uploads/2026/06/Base10_CollectionPot.jpg",
+    "shows": "Base game, portrait/mobile 1080x1920: 5x3 reels, five firework characters with modifiers, jackpots, Collection Pot, multiplier bar",
+    "verified": true,
+    "note": "Only portrait screenshots on the studio page; footer reads FIREWORK FUSION."
+   }
+  },
+  {
+   "row": 100,
+   "game": "Fortune Tiger",
+   "is": "pgsoft-fortune-tiger",
+   "key": "pgsoft-fortune-tiger",
+   "id": "pgsoft-fortune-tiger",
+   "screen": {
+    "original": "pgsoft-fortune-tiger.jpg",
+    "kind": "web",
+    "source": "YouTube (\"Fortune Tiger by PG Soft Slot Features\" video frame)",
+    "page": "https://www.youtube.com/watch?v=PLSZ0Gak99w",
+    "image": "https://i.ytimg.com/vi/PLSZ0Gak99w/maxres1.jpg",
+    "shows": "base game: portrait 3x3 reels with tiger on the temple roof, a Wild win of 15.00; blurred red temple wall fills the 16:9 sides",
+    "verified": true,
+    "note": "YouTube auto frame 1280x720; the game itself is portrait (about 190 px of the 600-wide preview, ~400x720 in the frame). Channel badge top right."
+   }
+  },
+  {
+   "row": 101,
+   "game": "Fourfold The Gold",
+   "is": "gamesglobal-fourfold-the-gold",
+   "key": "gamesglobal-fourfold-the-gold",
+   "id": "gamesglobal-fourfold-the-gold",
+   "screen": {
+    "original": "gamesglobal-fourfold-the-gold.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video thumbnail",
+    "page": "https://www.youtube.com/watch?v=yKV2TXbuvN4",
+    "image": "https://i.ytimg.com/vi/yKV2TXbuvN4/maxresdefault.jpg",
+    "shows": "Base game: 5x3 reels with gold clover coin wilds landing, prize bar (500x/5000x/50x/5x) above, logo, pot of gold and feature badges on purple sky background, 25 lines",
+    "verified": true,
+    "note": "1280x720 thumbnail of a casino-lobby recording; game title bar reads 'Fourfold the Gold by Highlimit Studio'. Casino site chrome visible around the frame. Opened and checked."
+   }
+  },
+  {
+   "row": 102,
+   "game": "Gates of Olympus",
+   "is": "pragmatic-gates-of-olympus",
+   "key": "pragmatic-gates-of-olympus",
+   "id": "pragmatic-gates-of-olympus",
+   "screen": {
+    "original": "pragmatic-gates-of-olympus.webp",
+    "kind": "our frame",
+    "source": "Intelligate HQ competitor GDD run 2026-11-22-1215-pragmatic-gates-of-olympus",
+    "shows": "Base game at rest"
+   }
+  },
+  {
+   "row": 103,
+   "game": "Hotter Than Blazes Respins",
+   "is": "igt-hotter-than-blazes-respins",
+   "key": "igt-hotter-than-blazes-respins",
+   "id": "igt-hotter-than-blazes-respins",
+   "screen": {
+    "original": "igt-hotter-than-blazes-respins.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video thumbnail",
+    "page": "https://www.youtube.com/watch?v=Prz-hMFmrHY",
+    "image": "https://i.ytimg.com/vi/Prz-hMFmrHY/maxresdefault.jpg",
+    "shows": "Base game on a land-based mechanical 3-reel cabinet: physical reels with flame-bordered strips (red/blue 7s, BARs, 'Three Times Hotter 3X' wild), 5 lines, button panel below. Photo of a cabinet, not a digital render.",
+    "verified": true,
+    "note": "Video titled 'Hotter Than Blazes, Respin Mania game!!!! 5 line $5 game'. The game name is not in the frame; identity rests on the video title and the matching flame reel art (another video, AtPe-plfFjQ, shows the 'Hotter Than Blazes' glass with 'Re-Spin' text). This is a physical reel-spinning machine, so there is no rendered background; the whole picture is a cabinet photo."
+   }
+  },
+  {
+   "row": 108,
+   "game": "J Mania Chili Champs",
+   "is": "rubyplay-j-mania-chili-champs",
+   "key": "rubyplay-j-mania-chili-champs",
+   "id": "rubyplay-j-mania-chili-champs",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 109,
+   "game": "Jewel Boom Triple Drop",
+   "is": "atlanticdigital-jewel-boom-triple-drop",
+   "key": "atlanticdigital-jewel-boom-triple-drop",
+   "id": "atlanticdigital-jewel-boom-triple-drop",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 110,
+   "game": "Jin Ji Bao Xi Endless Treasure",
+   "is": "lnw-jin-ji-bao-xi-endless-treasure",
+   "key": "lnw-jin-ji-bao-xi-endless-treasure",
+   "id": "lnw-jin-ji-bao-xi-endless-treasure",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 111,
+   "game": "King Of The Sky",
+   "is": "playson-king-of-the-sky",
+   "key": "playson-king-of-the-sky",
+   "id": "playson-king-of-the-sky",
+   "screen": {
+    "original": "playson-king-of-the-sky.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1852-playson-king-of-the-sky",
+    "shows": "The 5x3 board of dark glass cells holding only coins and eagles, the eagle spread over the logo and the jackpot plates, storm clouds behind."
+   }
+  },
+  {
+   "row": 112,
+   "game": "King Richwin",
+   "is": "playtech-king-richwin",
+   "key": "playtech-king-richwin",
+   "id": "playtech-king-richwin",
+   "screen": {
+    "original": "playtech-king-richwin.webp",
+    "kind": "web",
+    "source": "demoslot.com",
+    "page": "https://demoslot.com/king-richwin/",
+    "image": "https://www.demoslot.com/wp-content/uploads/king-richwin-gameplay.webp",
+    "shows": "base game: 5x4 reels, jackpot bar, Rich Rows/Spins/Multis crowns, castle background, 900x582",
+    "verified": true,
+    "note": "Title bar reads KING RICHWIN, Rarestone logo top right; demo frame with a gem collect win."
+   }
+  },
+  {
+   "row": 116,
+   "game": "Lion Link Wealth Of The Dragon",
+   "is": "lnw-lion-link-wealth-of-the-dragon",
+   "key": "lnw-lion-link-wealth-of-the-dragon",
+   "id": "lnw-lion-link-wealth-of-the-dragon",
+   "screen": {
+    "original": "lnw-lion-link-wealth-of-the-dragon.jpg",
+    "kind": "web",
+    "source": "Light & Wonder iGaming (provider site)",
+    "page": "https://igaming.lnw.com/games/lion-link-wealth-of-the-dragon-2/",
+    "image": "https://igaming.lnw.com/wp-content/uploads/2025/07/2025-07-01-18-18-38-0-00-23-13.jpg",
+    "shows": "Base game 1920x1080: 5x3 reels, golden dragon with orb, Grand/Mega/Major/Minor/Mini jackpots, logo; a bonus-orb strike effect crosses the reels",
+    "verified": true,
+    "note": "Provider page also has free games, hold-and-spin and big-win screenshots."
+   }
+  },
+  {
+   "row": 117,
+   "game": "Locomotoro",
+   "is": "kendoo-locomoto",
+   "key": "kendoo-locomoto",
+   "id": "kendoo-locomoto",
+   "screen": {
+    "original": "kendoo-locomoto.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-28-1826-kendoo-locomotoro",
+    "shows": "The game as it opens: LOCOMO TORO logo and the four jackpot plates (Grand 1,000.00, Major 80.00, Minor 30.00, Mini 10.00 at bet 1.00) at the left, the golden bull-train breaking out of the top over the 5x3 reels, purple mesas behind, gold coin heaps either side."
+   }
+  },
+  {
+   "row": 118,
+   "game": "Lucky Fire Blitz Power 5",
+   "is": "whitehat-lucky-fire-blitz-power-5",
+   "key": "whitehat-lucky-fire-blitz-power-5",
+   "id": "whitehat-lucky-fire-blitz-power-5",
+   "screen": {
+    "original": "whitehat-lucky-fire-blitz-power-5.jpeg",
+    "kind": "web",
+    "source": "iGaming Today",
+    "page": "https://www.igamingtoday.com/lucky-fire-blitz-power-5-slot-review/",
+    "image": "https://www.igamingtoday.com/wp-content/uploads/2025/11/Screenshot-2025-11-11-075258-resized-to-large-1.jpeg",
+    "shows": "base game: 5x3 reels with Asian symbols and a gold coin, Mini/Minor/Major/Grand jackpots, Power Play button, red ornamental background",
+    "verified": true,
+    "note": "1500x712. In-game logo reads Lucky Fire Blitz Power 5. Two other screenshots on the page are the intro splash and the Power Play stake panel."
+   }
+  },
+  {
+   "row": 119,
+   "game": "Lucky Penny 2",
+   "is": "unknown-lucky-penny-2",
+   "key": "unknown-lucky-penny-2",
+   "id": "unknown-lucky-penny-2",
+   "screen": {
+    "original": "unknown-lucky-penny-2.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-28-2047-3oaks-lucky-penny-2",
+    "shows": "The base game: the leprechaun standing at the left above the BONUS button and an empty win list, the logo and the win plaque above the 6x5 board of gems and framed props in the golden forest, spin and autoplay at the right."
+   }
+  },
+  {
+   "row": 120,
+   "game": "Lucky Penny 3 Pots: Super Wheel",
+   "is": "3oaks-lucky-penny-3-pots",
+   "key": "3oaks-lucky-penny-3-pots",
+   "id": "3oaks-lucky-penny-3-pots",
+   "screen": {
+    "original": "3oaks-lucky-penny-3-pots.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-28-1022-3oaks-lucky-penny-3-pots-super-wheel",
+    "shows": "The base game after the start card: logo and the four jackpot panels (GRAND, MAJOR, MINOR, MINI) at the left, the pots standing on the 5x3 board with the wheel behind them, bonus coins (5.00, MINOR, 10.00) and stacked leprechaun Wilds on the cream reels."
+   }
+  },
+  {
+   "row": 125,
+   "game": "Money Link Ultimate 8",
+   "is": "lnw-money-link-ultimate-8",
+   "key": "lnw-money-link-ultimate-8",
+   "id": "lnw-money-link-ultimate-8",
+   "screen": {
+    "original": "lnw-money-link-ultimate-8.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video thumbnail",
+    "page": "https://www.youtube.com/watch?v=oOttZF7dxXQ",
+    "image": "https://i.ytimg.com/vi/oOttZF7dxXQ/maxresdefault.jpg",
+    "shows": "Base game: 6x3 reels in gold frame with coin (cash) symbols, flaming dragon-8 on the left, jackpot bar (Minor/Grand/Major/Mini) with 'Money Link Ultimate 8' logo, sky background, online UI",
+    "verified": true,
+    "note": "1280x720 thumbnail of an online play session; footer reads 'MONEY LINK ULTIMATE 8'. Opened and checked."
+   }
+  },
+  {
+   "row": 126,
+   "game": "More Magic Apple",
+   "is": "3oaks-more-magic-apples",
+   "key": "3oaks-more-magic-apples",
+   "id": "3oaks-more-magic-apples",
+   "screen": {
+    "original": "3oaks-more-magic-apples.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-0808-3oaks-more-magic-apple",
+    "shows": "The base game: the logo before the ripening apple at the top left, the four jackpot panels (GRAND 5,000.00, MAJOR 100.00, MINOR 50.00, MINI 20.00 at bet 1.00) under it, the 5x4 board in a wooden frame on the forest; red and gold bonus apples with values, the princess, the Evil Queen, three WILDs and the castle scatter."
+   }
+  },
+  {
+   "row": 128,
+   "game": "Oink Oink Oink",
+   "is": "playtech-oink-oink-oink",
+   "key": "playtech-oink-oink-oink",
+   "id": "playtech-oink-oink-oink",
+   "screen": {
+    "original": "playtech-oink-oink-oink.jpg",
+    "kind": "web",
+    "source": "demoslot.com",
+    "page": "https://demoslot.com/oink-oink-oink/",
+    "image": "https://www.demoslot.com/wp-content/uploads/oink-oink-oink-slot-3.jpg",
+    "shows": "base game: 5x3 reels, jackpot bar, Grunt/Snort/Squeek pigs, purple vault background, 900x582",
+    "verified": true,
+    "note": "Title bar reads OINK OINK OINK, Rarestone logo. Free games screen (green vault) also on that page: oink-oink-oink-slot-4.jpg."
+   }
+  },
+  {
+   "row": 130,
+   "game": "Pirots 4",
+   "is": "elk-pirots-4",
+   "key": "elk-pirots-4",
+   "id": "elk-pirots-4",
+   "screen": {
+    "original": "elk-pirots-4.webp",
+    "kind": "web",
+    "source": "OLBG",
+    "page": "https://www.olbg.com/slots/games/pirots-4",
+    "image": "https://olbgimages.co.uk/storage/gallery/slots/pirots-4-slot-base-game-screenshot.png",
+    "shows": "Base game: 6x6 CollectR grid in space frame, four parrot collectors, space background, title 'PIROTS 4' in top bar",
+    "verified": true,
+    "note": "800x485; served as WebP despite .png name. Carries an OLBG watermark in the grid centre."
+   }
+  },
+  {
+   "row": 132,
+   "game": "Queens Of Ra Rising Coin Collect",
+   "is": "gamesglobal-queens-of-ra-rising-coin-collect",
+   "key": "gamesglobal-queens-of-ra-rising-coin-collect",
+   "id": "gamesglobal-queens-of-ra-rising-coin-collect",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 133,
+   "game": "Quick Hit Link Fire",
+   "is": "lnw-quick-hit-link-fire",
+   "key": "lnw-quick-hit-link-fire",
+   "id": "lnw-quick-hit-link-fire",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 134,
+   "game": "Quick Hit Link Gems",
+   "is": "lnw-quick-hit-link-gems",
+   "key": "lnw-quick-hit-link-gems",
+   "id": "lnw-quick-hit-link-gems",
+   "screen": {
+    "original": "lnw-quick-hit-link-gems.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video thumbnail",
+    "page": "https://www.youtube.com/watch?v=-6DrnfEEJAo",
+    "image": "https://i.ytimg.com/vi/-6DrnfEEJAo/maxresdefault.jpg",
+    "shows": "Base game on a land-based cabinet: 5x3 reels (bells, cherries, BARs, Quick Hit and 5R symbols) under the topper with the three firework $ features (Extra Spins, Reels Up, Firecracker Quick Hits). A YouTuber's face and a caption cover the lower left.",
+    "verified": true,
+    "note": "Land-based L&W game (videos at Morongo, Barona). Thumbnail of the video 'Quick Hit Link Gems Slot Machine Oops'. The name itself is confirmed by another video's thumbnail (https://i.ytimg.com/vi/_ATEzBEc5HY/maxresdefault.jpg: 'Quick Hit Link GEMS - Select a Denom' screen on the same cabinet). Cabinet photo with a presenter overlay; no cleaner base-game frame found."
+   }
+  },
+  {
+   "row": 135,
+   "game": "Rakin Bacon Triple Oink San Shen Zhu",
+   "is": "ags-rakin-bacon-triple-oink-san-shen-zhu",
+   "key": "ags-rakin-bacon-triple-oink-san-shen-zhu",
+   "id": "ags-rakin-bacon-triple-oink-san-shen-zhu",
+   "screen": {
+    "original": "ags-rakin-bacon-triple-oink-san-shen-zhu.png",
+    "kind": "web",
+    "source": "AGS Interactive (provider site)",
+    "page": "https://interactive.playags.com/game/rakin-bacon-triple-oink-san-shen-zhu/",
+    "image": "https://interactive.playags.com/wp-content/uploads/2026/01/rbto_ssz_device.png",
+    "shows": "Base game (cash coins landed): 5x3 reels, three gold pigs (Extra Spins / Reels Grow / Multipliers), 4 jackpots, logo",
+    "verified": true,
+    "note": "Cropped from a laptop mockup (1000x700) to the screen, 788x442: below the ~600px wish only slightly; no larger version found."
+   }
+  },
+  {
+   "row": 137,
+   "game": "Rising Rockets Emperor",
+   "is": "igt-rising-rockets-emperor",
+   "key": "igt-rising-rockets-emperor",
+   "id": "igt-rising-rockets-emperor",
+   "screen": {
+    "original": "igt-rising-rockets-emperor.jpg",
+    "kind": "web",
+    "source": "FanDuel Research",
+    "page": "https://www.fanduel.com/research/rising-rockets-emperor-fanduel-casino",
+    "image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/c070f4221ee6367fdc89c8bde2b202233fab2b1e-1080x608.webp",
+    "shows": "base game: 5x3 reels, Grand/Major/Minor/Mini jackpot panel, three rocket meters, red fireworks background",
+    "verified": true,
+    "note": "Logo on screen reads Rising Rockets Emperor; game name label top-left. Served as JPEG, 1080x608."
+   }
+  },
+  {
+   "row": 138,
+   "game": "Rwb Gems",
+   "is": "designworks-rwb-gems",
+   "key": "designworks-rwb-gems",
+   "id": "designworks-rwb-gems",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 139,
+   "game": "Shark Pop Coin Collect",
+   "is": "gamesglobal-shark-pop-coin-collect",
+   "key": "gamesglobal-shark-pop-coin-collect",
+   "id": "gamesglobal-shark-pop-coin-collect",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 140,
+   "game": "Shimmering Sands Jackpot Royale Express",
+   "is": "whitehat-shimmering-sands-jackpot-royale-express",
+   "key": "whitehat-shimmering-sands-jackpot-royale-express",
+   "id": "whitehat-shimmering-sands-jackpot-royale-express",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 144,
+   "game": "Sugar Rush 1000",
+   "is": "pragmatic-sugar-rush-1000",
+   "key": "pragmatic-sugar-rush-1000",
+   "id": "pragmatic-sugar-rush-1000",
+   "screen": {
+    "original": "pragmatic-sugar-rush-1000.jpg",
+    "kind": "web",
+    "source": "YouTube (SlotCatalog channel video frame)",
+    "page": "https://www.youtube.com/watch?v=M84O-LSADNo",
+    "image": "https://i.ytimg.com/vi/M84O-LSADNo/maxres1.jpg",
+    "shows": "base game: 7x7 candy grid in the candy-factory frame, Buy Free Spins panels, pink candyland background",
+    "verified": true,
+    "note": "Video frame auto-generated by YouTube, 1280x720; carries a SlotCatalog watermark over the lower left. Logo reads Sugar Rush 1000."
+   }
+  },
+  {
+   "row": 145,
+   "game": "Sugar Teddy",
+   "is": "playson-sugar-teddy",
+   "key": "playson-sugar-teddy",
+   "id": "playson-sugar-teddy",
+   "screen": {
+    "original": "playson-sugar-teddy.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1907-playson-sugar-teddy",
+    "shows": "The 6x5 candy board in its candy-rope frame on violet, the blue gummy bear on a heap of gold at the left, a x20 multiplier coin and a blue bear scatter on the board."
+   }
+  },
+  {
+   "row": 146,
+   "game": "Super Ace",
+   "is": "jili-super-ace",
+   "key": "jili-super-ace",
+   "id": "jili-super-ace",
+   "screen": {
+    "original": "jili-super-ace.jpg",
+    "kind": "web",
+    "source": "LCB.org",
+    "page": "https://lcb.org/games/super-ace",
+    "image": "https://a1.lcb.org/system/modules/game/images/attachments/000/459/390/original/SuperAce1.jpg",
+    "shows": "base game: 5x4 card-symbol grid, x1/x2/x3/x5 multiplier bar, SuperAce logo (portrait game in landscape frame)",
+    "verified": true,
+    "note": "680x511. TaDa Gaming is the brand JILI uses on some markets; same game. Not Super Ace Deluxe/2."
+   }
+  },
+  {
+   "row": 147,
+   "game": "Super Grand Link Express Hold And Win",
+   "is": "octoplay-super-grand-link-express-hold-and-win",
+   "key": "octoplay-super-grand-link-express-hold-and-win",
+   "id": "octoplay-super-grand-link-express-hold-and-win",
+   "screen": {
+    "original": "octoplay-super-grand-link-express-hold-and-win.jpg",
+    "kind": "web",
+    "source": "Octoplay (provider site)",
+    "page": "https://www.octoplay.com/games/super-grand-link-express-hold-and-win",
+    "image": "https://framerusercontent.com/images/NrrUVdtLPm1E9Fltl3iFLbMS1E.jpg",
+    "shows": "base game, mobile portrait: 5x3 fruit reels, Grand/Major/Minor/Mini plaques around gold train, logo, Super Bonus bar, purple background, 1170x1987",
+    "verified": true,
+    "note": "Provider's own screenshot; portrait (mobile) layout, no landscape base frame on the page. Title on the screen matches."
+   }
+  },
+  {
+   "row": 148,
+   "game": "Super Hot Flaming Pots Mr Lee",
+   "is": "lnw-super-hot-flaming-pots-mr-lee",
+   "key": "lnw-super-hot-flaming-pots-mr-lee",
+   "id": "lnw-super-hot-flaming-pots-mr-lee",
+   "screen": {
+    "original": "lnw-super-hot-flaming-pots-mr-lee.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video 'Super Hot Flaming Pots: Mr. Lee Slot Machine at Isle Casino Waterloo' (auto frame maxres1)",
+    "page": "https://www.youtube.com/watch?v=K7AdXNWrp6c",
+    "image": "https://i.ytimg.com/vi/K7AdXNWrp6c/maxres1.jpg",
+    "shows": "Base game, 5x3 reels (243 ways) with dumpling, star anise, onion, royals and Mr Lee wild on a dark-red board, three flaming pot meters along the top edge, Cash/Win/Bet bar",
+    "verified": true,
+    "note": "Phone footage of the land-based Light & Wonder cabinet (curved screen, slight angle), not the online client; online art assumed the same (inference). The upper screen with Mr Lee and the three pots (Yummy, Upsizer, Spicy) appears in the same video's maxresdefault frame (with a channel overlay). Same title as the online listing 'Super Hot Flaming Pots Mr Lee'; not the 'Mr. Lee & Mrs. Wong' editions."
+   }
+  },
+  {
+   "row": 149,
+   "game": "Sweet Bonanza",
+   "is": "pragmatic-sweet-bonanza",
+   "key": "pragmatic-sweet-bonanza",
+   "id": "pragmatic-sweet-bonanza",
+   "screen": {
+    "original": "pragmatic-sweet-bonanza.webp",
+    "kind": "our frame",
+    "source": "Intelligate HQ competitor GDD run 2026-11-20-1143-pragmatic-sweet-bonanza",
+    "shows": "Base game at rest"
+   }
+  },
+  {
+   "row": 151,
+   "game": "Viva Fiesta",
+   "is": "redrake-viva-fiesta",
+   "key": "redrake-viva-fiesta",
+   "id": "redrake-viva-fiesta",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 152,
+   "game": "Voltage Blitz Vortex",
+   "is": "koala-voltage-blitz",
+   "key": "koala-voltage-blitz",
+   "id": "koala-voltage-blitz",
+   "screen": {
+    "original": "koala-voltage-blitz.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1039-koala-voltage-blitz-vortex",
+    "shows": "The base game: four jackpot plates (GRAND €2,000, MAJOR €300, MINOR €100, MINI €50 at bet €2.00) and the logo under the dark power sphere, the 3x3 board of gems and bells with the violet orb glowing below reel 2, BUY FEATURE at the left, the gold spin ring at the right and the shell bar below."
+   }
+  },
+  {
+   "row": 153,
+   "game": "Wanted Dead or a Wild",
+   "is": "hacksaw-wanted-dead-or-a-wild",
+   "key": "hacksaw-wanted-dead-or-a-wild",
+   "id": "hacksaw-wanted-dead-or-a-wild",
+   "screen": {
+    "original": "hacksaw-wanted-dead-or-a-wild.jpg",
+    "kind": "web",
+    "source": "LCB.org",
+    "page": "https://lcb.org/games/wanted-dead-or-a-wild",
+    "image": "https://a1.lcb.org/system/modules/game/images/attachments/000/394/397/original/WantedDeadOrAWild1.jpg",
+    "shows": "base game: 5x5 grid on wooden frame, desert sunset background, Wanted Dead or a Wild logo",
+    "verified": true,
+    "note": "680x511."
+   }
+  },
+  {
+   "row": 154,
+   "game": "Wheel Of Fortune Gold Spin Deluxe Triple Stars",
+   "is": "igt-wheel-of-fortune-gold-spin-deluxe-triple-stars",
+   "key": "igt-wheel-of-fortune-gold-spin-deluxe-triple-stars",
+   "id": "igt-wheel-of-fortune-gold-spin-deluxe-triple-stars",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 155,
+   "game": "Wild Wagon",
+   "is": "bigbart-wild-wagon",
+   "key": "bigbart-wild-wagon",
+   "id": "bigbart-wild-wagon",
+   "screen": {
+    "original": "bigbart-wild-wagon.webp",
+    "kind": "our frame",
+    "source": "Intelligate HQ competitor GDD run 2026-11-24-1056-bigbart-wild-wagon",
+    "shows": "Base game at rest"
+   }
+  },
+  {
+   "row": 156,
+   "game": "Wolf It Up Again",
+   "is": "inspired-wolf-it-up-again",
+   "key": "inspired-wolf-it-up-again",
+   "id": "inspired-wolf-it-up-again",
+   "screen": {
+    "original": "inspired-wolf-it-up-again.jpg",
+    "kind": "web",
+    "source": "YouTube gameplay video (auto frame maxres2)",
+    "page": "https://www.youtube.com/watch?v=97Anq7Lftk4",
+    "image": "https://i.ytimg.com/vi/97Anq7Lftk4/maxres2.jpg",
+    "shows": "Base game 1280x720: 5x3 reels with wolf, apple coin and royal symbols, Grand/Major/Minor/Mini jackpots on top, feature wheel left, cottage landscape background",
+    "verified": true,
+    "note": "Footer label reads WOLF IT UP AGAIN (not Xtra or Soccer). Italian-operator UI (Saldo/Vincita/Posta); semi-transparent mobile buttons at the edges."
+   }
+  },
+  {
+   "row": 157,
+   "game": "Wolf Prime Diamond X Up",
+   "is": "gamesglobal-wolf-prime-diamond-x-up",
+   "key": "gamesglobal-wolf-prime-diamond-x-up",
+   "id": "gamesglobal-wolf-prime-diamond-x-up",
+   "screen": {
+    "original": "gamesglobal-wolf-prime-diamond-x-up.jpg",
+    "kind": "web",
+    "source": "YouTube (\"Wolf Prime Diamond XUP | Game Trailer\" frame)",
+    "page": "https://www.youtube.com/watch?v=-ArFvx7Dl1s",
+    "image": "https://i.ytimg.com/vi/-ArFvx7Dl1s/maxres2.jpg",
+    "shows": "base game: 5x4 reels with Collect wolves and coin symbols, jackpot ladder and X UP multiplier column, snowy mountain forest background",
+    "verified": true,
+    "note": "YouTube auto frame 1280x720 of the official game trailer; in-game logo bottom right reads Wolf Prime Diamond X UP."
+   }
+  },
+  {
+   "row": 158,
+   "game": "Wrappin Gold",
+   "is": "playngo-wrappin-gold",
+   "key": "playngo-wrappin-gold",
+   "id": "playngo-wrappin-gold",
+   "screen": {
+    "original": "playngo-wrappin-gold.jpg",
+    "kind": "web",
+    "source": "LCB.org",
+    "page": "https://lcb.org/games/wrappin-gold",
+    "image": "https://a1.lcb.org/system/modules/game/images/attachments/000/724/076/original/WrappinGold1.jpg",
+    "shows": "base game: 5x3 reels in stone frame, pyramid night background, three sarcophagi feature meters and jackpots, Wrappin Gold logo",
+    "verified": true,
+    "note": "680x511. Not Wrappin' More Gold / Christmas Gold."
+   }
+  },
+  {
+   "row": 159,
+   "game": "Zeus Power",
+   "is": "kendoo-zeus-power",
+   "key": "kendoo-zeus-power",
+   "id": "kendoo-zeus-power",
+   "screen": {
+    "original": "kendoo-zeus-power.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-28-1954-kendoo-zeus-power",
+    "shows": "The game as it opens after the start card: the ZEUS POWER logo under the violet fist, the six jackpot plates (Royal 10,000.00, Grand 1,000.00, Major 80.00, Midi 40.00, Minor 20.00, Mini 10.00 at bet 1.00) at the left, Zeus stacked on reel 2, blue lightning orbs with values and MAJOR on reel 1, the sunset colonnade behind the 5x4 reels."
+   }
+  },
+  {
+   "row": 160,
+   "game": "Zeus vs Hades POP",
+   "is": "pragmatic-zeus-vs-hades-pop",
+   "key": "pragmatic-zeus-vs-hades-pop",
+   "id": "pragmatic-zeus-vs-hades-pop",
+   "screen": {
+    "original": "pragmatic-zeus-vs-hades-pop.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-24-1733-pragmatic-zeus-vs-hades-pop",
+    "shows": "Base game idle: the SNAP / BURST / SPARK jackpot bar, 3 reels of 5 rows, PLACE YOUR BETS!, spin with − / +, i, autoplay, speed, bet menu, menu; CREDIT $100,000.00, BET $2.00."
+   }
+  },
+  {
+   "row": 161,
+   "game": "Voltage Blitz Rapid",
+   "provider": "RubyPlay",
+   "new": true,
+   "note": "Written in the file as \"Voltage Blitz® Rapid - RubyPlay\".",
+   "key": "new-voltage-blitz-rapid-rubyplay",
+   "screen": {
+    "original": "new-voltage-blitz-rapid-rubyplay.jpg",
+    "kind": "web",
+    "source": "Koala Games (provider site)",
+    "page": "https://koalagames.com/games/voltage-blitz-rapid/",
+    "image": "https://koalagames.com/wp-content/uploads/2025/08/Screenshot-2025-08-21-222323.jpg",
+    "shows": "base game: 3x3 grid with electric orb prizes, Grand/Major/Minor/Mini bar, RAPID logo, blue rune-ring night background, 2276x1219",
+    "verified": true,
+    "note": "Provider's own screenshot, balance 1,000.00 at start. Portrait base frame also on that page: Screenshot-2025-08-21-222956.jpg. 'Voltage Blitz Rapid Boost' is a different game."
+   }
+  },
+  {
+   "row": 162,
+   "game": "Voltage Blitz Rapid Boost",
+   "provider": "Koala Games",
+   "new": true,
+   "note": "Written in the file as \"Voltage Blitz® Rapid Boost - Koala Games\".",
+   "key": "new-voltage-blitz-rapid-boost-koala-games",
+   "screen": {
+    "original": "new-voltage-blitz-rapid-boost-koala-games.jpg",
+    "kind": "web",
+    "source": "Koala Games (provider site, official trailer)",
+    "page": "https://koalagames.com/games/voltage-blitz-rapid-boost/",
+    "image": "https://koalagames.com/wp-content/uploads/2026/07/VoltageBlitzRapidBoost_Trailer_1920x1080_En_RM.mp4",
+    "shows": "Frame at 15 s of trailer: 3x5 Hold & Win grid with plasma orbs mid-feature, Grand/Major/Minor/Mini jackpots, logo, rune-portal background",
+    "verified": true,
+    "note": "Trailer frames are all during the feature; the 3x5 grid is the game's main board ('Hold & Win 3x5'). The provider's 1240x720 'preview image' is key art only."
+   }
+  },
+  {
+   "row": 163,
+   "game": "Thunder Coins XXXL: Hold and Win",
+   "provider": "Playson",
+   "new": true,
+   "key": "new-thunder-coins-xxxl-hold-and-win",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 164,
+   "game": "Coin Strike XXL: Hold and Win",
+   "is": "playson-coin-strike-xxl",
+   "note": "Written in the file as \"Coin Strike XXL: Hold and Win\", the title the game's own client shows; the same game as row 94.",
+   "key": "playson-coin-strike-xxl-hold-and-win",
+   "id": "playson-coin-strike-xxl",
+   "screen": {
+    "original": "playson-coin-strike-xxl-hold-and-win.webp",
+    "kind": "our frame",
+    "source": "Games-AI-art run 2026-11-29-1827-playson-coin-strike-xxl",
+    "shows": "The 3x5 board with a reel of Bonus coins; the logo and the four jackpot plates stacked on the left, the BONUS buy button below them, lightning in the sky."
+   }
+  },
+  {
+   "row": 165,
+   "game": "Pink Joker: Hold and Win",
+   "provider": "Playson",
+   "new": true,
+   "key": "new-pink-joker-hold-and-win",
+   "screen": {
+    "original": "new-pink-joker-hold-and-win.webp",
+    "kind": "web",
+    "source": "PokerListings",
+    "page": "https://www.pokerlistings.com/online-slots/free/pink-joker-hold-and-win",
+    "image": "https://www.pokerlistings.com/slots-image/uploads/slot_3077_logo_background.webp",
+    "shows": "Hold and Win bonus round: 3x3 grid of coin/jackpot symbols with x3 multipliers, jackpot meters, Pink Joker logo, pink lightning background",
+    "verified": true,
+    "note": "Bonus screen, not base game (best found). 808x360. Provider confirmed Playson by several sources (not Super Pink Joker)."
+   }
+  },
+  {
+   "row": 166,
+   "game": "3 Luxor Pots: Hold and Win",
+   "provider": "Playson",
+   "new": true,
+   "key": "new-3-luxor-pots-hold-and-win",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 167,
+   "game": "X1500 Sugar Teddy 2",
+   "provider": null,
+   "new": true,
+   "key": "new-x1500-sugar-teddy-2",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 168,
+   "game": "Multidiamond XXL: Spins+",
+   "provider": "Playson",
+   "new": true,
+   "key": "new-multidiamond-xxl-spins",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  },
+  {
+   "row": 169,
+   "game": "Golden Penny x1000: Super Wheel",
+   "provider": "Playson",
+   "new": true,
+   "key": "new-golden-penny-x1000-super-wheel",
+   "screen": {
+    "kind": "none",
+    "shows": "No public screenshot of the base game was found."
+   }
+  }
+ ]
+}
