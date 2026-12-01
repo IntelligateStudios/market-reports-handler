@@ -154,4 +154,6 @@ After: measured, on the page as "Colours three more times" with the four counts 
 - **By Theo (a hint, 13 and 16 games a third):** the top third's backgrounds are darker and less blue and green than the bottom third's (black 31.7% against 14.7%, blue 10.2% against 17.2%, green 7.8% against 13.7%); its reels are more orange (23.5% against 18.1%) and less red (12.1% against 17.9%).
 - Checked: the tool's classifier gives the first table's method (the session script, read back from the transcript); every box drawn back on its screen and seven corrected; the page opened at 1280 wide, no broken picture, no sideways scroll; tests pass (16).
 
-Open: the bonus table rests on 22 games. Not on the Miro board yet (not asked).
+Open: the bonus table rests on 22 games.
+
+Roei, next: "and also in the miro board". On the board, under the first colours frame, four frames: "Colours by part: whole screen, background, reels, bonus" (the four counts side by side, every bar in the family's measured mean colour for that part, with the picture of how the parts were cut), then "Colours of the background only", "Colours of the reels only" and "Colours of the bonus only", each with swatches, bars and the page's number columns, and under each a chart of every game as a bar of its colour shares. The bonus frame carries the same-19-games comparison in place of the Theo thirds. No figure differs from the page's.
