@@ -1,0 +1,15 @@
+{
+ "id": "r2-airship-reelB-r3",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Two images are attached. The first is a screenshot of an existing slot game, a look-and-feel reference only: notice only how plain and dark the panel behind its symbols is. Do not copy anything from it: not its frame, not its symbols, not its layout details. The second image is our own game's background: match its red and violet palette. Draw something new: a flat reel board backing seen straight on, filling the image, made of 3 columns and 3 rows of plain charcoal-black square panels with a faint brushed-metal texture, separated by thin dark-bronze bars, inside a thin dark-bronze border with a small round rivet at each corner of every panel. Completely empty panels. No symbols, no text, no letters, no numbers, no logos, no interface, no scenery.",
+ "references": [
+  "sources/leader/airship.png",
+  "sources/base/airship-B.png"
+ ],
+ "made": "2026-12-01T17:16:39+00:00",
+ "files": [
+  "sources/generated/r2-airship-reelB-r3-1.png",
+  "sources/generated/r2-airship-reelB-r3-2.png"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "r2b-comet-bgA-r2",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game base background art: the inside wall of an old stone observatory in deep saturated orange-red, evenly lit so that the carving at the sides and corners is as clear as in the centre: large weathered stone blocks with visible mortar lines, a band of finely carved star-and-comet reliefs across the wall, one stepped stone pier at the far left and far right, each carved with small panels of constellation glyphs, a tall brass brazier with a flame in front of each pier, wide stone steps along the bottom whose risers are carved with a repeating wave-and-star pattern, and a small round window at the top centre showing a tiny comet. Deep saturated orange-red overall, with no dark vignette. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+ "references": [],
+ "made": "2026-12-01T17:19:00+00:00",
+ "files": [
+  "sources/generated/r2b-comet-bgA-r2-1.png",
+  "sources/generated/r2b-comet-bgA-r2-2.png"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "r2b-airship-bgA",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game base background art: a field in two parts meeting in a soft diagonal blend: the left two thirds a dark red glow, darker at the top and warmer orange at the bottom left, with a few thin diagonal ember streaks and small glints; the right third violet, covered with clearly visible pale-violet engraving-style line drawings like an aged navigation chart: airship blueprints with gondolas and propellers, compass roses and dotted flight routes, with no lettering; one small brass airship near the top right. No postcards, no paper edges, no trains, no locomotives. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+ "references": [],
+ "made": "2026-12-01T17:17:56+00:00",
+ "files": [
+  "sources/generated/r2b-airship-bgA-1.png",
+  "sources/generated/r2b-airship-bgA-2.png"
+ ]
+}

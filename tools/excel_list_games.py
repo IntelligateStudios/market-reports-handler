@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, three original themes on the leaders' look and feel, `themes`, and the colour families measured over the list, `colours`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, three original themes on the leaders' look and feel, `themes`, the colour families measured over the list, `colours`, and the second round of themes, `themes2`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -189,6 +189,28 @@ def main():
         for g in sorted(co["perGame"], key=lambda x: x["row"]):
             top3 = sorted(g["shares"].items(), key=lambda kv: -kv[1])[:3]
             md.append(f"| {g['row']} | {esc_cell(g['game'])} | " + " | ".join(f"{k} {pct(v)}" for k, v in top3) + f" | {g['dominant']} |")
+    if data.get("themes2"):
+        t2 = data["themes2"]
+        md += ["", "## Our themes on the leaders, second round: prompt only against prompt plus the leader's screen", "",
+               f"Roei: \"do it again and better, with same level of complexity of the image (if the base is simple, so should our). Make 2 attempts for generating each image\". Backgrounds and reels only, drawn with {t2['model']}, the newest Nano Banana the project lists. "
+               "**A** is the prompt alone. **B** is the prompt plus the leader's base-game screenshot attached as a reference, the prompt saying what to take from it (level of detail, brightness, saturation, rendering) and what not (everything it depicts); reels B also had our own background B attached. "
+               "**Complexity** is edge density: the share of pixels with a strong brightness step, measured on the same interface-free background patches of the leader's screen and of ours; matched means within 0.10 of the leader. "
+               "Tone is the edge band's brightness and saturation; kept means within 0.05 and 0.10 of the leader's. Distance is the colour-histogram distance to the leader (0.16 is the list's median between two different games). Every picture was also compared with the leader by eye.", "",
+               "What the two ways did (read and measured): attaching the leader's screen pulled the picture towards the leader's rendering and palette (smaller distance in all three rows), and with it the leader's own content. For Fire Rail Express the model copied the leader's locomotive drawings in three attempts out of four (once with its torn postcards and the word POSTCARD), which were rejected; the service itself refused two reel pictures as too close to an attached image. The prompt alone never copied anything, and matched the leader's complexity in two rows of three.", "",
+               "| Leader | Our theme | Background A: prompt only | Background B: prompt + leader's screen | Reels A: prompt only | Reels B: prompt + leader's screen |", "| --- | --- | --- | --- | --- | --- |"]
+        kept = lambda b: "kept" if b else "missed"
+        for r in t2["rows"]:
+            row = [f"![{esc_cell(r['leaderName'])}: main screen]({r['leaderThumb']}) {esc_cell(r['leaderName'])}. Complexity {r['leaderComplexity']:.2f}; reels {r['grid']}.", f"**{esc_cell(r['title'])}**"]
+            for c in r["cells"]:
+                ck = c["checks"]
+                pic = f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})"
+                if c["col"].startswith("bg"):
+                    txt = (f"Complexity {ck['complexity']:.2f} against {ck['leaderComplexity']:.2f}: {ck['complexityVerdict']}. Brightness {ck['edge'][0]:.2f} against {ck['leaderEdge'][0]:.2f}: {kept(ck['brightnessKept'])}. "
+                           f"Saturation {ck['edge'][1]:.2f} against {ck['leaderEdge'][1]:.2f}: {kept(ck['saturationKept'])}. Hue {ck['edge'][2]}: {kept(ck['hueKept'])}. Distance {ck['distance']:.2f}: {'original' if ck['original'] else 'too close'}.")
+                else:
+                    txt = f"Brightness {ck['brightness']:.2f} against its background's {ck['backgroundBrightness']:.2f}: {'darker' if ck['darker'] else 'brighter'}."
+                row.append(f"{pic} {txt}" + (f" Note: {esc_cell(c['note'])}." if c.get("note") else ""))
+            md.append("| " + " | ".join(row) + " |")
     if data.get("themes"):
         tr = data["themes"]["rows"]
         md += ["", "## Our original themes on the leaders' look and feel", "",

@@ -1,0 +1,12 @@
+{
+ "id": "r2-comet-reelA",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game art: a flat reel board backing seen straight on, filling the image: a grid of 5 columns and 3 rows of plain deep-teal square cells, each with a very faint star-dot pattern, thin brass dividers between cells and a thin plain brass border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+ "references": [],
+ "made": "2026-12-01T17:13:39+00:00",
+ "files": [
+  "sources/generated/r2-comet-reelA-1.png",
+  "sources/generated/r2-comet-reelA-2.png"
+ ]
+}

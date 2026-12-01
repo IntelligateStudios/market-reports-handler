@@ -1,0 +1,15 @@
+{
+ "id": "r2b-moon-reelB",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Two images are attached. The first is a screenshot of an existing slot game, given only as a look-and-feel reference: look at the panel behind its symbols (the reel window) and take how plain and flat it is, its level of detail, how its cells or columns are divided, and how dark it is against the background. Do not reproduce its symbols, its frame ornament, its logo, numbers or interface. The second image is our own game's background: match its palette and style. Draw only this: a flat reel board backing seen straight on, filling the image: 5 tall plain violet columns, each a soft vertical gradient slightly lighter in its centre, thin gold dividers between the columns and a thin plain gold border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+ "references": [
+  "sources/leader/moon.png",
+  "sources/base/moon-B.png"
+ ],
+ "made": "2026-12-01T17:19:56+00:00",
+ "files": [
+  "sources/generated/r2b-moon-reelB-1.png",
+  "sources/generated/r2b-moon-reelB-2.png"
+ ]
+}

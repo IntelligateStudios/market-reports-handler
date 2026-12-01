@@ -7793,5 +7793,562 @@
   ],
   "theoGames": 49,
   "thirdSize": 16
+ },
+ "themes2": {
+  "model": "gemini-nano-banana-2.1",
+  "rows": [
+   {
+    "key": "comet",
+    "title": "Comet Observatory",
+    "leader": "igt-cash-eruption",
+    "leaderName": "Cash Eruption",
+    "grid": "5x3",
+    "leaderComplexity": 0.297,
+    "leaderThumb": "excel-list-games/igt-cash-eruption-thumb.webp",
+    "cells": [
+     {
+      "col": "bgA",
+      "label": "Background A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-comet-bgA.webp",
+      "thumb": "excel-list-games/themes2/r2-comet-bgA-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.25,
+        "contrast": 0.339,
+        "saturation": 0.788,
+        "meanColour": "#823018",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.195,
+        "contrast": 0.304,
+        "saturation": 0.743,
+        "meanColour": "#642517",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Slot game base background art: the inside wall of an old stone observatory in deep saturated orange-red, evenly lit so that the carving at the sides and corners is as clear as in the centre: large weathered stone blocks with visible mortar lines, a band of finely carved star-and-comet reliefs across the wall, one stepped stone pier at the far left and far right, each carved with small panels of constellation glyphs, a tall brass brazier with a flame in front of each pier, wide stone steps along the bottom whose risers are carved with a repeating wave-and-star pattern, and a small round window at the top centre showing a tiny comet. Deep saturated orange-red overall, with no dark vignette. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:19:00+00:00",
+      "note": "second draw (the first hid its carving in dark corners)",
+      "checks": {
+       "complexity": 0.179,
+       "leaderComplexity": 0.297,
+       "complexityVerdict": "simpler",
+       "edge": [
+        0.195,
+        0.743,
+        "red"
+       ],
+       "leaderEdge": [
+        0.19,
+        0.815,
+        "orange"
+       ],
+       "brightnessKept": true,
+       "saturationKept": true,
+       "hueKept": true,
+       "distance": 0.381,
+       "original": true,
+       "layoutCorrelation": 0.42
+      }
+     },
+     {
+      "col": "bgB",
+      "label": "Background B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-comet-bgB.webp",
+      "thumb": "excel-list-games/themes2/r2-comet-bgB-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.206,
+        "contrast": 0.405,
+        "saturation": 0.911,
+        "meanColour": "#6f270b",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.125,
+        "contrast": 0.321,
+        "saturation": 0.917,
+        "meanColour": "#461706",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "The attached image is a screenshot of an existing slot game, given only as a look-and-feel reference. Take from it: its level of surface detail and ornament density, its brightness, colour saturation, lighting and rendering style. Do not reproduce anything it shows: not its place, architecture, objects, patterns, drawings, characters, logo, words, symbols, reels, frames or interface. Paint a new background for a different, original game: the inside wall of an old stone observatory in deep saturated orange-red, lit warmly from the centre and darker in the corners: large weathered stone blocks with visible mortar lines, a band of finely carved star-and-comet reliefs across the wall, one stepped stone pier at the far left and far right, each carved with small panels of constellation glyphs, a tall brass brazier with a flame in front of each pier, wide stone steps along the bottom whose risers are carved with a repeating wave-and-star pattern, and a small round window at the top centre showing a tiny comet. Deep, dark orange-red overall, not bright. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [
+       "sources/leader/comet.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:17:53+00:00",
+      "note": "",
+      "checks": {
+       "complexity": 0.221,
+       "leaderComplexity": 0.297,
+       "complexityVerdict": "matched",
+       "edge": [
+        0.125,
+        0.917,
+        "orange"
+       ],
+       "leaderEdge": [
+        0.19,
+        0.815,
+        "orange"
+       ],
+       "brightnessKept": false,
+       "saturationKept": false,
+       "hueKept": true,
+       "distance": 0.267,
+       "original": true,
+       "layoutCorrelation": 0.44
+      }
+     },
+     {
+      "col": "reelA",
+      "label": "Reels A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-comet-reelA.webp",
+      "thumb": "excel-list-games/themes2/r2-comet-reelA-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.138,
+        "contrast": 0.253,
+        "saturation": 0.941,
+        "meanColour": "#092a2e",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.14,
+        "contrast": 0.276,
+        "saturation": 0.936,
+        "meanColour": "#0a2a2e",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Slot game art: a flat reel board backing seen straight on, filling the image: a grid of 5 columns and 3 rows of plain deep-teal square cells, each with a very faint star-dot pattern, thin brass dividers between cells and a thin plain brass border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:13:39+00:00",
+      "note": "",
+      "checks": {
+       "brightness": 0.138,
+       "backgroundBrightness": 0.25,
+       "darker": true
+      }
+     },
+     {
+      "col": "reelB",
+      "label": "Reels B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-comet-reelB.webp",
+      "thumb": "excel-list-games/themes2/r2-comet-reelB-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.162,
+        "contrast": 0.33,
+        "saturation": 0.891,
+        "meanColour": "#113033",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.174,
+        "contrast": 0.365,
+        "saturation": 0.876,
+        "meanColour": "#173232",
+        "meanHue": "cyan"
+       }
+      },
+      "prompt": "Two images are attached. The first is a screenshot of an existing slot game, given only as a look-and-feel reference: look at the panel behind its symbols (the reel window) and take how plain and flat it is, its level of detail, how its cells or columns are divided, and how dark it is against the background. Do not reproduce its symbols, its frame ornament, its logo, numbers or interface. The second image is our own game's background: match its palette and style. Draw only this: a flat reel board backing seen straight on, filling the image: a grid of 5 columns and 3 rows of plain deep-teal square cells, each with a very faint star-dot pattern, thin brass dividers between cells and a thin plain brass border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+      "references": [
+       "sources/leader/comet.png",
+       "sources/base/comet-B.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:19:55+00:00",
+      "note": "redrawn from the final background B",
+      "checks": {
+       "brightness": 0.162,
+       "backgroundBrightness": 0.206,
+       "darker": true
+      }
+     }
+    ]
+   },
+   {
+    "key": "moon",
+    "title": "Jade Moon Festival",
+    "leader": "igt-money-gong-empress",
+    "leaderName": "Money Gong Empress",
+    "grid": "5x3",
+    "leaderComplexity": 0.274,
+    "leaderThumb": "excel-list-games/igt-money-gong-empress-thumb.webp",
+    "cells": [
+     {
+      "col": "bgA",
+      "label": "Background A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-moon-bgA.webp",
+      "thumb": "excel-list-games/themes2/r2-moon-bgA-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.183,
+        "contrast": 0.586,
+        "saturation": 0.876,
+        "meanColour": "#6a1b44",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.111,
+        "contrast": 0.291,
+        "saturation": 0.905,
+        "meanColour": "#490d36",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "Slot game base background art: a flat rich violet-magenta wall covered edge to edge with a crisp, clearly visible, small repeating tone-on-tone pattern of overlapping cloud scallops, each scallop outlined with a thin lighter violet line, brighter magenta-violet in the middle and darker at the edges; one round golden full-moon medallion with an embossed rabbit at the left side, ringed by small pink blossoms. The wall runs to all four edges of the picture: no frame, no border, no gold trim around the picture. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:19:02+00:00",
+      "note": "second draw (the first added a gold frame nobody asked for)",
+      "checks": {
+       "complexity": 0.261,
+       "leaderComplexity": 0.274,
+       "complexityVerdict": "matched",
+       "edge": [
+        0.111,
+        0.905,
+        "magenta"
+       ],
+       "leaderEdge": [
+        0.209,
+        0.844,
+        "magenta"
+       ],
+       "brightnessKept": false,
+       "saturationKept": true,
+       "hueKept": true,
+       "distance": 0.616,
+       "original": true,
+       "layoutCorrelation": 0.29
+      }
+     },
+     {
+      "col": "bgB",
+      "label": "Background B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-moon-bgB.webp",
+      "thumb": "excel-list-games/themes2/r2-moon-bgB-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.239,
+        "contrast": 0.547,
+        "saturation": 0.839,
+        "meanColour": "#84217e",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.159,
+        "contrast": 0.241,
+        "saturation": 0.849,
+        "meanColour": "#5b1462",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "The attached image is a screenshot of an existing slot game, given only as a look-and-feel reference. Take from it: its level of surface detail and ornament density, its brightness, colour saturation, lighting and rendering style. Do not reproduce anything it shows: not its place, architecture, objects, patterns, drawings, characters, logo, words, symbols, reels, frames or interface. Paint a new background for a different, original game: a flat rich violet-magenta wall covered edge to edge with a crisp, clearly visible, small repeating tone-on-tone pattern of overlapping cloud scallops, each scallop outlined with a thin lighter violet line, brighter magenta-violet in the middle and darker at the edges; one round golden full-moon medallion with an embossed rabbit at the left side, ringed by small pink blossoms. The wall runs to all four edges of the picture: no frame, no border, no gold trim around the picture. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [
+       "sources/leader/moon.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:19:02+00:00",
+      "note": "second draw (same)",
+      "checks": {
+       "complexity": 0.141,
+       "leaderComplexity": 0.274,
+       "complexityVerdict": "simpler",
+       "edge": [
+        0.159,
+        0.849,
+        "magenta"
+       ],
+       "leaderEdge": [
+        0.209,
+        0.844,
+        "magenta"
+       ],
+       "brightnessKept": true,
+       "saturationKept": true,
+       "hueKept": true,
+       "distance": 0.275,
+       "original": true,
+       "layoutCorrelation": 0.27
+      }
+     },
+     {
+      "col": "reelA",
+      "label": "Reels A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-moon-reelA.webp",
+      "thumb": "excel-list-games/themes2/r2-moon-reelA-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.159,
+        "contrast": 0.449,
+        "saturation": 0.822,
+        "meanColour": "#4c195c",
+        "meanHue": "purple"
+       },
+       "edgeBand": {
+        "brightness": 0.155,
+        "contrast": 0.485,
+        "saturation": 0.833,
+        "meanColour": "#481a52",
+        "meanHue": "purple"
+       }
+      },
+      "prompt": "Slot game art: a flat reel board backing seen straight on, filling the image: 5 tall plain violet columns, each a soft vertical gradient slightly lighter in its centre, thin gold dividers between the columns and a thin plain gold border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:13:38+00:00",
+      "note": "",
+      "checks": {
+       "brightness": 0.159,
+       "backgroundBrightness": 0.183,
+       "darker": true
+      }
+     },
+     {
+      "col": "reelB",
+      "label": "Reels B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-moon-reelB.webp",
+      "thumb": "excel-list-games/themes2/r2-moon-reelB-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.141,
+        "contrast": 0.446,
+        "saturation": 0.92,
+        "meanColour": "#53105f",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.15,
+        "contrast": 0.585,
+        "saturation": 0.908,
+        "meanColour": "#501555",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "Two images are attached. The first is a screenshot of an existing slot game, given only as a look-and-feel reference: look at the panel behind its symbols (the reel window) and take how plain and flat it is, its level of detail, how its cells or columns are divided, and how dark it is against the background. Do not reproduce its symbols, its frame ornament, its logo, numbers or interface. The second image is our own game's background: match its palette and style. Draw only this: a flat reel board backing seen straight on, filling the image: 5 tall plain violet columns, each a soft vertical gradient slightly lighter in its centre, thin gold dividers between the columns and a thin plain gold border. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+      "references": [
+       "sources/leader/moon.png",
+       "sources/base/moon-B.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:19:56+00:00",
+      "note": "redrawn from the final background B",
+      "checks": {
+       "brightness": 0.141,
+       "backgroundBrightness": 0.239,
+       "darker": true
+      }
+     }
+    ]
+   },
+   {
+    "key": "airship",
+    "title": "Sky Ferry Express",
+    "leader": "octoplay-fire-rail-express-hold-and-win",
+    "leaderName": "Fire Rail Express Hold And Win",
+    "grid": "3x3",
+    "leaderComplexity": 0.108,
+    "leaderThumb": "excel-list-games/octoplay-fire-rail-express-hold-and-win-thumb.webp",
+    "cells": [
+     {
+      "col": "bgA",
+      "label": "Background A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-airship-bgA.webp",
+      "thumb": "excel-list-games/themes2/r2-airship-bgA-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.142,
+        "contrast": 0.347,
+        "saturation": 0.756,
+        "meanColour": "#421b2a",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.148,
+        "contrast": 0.389,
+        "saturation": 0.744,
+        "meanColour": "#421d2a",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Slot game base background art: a field in two parts meeting in a soft diagonal blend: the left two thirds a dark red glow, darker at the top and warmer orange at the bottom left, with a few thin diagonal ember streaks and small glints; the right third violet, covered with clearly visible pale-violet engraving-style line drawings like an aged navigation chart: airship blueprints with gondolas and propellers, compass roses and dotted flight routes, with no lettering; one small brass airship near the top right. No postcards, no paper edges, no trains, no locomotives. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:17:56+00:00",
+      "note": "",
+      "checks": {
+       "complexity": 0.162,
+       "leaderComplexity": 0.108,
+       "complexityVerdict": "matched",
+       "edge": [
+        0.148,
+        0.744,
+        "red"
+       ],
+       "leaderEdge": [
+        0.234,
+        0.732,
+        "red"
+       ],
+       "brightnessKept": false,
+       "saturationKept": true,
+       "hueKept": true,
+       "distance": 0.319,
+       "original": true,
+       "layoutCorrelation": 0.03
+      }
+     },
+     {
+      "col": "bgB",
+      "label": "Background B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-airship-bgB.webp",
+      "thumb": "excel-list-games/themes2/r2-airship-bgB-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.192,
+        "contrast": 0.247,
+        "saturation": 0.82,
+        "meanColour": "#6b2033",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.183,
+        "contrast": 0.253,
+        "saturation": 0.807,
+        "meanColour": "#5b203b",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "The attached image is a screenshot of an existing slot game, given only as a look-and-feel reference. Take from it only: how plain its background is, the idea of a warm dark-red field on the left meeting a violet field on the right, its brightness and colour saturation. Do not reproduce anything it shows: no postcards, no paper, no torn edges, no trains, no locomotives, no machinery drawings, no words, no reels, no frames, no interface. Paint a new background for a different, original game about an airship ferry: the left two thirds a dark red glow with a few thin diagonal ember streaks; the right third a smooth flat violet sky with a very faint tone-on-tone pattern of compass roses and thin dotted flight-route lines, the two fields meeting in a soft diagonal blend; one small brass airship near the top right. Large flat areas, very little detail, the middle plain and calm because a reel board will cover it. 16:9 landscape. No reels, no symbols, no text, no letters, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+      "references": [
+       "sources/leader/airship.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:16:07+00:00",
+      "note": "the plain first-pass redraw; three attempts at the leader's level of detail were rejected because each copied the leader's locomotive drawings (one also its torn postcards and the word POSTCARD)",
+      "checks": {
+       "complexity": 0.004,
+       "leaderComplexity": 0.108,
+       "complexityVerdict": "simpler",
+       "edge": [
+        0.183,
+        0.807,
+        "magenta"
+       ],
+       "leaderEdge": [
+        0.234,
+        0.732,
+        "red"
+       ],
+       "brightnessKept": false,
+       "saturationKept": true,
+       "hueKept": false,
+       "distance": 0.311,
+       "original": true,
+       "layoutCorrelation": 0.35
+      }
+     },
+     {
+      "col": "reelA",
+      "label": "Reels A: prompt only",
+      "file": "documents/excel-list-games/themes2/r2-airship-reelA.webp",
+      "thumb": "excel-list-games/themes2/r2-airship-reelA-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.125,
+        "contrast": 0.299,
+        "saturation": 0.272,
+        "meanColour": "#232018",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.135,
+        "contrast": 0.301,
+        "saturation": 0.289,
+        "meanColour": "#262219",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game art: a flat reel board backing seen straight on, filling the image: a grid of 3 columns and 3 rows of plain near-black square panels, thin brass dividers and a thin plain brass border with small rivets. Flat, plain, opaque, with no scenery and no perspective. No symbols, no text, no letters, no numbers, no logos, no interface.",
+      "references": [],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:13:38+00:00",
+      "note": "",
+      "checks": {
+       "brightness": 0.125,
+       "backgroundBrightness": 0.142,
+       "darker": true
+      }
+     },
+     {
+      "col": "reelB",
+      "label": "Reels B: prompt + leader's screen",
+      "file": "documents/excel-list-games/themes2/r2-airship-reelB.webp",
+      "thumb": "excel-list-games/themes2/r2-airship-reelB-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.137,
+        "contrast": 0.23,
+        "saturation": 0.233,
+        "meanColour": "#282124",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.148,
+        "contrast": 0.269,
+        "saturation": 0.302,
+        "meanColour": "#312227",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Two images are attached. The first is a screenshot of an existing slot game, a look-and-feel reference only: notice only how plain and dark the panel behind its symbols is. Do not copy anything from it: not its frame, not its symbols, not its layout details. The second image is our own game's background: match its red and violet palette. Draw something new: a flat reel board backing seen straight on, filling the image, made of 3 columns and 3 rows of plain charcoal-black square panels with a faint brushed-metal texture, separated by thin dark-bronze bars, inside a thin dark-bronze border with a small round rivet at each corner of every panel. Completely empty panels. No symbols, no text, no letters, no numbers, no logos, no interface, no scenery.",
+      "references": [
+       "sources/leader/airship.png",
+       "sources/base/airship-B.png"
+      ],
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T17:16:39+00:00",
+      "note": "third try: the service refused two results as \"image recitation\" (too close to an attached image), then the brief was reworded",
+      "checks": {
+       "brightness": 0.137,
+       "backgroundBrightness": 0.192,
+       "darker": true
+      }
+     }
+    ]
+   }
+  ]
  }
 }

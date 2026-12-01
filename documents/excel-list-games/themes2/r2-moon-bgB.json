@@ -1,0 +1,14 @@
+{
+ "id": "r2b-moon-bgB-r2",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "The attached image is a screenshot of an existing slot game, given only as a look-and-feel reference. Take from it: its level of surface detail and ornament density, its brightness, colour saturation, lighting and rendering style. Do not reproduce anything it shows: not its place, architecture, objects, patterns, drawings, characters, logo, words, symbols, reels, frames or interface. Paint a new background for a different, original game: a flat rich violet-magenta wall covered edge to edge with a crisp, clearly visible, small repeating tone-on-tone pattern of overlapping cloud scallops, each scallop outlined with a thin lighter violet line, brighter magenta-violet in the middle and darker at the edges; one round golden full-moon medallion with an embossed rabbit at the left side, ringed by small pink blossoms. The wall runs to all four edges of the picture: no frame, no border, no gold trim around the picture. The composition is plain, a few large shapes, with the middle calm because a reel board will cover it, but the surfaces carry fine, crisp, clearly visible detail. 16:9 landscape, rich painted casino-slot rendering. No reels, no symbols, no text, no lettering, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+ "references": [
+  "sources/leader/moon.png"
+ ],
+ "made": "2026-12-01T17:19:02+00:00",
+ "files": [
+  "sources/generated/r2b-moon-bgB-r2-1.png",
+  "sources/generated/r2b-moon-bgB-r2-2.png"
+ ]
+}

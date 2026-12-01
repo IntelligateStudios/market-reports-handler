@@ -1,0 +1,14 @@
+{
+ "id": "r2-airship-bgB-r2",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "The attached image is a screenshot of an existing slot game, given only as a look-and-feel reference. Take from it only: how plain its background is, the idea of a warm dark-red field on the left meeting a violet field on the right, its brightness and colour saturation. Do not reproduce anything it shows: no postcards, no paper, no torn edges, no trains, no locomotives, no machinery drawings, no words, no reels, no frames, no interface. Paint a new background for a different, original game about an airship ferry: the left two thirds a dark red glow with a few thin diagonal ember streaks; the right third a smooth flat violet sky with a very faint tone-on-tone pattern of compass roses and thin dotted flight-route lines, the two fields meeting in a soft diagonal blend; one small brass airship near the top right. Large flat areas, very little detail, the middle plain and calm because a reel board will cover it. 16:9 landscape. No reels, no symbols, no text, no letters, no numbers, no logos, no buttons, no user interface, no people, no characters.",
+ "references": [
+  "sources/leader/airship.png"
+ ],
+ "made": "2026-12-01T17:16:07+00:00",
+ "files": [
+  "sources/generated/r2-airship-bgB-r2-1.png",
+  "sources/generated/r2-airship-bgB-r2-2.png"
+ ]
+}
