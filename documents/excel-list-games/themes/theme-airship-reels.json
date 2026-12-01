@@ -1,0 +1,14 @@
+{
+ "id": "theme-airship-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat front-facing opaque reel backing for a 5x3 slot grid, filling the whole image edge to edge with no scenery: near-black panels with a thin gold rivet trim, darker than the reference background, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/airship.png"
+ ],
+ "made": "2026-12-01T16:56:57+00:00",
+ "files": [
+  "sources/generated/theme-airship-reels-1.png",
+  "sources/generated/theme-airship-reels-2.png"
+ ]
+}

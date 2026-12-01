@@ -5613,5 +5613,576 @@
     }
    }
   ]
+ },
+ "themes": {
+  "rows": [
+   {
+    "key": "comet",
+    "title": "Comet Observatory",
+    "leader": "igt-cash-eruption",
+    "leaderName": "Cash Eruption",
+    "feel": "Scene: a stone hall seen straight on, one hot light source behind the middle, a live flame at each side; opaque teal reel cells; fire orbs as cash prizes; warm orange-red light, very saturated (edge brightness 0.19, saturation 0.81)",
+    "leaderThumb": "excel-list-games/igt-cash-eruption-thumb.webp",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/themes/theme-comet-base.webp",
+      "thumb": "excel-list-games/themes/theme-comet-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.149,
+        "contrast": 0.449,
+        "saturation": 0.552,
+        "meanColour": "#3f2018",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.134,
+        "contrast": 0.456,
+        "saturation": 0.539,
+        "meanColour": "#391d14",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering, highly saturated colour: the inside of an ancient mountain-top observatory seen straight on, carved stone arches and brass star charts at the left and right, a great open dome at the top through which a blazing orange comet falls, two brass braziers burning at the sides, warm orange-red light, very saturated colour, edge areas dark (brightness about 0.19). Keep the middle 60 percent of the width calm and darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:40+00:00",
+      "graded": {
+       "file": "documents/excel-list-games/themes/theme-comet-base-graded.webp",
+       "thumb": "excel-list-games/themes/theme-comet-base-graded-thumb.webp",
+       "gamma": 0.716,
+       "saturation": 2.5,
+       "measured": {
+        "width": 1376,
+        "height": 768,
+        "screen": {
+         "brightness": 0.21,
+         "contrast": 0.443,
+         "saturation": 0.745,
+         "meanColour": "#74261a",
+         "meanHue": "red"
+        },
+        "edgeBand": {
+         "brightness": 0.191,
+         "contrast": 0.458,
+         "saturation": 0.721,
+         "meanColour": "#672316",
+         "meanHue": "red"
+        }
+       }
+      }
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/themes/theme-comet-reels.webp",
+      "thumb": "excel-list-games/themes/theme-comet-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.173,
+        "contrast": 0.398,
+        "saturation": 0.83,
+        "meanColour": "#1a322c",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.196,
+        "contrast": 0.471,
+        "saturation": 0.79,
+        "meanColour": "#26362d",
+        "meanHue": "green"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing for a 5x3 slot grid, filling the whole image edge to edge with no scenery: deep teal enamel cells with a faint star-map pattern and thin gold dividers, darker than the reference background, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:57+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/themes/theme-comet-highs.webp",
+      "thumb": "excel-list-games/themes/theme-comet-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.207,
+        "contrast": 0.675,
+        "saturation": 0.432,
+        "meanColour": "#4a3022",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.111,
+        "contrast": 0.359,
+        "saturation": 0.332,
+        "meanColour": "#241a19",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred with space around it: a blazing comet with a golden tail, a brass astrolabe, a glowing fire crystal, a golden star-map scroll with a ruby seal. Same art style, palette and lighting as the reference, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:14+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/themes/theme-comet-royals.webp",
+      "thumb": "excel-list-games/themes/theme-comet-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.131,
+        "contrast": 0.376,
+        "saturation": 0.416,
+        "meanColour": "#232024",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.098,
+        "contrast": 0.164,
+        "saturation": 0.38,
+        "meanColour": "#1a181c",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised glossy character in a different colour of the reference's palette with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:34+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/themes/theme-comet-specials.webp",
+      "thumb": "excel-list-games/themes/theme-comet-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.18,
+        "contrast": 0.627,
+        "saturation": 0.49,
+        "meanColour": "#43291d",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.109,
+        "contrast": 0.434,
+        "saturation": 0.415,
+        "meanColour": "#271917",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, same style and palette as the reference: a WILD badge with the word WILD in the theme's ornament, a BONUS emblem of the theme with the word BONUS, and a glowing fire meteor coin with no number. Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:50+00:00"
+     }
+    ],
+    "checks": {
+     "leader": "Cash Eruption",
+     "leaderEdge": [
+      0.19,
+      0.815,
+      "orange"
+     ],
+     "ourEdge": [
+      0.134,
+      0.539,
+      "red"
+     ],
+     "brightnessKept": false,
+     "saturationKept": false,
+     "hueKept": true,
+     "reelDarker": false,
+     "reel": 0.173,
+     "base": 0.149,
+     "distanceToLeader": 0.43,
+     "listMedian": 0.164,
+     "original": true,
+     "ourEdgeGraded": [
+      0.191,
+      0.721,
+      "red"
+     ],
+     "brightnessKeptGraded": true,
+     "saturationKeptGraded": true,
+     "distanceToLeaderGraded": 0.342,
+     "originalGraded": true
+    }
+   },
+   {
+    "key": "moon",
+    "title": "Jade Moon Festival",
+    "leader": "igt-money-gong-empress",
+    "leaderName": "Money Gong Empress",
+    "feel": "Pattern field: a violet patterned wall with one gold ornament at the left; opaque violet columns in a gold frame; violet and gold, very saturated (edge brightness 0.21, saturation 0.84)",
+    "leaderThumb": "excel-list-games/igt-money-gong-empress-thumb.webp",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/themes/theme-moon-base.webp",
+      "thumb": "excel-list-games/themes/theme-moon-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.137,
+        "contrast": 0.564,
+        "saturation": 0.781,
+        "meanColour": "#381a3a",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.187,
+        "contrast": 0.701,
+        "saturation": 0.744,
+        "meanColour": "#472838",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering, highly saturated colour: a deep violet silk wall with an embroidered pattern of clouds and rabbits, a large golden full-moon disc ornament at the left edge, a gold rail along the top, soft glow, violet and gold, very saturated colour, edge areas dark (brightness about 0.21). Keep the middle 60 percent of the width calm and darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:37+00:00"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/themes/theme-moon-reels.webp",
+      "thumb": "excel-list-games/themes/theme-moon-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.158,
+        "contrast": 0.586,
+        "saturation": 0.773,
+        "meanColour": "#402032",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.22,
+        "contrast": 0.644,
+        "saturation": 0.733,
+        "meanColour": "#543034",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing for a 5x3 slot grid, filling the whole image edge to edge with no scenery: rich violet lacquer columns with a faint cloud pattern, framed in gold, darker than the reference background, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:58+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/themes/theme-moon-highs.webp",
+      "thumb": "excel-list-games/themes/theme-moon-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.236,
+        "contrast": 0.77,
+        "saturation": 0.613,
+        "meanColour": "#4c392e",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.145,
+        "contrast": 0.609,
+        "saturation": 0.624,
+        "meanColour": "#322125",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred with space around it: a golden moon cake with an embossed rabbit, a jade rabbit figurine, a silver crescent-moon amulet, a golden osmanthus flower branch. Same art style, palette and lighting as the reference, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:16+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/themes/theme-moon-royals.webp",
+      "thumb": "excel-list-games/themes/theme-moon-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.115,
+        "contrast": 0.553,
+        "saturation": 0.61,
+        "meanColour": "#281a22",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.082,
+        "contrast": 0.365,
+        "saturation": 0.553,
+        "meanColour": "#1d1216",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised glossy character in a different colour of the reference's palette with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:29+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/themes/theme-moon-specials.webp",
+      "thumb": "excel-list-games/themes/theme-moon-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.218,
+        "contrast": 0.781,
+        "saturation": 0.675,
+        "meanColour": "#4e3328",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.124,
+        "contrast": 0.697,
+        "saturation": 0.676,
+        "meanColour": "#2c1c1c",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, same style and palette as the reference: a WILD badge with the word WILD in the theme's ornament, a BONUS emblem of the theme with the word BONUS, and a gold coin embossed with a full moon with no number. Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:55+00:00"
+     }
+    ],
+    "checks": {
+     "leader": "Money Gong Empress",
+     "leaderEdge": [
+      0.209,
+      0.844,
+      "magenta"
+     ],
+     "ourEdge": [
+      0.187,
+      0.744,
+      "magenta"
+     ],
+     "brightnessKept": true,
+     "saturationKept": true,
+     "hueKept": true,
+     "reelDarker": false,
+     "reel": 0.158,
+     "base": 0.137,
+     "distanceToLeader": 0.286,
+     "listMedian": 0.164,
+     "original": true
+    }
+   },
+   {
+    "key": "airship",
+    "title": "Sky Ferry Express",
+    "leader": "octoplay-fire-rail-express-hold-and-win",
+    "leaderName": "Fire Rail Express Hold And Win",
+    "feel": "Split field: warm fire on one side, violet on the other, dark around a gold vehicle; opaque near-black reel window; jackpot plaques above; red and violet (edge brightness 0.23, saturation 0.73)",
+    "leaderThumb": "excel-list-games/octoplay-fire-rail-express-hold-and-win-thumb.webp",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base background",
+      "file": "documents/excel-list-games/themes/theme-airship-base.webp",
+      "thumb": "excel-list-games/themes/theme-airship-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.156,
+        "contrast": 0.398,
+        "saturation": 0.665,
+        "meanColour": "#441f29",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.143,
+        "contrast": 0.386,
+        "saturation": 0.666,
+        "meanColour": "#3e1d26",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "Slot game base background art, 16:9 landscape, polished casual-casino style with soft 3D rendering, highly saturated colour: a sky split in two: a fiery red-orange sunset on the left half and a deep violet night with vintage travel stamps on the right half, a brass-and-gold airship ferry at the upper left, sparks and cloud wisps, the middle dark, red and violet, edge areas dark (brightness about 0.23). Keep the middle 60 percent of the width calm and darker where a 5x3 reel window will sit; detail only at the left, right and top edges. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:40+00:00",
+      "graded": {
+       "file": "documents/excel-list-games/themes/theme-airship-base-graded.webp",
+       "thumb": "excel-list-games/themes/theme-airship-base-graded-thumb.webp",
+       "gamma": 0.663,
+       "saturation": 1.791,
+       "measured": {
+        "width": 1376,
+        "height": 768,
+        "screen": {
+         "brightness": 0.253,
+         "contrast": 0.442,
+         "saturation": 0.732,
+         "meanColour": "#773046",
+         "meanHue": "red"
+        },
+        "edgeBand": {
+         "brightness": 0.234,
+         "contrast": 0.445,
+         "saturation": 0.729,
+         "meanColour": "#6c2d44",
+         "meanHue": "red"
+        }
+       }
+      }
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/themes/theme-airship-reels.webp",
+      "thumb": "excel-list-games/themes/theme-airship-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.122,
+        "contrast": 0.275,
+        "saturation": 0.188,
+        "meanColour": "#211f1a",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.113,
+        "contrast": 0.291,
+        "saturation": 0.2,
+        "meanColour": "#201c17",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "A flat front-facing opaque reel backing for a 5x3 slot grid, filling the whole image edge to edge with no scenery: near-black panels with a thin gold rivet trim, darker than the reference background, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:56:57+00:00"
+     },
+     {
+      "col": "highs",
+      "label": "High-pay symbols",
+      "file": "documents/excel-list-games/themes/theme-airship-highs.webp",
+      "thumb": "excel-list-games/themes/theme-airship-highs-thumb.webp",
+      "measured": {
+       "width": 1024,
+       "height": 1024,
+       "screen": {
+        "brightness": 0.166,
+        "contrast": 0.637,
+        "saturation": 0.521,
+        "meanColour": "#3c271c",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.081,
+        "contrast": 0.251,
+        "saturation": 0.454,
+        "meanColour": "#1d1214",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred with space around it: a brass airship, a golden navigator's compass, a leather travel trunk with brass corners, a pilot's goggles on a gold medal. Same art style, palette and lighting as the reference, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:12+00:00"
+     },
+     {
+      "col": "royals",
+      "label": "Royals A K Q J 10",
+      "file": "documents/excel-list-games/themes/theme-airship-royals.webp",
+      "thumb": "excel-list-games/themes/theme-airship-royals-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.097,
+        "contrast": 0.433,
+        "saturation": 0.533,
+        "meanColour": "#20161b",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.067,
+        "contrast": 0.193,
+        "saturation": 0.481,
+        "meanColour": "#141013",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised glossy character in a different colour of the reference's palette with a thin dark outline. Only these five characters, no other text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:29+00:00"
+     },
+     {
+      "col": "specials",
+      "label": "Specials: wild, scatter, coin",
+      "file": "documents/excel-list-games/themes/theme-airship-specials.webp",
+      "thumb": "excel-list-games/themes/theme-airship-specials-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.161,
+        "contrast": 0.602,
+        "saturation": 0.579,
+        "meanColour": "#3d241c",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.09,
+        "contrast": 0.361,
+        "saturation": 0.515,
+        "meanColour": "#211416",
+        "meanHue": "black"
+       }
+      },
+      "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, same style and palette as the reference: a WILD badge with the word WILD in the theme's ornament, a BONUS emblem of the theme with the word BONUS, and a gold coin embossed with a propeller with no number. Only the words WILD and BONUS, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:57:45+00:00"
+     }
+    ],
+    "checks": {
+     "leader": "Fire Rail Express Hold And Win",
+     "leaderEdge": [
+      0.234,
+      0.732,
+      "red"
+     ],
+     "ourEdge": [
+      0.143,
+      0.666,
+      "red"
+     ],
+     "brightnessKept": false,
+     "saturationKept": true,
+     "hueKept": true,
+     "reelDarker": true,
+     "reel": 0.122,
+     "base": 0.156,
+     "distanceToLeader": 0.326,
+     "listMedian": 0.164,
+     "original": true,
+     "ourEdgeGraded": [
+      0.234,
+      0.729,
+      "red"
+     ],
+     "brightnessKeptGraded": true,
+     "saturationKeptGraded": true,
+     "distanceToLeaderGraded": 0.298,
+     "originalGraded": true
+    }
+   }
+  ]
  }
 }

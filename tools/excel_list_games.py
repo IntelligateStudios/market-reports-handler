@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, and three original packages by colour popularity, `packs`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, and three original themes on the leaders' look and feel, `themes`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -175,6 +175,31 @@ def main():
                 pic = f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})" if (ROOT / "documents" / c["thumb"]).exists() else "not drawn"
                 cells.append(f"{pic} {m['brightness']:.2f} / {m['saturation']:.2f}" + (" (redrawn)" if c.get("redrawn") else ""))
             md.append(f"| **{esc_cell(r['title'])}** | " + " | ".join(cells) + " |")
+    if data.get("themes"):
+        tr = data["themes"]["rows"]
+        md += ["", "## Our original themes on the leaders' look and feel", "",
+               "Roei: \"I want our original themes based on the leading games\". The three leaders by Theo Win Index that have our own frames, each answered by an original theme that keeps its look and feel (background type, palette, measured edge brightness and saturation, reel-window treatment, mechanic) and changes the place, the story and every icon. "
+               "The model was given no picture of a leader: the look and feel went into the prompt as words and numbers, and the reel background and symbols were drawn from our own base. "
+               "Checks (measured): look and feel kept when our base's edge brightness is within 0.05 and saturation within 0.10 of the leader's, in the same hue family; original when the colour-histogram distance from our base to the leader is at least the list's median nearest distance (0.16), i.e. no closer to its leader than two different listed games are to each other. "
+               "Two bases came out darker than their leaders and were colour-graded (gamma and saturation) to the leader's figures; the graded base is shown and marked. Subjects and icons were compared by eye with the leader (read).", "",
+               "| Leader | Kept from it | Our theme | Base background | Reel background | High-pay symbols | Royals A K Q J 10 | Specials | Checks |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+        for r in tr:
+            ck = r["checks"]
+            c = r["cells"]
+            base = c[0].get("graded") or c[0]
+            graded = "graded" in c[0]
+            ok = lambda b: "kept" if b else "missed"
+            e = ck.get("ourEdgeGraded") or ck["ourEdge"]
+            bk = ck.get("brightnessKeptGraded", ck["brightnessKept"])
+            sk = ck.get("saturationKeptGraded", ck["saturationKept"])
+            dist = ck.get("distanceToLeaderGraded", ck["distanceToLeader"])
+            checks = (f"Edge brightness {e[0]:.2f} against the leader's {ck['leaderEdge'][0]:.2f}: {ok(bk)}. Saturation {e[1]:.2f} against {ck['leaderEdge'][1]:.2f}: {ok(sk)}. "
+                      f"Hue {e[2]} against {ck['leaderEdge'][2]}: {ok(ck['hueKept'])}. Distance to the leader {dist:.2f} (list median {ck['listMedian']:.2f}): {'original' if dist >= ck['listMedian'] else 'too close'}. "
+                      f"Reel {ck['reel']:.2f} against base {ck['base']:.2f}: {'darker' if ck['reelDarker'] else 'brighter, as Cash Eruption’s own teal cells are lighter than its hall (read)' if r['key'] == 'comet' else 'brighter (to redraw darker)'}."
+                      + (f" Base graded (gamma {c[0]['graded']['gamma']}, saturation x{c[0]['graded']['saturation']}); before grading {ck['ourEdge'][0]:.2f} / {ck['ourEdge'][1]:.2f}." if graded else ""))
+            pic = lambda x, lab: f"![{esc_cell(r['title'])}: {lab}, generated]({x['thumb']})"
+            md.append(f"| ![{esc_cell(r['leaderName'])}: main screen]({r['leaderThumb']}) {esc_cell(r['leaderName'])} | {esc_cell(r['feel'])} | **{esc_cell(r['title'])}** | "
+                      + pic(base, "base" + (" (graded)" if graded else "")) + (" graded" if graded else "") + " | " + " | ".join(pic(x, x["label"]) for x in c[1:]) + f" | {checks} |")
     if data.get("packs"):
         pk = data["packs"]["rows"]
         counts = {"orange": 16, "red": 14, "blue": 13}

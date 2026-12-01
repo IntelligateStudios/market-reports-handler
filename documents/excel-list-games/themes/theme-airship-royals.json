@@ -1,0 +1,14 @@
+{
+ "id": "theme-airship-royals",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Five slot machine low-pay card symbols in one row on a plain very dark background: the letters A, K, Q, J and the number 10, each a chunky stylised glossy character in a different colour of the reference's palette with a thin dark outline. Only these five characters, no other text, no logos.",
+ "references": [
+  "sources/base/airship.png"
+ ],
+ "made": "2026-12-01T16:57:29+00:00",
+ "files": [
+  "sources/generated/theme-airship-royals-1.png",
+  "sources/generated/theme-airship-royals-2.png"
+ ]
+}

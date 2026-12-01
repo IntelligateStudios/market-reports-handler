@@ -1,0 +1,14 @@
+{
+ "id": "theme-airship-highs",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred with space around it: a brass airship, a golden navigator's compass, a leather travel trunk with brass corners, a pilot's goggles on a gold medal. Same art style, palette and lighting as the reference, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/airship.png"
+ ],
+ "made": "2026-12-01T16:57:12+00:00",
+ "files": [
+  "sources/generated/theme-airship-highs-1.png",
+  "sources/generated/theme-airship-highs-2.png"
+ ]
+}

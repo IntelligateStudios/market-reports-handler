@@ -1,0 +1,14 @@
+{
+ "id": "theme-moon-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat front-facing opaque reel backing for a 5x3 slot grid, filling the whole image edge to edge with no scenery: rich violet lacquer columns with a faint cloud pattern, framed in gold, darker than the reference background, darkest in the middle of each column. Same style as the reference. No symbols, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/moon.png"
+ ],
+ "made": "2026-12-01T16:56:58+00:00",
+ "files": [
+  "sources/generated/theme-moon-reels-1.png",
+  "sources/generated/theme-moon-reels-2.png"
+ ]
+}

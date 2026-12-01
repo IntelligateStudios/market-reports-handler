@@ -1,0 +1,14 @@
+{
+ "id": "theme-comet-specials",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Three slot machine special symbol icons in one row on a plain very dark background, same style and palette as the reference: a WILD badge with the word WILD in the theme's ornament, a BONUS emblem of the theme with the word BONUS, and a glowing fire meteor coin with no number. Only the words WILD and BONUS, no logos.",
+ "references": [
+  "sources/base/comet.png"
+ ],
+ "made": "2026-12-01T16:57:50+00:00",
+ "files": [
+  "sources/generated/theme-comet-specials-1.png",
+  "sources/generated/theme-comet-specials-2.png"
+ ]
+}

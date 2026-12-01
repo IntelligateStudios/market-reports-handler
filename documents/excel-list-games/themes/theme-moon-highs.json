@@ -1,0 +1,14 @@
+{
+ "id": "theme-moon-highs",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Four slot machine high-pay symbol icons in a 2 by 2 grid on a plain very dark background, each centred with space around it: a golden moon cake with an embossed rabbit, a jade rabbit figurine, a silver crescent-moon amulet, a golden osmanthus flower branch. Same art style, palette and lighting as the reference, bold readable silhouettes, glossy, lit from the top left. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/moon.png"
+ ],
+ "made": "2026-12-01T16:57:16+00:00",
+ "files": [
+  "sources/generated/theme-moon-highs-1.png",
+  "sources/generated/theme-moon-highs-2.png"
+ ]
+}
