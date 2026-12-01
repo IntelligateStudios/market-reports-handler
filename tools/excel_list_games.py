@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, three original themes on the leaders' look and feel, `themes`, the colour families measured over the list, `colours`, and the second round of themes, `themes2`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, three original themes on the leaders' look and feel, `themes`, the colour families measured over the list, `colours`, the same count on the background, the reels and the bonus, `colourParts` (written by tools/excel_list_colour_parts.py), and the second round of themes, `themes2`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -189,6 +189,75 @@ def main():
         for g in sorted(co["perGame"], key=lambda x: x["row"]):
             top3 = sorted(g["shares"].items(), key=lambda kv: -kv[1])[:3]
             md.append(f"| {g['row']} | {esc_cell(g['game'])} | " + " | ".join(f"{k} {pct(v)}" for k, v in top3) + f" | {g['dominant']} |")
+    if data.get("colourParts") and data.get("colours"):
+        cp, co = data["colourParts"], data["colours"]
+        pct = lambda v: f"{v * 100:.1f}%"
+        bgp, rlp, bnp = cp["background"], cp["reels"], cp["bonus"]
+        whole = {f["family"]: f for f in co["families"]}
+        part = {n: {f["family"]: f for f in cp[n]["families"]} for n in cp}
+        md += ["", "## Colours three more times: the background, the reels, the bonus (measured)", "",
+               "Roei: \"Now let's do the colors analysis 3 more times. One table only the background of the game. One only on the reels. One only on the bonus.\" "
+               "The same count as \"Colours in numbers\" (same hue bands, same black, grey and white), on a part of each screen instead of the whole of it. "
+               "On every main screen the reel window was marked by eye, and so was everything that is neither reels nor background: interface, logo, prize meters, and the collectors and feature panels fixed to the reel frame. "
+               f"**Reels** is the reel window, symbols included. **Background** is what is left: the scene, with the characters and props that stand beside the reels; a band of {int(0.02 * 100)}% of the width round the reel window (its frame) counts as neither. "
+               "**Bonus** is one whole frame of the bonus round, interface included, so it compares with the whole-screen table. "
+               "Below, three of the screens with the parts drawn on them: reels outlined in green, background at full colour, the rest dimmed.", "",
+               "![Three main screens with the reels outlined, the background left clear and the rest dimmed](excel-list-games/colour-parts-how.webp)", "",
+               "### The four counts side by side", "",
+               f"Share of all measured pixels. Whole screen: {co['games']} games. Background: {bgp['games']}. Reels: {rlp['games']}. Bonus: {bnp['games']}. Each row's largest figure is in bold.", "",
+               "| Colour | Whole screen | Background only | Reels only | Bonus only |", "| --- | --- | --- | --- | --- |"]
+        for f in sorted(co["families"], key=lambda x: -x["share"]):
+            k = f["family"]
+            vals = [whole[k]["share"], part["background"][k]["share"], part["reels"][k]["share"], part["bonus"][k]["share"]]
+            md.append(f"| {k} | " + " | ".join(f"**{pct(v)}**" if v == max(vals) else pct(v) for v in vals) + " |")
+
+        def fam_table(t, thirds):
+            head = "| Colour | Share of measured pixels | Dominant in (games) | 10% or more (games) | Mean colour |" + (" Top third by Theo | Bottom third |" if thirds else "")
+            out = [head, "| --- | --- | --- | --- | --- |" + (" --- | --- |" if thirds else "")]
+            for f in sorted(t["families"], key=lambda x: -x["share"]):
+                out.append(f"| {f['family']} | {pct(f['share'])} | {f['dominantIn']} | {f['atLeast10']} | {f['meanColour']} |" + (f" {pct(f['shareTopThird'])} | {pct(f['shareBottomThird'])} |" if thirds else ""))
+            return out
+
+        def game_table(t, last, cell):
+            out = ["| Row | Game | 1st | 2nd | 3rd | Dominant colour | " + last + " |", "| --- | --- | --- | --- | --- | --- | --- |"]
+            for g in sorted(t["perGame"], key=lambda x: x["row"]):
+                top3 = sorted(g["shares"].items(), key=lambda kv: -kv[1])[:3]
+                out.append(f"| {g['row']} | {esc_cell(g['game'])} | " + " | ".join(f"{k} {pct(v)}" for k, v in top3) + f" | {g['dominant']} | {cell(g)} |")
+            return out
+
+        md += ["", "### Background only", "",
+               f"{bgp['games']} games. A family's share is its part of all background pixels of all games, so a game whose background fills more of the screen counts for more. "
+               f"The last two columns compare the {bgp['thirdSize']} games with the highest Theo Win Index with the {bgp['thirdSize']} with the lowest ({bgp['theoGames']} of these games have a Theo figure).", ""]
+        md += fam_table(bgp, True)
+        md += ["", "Left out, because the screenshot shows no background to measure: " + "; ".join(f"{esc_cell(x['game'])} ({x['why']})" for x in sorted(bgp["leftOut"], key=lambda x: x["row"])) + ". The three screenshots that show a bonus round are in the bonus table.", "",
+               "Each game's three largest colour families in its background (measured), and how much of the screen the measured background is:", ""]
+        md += game_table(bgp, "Background, share of screen", lambda g: pct(g["ofScreen"]))
+        md += ["", "### Reels only", "",
+               f"{rlp['games']} games: the reel window with the symbols that happened to be on it in the screenshot. "
+               f"Top and bottom third by Theo: {rlp['thirdSize']} games each ({rlp['theoGames']} with a Theo figure).", ""]
+        md += fam_table(rlp, True)
+        md += ["", "Each game's three largest colour families on its reels (measured):", ""]
+        md += game_table(rlp, "Note", lambda g: g.get("note", ""))
+        own = sum(1 for g in bnp["perGame"] if "list screenshot" not in g.get("source", ""))
+        md += ["", "### Bonus only", "",
+               f"{bnp['games']} games: one frame of the bonus round each. {own} are our own captures (Games AI art runs and the Intelligate HQ competitor captures); {bnp['games'] - own} are list screenshots that show a bonus round instead of the base game. "
+               "The other games of the list have no bonus frame: the public pages gave one base-game picture each, and seven analysed games were captured without a bonus round. "
+               f"Too few games carry a Theo figure ({bnp['theoGames']}) to compare thirds.", ""]
+        md += fam_table(bnp, False)
+        main = {p["key"]: p for p in co["perGame"]}
+        both = [g for g in bnp["perGame"] if g["key"] in main and "list screenshot" not in g.get("source", "")]
+        if both:
+            md += ["", f"The same {len(both)} games, main screen against bonus frame (mean of each game's share, whole screens; measured):", "",
+                   "| Colour | Main screen | Bonus | Change |", "| --- | --- | --- | --- |"]
+            rows = []
+            for k in [f["family"] for f in co["families"]]:
+                a = sum(main[g["key"]]["shares"][k] for g in both) / len(both)
+                b = sum(g["shares"][k] for g in both) / len(both)
+                rows.append((k, a, b))
+            for k, a, b in sorted(rows, key=lambda r: -r[2]):
+                md.append(f"| {k} | {pct(a)} | {pct(b)} | {(b - a) * 100:+.1f} points |")
+        md += ["", "Each bonus frame, its three largest colour families (measured) and where the frame comes from:", ""]
+        md += game_table(bnp, "Frame", lambda g: esc_cell(f"{g.get('shows', '')} ({g.get('source', '')}, {g.get('frame', '')})"))
     if data.get("themes2"):
         t2 = data["themes2"]
         md += ["", "## Our themes on the leaders, second round: prompt only against prompt plus the leader's screen", "",

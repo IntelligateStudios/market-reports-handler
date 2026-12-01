@@ -135,3 +135,23 @@ Roei: "Regarding the table you posted here - post it to miro board with visual c
 Decided without asking: the table is the "Colours in numbers" one. It goes on the same board as a frame of its own under the round-2 frame, each family's row carrying a swatch and a bar filled with that family's measured mean colour, the bar's length its share of all pixels, then the number columns as on the page (largest colour in, 10%+ of screen, mean colour, top and bottom third by Theo). Under it, one picture drawn from the same data: every game as a stacked bar of its colour shares.
 
 After: the frame "Colours in numbers (measured on the 75 list screenshots)" holds eleven rows (orange 18.6%, black 17.6%, red 16.0%, blue 15.6%, green 7.2%, magenta 6.3%, purple 6.0%, yellow 6.0%, cyan 3.8%, grey 2.6%, white 0.3%) and the per-game chart. No figure differs from the page's.
+
+## Colours three more times: background only, reels only, bonus only (1 Dec 2026, later)
+
+Roei: "Now let's do the colors analysis 3 more times. One table only the background of the game. One only on the reels. One only on the bonus."
+
+Decided without asking:
+- **The same count on a part of the screen.** The method of "Colours in numbers" is kept exactly (same hue bands, same black, grey and white, a family's share is its part of all measured pixels), so the four tables compare. It is now a tool, `tools/excel_list_colour_parts.py`; the first table was computed by a script of the session.
+- **Reels** are the reel window of each main screen, symbols included, marked by eye on a gridded contact sheet of the 640 px copies and checked by drawing the boxes back on the screens (`documents/excel-list-games/regions.json`).
+- **Background** is what is left of the main screen after the reel window, a band of 2% of the width round it (the frame), and everything marked as neither: interface, logo, prize meters, collectors and feature panels fixed to the reel frame, letterbox and site chrome. Characters and scenery beside the reels stay in the background. It is the background as the player sees it round the reels, not the background art file (which only the analysed games have). A screen with under 5% background is left out.
+- **Bonus** is one whole frame of the bonus round per game, interface included, so it compares with the whole-screen table. Our own captures come first: 16 Games AI art runs and the three Intelligate HQ competitor captures have a bonus frame (the hold-and-win or bonus board where a game has one, else its free spins). Three list screenshots show a bonus round instead of the base game (4 Dragon Pots, Voltage Blitz Rapid Boost, Pink Joker): they move from the base-game tables to this one. No new web search for bonus pictures of the other games was made: the earlier search for one base-game picture a game took seven agents; it can be done if Roei wants the bonus table wider.
+- Cabinet photos (3) stay in the reels table, marked; they and the two reel crops have no background.
+
+After: measured, on the page as "Colours three more times" with the four counts side by side, one table per part, each game's three largest families, and three screens with the parts drawn on them. Colour codes on the page now carry a chip of the colour (`build_site.py`).
+- **Background, 63 games** (9 left out: 2 reel crops, 3 cabinet photos, 88 Fortunes and Super Ace with nothing but reels and panels, Fortune Tiger and Fourfold The Gold under 5%): blue is the largest family, 22.8% of background pixels and the largest colour of 16 games, against 15.6% on whole screens; then red 15.3%, black 15.3%, orange 14.7%, green 9.2%, purple 8.5%. Yellow is 3.5% and the largest colour of no background.
+- **Reels, 72 games**: orange 19.5% (the largest colour of 24 reel windows, at least a tenth of 60), red 16.2%, black 16.0%, blue 15.2%, magenta 7.7%, yellow 7.5%.
+- **Bonus, 22 games**: orange 25.1%, red 23.4%, blue 13.1%, black 11.1%. On the 19 games with both a main screen and a bonus frame of ours, the bonus has more red (+3.0 points) and orange (+1.7) and less green (-3.2) and cyan (-2.6).
+- **By Theo (a hint, 13 and 16 games a third):** the top third's backgrounds are darker and less blue and green than the bottom third's (black 31.7% against 14.7%, blue 10.2% against 17.2%, green 7.8% against 13.7%); its reels are more orange (23.5% against 18.1%) and less red (12.1% against 17.9%).
+- Checked: the tool's classifier gives the first table's method (the session script, read back from the transcript); every box drawn back on its screen and seven corrected; the page opened at 1280 wide, no broken picture, no sideways scroll; tests pass (16).
+
+Open: the bonus table rests on 22 games. Not on the Miro board yet (not asked).

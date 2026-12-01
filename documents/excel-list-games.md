@@ -507,6 +507,274 @@ Each game's three largest colour families (measured, share of its screen):
 | 162 | Voltage Blitz Rapid Boost | blue 42.0% | cyan 28.5% | purple 17.6% | blue |
 | 165 | Pink Joker: Hold and Win | magenta 60.9% | orange 15.5% | yellow 8.6% | magenta |
 
+## Colours three more times: the background, the reels, the bonus (measured)
+
+Roei: "Now let's do the colors analysis 3 more times. One table only the background of the game. One only on the reels. One only on the bonus." The same count as "Colours in numbers" (same hue bands, same black, grey and white), on a part of each screen instead of the whole of it. On every main screen the reel window was marked by eye, and so was everything that is neither reels nor background: interface, logo, prize meters, and the collectors and feature panels fixed to the reel frame. **Reels** is the reel window, symbols included. **Background** is what is left: the scene, with the characters and props that stand beside the reels; a band of 2% of the width round the reel window (its frame) counts as neither. **Bonus** is one whole frame of the bonus round, interface included, so it compares with the whole-screen table. Below, three of the screens with the parts drawn on them: reels outlined in green, background at full colour, the rest dimmed.
+
+![Three main screens with the reels outlined, the background left clear and the rest dimmed](excel-list-games/colour-parts-how.webp)
+
+### The four counts side by side
+
+Share of all measured pixels. Whole screen: 75 games. Background: 63. Reels: 72. Bonus: 22. Each row's largest figure is in bold.
+
+| Colour | Whole screen | Background only | Reels only | Bonus only |
+| --- | --- | --- | --- | --- |
+| orange | 18.6% | 14.7% | 19.5% | **25.1%** |
+| black | **17.6%** | 15.3% | 16.0% | 11.1% |
+| red | 16.0% | 15.3% | 16.2% | **23.4%** |
+| blue | 15.6% | **22.8%** | 15.2% | 13.1% |
+| green | 7.2% | **9.2%** | 6.9% | 3.8% |
+| magenta | 6.3% | 4.3% | **7.7%** | 6.4% |
+| purple | 6.0% | **8.5%** | 5.0% | 4.8% |
+| yellow | 6.0% | 3.5% | **7.5%** | 6.0% |
+| cyan | 3.8% | **4.8%** | 3.5% | 3.4% |
+| grey | 2.6% | 1.6% | 2.3% | **2.7%** |
+| white | 0.3% | 0.2% | **0.3%** | 0.2% |
+
+### Background only
+
+63 games. A family's share is its part of all background pixels of all games, so a game whose background fills more of the screen counts for more. The last two columns compare the 13 games with the highest Theo Win Index with the 13 with the lowest (41 of these games have a Theo figure).
+
+| Colour | Share of measured pixels | Dominant in (games) | 10% or more (games) | Mean colour | Top third by Theo | Bottom third |
+| --- | --- | --- | --- | --- | --- | --- |
+| blue | 22.8% | 16 | 25 | #2c478e | 10.2% | 17.2% |
+| red | 15.3% | 13 | 26 | #8c3430 | 14.3% | 13.7% |
+| black | 15.3% | 0 | 25 | #100a13 | 31.7% | 14.7% |
+| orange | 14.7% | 12 | 24 | #bd7632 | 11.8% | 12.2% |
+| green | 9.2% | 10 | 15 | #3f8649 | 7.8% | 13.7% |
+| purple | 8.5% | 6 | 14 | #521b79 | 7.9% | 12.3% |
+| cyan | 4.8% | 4 | 9 | #49acb3 | 7.6% | 7.2% |
+| magenta | 4.3% | 2 | 12 | #8c457c | 3.2% | 5.5% |
+| yellow | 3.5% | 0 | 8 | #dacd60 | 3.7% | 1.2% |
+| grey | 1.6% | 0 | 2 | #7e7c7e | 1.4% | 2.0% |
+| white | 0.2% | 0 | 0 | #eaeaea | 0.4% | 0.2% |
+
+Left out, because the screenshot shows no background to measure: 7s Fire Blitz Hot Stepper (a crop of the reels); 7s Fire Blitz Power 5 Jackpot Royale Express (a crop of the reels); 88 Fortunes (the reels, panels and prize meters fill the screen); Fortune Tiger (under 5% of the screen is background); Fourfold The Gold (under 5% of the screen is background); Hotter Than Blazes Respins (a photo of a cabinet); Quick Hit Link Gems (a photo of a cabinet); Super Ace (the reels and the interface fill the portrait screen); Super Hot Flaming Pots Mr Lee (a photo of a cabinet). The three screenshots that show a bonus round are in the bonus table.
+
+Each game's three largest colour families in its background (measured), and how much of the screen the measured background is:
+
+| Row | Game | 1st | 2nd | 3rd | Dominant colour | Background, share of screen |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | red 44.4% | orange 32.9% | black 22.4% | red | 26.0% |
+| 6 | Fire Rail Express Hold And Win | red 34.4% | purple 32.8% | black 11.6% | red | 51.3% |
+| 9 | Coin Collect Piggy Patrons | green 41.9% | black 37.8% | cyan 11.3% | green | 31.0% |
+| 10 | Money Gong Empress | purple 54.5% | magenta 22.1% | black 12.7% | purple | 15.5% |
+| 11 | 7s Fire Blitz Power Force 5 | red 47.8% | black 28.3% | orange 20.2% | red | 11.9% |
+| 15 | Frankensteins Fortune | cyan 65.3% | green 28.2% | black 3.6% | cyan | 12.7% |
+| 20 | Gold Blitz Express | black 72.8% | blue 24.3% | cyan 2.2% | blue | 36.8% |
+| 23 | Dark Waters 3 Power Combo The Cursed Voyage | black 80.0% | green 15.8% | orange 1.9% | green | 20.2% |
+| 27 | Jewel Boom Xxx | black 72.3% | red 23.9% | orange 2.9% | red | 37.3% |
+| 28 | Triple Cash Eruption | black 31.6% | blue 30.3% | purple 11.0% | blue | 14.2% |
+| 29 | Bigger Piggy Bank Superwheel | blue 44.9% | yellow 18.6% | black 17.8% | blue | 19.8% |
+| 30 | Break The Diamond Piggy | orange 43.6% | cyan 17.2% | green 11.3% | orange | 30.2% |
+| 31 | Dancing Drums Tower | orange 50.5% | red 25.1% | yellow 11.9% | orange | 23.0% |
+| 32 | Hypernova Megaways | blue 29.6% | red 20.8% | black 20.5% | blue | 18.7% |
+| 33 | Mega Eagle Power Combo | red 72.4% | orange 14.9% | magenta 8.6% | red | 25.2% |
+| 34 | 333 Boom Banks 2 Power Combo | blue 35.3% | black 18.9% | purple 14.3% | blue | 20.1% |
+| 36 | 12 Masks Of Fire Drum Frenzy | orange 84.4% | yellow 13.1% | red 2.3% | orange | 28.7% |
+| 37 | Capital Gains | green 98.3% | black 1.5% | grey 0.2% | green | 18.5% |
+| 42 | Hot As Hades Power Combo | orange 43.6% | black 27.8% | red 27.0% | orange | 28.3% |
+| 46 | Golden Winner Bonus Cherries | orange 50.0% | red 32.1% | black 14.0% | orange | 11.4% |
+| 49 | Money Stacks | green 79.1% | black 19.7% | yellow 1.2% | green | 24.4% |
+| 53 | Money Gong Emperor | red 83.3% | black 7.7% | orange 7.7% | red | 17.1% |
+| 54 | Piggy Prizes Lock And Spin Ghost Of Gambini | orange 34.8% | red 29.4% | magenta 14.4% | orange | 39.2% |
+| 62 | 3 Apex Treasures | cyan 50.4% | green 43.2% | blue 2.7% | cyan | 39.8% |
+| 63 | 3x Ultra Diamond | purple 51.4% | blue 31.7% | black 15.5% | purple | 11.5% |
+| 65 | 4 Gold Carts | red 48.9% | purple 21.5% | magenta 18.3% | red | 29.3% |
+| 66 | 4 Pots Riches | green 48.2% | blue 26.6% | black 9.6% | green | 20.9% |
+| 72 | Almighty Mustang Express | orange 28.0% | purple 27.4% | magenta 13.0% | orange | 22.3% |
+| 79 | Big Money Frenzy Cash Gains | green 99.4% | yellow 0.4% | orange 0.1% | green | 12.5% |
+| 84 | Blazing Bison Gold Blitz Ultimate Double X | magenta 43.5% | red 34.1% | orange 9.6% | magenta | 29.5% |
+| 89 | Cash Machine | black 59.1% | green 14.0% | grey 13.6% | green | 12.9% |
+| 92 | Coin Strike | black 65.7% | blue 32.6% | orange 0.7% | blue | 28.1% |
+| 93 | Coin Strike 2 | blue 56.1% | black 43.6% | grey 0.2% | blue | 38.1% |
+| 94 | Coin Strike XXL | blue 59.8% | black 30.9% | orange 3.9% | blue | 16.0% |
+| 98 | Double Bubble | green 75.3% | red 15.5% | orange 4.0% | green | 14.4% |
+| 99 | Firework Fusion | blue 78.1% | purple 8.3% | magenta 6.1% | blue | 13.7% |
+| 102 | Gates of Olympus | orange 41.9% | magenta 19.2% | red 15.8% | orange | 14.3% |
+| 111 | King Of The Sky | blue 99.8% | black 0.2% | purple 0.0% | blue | 33.5% |
+| 112 | King Richwin | cyan 33.7% | blue 29.4% | green 20.8% | cyan | 8.1% |
+| 116 | Lion Link Wealth Of The Dragon | red 43.7% | orange 25.4% | purple 12.1% | red | 26.9% |
+| 117 | Locomotoro | purple 53.7% | blue 30.3% | black 8.0% | purple | 28.9% |
+| 118 | Lucky Fire Blitz Power 5 | orange 90.4% | red 8.2% | yellow 0.9% | orange | 24.9% |
+| 119 | Lucky Penny 2 | orange 61.2% | green 10.4% | yellow 9.0% | orange | 23.2% |
+| 120 | Lucky Penny 3 Pots: Super Wheel | orange 57.9% | blue 17.9% | yellow 8.8% | orange | 24.8% |
+| 125 | Money Link Ultimate 8 | black 33.3% | red 20.5% | orange 19.3% | red | 26.4% |
+| 126 | More Magic Apple | green 47.9% | cyan 28.2% | yellow 6.4% | green | 23.4% |
+| 128 | Oink Oink Oink | black 60.2% | purple 27.3% | magenta 12.2% | purple | 9.5% |
+| 130 | Pirots 4 | blue 87.8% | black 5.4% | grey 3.6% | blue | 27.5% |
+| 135 | Rakin Bacon Triple Oink San Shen Zhu | red 82.1% | black 17.6% | grey 0.2% | red | 14.7% |
+| 137 | Rising Rockets Emperor | red 45.6% | orange 34.8% | magenta 10.1% | red | 13.9% |
+| 144 | Sugar Rush 1000 | magenta 31.5% | purple 17.0% | blue 15.5% | magenta | 16.3% |
+| 145 | Sugar Teddy | purple 77.5% | blue 8.4% | cyan 4.6% | purple | 37.6% |
+| 147 | Super Grand Link Express Hold And Win | purple 70.2% | orange 10.8% | yellow 7.0% | purple | 8.5% |
+| 149 | Sweet Bonanza | cyan 27.6% | magenta 24.5% | blue 15.9% | cyan | 23.7% |
+| 152 | Voltage Blitz Vortex | blue 98.8% | purple 1.0% | orange 0.1% | blue | 27.6% |
+| 153 | Wanted Dead or a Wild | black 55.5% | red 24.4% | orange 11.6% | red | 36.7% |
+| 155 | Wild Wagon | red 52.3% | orange 15.5% | blue 15.1% | red | 67.4% |
+| 156 | Wolf It Up Again | green 55.7% | yellow 13.9% | orange 13.2% | green | 14.6% |
+| 157 | Wolf Prime Diamond X Up | blue 76.3% | black 18.4% | cyan 1.8% | blue | 23.4% |
+| 158 | Wrappin Gold | blue 71.8% | black 5.8% | orange 5.5% | blue | 28.1% |
+| 159 | Zeus Power | orange 39.6% | red 33.8% | magenta 20.4% | orange | 9.6% |
+| 160 | Zeus vs Hades POP | blue 75.4% | orange 8.5% | red 6.7% | blue | 21.9% |
+| 161 | Voltage Blitz Rapid | blue 81.7% | cyan 17.9% | yellow 0.1% | blue | 30.0% |
+
+### Reels only
+
+72 games: the reel window with the symbols that happened to be on it in the screenshot. Top and bottom third by Theo: 16 games each (48 with a Theo figure).
+
+| Colour | Share of measured pixels | Dominant in (games) | 10% or more (games) | Mean colour | Top third by Theo | Bottom third |
+| --- | --- | --- | --- | --- | --- | --- |
+| orange | 19.5% | 24 | 60 | #be8340 | 23.5% | 18.1% |
+| red | 16.2% | 17 | 38 | #912e2f | 12.1% | 17.9% |
+| black | 16.0% | 0 | 36 | #140a0f | 20.8% | 19.7% |
+| blue | 15.2% | 19 | 27 | #3c4d8d | 10.1% | 10.2% |
+| magenta | 7.7% | 5 | 15 | #8c3d7c | 4.9% | 8.3% |
+| yellow | 7.5% | 1 | 18 | #d9c958 | 7.9% | 7.5% |
+| green | 6.9% | 5 | 16 | #579b47 | 7.9% | 7.9% |
+| purple | 5.0% | 0 | 14 | #6d3d8e | 4.1% | 6.2% |
+| cyan | 3.5% | 1 | 7 | #54a8b0 | 5.7% | 1.4% |
+| grey | 2.3% | 0 | 3 | #777577 | 2.9% | 2.7% |
+| white | 0.3% | 0 | 1 | #f5f5f5 | 0.2% | 0.2% |
+
+Each game's three largest colour families on its reels (measured):
+
+| Row | Game | 1st | 2nd | 3rd | Dominant colour | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | orange 26.8% | cyan 21.8% | red 16.9% | orange |  |
+| 6 | Fire Rail Express Hold And Win | orange 28.8% | black 26.4% | green 13.8% | orange |  |
+| 9 | Coin Collect Piggy Patrons | black 31.5% | green 20.1% | blue 14.9% | green |  |
+| 10 | Money Gong Empress | magenta 25.7% | purple 24.9% | black 23.4% | magenta |  |
+| 11 | 7s Fire Blitz Power Force 5 | orange 40.8% | red 29.3% | yellow 14.8% | orange |  |
+| 15 | Frankensteins Fortune | black 46.0% | green 20.0% | orange 11.1% | green |  |
+| 20 | Gold Blitz Express | blue 24.6% | orange 16.7% | black 14.2% | blue |  |
+| 23 | Dark Waters 3 Power Combo The Cursed Voyage | black 41.3% | orange 18.1% | red 16.2% | orange |  |
+| 27 | Jewel Boom Xxx | orange 34.3% | grey 31.2% | blue 12.9% | orange |  |
+| 28 | Triple Cash Eruption | cyan 25.5% | red 17.8% | green 11.3% | cyan |  |
+| 29 | Bigger Piggy Bank Superwheel | black 40.1% | magenta 16.2% | green 10.2% | magenta |  |
+| 30 | Break The Diamond Piggy | orange 70.9% | yellow 6.3% | cyan 6.2% | orange |  |
+| 31 | Dancing Drums Tower | red 31.5% | black 26.3% | orange 17.2% | red |  |
+| 32 | Hypernova Megaways | blue 29.4% | black 25.1% | orange 11.3% | blue |  |
+| 33 | Mega Eagle Power Combo | orange 45.6% | red 26.7% | yellow 10.9% | orange |  |
+| 34 | 333 Boom Banks 2 Power Combo | blue 37.9% | purple 13.8% | orange 13.7% | blue |  |
+| 36 | 12 Masks Of Fire Drum Frenzy | red 68.5% | orange 20.1% | magenta 5.4% | red |  |
+| 37 | Capital Gains | black 32.9% | orange 17.8% | green 17.4% | orange |  |
+| 42 | Hot As Hades Power Combo | red 24.2% | black 23.1% | orange 18.0% | red |  |
+| 46 | Golden Winner Bonus Cherries | red 29.0% | orange 22.1% | black 17.9% | red |  |
+| 49 | Money Stacks | grey 26.3% | blue 14.1% | yellow 13.6% | blue |  |
+| 53 | Money Gong Emperor | red 46.9% | black 25.8% | orange 17.3% | red |  |
+| 54 | Piggy Prizes Lock And Spin Ghost Of Gambini | black 26.9% | yellow 20.5% | purple 13.3% | yellow |  |
+| 62 | 3 Apex Treasures | red 43.2% | orange 20.8% | blue 15.7% | red |  |
+| 63 | 3x Ultra Diamond | grey 23.2% | orange 18.1% | purple 17.0% | orange |  |
+| 65 | 4 Gold Carts | red 34.2% | orange 29.1% | magenta 14.4% | red |  |
+| 66 | 4 Pots Riches | orange 40.7% | yellow 25.3% | green 9.2% | orange |  |
+| 67 | 7s Fire Blitz Hot Stepper | black 40.8% | red 17.6% | orange 16.0% | red |  |
+| 68 | 7s Fire Blitz Power 5 Jackpot Royale Express | black 34.5% | orange 28.0% | red 18.7% | orange |  |
+| 70 | 88 Fortunes | red 33.6% | orange 32.6% | yellow 15.8% | red |  |
+| 72 | Almighty Mustang Express | orange 34.7% | blue 13.5% | red 12.5% | orange |  |
+| 79 | Big Money Frenzy Cash Gains | magenta 27.0% | orange 20.1% | purple 14.8% | magenta |  |
+| 84 | Blazing Bison Gold Blitz Ultimate Double X | red 28.8% | magenta 26.2% | black 19.3% | red |  |
+| 89 | Cash Machine | green 60.6% | black 16.6% | blue 9.2% | green |  |
+| 92 | Coin Strike | blue 38.9% | orange 19.3% | yellow 9.7% | blue |  |
+| 93 | Coin Strike 2 | blue 39.7% | orange 16.6% | yellow 11.5% | blue |  |
+| 94 | Coin Strike XXL | blue 40.4% | orange 25.1% | yellow 14.3% | blue |  |
+| 98 | Double Bubble | red 30.4% | magenta 15.3% | white 10.7% | red |  |
+| 99 | Firework Fusion | blue 51.8% | purple 15.9% | orange 14.4% | blue |  |
+| 100 | Fortune Tiger | orange 70.0% | yellow 10.7% | red 10.4% | orange |  |
+| 101 | Fourfold The Gold | orange 31.2% | yellow 25.7% | black 13.2% | orange |  |
+| 102 | Gates of Olympus | magenta 49.8% | orange 17.9% | red 9.8% | magenta |  |
+| 103 | Hotter Than Blazes Respins | red 33.6% | magenta 33.2% | purple 12.2% | red | a photo of a cabinet |
+| 111 | King Of The Sky | blue 66.6% | orange 11.2% | yellow 9.3% | blue |  |
+| 112 | King Richwin | black 26.3% | orange 23.5% | purple 13.6% | orange |  |
+| 116 | Lion Link Wealth Of The Dragon | red 41.9% | orange 36.7% | magenta 10.9% | red |  |
+| 117 | Locomotoro | orange 33.0% | red 23.5% | black 14.8% | orange |  |
+| 118 | Lucky Fire Blitz Power 5 | black 54.4% | orange 15.8% | green 12.5% | orange |  |
+| 119 | Lucky Penny 2 | blue 43.6% | orange 21.6% | red 10.0% | blue |  |
+| 120 | Lucky Penny 3 Pots: Super Wheel | orange 38.9% | yellow 21.1% | red 12.9% | orange |  |
+| 125 | Money Link Ultimate 8 | orange 39.7% | red 38.4% | yellow 8.0% | orange |  |
+| 126 | More Magic Apple | blue 28.0% | orange 18.2% | red 15.5% | blue |  |
+| 128 | Oink Oink Oink | black 47.4% | green 13.5% | orange 10.7% | green |  |
+| 130 | Pirots 4 | blue 55.6% | orange 10.3% | red 5.3% | blue |  |
+| 134 | Quick Hit Link Gems | red 30.1% | black 29.9% | orange 13.6% | red | a photo of a cabinet |
+| 135 | Rakin Bacon Triple Oink San Shen Zhu | orange 39.2% | yellow 18.7% | black 17.1% | orange |  |
+| 137 | Rising Rockets Emperor | red 68.0% | orange 14.0% | black 11.7% | red |  |
+| 144 | Sugar Rush 1000 | blue 32.0% | magenta 23.4% | purple 11.7% | blue |  |
+| 145 | Sugar Teddy | red 22.0% | black 18.7% | magenta 18.1% | red |  |
+| 146 | Super Ace | blue 53.2% | cyan 18.0% | red 7.7% | blue |  |
+| 147 | Super Grand Link Express Hold And Win | black 40.8% | orange 13.8% | blue 13.3% | orange |  |
+| 148 | Super Hot Flaming Pots Mr Lee | red 36.1% | magenta 33.2% | orange 7.4% | red | a photo of a cabinet |
+| 149 | Sweet Bonanza | magenta 19.5% | red 18.1% | orange 17.3% | magenta |  |
+| 152 | Voltage Blitz Vortex | blue 57.6% | black 21.6% | purple 6.3% | blue |  |
+| 153 | Wanted Dead or a Wild | black 50.3% | orange 16.7% | green 15.3% | orange |  |
+| 155 | Wild Wagon | orange 82.4% | red 8.2% | blue 3.5% | orange |  |
+| 156 | Wolf It Up Again | green 44.7% | red 22.4% | orange 12.0% | green |  |
+| 157 | Wolf Prime Diamond X Up | blue 66.3% | cyan 7.1% | purple 5.2% | blue |  |
+| 158 | Wrappin Gold | orange 48.0% | red 13.8% | green 11.5% | orange |  |
+| 159 | Zeus Power | blue 24.2% | cyan 16.0% | orange 15.9% | blue |  |
+| 160 | Zeus vs Hades POP | blue 48.4% | red 16.3% | orange 11.8% | blue |  |
+| 161 | Voltage Blitz Rapid | blue 36.1% | black 34.8% | purple 13.5% | blue |  |
+
+### Bonus only
+
+22 games: one frame of the bonus round each. 19 are our own captures (Games AI art runs and the Intelligate HQ competitor captures); 3 are list screenshots that show a bonus round instead of the base game. The other games of the list have no bonus frame: the public pages gave one base-game picture each, and seven analysed games were captured without a bonus round. Too few games carry a Theo figure (10) to compare thirds.
+
+| Colour | Share of measured pixels | Dominant in (games) | 10% or more (games) | Mean colour |
+| --- | --- | --- | --- | --- |
+| orange | 25.1% | 6 | 19 | #b27432 |
+| red | 23.4% | 6 | 11 | #8d2d2a |
+| blue | 13.1% | 5 | 9 | #324ca8 |
+| black | 11.1% | 0 | 8 | #150a0c |
+| magenta | 6.4% | 1 | 3 | #8d3576 |
+| yellow | 6.0% | 1 | 2 | #d8c656 |
+| purple | 4.8% | 1 | 5 | #6e389f |
+| green | 3.8% | 2 | 2 | #3b8b3c |
+| cyan | 3.4% | 0 | 2 | #55b2bd |
+| grey | 2.7% | 0 | 3 | #6e6b6a |
+| white | 0.2% | 0 | 0 | #f3f3f3 |
+
+The same 19 games, main screen against bonus frame (mean of each game's share, whole screens; measured):
+
+| Colour | Main screen | Bonus | Change |
+| --- | --- | --- | --- |
+| orange | 21.1% | 22.8% | +1.7 points |
+| red | 15.3% | 18.3% | +3.0 points |
+| blue | 15.5% | 15.9% | +0.4 points |
+| black | 13.5% | 14.8% | +1.3 points |
+| yellow | 6.0% | 6.2% | +0.2 points |
+| purple | 5.5% | 5.6% | +0.1 points |
+| magenta | 6.5% | 5.3% | -1.2 points |
+| green | 8.0% | 4.8% | -3.2 points |
+| grey | 2.8% | 3.2% | +0.3 points |
+| cyan | 5.5% | 2.9% | -2.6 points |
+| white | 0.2% | 0.2% | -0.0 points |
+
+Each bonus frame, its three largest colour families (measured) and where the frame comes from:
+
+| Row | Game | 1st | 2nd | 3rd | Dominant colour | Frame |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | black 43.7% | red 20.4% | orange 18.8% | red | Fireball bonus (hold and respin) under way (Games-AI-art run 2026-11-25-1658-igt-cash-eruption, bonus-02-early.webp) |
+| 6 | Fire Rail Express Hold And Win | orange 42.4% | black 24.8% | purple 15.0% | orange | Hold and Win bonus board (Games-AI-art run 2026-11-26-1556-octoplay-fire-rail-express-hold-win, 15-hold-05-bonus-collect.webp) |
+| 15 | Frankensteins Fortune | black 29.8% | green 22.2% | orange 15.1% | green | Frankie Spins (Games-AI-art run 2026-11-27-1019-whitehat-frankensteins-fortune, 25-frankie-spins.webp) |
+| 27 | Jewel Boom Xxx | black 31.5% | orange 21.0% | red 16.8% | orange | Jackpot round (Games-AI-art run 2026-11-27-1509-atlanticdigital-jewel-boom-xxx, 07-jackpot-round.webp) |
+| 28 | Triple Cash Eruption | black 32.7% | red 28.2% | orange 20.8% | red | Fireball bonus on the crater, later (Games-AI-art run 2026-11-26-1019-igt-triple-cash-eruption, bonus-07-later.webp) |
+| 29 | Bigger Piggy Bank Superwheel | yellow 27.2% | orange 25.1% | blue 13.2% | yellow | Free spins in the gold vault (Games-AI-art run 2026-11-27-0438-inspired-bigger-piggy-bank-superwheel, 13-freespins-coins.webp) |
+| 30 | Break The Diamond Piggy | orange 40.2% | grey 16.2% | yellow 13.0% | orange | Feature unlocked: Mr. Piggy (Games-AI-art run 2026-11-27-0958-octoplay-break-the-diamond-piggy, 13-unlock-02-mr-piggy.webp) |
+| 31 | Dancing Drums Tower | red 49.2% | orange 28.0% | black 9.4% | red | Single-drum free spins (Games-AI-art run 2026-11-27-1549-lnw-dancing-drums-tower, 25-free-spins-start.webp) |
+| 37 | Capital Gains | black 36.1% | green 31.8% | orange 10.0% | green | Money Charge bonus (Games-AI-art run 2026-11-26-1037-ags-capital-gains, 08-bonus-nine.webp) |
+| 64 | 4 Dragon Pots | orange 44.6% | red 42.4% | yellow 5.1% | orange | Hold and Win bonus (the list screenshot) (the list screenshot (web), 1x2-4-dragon-pots.webp) |
+| 65 | 4 Gold Carts | red 38.0% | orange 24.0% | purple 14.5% | red | Bonus Game, board grown to five rows (Games-AI-art run 2026-11-27-2126-kendoo-4-gold-carts, bonus-03.webp) |
+| 102 | Gates of Olympus | orange 27.0% | magenta 20.9% | blue 12.4% | orange | Free spins, first spin (Intelligate HQ competitor GDD run 2026-11-22-1215-pragmatic-gates-of-olympus, fs1-06-first-free-spin.webp) |
+| 117 | Locomotoro | orange 75.3% | red 10.1% | yellow 8.3% | orange | Toro Bonus board (Games-AI-art run 2026-11-28-1826-kendoo-locomotoro, bonus-03.webp) |
+| 119 | Lucky Penny 2 | blue 46.6% | orange 14.9% | purple 11.6% | blue | Free spins on the moonlit forest (Games-AI-art run 2026-11-28-2047-3oaks-lucky-penny-2, fs-02.webp) |
+| 126 | More Magic Apple | blue 28.4% | red 24.1% | magenta 15.8% | blue | Bonus Game in the night forest (Games-AI-art run 2026-11-29-0808-3oaks-more-magic-apple, bonus-02.webp) |
+| 149 | Sweet Bonanza | purple 36.4% | blue 31.6% | cyan 8.6% | purple | Free spins, first spin (Intelligate HQ competitor GDD run 2026-11-20-1143-pragmatic-sweet-bonanza, fs1-05-first-free-spin.webp) |
+| 152 | Voltage Blitz Vortex | blue 80.9% | purple 4.4% | black 4.3% | blue | Hold and Win board (Games-AI-art run 2026-11-29-1039-koala-voltage-blitz-vortex, hw-04.webp) |
+| 155 | Wild Wagon | red 45.1% | orange 25.8% | grey 10.6% | red | Heist (hold and respin), mid-round (Intelligate HQ competitor GDD run 2026-11-24-1056-bigbart-wild-wagon, heist-respins.webp) |
+| 159 | Zeus Power | blue 43.7% | black 21.9% | red 13.3% | blue | Bonus board on the blue backdrop (Games-AI-art run 2026-11-28-1954-kendoo-zeus-power, bonus-04.webp) |
+| 160 | Zeus vs Hades POP | red 58.2% | orange 22.3% | yellow 6.6% | red | Free spins (Games-AI-art run 2026-11-24-1733-pragmatic-zeus-vs-hades-pop, fs1-03-free-spin-counter.webp) |
+| 162 | Voltage Blitz Rapid Boost | blue 42.0% | cyan 28.5% | purple 17.6% | blue | Hold and Win feature (the list screenshot) (the list screenshot (web), new-voltage-blitz-rapid-boost-koala-games.webp) |
+| 165 | Pink Joker: Hold and Win | magenta 60.9% | orange 15.5% | yellow 8.6% | magenta | Hold and Win bonus (the list screenshot) (the list screenshot (web), new-pink-joker-hold-and-win.webp) |
+
 ## Our themes on the leaders, second round: prompt only against prompt plus the leader's screen
 
 Roei: "do it again and better, with same level of complexity of the image (if the base is simple, so should our). Make 2 attempts for generating each image". Backgrounds and reels only, drawn with gemini-nano-banana-2.1, the newest Nano Banana the project lists. **A** is the prompt alone. **B** is the prompt plus the leader's base-game screenshot attached as a reference, the prompt saying what to take from it (level of detail, brightness, saturation, rendering) and what not (everything it depicts); reels B also had our own background B attached. **Complexity** is edge density: the share of pixels with a strong brightness step, measured on the same interface-free background patches of the leader's screen and of ours; matched means within 0.10 of the leader. Tone is the edge band's brightness and saturation; kept means within 0.05 and 0.10 of the leader's. Distance is the colour-histogram distance to the leader (0.16 is the list's median between two different games). Every picture was also compared with the leader by eye.

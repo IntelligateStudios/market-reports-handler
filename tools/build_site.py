@@ -81,7 +81,7 @@ def picture(alt, path):
         return esc(alt, quote=False)
     kind = {".jpg": "jpeg", ".jpeg": "jpeg"}.get(f.suffix.lower(), f.suffix.lower()[1:])
     data = base64.b64encode(f.read_bytes()).decode()
-    cls = "thumb wide" if "/proposals/" in path else "thumb"  # a proposed background is shown wide, not as a table thumbnail
+    cls = "thumb wide" if "/proposals/" in path or path.endswith("-how.webp") else "thumb"  # a proposed background, or a picture of how something was measured, is shown wide, not as a table thumbnail
     return f'<img class="{cls}" src="data:image/{kind};base64,{data}" alt="{esc(alt)}" loading="lazy">'
 
 
@@ -90,6 +90,8 @@ def inline(text):
     text = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", lambda m: pics.append(picture(m.group(1), m.group(2))) or f"\x00{len(pics) - 1}\x00", text)
     text = esc(text, quote=False)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    # a measured colour written as #rrggbb gets a chip of that colour before it
+    text = re.sub(r"(?<![\w/&#.=?-])#([0-9a-f]{6})(?![\w-])", r'<i class="chip" style="background:#\1"></i>#\1', text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![*\w])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
     text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: link(m.group(2), m.group(1)), text)
