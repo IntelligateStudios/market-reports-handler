@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, and five further sets of ten drawn backgrounds, `extraSets`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, and three background families, `families`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -163,6 +163,18 @@ def main():
             if p.get("prompt"):
                 md += [f"**Generation prompt:** {p['prompt']}", ""]
             md += [f"**Picture:** {p.get('pictureNote', 'not generated yet')}", ""]
+    if data.get("families"):
+        fam = data["families"]
+        heads = [c["label"] for c in fam["rows"][0]["cells"]]
+        md += ["", "## Background families: three options with all their backgrounds", "", fam["intro"], "",
+               "| Option | " + " | ".join(heads) + " |", "| --- |" + " --- |" * len(heads)]
+        for r in fam["rows"]:
+            cells = []
+            for c in r["cells"]:
+                m = c["measured"]["screen"]
+                pic = f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})" if (ROOT / "documents" / c["thumb"]).exists() else "not drawn"
+                cells.append(f"{pic} {m['brightness']:.2f} / {m['saturation']:.2f}" + (" (redrawn)" if c.get("redrawn") else ""))
+            md.append(f"| **{esc_cell(r['title'])}** | " + " | ".join(cells) + " |")
     for k, st in enumerate(data.get("extraSets", []), 2):
         md += ["", f"## Ten proposed backgrounds, set {k}: {st['title']}", "", st["why"], "",
                "Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.", ""]

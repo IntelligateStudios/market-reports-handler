@@ -1,0 +1,14 @@
+{
+ "id": "family-volcano-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat, front-facing, opaque reel backing panel for a 5x3 slot grid that sits over an ancient stone temple courtyard at the foot of an erupting volcano at dusk: five tall columns with thin subtle dividers, dark basalt stone with faint glowing orange lava veins, darker in the middle of each column so symbols read on it, filling the whole image edge to edge. Same art style, palette, lighting and rendering as the reference picture. No symbols, no frame, no scenery, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/volcano.png"
+ ],
+ "made": "2026-12-01T16:16:51+00:00",
+ "files": [
+  "sources/generated/family-volcano-reels-1.png",
+  "sources/generated/family-volcano-reels-2.png"
+ ]
+}

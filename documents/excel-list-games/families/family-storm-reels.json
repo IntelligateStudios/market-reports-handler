@@ -1,0 +1,14 @@
+{
+ "id": "family-storm-reels-r2",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat texture only, seen straight on, filling the entire image edge to edge with no scenery, no sky, no cliffs and no background visible: the opaque reel backing panel of a slot machine, five tall equal columns separated by thin glowing cyan lines, each column dark navy blue glass, darkest in its middle, with a faint cyan electric glow along its edges. Match the colours of the reference picture only. No symbols, no frame, no text, no logos.",
+ "references": [
+  "sources/base/storm.png"
+ ],
+ "made": "2026-12-01T16:17:35+00:00",
+ "files": [
+  "sources/generated/family-storm-reels-r2-1.png",
+  "sources/generated/family-storm-reels-r2-2.png"
+ ]
+}

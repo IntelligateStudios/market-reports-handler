@@ -1,0 +1,14 @@
+{
+ "id": "family-imperial-loading",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game loading screen background, 16:9 landscape: the palace gate at dusk seen from outside, red doors closed, lanterns lit, empty space in the centre for a logo. Same art style, palette, lighting and rendering as the reference picture. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/imperial.png"
+ ],
+ "made": "2026-12-01T16:16:16+00:00",
+ "files": [
+  "sources/generated/family-imperial-loading-1.png",
+  "sources/generated/family-imperial-loading-2.png"
+ ]
+}

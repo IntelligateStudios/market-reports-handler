@@ -1,0 +1,14 @@
+{
+ "id": "family-imperial-reels",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "A flat, front-facing, opaque reel backing panel for a 5x3 slot grid that sits over a Chinese imperial palace hall in deep red and gold with carved lattice, lanterns and a gong: five tall columns with thin subtle dividers, deep red lacquer with faint gold cloud pattern, darker in the middle of each column so symbols read on it, filling the whole image edge to edge. Same art style, palette, lighting and rendering as the reference picture. No symbols, no frame, no scenery, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/imperial.png"
+ ],
+ "made": "2026-12-01T16:16:59+00:00",
+ "files": [
+  "sources/generated/family-imperial-reels-1.png",
+  "sources/generated/family-imperial-reels-2.png"
+ ]
+}

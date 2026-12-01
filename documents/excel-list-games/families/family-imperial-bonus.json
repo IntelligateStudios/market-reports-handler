@@ -1,0 +1,14 @@
+{
+ "id": "family-imperial-bonus",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game hold-and-win bonus background, 16:9 landscape: the same palace hall with a huge golden gong glowing in the centre background, gold coins scattered, dramatic warm light. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/imperial.png"
+ ],
+ "made": "2026-12-01T16:15:41+00:00",
+ "files": [
+  "sources/generated/family-imperial-bonus-1.png",
+  "sources/generated/family-imperial-bonus-2.png"
+ ]
+}

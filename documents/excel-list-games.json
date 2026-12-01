@@ -4623,5 +4623,523 @@
     }
    ]
   }
- ]
+ ],
+ "families": {
+  "intro": "Three of the drawn proposals, each with the other backgrounds a slot ships beside its base game, as the analysed runs show them: the reel background (the opaque backing behind a 5x3 grid), free spins, the hold-and-win bonus, the loading screen, and the base game recomposed in portrait for phones. Each was drawn with the option's base picture as its reference, so a row is one family. Two first draws missed their brief (Storm's reel background drew the whole scene behind a panel; Volcano's loading screen came out nearly the base picture) and were drawn again with stricter wording; the redraws are shown. The figure under each picture is its measured whole-picture brightness and saturation.",
+  "rows": [
+   {
+    "key": "imperial",
+    "title": "Imperial red lattice",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base game",
+      "file": "documents/excel-list-games/proposals/bg03-imperial-red-lattice.webp",
+      "thumb": "excel-list-games/families/family-imperial-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.204,
+        "contrast": 0.568,
+        "saturation": 0.829,
+        "meanColour": "#652912",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.252,
+        "contrast": 0.632,
+        "saturation": 0.837,
+        "meanColour": "#763514",
+        "meanHue": "orange"
+       }
+      },
+      "note": "the drawn proposal"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/families/family-imperial-reels.webp",
+      "thumb": "excel-list-games/families/family-imperial-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.111,
+        "contrast": 0.197,
+        "saturation": 0.855,
+        "meanColour": "#48110c",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.122,
+        "contrast": 0.252,
+        "saturation": 0.84,
+        "meanColour": "#4a140d",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "A flat, front-facing, opaque reel backing panel for a 5x3 slot grid that sits over a Chinese imperial palace hall in deep red and gold with carved lattice, lanterns and a gong: five tall columns with thin subtle dividers, deep red lacquer with faint gold cloud pattern, darker in the middle of each column so symbols read on it, filling the whole image edge to edge. Same art style, palette, lighting and rendering as the reference picture. No symbols, no frame, no scenery, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:59+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "fs",
+      "label": "Free spins background",
+      "file": "documents/excel-list-games/families/family-imperial-fs.webp",
+      "thumb": "excel-list-games/families/family-imperial-fs-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.217,
+        "contrast": 0.596,
+        "saturation": 0.811,
+        "meanColour": "#682c14",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.263,
+        "contrast": 0.656,
+        "saturation": 0.833,
+        "meanColour": "#7a3715",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game free spins background, 16:9 landscape: the same palace hall at night lit by many floating golden lanterns, richer gold, a sense of celebration. The same place and composition as the reference, so the change reads as the same game in a special mode. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:15:58+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "bonus",
+      "label": "Hold-and-win bonus background",
+      "file": "documents/excel-list-games/families/family-imperial-bonus.webp",
+      "thumb": "excel-list-games/families/family-imperial-bonus-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.313,
+        "contrast": 0.656,
+        "saturation": 0.794,
+        "meanColour": "#87451d",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.302,
+        "contrast": 0.656,
+        "saturation": 0.846,
+        "meanColour": "#8a4017",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game hold-and-win bonus background, 16:9 landscape: the same palace hall with a huge golden gong glowing in the centre background, gold coins scattered, dramatic warm light. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:15:41+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "loading",
+      "label": "Loading screen",
+      "file": "documents/excel-list-games/families/family-imperial-loading.webp",
+      "thumb": "excel-list-games/families/family-imperial-loading-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.254,
+        "contrast": 0.524,
+        "saturation": 0.741,
+        "meanColour": "#74351e",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.291,
+        "contrast": 0.517,
+        "saturation": 0.645,
+        "meanColour": "#7b3f2a",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game loading screen background, 16:9 landscape: the palace gate at dusk seen from outside, red doors closed, lanterns lit, empty space in the centre for a logo. Same art style, palette, lighting and rendering as the reference picture. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:16+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "portrait",
+      "label": "Base game, portrait",
+      "file": "documents/excel-list-games/families/family-imperial-portrait.webp",
+      "thumb": "excel-list-games/families/family-imperial-portrait-thumb.webp",
+      "measured": {
+       "width": 768,
+       "height": 1376,
+       "screen": {
+        "brightness": 0.226,
+        "contrast": 0.58,
+        "saturation": 0.81,
+        "meanColour": "#6b2f14",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.297,
+        "contrast": 0.619,
+        "saturation": 0.822,
+        "meanColour": "#873f18",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "The same base game background as the reference, recomposed for a phone in portrait 9:16: a Chinese imperial palace hall in deep red and gold with carved lattice, lanterns and a gong, detail at the top and bottom and at the edges, the middle calm and slightly darker where a 5x3 reel window will sit. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:32+00:00",
+      "redrawn": false
+     }
+    ]
+   },
+   {
+    "key": "volcano",
+    "title": "Volcano temple at dusk",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base game",
+      "file": "documents/excel-list-games/proposals/leaders-01-volcano-temple-at-dusk.webp",
+      "thumb": "excel-list-games/families/family-volcano-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.178,
+        "contrast": 0.294,
+        "saturation": 0.456,
+        "meanColour": "#3a2a28",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.127,
+        "contrast": 0.221,
+        "saturation": 0.472,
+        "meanColour": "#261f1a",
+        "meanHue": "orange"
+       }
+      },
+      "note": "the drawn proposal"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/families/family-volcano-reels.webp",
+      "thumb": "excel-list-games/families/family-volcano-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.137,
+        "contrast": 0.105,
+        "saturation": 0.231,
+        "meanColour": "#2a2122",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.143,
+        "contrast": 0.116,
+        "saturation": 0.306,
+        "meanColour": "#2f2221",
+        "meanHue": "red"
+       }
+      },
+      "prompt": "A flat, front-facing, opaque reel backing panel for a 5x3 slot grid that sits over an ancient stone temple courtyard at the foot of an erupting volcano at dusk: five tall columns with thin subtle dividers, dark basalt stone with faint glowing orange lava veins, darker in the middle of each column so symbols read on it, filling the whole image edge to edge. Same art style, palette, lighting and rendering as the reference picture. No symbols, no frame, no scenery, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:51+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "fs",
+      "label": "Free spins background",
+      "file": "documents/excel-list-games/families/family-volcano-fs.webp",
+      "thumb": "excel-list-games/families/family-volcano-fs-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.185,
+        "contrast": 0.34,
+        "saturation": 0.551,
+        "meanColour": "#49291e",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.133,
+        "contrast": 0.256,
+        "saturation": 0.531,
+        "meanColour": "#2f1f17",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game free spins background, 16:9 landscape: the same temple during a full eruption at night, lava rivers brighter, red sky, embers falling. The same place and composition as the reference, so the change reads as the same game in a special mode. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:00+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "bonus",
+      "label": "Hold-and-win bonus background",
+      "file": "documents/excel-list-games/families/family-volcano-bonus.webp",
+      "thumb": "excel-list-games/families/family-volcano-bonus-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.177,
+        "contrast": 0.343,
+        "saturation": 0.478,
+        "meanColour": "#412920",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.159,
+        "contrast": 0.395,
+        "saturation": 0.576,
+        "meanColour": "#3f2416",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "Slot game hold-and-win bonus background, 16:9 landscape: inside the volcano crater, a pool of glowing lava below, stone ledges at the sides, intense orange light. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:15:41+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "loading",
+      "label": "Loading screen",
+      "file": "documents/excel-list-games/families/family-volcano-loading.webp",
+      "thumb": "excel-list-games/families/family-volcano-loading-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.188,
+        "contrast": 0.306,
+        "saturation": 0.374,
+        "meanColour": "#372e34",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.136,
+        "contrast": 0.237,
+        "saturation": 0.424,
+        "meanColour": "#262220",
+        "meanHue": "grey"
+       }
+      },
+      "prompt": "Slot game loading screen background, 16:9 landscape, a different view from the reference picture but the same art style and palette: a wide distant view across a dense jungle valley at dusk towards a tall erupting volcano on the horizon at the right, smoke plume and lava glow, giant jungle leaves framing the bottom corners, and a large empty calm area of sky in the upper centre for a game logo. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:17:36+00:00",
+      "redrawn": true
+     },
+     {
+      "col": "portrait",
+      "label": "Base game, portrait",
+      "file": "documents/excel-list-games/families/family-volcano-portrait.webp",
+      "thumb": "excel-list-games/families/family-volcano-portrait-thumb.webp",
+      "measured": {
+       "width": 768,
+       "height": 1376,
+       "screen": {
+        "brightness": 0.188,
+        "contrast": 0.324,
+        "saturation": 0.451,
+        "meanColour": "#3d2d28",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.155,
+        "contrast": 0.344,
+        "saturation": 0.506,
+        "meanColour": "#32261a",
+        "meanHue": "orange"
+       }
+      },
+      "prompt": "The same base game background as the reference, recomposed for a phone in portrait 9:16: an ancient stone temple courtyard at the foot of an erupting volcano at dusk, detail at the top and bottom and at the edges, the middle calm and slightly darker where a 5x3 reel window will sit. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:32+00:00",
+      "redrawn": false
+     }
+    ]
+   },
+   {
+    "key": "storm",
+    "title": "Storm night over the reels",
+    "cells": [
+     {
+      "col": "base",
+      "label": "Base game",
+      "file": "documents/excel-list-games/proposals/bg02-storm-night-over-the-reels.webp",
+      "thumb": "excel-list-games/families/family-storm-base-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.253,
+        "contrast": 0.59,
+        "saturation": 0.665,
+        "meanColour": "#244564",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.265,
+        "contrast": 0.642,
+        "saturation": 0.652,
+        "meanColour": "#254962",
+        "meanHue": "blue"
+       }
+      },
+      "note": "the drawn proposal"
+     },
+     {
+      "col": "reels",
+      "label": "Reel background",
+      "file": "documents/excel-list-games/families/family-storm-reels.webp",
+      "thumb": "excel-list-games/families/family-storm-reels-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.133,
+        "contrast": 0.324,
+        "saturation": 0.72,
+        "meanColour": "#12243f",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.108,
+        "contrast": 0.243,
+        "saturation": 0.715,
+        "meanColour": "#111c39",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "A flat texture only, seen straight on, filling the entire image edge to edge with no scenery, no sky, no cliffs and no background visible: the opaque reel backing panel of a slot machine, five tall equal columns separated by thin glowing cyan lines, each column dark navy blue glass, darkest in its middle, with a faint cyan electric glow along its edges. Match the colours of the reference picture only. No symbols, no frame, no text, no logos.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:17:35+00:00",
+      "redrawn": true
+     },
+     {
+      "col": "fs",
+      "label": "Free spins background",
+      "file": "documents/excel-list-games/families/family-storm-fs.webp",
+      "thumb": "excel-list-games/families/family-storm-fs-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.271,
+        "contrast": 0.666,
+        "saturation": 0.473,
+        "meanColour": "#593d60",
+        "meanHue": "purple"
+       },
+       "edgeBand": {
+        "brightness": 0.28,
+        "contrast": 0.72,
+        "saturation": 0.438,
+        "meanColour": "#5b405b",
+        "meanHue": "magenta"
+       }
+      },
+      "prompt": "Slot game free spins background, 16:9 landscape: the same storm turned violet and gold, lightning brighter, a sense of power and reward. The same place and composition as the reference, so the change reads as the same game in a special mode. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:15:55+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "bonus",
+      "label": "Hold-and-win bonus background",
+      "file": "documents/excel-list-games/families/family-storm-bonus.webp",
+      "thumb": "excel-list-games/families/family-storm-bonus-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.31,
+        "contrast": 0.752,
+        "saturation": 0.605,
+        "meanColour": "#32546f",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.299,
+        "contrast": 0.769,
+        "saturation": 0.617,
+        "meanColour": "#2f5268",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "Slot game hold-and-win bonus background, 16:9 landscape: the eye of the storm, a calm glowing circle of light in the clouds above, lightning ringing it, coins of light drifting. Keep the middle 60 percent of the width calm and slightly darker where a 5x3 reel window will sit; detail only at the left, right and top edges. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:15:37+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "loading",
+      "label": "Loading screen",
+      "file": "documents/excel-list-games/families/family-storm-loading.webp",
+      "thumb": "excel-list-games/families/family-storm-loading-thumb.webp",
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.316,
+        "contrast": 0.673,
+        "saturation": 0.61,
+        "meanColour": "#315772",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.269,
+        "contrast": 0.673,
+        "saturation": 0.636,
+        "meanColour": "#284a62",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "Slot game loading screen background, 16:9 landscape: a lighthouse on the cliffs under the storm, beam sweeping, empty space in the centre for a logo. Same art style, palette, lighting and rendering as the reference picture. No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:13+00:00",
+      "redrawn": false
+     },
+     {
+      "col": "portrait",
+      "label": "Base game, portrait",
+      "file": "documents/excel-list-games/families/family-storm-portrait.webp",
+      "thumb": "excel-list-games/families/family-storm-portrait-thumb.webp",
+      "measured": {
+       "width": 768,
+       "height": 1376,
+       "screen": {
+        "brightness": 0.256,
+        "contrast": 0.603,
+        "saturation": 0.65,
+        "meanColour": "#244762",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.211,
+        "contrast": 0.554,
+        "saturation": 0.645,
+        "meanColour": "#1e3a4f",
+        "meanHue": "blue"
+       }
+      },
+      "prompt": "The same base game background as the reference, recomposed for a phone in portrait 9:16: a night sky of heavy blue storm clouds with lightning at both sides over dark cliffs, detail at the top and bottom and at the edges, the middle calm and slightly darker where a 5x3 reel window will sit. Same art style, palette, lighting and rendering as the reference picture. No reels, no symbols, No text, no logos, no user interface, no people.",
+      "model": "gemini-nano-banana-2.1",
+      "made": "2026-12-01T16:16:35+00:00",
+      "redrawn": false
+     }
+    ]
+   }
+  ]
+ }
 }

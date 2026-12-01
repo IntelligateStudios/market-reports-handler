@@ -1,0 +1,14 @@
+{
+ "id": "family-volcano-loading-r2",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game loading screen background, 16:9 landscape, a different view from the reference picture but the same art style and palette: a wide distant view across a dense jungle valley at dusk towards a tall erupting volcano on the horizon at the right, smoke plume and lava glow, giant jungle leaves framing the bottom corners, and a large empty calm area of sky in the upper centre for a game logo. No text, no logos, no user interface, no people.",
+ "references": [
+  "sources/base/volcano.png"
+ ],
+ "made": "2026-12-01T16:17:36+00:00",
+ "files": [
+  "sources/generated/family-volcano-loading-r2-1.png",
+  "sources/generated/family-volcano-loading-r2-2.png"
+ ]
+}
