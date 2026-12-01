@@ -2728,5 +2728,1900 @@
   "",
   "So the list's backgrounds are mostly a dark-to-mid, saturated, warm field or scene with three groups of elements kept to the edges, a hero object over the reels and an opaque dark reel window. The proposals below follow that, and each names the games it rests on."
  ],
- "proposalsIntro": "Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy. Each picture was drawn on 1 Dec 2026 and measured with the same code as the screenshots: one meets both targets, the others come out darker or less saturated than asked, which a colour grade or a second draw would correct (not done)."
+ "proposalsIntro": "Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy. Each picture was drawn on 1 Dec 2026 and measured with the same code as the screenshots: one meets both targets, the others come out darker or less saturated than asked, which a colour grade or a second draw would correct (not done).",
+ "performance": [
+  "Performance is the ledger's report data, as stated: each game's best rank and highest Theo Win Index across the five Eilers-Fantini editions (July to November 2026). 71 of the list's 94 ledger games are ranked in a report; 49 have both a Theo figure and a reading here.",
+  "",
+  "- **Top third by Theo (16 games, median 20.7):** Cash Eruption 48.53, Money Gong Empress 29.68, Fire Rail Express 27.51, Frankensteins Fortune 27.04, 7s Fire Blitz Power Force 5 24.67, Coin Collect Piggy Patrons 21.81, Dark Waters 3 21.57, Gold Blitz Express 21.29 and eight more. Their backgrounds (read): 7 scenes, 4 light-only, 2 pattern, 2 split, 1 burst; three element groups (median).",
+  "- **Bottom third (16 games, median 10.5):** 5 scenes, 6 light-only, 4 pattern fields, 2 not visible; two element groups (median); magenta the commonest edge hue (4).",
+  "- **Brightness and saturation do not separate them (measured):** edge band 0.24 / 0.68 at the top against 0.26 / 0.66 at the bottom. What differs is what the background is: a place with three groups of things at its edges, more often than a field of light.",
+  "- **By theme (read, median Theo):** spooky 21.6 (3 games), electric blue 17.6 (5), fire 14.8 (11), money 14.5 (7), Asian 12.9 (7). The groups are small; the order is a hint, not a finding, and a rank reflects math, brand and placement as much as art (inference)."
+ ],
+ "extraSets": [
+  {
+   "key": "leaders",
+   "title": "Follow the leaders",
+   "why": "Built from the top third by Theo Win Index: a place rather than an abstract field, three groups of elements at the edges, one hot light source behind the middle, edge brightness about 0.24 and saturation about 0.68. Each picture takes one leading game's idea (named), never its art.",
+   "items": [
+    {
+     "id": "leaders-01-volcano-temple-at-dusk",
+     "title": "Volcano temple at dusk",
+     "basis": "Cash Eruption, Triple Cash Eruption",
+     "scene": "An ancient stone temple courtyard at the foot of an erupting volcano at dusk, glowing lava rivers far behind the centre, carved pillars at both sides, smoke at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An ancient stone temple courtyard at the foot of an erupting volcano at dusk, glowing lava rivers far behind the centre, carved pillars at both sides, smoke at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-01-volcano-temple-at-dusk-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-01-volcano-temple-at-dusk.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:07+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.178,
+        "contrast": 0.294,
+        "saturation": 0.456,
+        "meanColour": "#3a2a28",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.127,
+        "contrast": 0.221,
+        "saturation": 0.472,
+        "meanColour": "#261f1a",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.13, saturation 0.47, #261f1a (orange)"
+    },
+    {
+     "id": "leaders-02-jade-palace-hall",
+     "title": "Jade palace hall",
+     "basis": "Money Gong Empress, Money Gong Emperor",
+     "scene": "A grand palace hall in deep violet and gold, silk curtains at the sides, a huge bronze gong half seen at the left, gold lanterns along the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A grand palace hall in deep violet and gold, silk curtains at the sides, a huge bronze gong half seen at the left, gold lanterns along the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-02-jade-palace-hall-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-02-jade-palace-hall.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:25+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.197,
+        "contrast": 0.508,
+        "saturation": 0.588,
+        "meanColour": "#4d2b2d",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.203,
+        "contrast": 0.574,
+        "saturation": 0.615,
+        "meanColour": "#512c29",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.20, saturation 0.61, #512c29 (red)"
+    },
+    {
+     "id": "leaders-03-night-express-station",
+     "title": "Night express station",
+     "basis": "Fire Rail Express Hold And Win, Gold Blitz Express",
+     "scene": "A steam railway platform at night, an ornate gold locomotive front at the left edge, sparks and steam drifting, a station roof of iron arches at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A steam railway platform at night, an ornate gold locomotive front at the left edge, sparks and steam drifting, a station roof of iron arches at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-03-night-express-station-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-03-night-express-station.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:43+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.173,
+        "contrast": 0.42,
+        "saturation": 0.466,
+        "meanColour": "#3b282a",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.202,
+        "contrast": 0.456,
+        "saturation": 0.487,
+        "meanColour": "#472e2c",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.20, saturation 0.49, #472e2c (red)"
+    },
+    {
+     "id": "leaders-04-lightning-laboratory",
+     "title": "Lightning laboratory",
+     "basis": "Frankensteins Fortune",
+     "scene": "A playful gothic laboratory at night, tesla coils crackling at both sides, glass jars of glowing liquid, a tall arched window with lightning at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A playful gothic laboratory at night, tesla coils crackling at both sides, glass jars of glowing liquid, a tall arched window with lightning at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-04-lightning-laboratory-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-04-lightning-laboratory.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:00+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.172,
+        "contrast": 0.446,
+        "saturation": 0.533,
+        "meanColour": "#282b44",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.139,
+        "contrast": 0.336,
+        "saturation": 0.544,
+        "meanColour": "#212238",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.14, saturation 0.54, #212238 (blue)"
+    },
+    {
+     "id": "leaders-05-furnace-of-fire-orbs",
+     "title": "Furnace of fire orbs",
+     "basis": "7s Fire Blitz Power Force 5",
+     "scene": "A dark red forge chamber with five glowing fire orbs set in a stone arch along the top, embers rising, iron braziers at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A dark red forge chamber with five glowing fire orbs set in a stone arch along the top, embers rising, iron braziers at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-05-furnace-of-fire-orbs-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-05-furnace-of-fire-orbs.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:18+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.132,
+        "contrast": 0.37,
+        "saturation": 0.677,
+        "meanColour": "#3e1b12",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.143,
+        "contrast": 0.399,
+        "saturation": 0.636,
+        "meanColour": "#401e14",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.14, saturation 0.64, #401e14 (red)"
+    },
+    {
+     "id": "leaders-06-bankers-private-vault",
+     "title": "Bankers' private vault",
+     "basis": "Coin Collect Piggy Patrons, 333 Boom Banks 2 Power Combo",
+     "scene": "A rich private bank vault with green leather and brass, towers of gold coins at the bottom corners, a brass vault door at the right, chandelier light at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A rich private bank vault with green leather and brass, towers of gold coins at the bottom corners, a brass vault door at the right, chandelier light at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-06-bankers-private-vault-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-06-bankers-private-vault.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:33+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.238,
+        "contrast": 0.646,
+        "saturation": 0.618,
+        "meanColour": "#523a1c",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.315,
+        "contrast": 0.722,
+        "saturation": 0.663,
+        "meanColour": "#6d4c24",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.32, saturation 0.66, #6d4c24 (orange)"
+    },
+    {
+     "id": "leaders-07-cursed-ship-deck",
+     "title": "Cursed ship deck",
+     "basis": "Dark Waters 3 Power Combo The Cursed Voyage",
+     "scene": "The deck of a ghost pirate ship at night on a dark teal sea, tattered sails and rigging at the sides, green ghost lanterns, fog over the water.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. The deck of a ghost pirate ship at night on a dark teal sea, tattered sails and rigging at the sides, green ghost lanterns, fog over the water. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-07-cursed-ship-deck-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-07-cursed-ship-deck.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:51+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.28,
+        "contrast": 0.458,
+        "saturation": 0.628,
+        "meanColour": "#215250",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.218,
+        "contrast": 0.424,
+        "saturation": 0.593,
+        "meanColour": "#1d3f3b",
+        "meanHue": "cyan"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.22, saturation 0.59, #1d3f3b (cyan)"
+    },
+    {
+     "id": "leaders-08-casino-floor-glamour",
+     "title": "Casino floor glamour",
+     "basis": "Jewel Boom Xxx",
+     "scene": "A luxurious casino floor at night out of focus, deep red carpet and gold trim, warm bokeh lights, velvet ropes at the bottom corners.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A luxurious casino floor at night out of focus, deep red carpet and gold trim, warm bokeh lights, velvet ropes at the bottom corners. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-08-casino-floor-glamour-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-08-casino-floor-glamour.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:06+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.217,
+        "contrast": 0.712,
+        "saturation": 0.682,
+        "meanColour": "#54311f",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.209,
+        "contrast": 0.708,
+        "saturation": 0.724,
+        "meanColour": "#51301c",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.72, #51301c (orange)"
+    },
+    {
+     "id": "leaders-09-cruise-deck-holiday",
+     "title": "Cruise deck holiday",
+     "basis": "Break The Diamond Piggy",
+     "scene": "A sunny luxury cruise ship deck, turquoise pool and loungers at the sides, palm planters, bright sky with soft clouds at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A sunny luxury cruise ship deck, turquoise pool and loungers at the sides, palm planters, bright sky with soft clouds at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-09-cruise-deck-holiday-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-09-cruise-deck-holiday.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:22+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.499,
+        "contrast": 0.639,
+        "saturation": 0.401,
+        "meanColour": "#75818b",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.468,
+        "contrast": 0.664,
+        "saturation": 0.419,
+        "meanColour": "#6f7983",
+        "meanHue": "grey"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.47, saturation 0.42, #6f7983 (grey)"
+    },
+    {
+     "id": "leaders-10-canyon-eagle-sunset",
+     "title": "Canyon eagle sunset",
+     "basis": "Mega Eagle Power Combo",
+     "scene": "A red rock canyon at sunset, a huge eagle silhouette soaring at the top left, mesas at the sides, warm orange sky.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A red rock canyon at sunset, a huge eagle silhouette soaring at the top left, mesas at the sides, warm orange sky. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/leaders-10-canyon-eagle-sunset-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/leaders-10-canyon-eagle-sunset.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:39+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.383,
+        "contrast": 0.713,
+        "saturation": 0.538,
+        "meanColour": "#8a5845",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.315,
+        "contrast": 0.516,
+        "saturation": 0.497,
+        "meanColour": "#734745",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.32, saturation 0.50, #734745 (red)"
+    }
+   ]
+  },
+  {
+   "key": "whitespace",
+   "title": "White space",
+   "why": "Themes and hues the list under-serves while its few games in them perform well (spooky median Theo 21.6 from 3 games; electric blue 17.6 from 5; cool hues on 13 of 75 edge bands; daylight nature 7 games). Small samples: a bet, not a finding.",
+   "items": [
+    {
+     "id": "whitespace-01-haunted-carnival",
+     "title": "Haunted carnival",
+     "basis": "spooky (Frankensteins Fortune, Piggy Prizes Ghost Of Gambini, Dark Waters 3)",
+     "scene": "A haunted carnival at night, a crooked big-top tent and a ferris wheel at the sides, purple fog, glowing jack-o-lanterns, a pale moon at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A haunted carnival at night, a crooked big-top tent and a ferris wheel at the sides, purple fog, glowing jack-o-lanterns, a pale moon at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-01-haunted-carnival-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-01-haunted-carnival.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:08+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.181,
+        "contrast": 0.334,
+        "saturation": 0.447,
+        "meanColour": "#362a3f",
+        "meanHue": "purple"
+       },
+       "edgeBand": {
+        "brightness": 0.171,
+        "contrast": 0.371,
+        "saturation": 0.441,
+        "meanColour": "#342838",
+        "meanHue": "purple"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.17, saturation 0.44, #342838 (purple)"
+    },
+    {
+     "id": "whitespace-02-electric-arctic-aurora",
+     "title": "Electric arctic aurora",
+     "basis": "electric blue (Coin Strike, Voltage Blitz)",
+     "scene": "A frozen arctic night, blue ice cliffs at both sides, a vivid green and blue aurora with electric sparks across the top, snow drifting.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A frozen arctic night, blue ice cliffs at both sides, a vivid green and blue aurora with electric sparks across the top, snow drifting. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-02-electric-arctic-aurora-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-02-electric-arctic-aurora.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:23+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.409,
+        "contrast": 0.64,
+        "saturation": 0.667,
+        "meanColour": "#377297",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.457,
+        "contrast": 0.658,
+        "saturation": 0.693,
+        "meanColour": "#3b80ad",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.46, saturation 0.69, #3b80ad (blue)"
+    },
+    {
+     "id": "whitespace-03-deep-sea-treasure-trench",
+     "title": "Deep sea treasure trench",
+     "basis": "cool hues",
+     "scene": "A deep ocean trench in teal blue, coral and kelp at the sides, shafts of light from the surface at the top, a sunken chest glinting at the bottom left.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A deep ocean trench in teal blue, coral and kelp at the sides, shafts of light from the surface at the top, a sunken chest glinting at the bottom left. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-03-deep-sea-treasure-trench-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-03-deep-sea-treasure-trench.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:40+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.271,
+        "contrast": 0.567,
+        "saturation": 0.834,
+        "meanColour": "#15515c",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.269,
+        "contrast": 0.686,
+        "saturation": 0.756,
+        "meanColour": "#1e4e56",
+        "meanHue": "cyan"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.27, saturation 0.76, #1e4e56 (cyan)"
+    },
+    {
+     "id": "whitespace-04-sky-island-in-daylight",
+     "title": "Sky island in daylight",
+     "basis": "daylight nature",
+     "scene": "Floating grassy islands in a bright blue sky, waterfalls pouring off their edges at the sides, white clouds and birds at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. Floating grassy islands in a bright blue sky, waterfalls pouring off their edges at the sides, white clouds and birds at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-04-sky-island-in-daylight-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-04-sky-island-in-daylight.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:57+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.5,
+        "contrast": 0.742,
+        "saturation": 0.467,
+        "meanColour": "#64878c",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.495,
+        "contrast": 0.81,
+        "saturation": 0.411,
+        "meanColour": "#6a847f",
+        "meanHue": "grey"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.49, saturation 0.41, #6a847f (grey)"
+    },
+    {
+     "id": "whitespace-05-jungle-ruins-at-noon",
+     "title": "Jungle ruins at noon",
+     "basis": "daylight nature",
+     "scene": "Overgrown jungle temple ruins in bright midday light, giant leaves and vines at the sides, a stepped stone pyramid top half hidden in mist.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. Overgrown jungle temple ruins in bright midday light, giant leaves and vines at the sides, a stepped stone pyramid top half hidden in mist. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-05-jungle-ruins-at-noon-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-05-jungle-ruins-at-noon.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:15+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.344,
+        "contrast": 0.768,
+        "saturation": 0.384,
+        "meanColour": "#555b40",
+        "meanHue": "green"
+       },
+       "edgeBand": {
+        "brightness": 0.281,
+        "contrast": 0.777,
+        "saturation": 0.466,
+        "meanColour": "#454b2f",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.28, saturation 0.47, #454b2f (green)"
+    },
+    {
+     "id": "whitespace-06-neon-cyber-city",
+     "title": "Neon cyber city",
+     "basis": "electric blue",
+     "scene": "A futuristic city skyline at night in electric blue and cyan, glowing towers at the sides, holographic light beams at the top, rain.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A futuristic city skyline at night in electric blue and cyan, glowing towers at the sides, holographic light beams at the top, rain. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-06-neon-cyber-city-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-06-neon-cyber-city.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:34+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.245,
+        "contrast": 0.579,
+        "saturation": 0.797,
+        "meanColour": "#17466a",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.247,
+        "contrast": 0.633,
+        "saturation": 0.838,
+        "meanColour": "#15476d",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.25, saturation 0.84, #15476d (blue)"
+    },
+    {
+     "id": "whitespace-07-witch-s-moonlit-forest",
+     "title": "Witch's moonlit forest",
+     "basis": "spooky",
+     "scene": "A moonlit forest of twisted dark trees, a witch's cottage window glowing at the left, floating green sparks, a huge full moon at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A moonlit forest of twisted dark trees, a witch's cottage window glowing at the left, floating green sparks, a huge full moon at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-07-witch-s-moonlit-forest-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-07-witch-s-moonlit-forest.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:51+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.202,
+        "contrast": 0.573,
+        "saturation": 0.487,
+        "meanColour": "#2b353f",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.158,
+        "contrast": 0.722,
+        "saturation": 0.536,
+        "meanColour": "#23292f",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.16, saturation 0.54, #23292f (blue)"
+    },
+    {
+     "id": "whitespace-08-glacier-crystal-cave",
+     "title": "Glacier crystal cave",
+     "basis": "cool hues",
+     "scene": "A crystal ice cave in turquoise and white, glowing crystals at the sides, icicles along the top, cold light from the far end.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A crystal ice cave in turquoise and white, glowing crystals at the sides, icicles along the top, cold light from the far end. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-08-glacier-crystal-cave-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-08-glacier-crystal-cave.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:10+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.492,
+        "contrast": 0.703,
+        "saturation": 0.563,
+        "meanColour": "#4b899e",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.515,
+        "contrast": 0.742,
+        "saturation": 0.595,
+        "meanColour": "#4a91a5",
+        "meanHue": "cyan"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.52, saturation 0.59, #4a91a5 (cyan)"
+    },
+    {
+     "id": "whitespace-09-desert-oasis-by-day",
+     "title": "Desert oasis by day",
+     "basis": "daylight nature",
+     "scene": "A desert oasis under a clear sky, palm trees and a blue pool at the sides, golden dunes in the distance, bright sun at the top right.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A desert oasis under a clear sky, palm trees and a blue pool at the sides, golden dunes in the distance, bright sun at the top right. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-09-desert-oasis-by-day-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-09-desert-oasis-by-day.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:29+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.532,
+        "contrast": 0.685,
+        "saturation": 0.528,
+        "meanColour": "#928866",
+        "meanHue": "yellow"
+       },
+       "edgeBand": {
+        "brightness": 0.407,
+        "contrast": 0.632,
+        "saturation": 0.608,
+        "meanColour": "#6e694a",
+        "meanHue": "yellow"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.41, saturation 0.61, #6e694a (yellow)"
+    },
+    {
+     "id": "whitespace-10-storm-over-the-sea-cliffs",
+     "title": "Storm over the sea cliffs",
+     "basis": "electric blue",
+     "scene": "Dark sea cliffs in a thunderstorm, waves crashing at the bottom corners, blue lightning forks at both sides, heavy clouds at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. Dark sea cliffs in a thunderstorm, waves crashing at the bottom corners, blue lightning forks at both sides, heavy clouds at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/whitespace-10-storm-over-the-sea-cliffs-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/whitespace-10-storm-over-the-sea-cliffs.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:45+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.259,
+        "contrast": 0.553,
+        "saturation": 0.563,
+        "meanColour": "#2b4660",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.304,
+        "contrast": 0.651,
+        "saturation": 0.582,
+        "meanColour": "#315370",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.30, saturation 0.58, #315370 (blue)"
+    }
+   ]
+  },
+  {
+   "key": "mechanic",
+   "title": "Mechanic first",
+   "why": "The list's leaders are hold-and-win, coin-collect, jackpot-ladder and wheel games. Each background leaves its zones for the feature: a ladder column at the left, a collector or prize row at the top, a wheel or tower at one side, all kept off the reel window.",
+   "items": [
+    {
+     "id": "mechanic-01-jackpot-ladder-column",
+     "title": "Jackpot ladder column",
+     "basis": "Cash Eruption, Fire Rail Express",
+     "scene": "A warm treasure hall with a tall empty ornate gold frame column at the far left for a jackpot ladder, a gold rail across the top, torches at the right.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A warm treasure hall with a tall empty ornate gold frame column at the far left for a jackpot ladder, a gold rail across the top, torches at the right. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-01-jackpot-ladder-column-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-01-jackpot-ladder-column.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:04+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.196,
+        "contrast": 0.467,
+        "saturation": 0.71,
+        "meanColour": "#4e2d15",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.214,
+        "contrast": 0.586,
+        "saturation": 0.744,
+        "meanColour": "#553114",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.74, #553114 (orange)"
+    },
+    {
+     "id": "mechanic-02-collector-on-a-balcony",
+     "title": "Collector on a balcony",
+     "basis": "Coin Collect Piggy Patrons, Wolf Prime Diamond X Up",
+     "scene": "A grand hall with an empty stone balcony across the top centre where a collector character can stand, coin piles at the bottom corners.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A grand hall with an empty stone balcony across the top centre where a collector character can stand, coin piles at the bottom corners. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-02-collector-on-a-balcony-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-02-collector-on-a-balcony.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:22+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.213,
+        "contrast": 0.478,
+        "saturation": 0.473,
+        "meanColour": "#473232",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.247,
+        "contrast": 0.578,
+        "saturation": 0.503,
+        "meanColour": "#573931",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.25, saturation 0.50, #573931 (red)"
+    },
+    {
+     "id": "mechanic-03-three-pots-over-the-reels",
+     "title": "Three pots over the reels",
+     "basis": "Lucky Penny 3 Pots, 4 Pots Riches",
+     "scene": "A green hillside under a rainbow, three empty stone plinths in a row along the top centre for prize pots, flowers at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A green hillside under a rainbow, three empty stone plinths in a row along the top centre for prize pots, flowers at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-03-three-pots-over-the-reels-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-03-three-pots-over-the-reels.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:39+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.413,
+        "contrast": 0.741,
+        "saturation": 0.49,
+        "meanColour": "#5f704a",
+        "meanHue": "green"
+       },
+       "edgeBand": {
+        "brightness": 0.416,
+        "contrast": 0.783,
+        "saturation": 0.485,
+        "meanColour": "#636e53",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.42, saturation 0.48, #636e53 (green)"
+    },
+    {
+     "id": "mechanic-04-prize-wheel-at-the-side",
+     "title": "Prize wheel at the side",
+     "basis": "Bigger Piggy Bank Superwheel, Wolf It Up Again",
+     "scene": "A carnival stage with a large empty circular frame at the far left for a bonus wheel, curtains at the right, spotlights at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A carnival stage with a large empty circular frame at the far left for a bonus wheel, curtains at the right, spotlights at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-04-prize-wheel-at-the-side-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-04-prize-wheel-at-the-side.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:55+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.201,
+        "contrast": 0.483,
+        "saturation": 0.557,
+        "meanColour": "#4a2c39",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.2,
+        "contrast": 0.531,
+        "saturation": 0.617,
+        "meanColour": "#512a31",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.20, saturation 0.62, #512a31 (red)"
+    },
+    {
+     "id": "mechanic-05-tower-that-grows",
+     "title": "Tower that grows",
+     "basis": "Dancing Drums Tower, Fire And Roses Fortune Tower",
+     "scene": "A tall pagoda tower rising behind the right edge with empty floors to light up, red lanterns at the left, night sky at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A tall pagoda tower rising behind the right edge with empty floors to light up, red lanterns at the left, night sky at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-05-tower-that-grows-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-05-tower-that-grows.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:13+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.233,
+        "contrast": 0.433,
+        "saturation": 0.53,
+        "meanColour": "#373b4e",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.21,
+        "contrast": 0.476,
+        "saturation": 0.527,
+        "meanColour": "#383444",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.53, #383444 (blue)"
+    },
+    {
+     "id": "mechanic-06-express-train-of-wagons",
+     "title": "Express train of wagons",
+     "basis": "Fire Rail Express, Super Grand Link Express",
+     "scene": "A railway at sunset, a row of empty open wagons along the top edge for prizes to ride in, a locomotive at the left, rails at the bottom.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A railway at sunset, a row of empty open wagons along the top edge for prizes to ride in, a locomotive at the left, rails at the bottom. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-06-express-train-of-wagons-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-06-express-train-of-wagons.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:30+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.229,
+        "contrast": 0.436,
+        "saturation": 0.397,
+        "meanColour": "#48363b",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.212,
+        "contrast": 0.467,
+        "saturation": 0.399,
+        "meanColour": "#443236",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.40, #443236 (red)"
+    },
+    {
+     "id": "mechanic-07-coin-rain-sky",
+     "title": "Coin rain sky",
+     "basis": "Coin Strike, Thunder Coins",
+     "scene": "A dark stormy sky with a wide open area at the top where gold coins can fall, lightning at the far sides, clouds framing.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A dark stormy sky with a wide open area at the top where gold coins can fall, lightning at the far sides, clouds framing. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-07-coin-rain-sky-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-07-coin-rain-sky.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:56+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.194,
+        "contrast": 0.396,
+        "saturation": 0.523,
+        "meanColour": "#28324c",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.244,
+        "contrast": 0.508,
+        "saturation": 0.454,
+        "meanColour": "#353e58",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.24, saturation 0.45, #353e58 (blue)"
+    },
+    {
+     "id": "mechanic-08-four-meter-plinths",
+     "title": "Four meter plinths",
+     "basis": "Cash Eruption, Money Gong",
+     "scene": "A stone temple wall with four empty carved plaques along the top for Grand, Major, Minor and Mini meters, braziers at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A stone temple wall with four empty carved plaques along the top for Grand, Major, Minor and Mini meters, braziers at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-08-four-meter-plinths-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-08-four-meter-plinths.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:11+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.18,
+        "contrast": 0.319,
+        "saturation": 0.352,
+        "meanColour": "#322e24",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.218,
+        "contrast": 0.476,
+        "saturation": 0.458,
+        "meanColour": "#3e3729",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.22, saturation 0.46, #3e3729 (orange)"
+    },
+    {
+     "id": "mechanic-09-upgrade-orbs-track",
+     "title": "Upgrade orbs track",
+     "basis": "7s Fire Blitz Power Force 5, Voltage Blitz",
+     "scene": "A dark arena with five empty glowing sockets in an arc along the top for feature orbs, energy pylons at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A dark arena with five empty glowing sockets in an arc along the top for feature orbs, energy pylons at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-09-upgrade-orbs-track-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-09-upgrade-orbs-track.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:29+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.219,
+        "contrast": 0.516,
+        "saturation": 0.397,
+        "meanColour": "#323847",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.245,
+        "contrast": 0.6,
+        "saturation": 0.394,
+        "meanColour": "#383f4e",
+        "meanHue": "blue"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.24, saturation 0.39, #383f4e (blue)"
+    },
+    {
+     "id": "mechanic-10-bonus-doors",
+     "title": "Bonus doors",
+     "basis": "Huff N Puff series style of reveals",
+     "scene": "A street of three closed ornate doors in the distance at the top centre for a pick bonus, lamp posts at the sides, evening light.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A street of three closed ornate doors in the distance at the top centre for a pick bonus, lamp posts at the sides, evening light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/mechanic-10-bonus-doors-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/mechanic-10-bonus-doors.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:46+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.23,
+        "contrast": 0.497,
+        "saturation": 0.443,
+        "meanColour": "#4d3636",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.215,
+        "contrast": 0.466,
+        "saturation": 0.504,
+        "meanColour": "#4c3130",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.50, #4c3130 (red)"
+    }
+   ]
+  },
+  {
+   "key": "liveops",
+   "title": "Live-ops seasons",
+   "why": "One calendar for the US market: ten event backgrounds to swap in during the year, each the same layout rule, so a game can run seasonal skins. Halloween Golden Winner in the list shows providers already ship seasonal editions.",
+   "items": [
+    {
+     "id": "liveops-01-lunar-new-year",
+     "title": "Lunar New Year",
+     "basis": "Jan to Feb",
+     "scene": "A night street festival with red lanterns strung across the top, a dragon dance figure at the left, fireworks at the right.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A night street festival with red lanterns strung across the top, a dragon dance figure at the left, fireworks at the right. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-01-lunar-new-year-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-01-lunar-new-year.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:08+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.184,
+        "contrast": 0.474,
+        "saturation": 0.576,
+        "meanColour": "#432930",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.207,
+        "contrast": 0.529,
+        "saturation": 0.586,
+        "meanColour": "#502e2e",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.59, #502e2e (red)"
+    },
+    {
+     "id": "liveops-02-valentine-s-day",
+     "title": "Valentine's Day",
+     "basis": "Feb",
+     "scene": "A romantic rooftop garden at dusk, pink roses and heart-shaped lanterns at the sides, soft pink sky at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A romantic rooftop garden at dusk, pink roses and heart-shaped lanterns at the sides, soft pink sky at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-02-valentine-s-day-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-02-valentine-s-day.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:27+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.225,
+        "contrast": 0.567,
+        "saturation": 0.457,
+        "meanColour": "#46353e",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.186,
+        "contrast": 0.551,
+        "saturation": 0.514,
+        "meanColour": "#3c2c2d",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.19, saturation 0.51, #3c2c2d (red)"
+    },
+    {
+     "id": "liveops-03-st-patrick-s-day",
+     "title": "St Patrick's Day",
+     "basis": "Mar",
+     "scene": "A green Irish valley with a rainbow across the top, a pot of gold at the bottom left, shamrocks and stone walls at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A green Irish valley with a rainbow across the top, a pot of gold at the bottom left, shamrocks and stone walls at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-03-st-patrick-s-day-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-03-st-patrick-s-day.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:44+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.457,
+        "contrast": 0.806,
+        "saturation": 0.472,
+        "meanColour": "#6c7a55",
+        "meanHue": "green"
+       },
+       "edgeBand": {
+        "brightness": 0.365,
+        "contrast": 0.825,
+        "saturation": 0.529,
+        "meanColour": "#536340",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.36, saturation 0.53, #536340 (green)"
+    },
+    {
+     "id": "liveops-04-easter-spring",
+     "title": "Easter spring",
+     "basis": "Apr",
+     "scene": "A spring meadow with blossoming trees at the sides, painted eggs in the grass at the bottom corners, soft morning sky.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A spring meadow with blossoming trees at the sides, painted eggs in the grass at the bottom corners, soft morning sky. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-04-easter-spring-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-04-easter-spring.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:03+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.505,
+        "contrast": 0.792,
+        "saturation": 0.417,
+        "meanColour": "#888260",
+        "meanHue": "yellow"
+       },
+       "edgeBand": {
+        "brightness": 0.381,
+        "contrast": 0.738,
+        "saturation": 0.525,
+        "meanColour": "#676341",
+        "meanHue": "yellow"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.38, saturation 0.53, #676341 (yellow)"
+    },
+    {
+     "id": "liveops-05-fourth-of-july",
+     "title": "Fourth of July",
+     "basis": "Jul",
+     "scene": "A small-town harbour at night with fireworks in red white and blue at the top, star bunting at the sides.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A small-town harbour at night with fireworks in red white and blue at the top, star bunting at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-05-fourth-of-july-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-05-fourth-of-july.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:20+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.24,
+        "contrast": 0.526,
+        "saturation": 0.558,
+        "meanColour": "#40395a",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.205,
+        "contrast": 0.525,
+        "saturation": 0.605,
+        "meanColour": "#3b304a",
+        "meanHue": "purple"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.20, saturation 0.60, #3b304a (purple)"
+    },
+    {
+     "id": "liveops-06-summer-beach",
+     "title": "Summer beach",
+     "basis": "Jun to Aug",
+     "scene": "A tropical beach at golden hour, palm trees at the sides, beach umbrellas at the bottom corners, calm sea in the distance.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A tropical beach at golden hour, palm trees at the sides, beach umbrellas at the bottom corners, calm sea in the distance. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-06-summer-beach-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-06-summer-beach.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:37+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.371,
+        "contrast": 0.665,
+        "saturation": 0.538,
+        "meanColour": "#6f5c4a",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.249,
+        "contrast": 0.538,
+        "saturation": 0.636,
+        "meanColour": "#4a3e32",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.25, saturation 0.64, #4a3e32 (orange)"
+    },
+    {
+     "id": "liveops-07-oktoberfest",
+     "title": "Oktoberfest",
+     "basis": "Sep to Oct",
+     "scene": "A beer garden festival at evening, wooden beer hall facades at the sides, blue and white bunting across the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A beer garden festival at evening, wooden beer hall facades at the sides, blue and white bunting across the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-07-oktoberfest-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-07-oktoberfest.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:54+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.216,
+        "contrast": 0.4,
+        "saturation": 0.518,
+        "meanColour": "#453335",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.213,
+        "contrast": 0.454,
+        "saturation": 0.563,
+        "meanColour": "#48322f",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.21, saturation 0.56, #48322f (red)"
+    },
+    {
+     "id": "liveops-08-halloween",
+     "title": "Halloween",
+     "basis": "Oct",
+     "scene": "A spooky village square at night, carved pumpkins at the bottom corners, bare trees at the sides, bats across a full moon at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A spooky village square at night, carved pumpkins at the bottom corners, bare trees at the sides, bats across a full moon at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-08-halloween-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-08-halloween.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:12+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.238,
+        "contrast": 0.44,
+        "saturation": 0.425,
+        "meanColour": "#3a3c48",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.22,
+        "contrast": 0.519,
+        "saturation": 0.438,
+        "meanColour": "#3e363a",
+        "meanHue": "grey"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.22, saturation 0.44, #3e363a (grey)"
+    },
+    {
+     "id": "liveops-09-thanksgiving-harvest",
+     "title": "Thanksgiving harvest",
+     "basis": "Nov",
+     "scene": "A warm autumn farm at sunset, hay bales and pumpkins at the sides, falling orange leaves at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A warm autumn farm at sunset, hay bales and pumpkins at the sides, falling orange leaves at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-09-thanksgiving-harvest-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-09-thanksgiving-harvest.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:30+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.385,
+        "contrast": 0.582,
+        "saturation": 0.683,
+        "meanColour": "#935833",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.309,
+        "contrast": 0.531,
+        "saturation": 0.737,
+        "meanColour": "#814425",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.31, saturation 0.74, #814425 (orange)"
+    },
+    {
+     "id": "liveops-10-christmas-and-new-year",
+     "title": "Christmas and New Year",
+     "basis": "Dec",
+     "scene": "A snowy town square at night, decorated Christmas trees at the sides, string lights and falling snow at the top.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A snowy town square at night, decorated Christmas trees at the sides, string lights and falling snow at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/liveops-10-christmas-and-new-year-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/liveops-10-christmas-and-new-year.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:49+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.374,
+        "contrast": 0.691,
+        "saturation": 0.402,
+        "meanColour": "#645c73",
+        "meanHue": "grey"
+       },
+       "edgeBand": {
+        "brightness": 0.358,
+        "contrast": 0.719,
+        "saturation": 0.412,
+        "meanColour": "#63586a",
+        "meanHue": "grey"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.36, saturation 0.41, #63586a (grey)"
+    }
+   ]
+  },
+  {
+   "key": "colour",
+   "title": "Colour science",
+   "why": "Ten palette pairs taken from the measured edge-band hues (orange 16, red 14, blue 13, green 9, magenta 9 of 75), each held at the measured median: edge brightness about 0.25, saturation about 0.68, a dark centre, and named reel-window colour opposite the background's hue.",
+   "items": [
+    {
+     "id": "colour-01-ember-orange-and-teal",
+     "title": "Ember orange and teal",
+     "basis": "orange edges, teal window",
+     "scene": "An abstract field of warm ember orange glow at the edges fading to dark in the centre, faint teal light accents at the corners.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of warm ember orange glow at the edges fading to dark in the centre, faint teal light accents at the corners. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-01-ember-orange-and-teal-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-01-ember-orange-and-teal.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:06+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.181,
+        "contrast": 0.457,
+        "saturation": 0.486,
+        "meanColour": "#402a1f",
+        "meanHue": "orange"
+       },
+       "edgeBand": {
+        "brightness": 0.218,
+        "contrast": 0.532,
+        "saturation": 0.51,
+        "meanColour": "#483426",
+        "meanHue": "orange"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.22, saturation 0.51, #483426 (orange)"
+    },
+    {
+     "id": "colour-02-crimson-and-gold",
+     "title": "Crimson and gold",
+     "basis": "red edges, dark gold window",
+     "scene": "An abstract field of deep crimson silk folds at the sides with fine gold glints, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of deep crimson silk folds at the sides with fine gold glints, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-02-crimson-and-gold-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-02-crimson-and-gold.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:21+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.09,
+        "contrast": 0.258,
+        "saturation": 0.744,
+        "meanColour": "#340f10",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.113,
+        "contrast": 0.402,
+        "saturation": 0.812,
+        "meanColour": "#431312",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.11, saturation 0.81, #431312 (red)"
+    },
+    {
+     "id": "colour-03-royal-blue-and-amber",
+     "title": "Royal blue and amber",
+     "basis": "blue edges, amber window",
+     "scene": "An abstract field of royal blue light rays from the top corners, small amber sparks, dark navy centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of royal blue light rays from the top corners, small amber sparks, dark navy centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-03-royal-blue-and-amber-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-03-royal-blue-and-amber.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:38+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.185,
+        "contrast": 0.573,
+        "saturation": 0.652,
+        "meanColour": "#2e2d47",
+        "meanHue": "blue"
+       },
+       "edgeBand": {
+        "brightness": 0.272,
+        "contrast": 0.748,
+        "saturation": 0.565,
+        "meanColour": "#4e4152",
+        "meanHue": "grey"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.27, saturation 0.56, #4e4152 (grey)"
+    },
+    {
+     "id": "colour-04-emerald-and-copper",
+     "title": "Emerald and copper",
+     "basis": "green edges, copper window",
+     "scene": "An abstract field of emerald green smoke at the sides with copper metallic flecks, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of emerald green smoke at the sides with copper metallic flecks, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-04-emerald-and-copper-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-04-emerald-and-copper.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:26:55+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.194,
+        "contrast": 0.556,
+        "saturation": 0.61,
+        "meanColour": "#1f3828",
+        "meanHue": "green"
+       },
+       "edgeBand": {
+        "brightness": 0.246,
+        "contrast": 0.587,
+        "saturation": 0.587,
+        "meanColour": "#284731",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.25, saturation 0.59, #284731 (green)"
+    },
+    {
+     "id": "colour-05-magenta-and-cyan",
+     "title": "Magenta and cyan",
+     "basis": "magenta edges, cyan window",
+     "scene": "An abstract field of magenta neon haze at the edges with thin cyan light lines, near-black centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of magenta neon haze at the edges with thin cyan light lines, near-black centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-05-magenta-and-cyan-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-05-magenta-and-cyan.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:12+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.153,
+        "contrast": 0.427,
+        "saturation": 0.624,
+        "meanColour": "#3a1f43",
+        "meanHue": "purple"
+       },
+       "edgeBand": {
+        "brightness": 0.247,
+        "contrast": 0.568,
+        "saturation": 0.607,
+        "meanColour": "#613166",
+        "meanHue": "magenta"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.25, saturation 0.61, #613166 (magenta)"
+    },
+    {
+     "id": "colour-06-violet-and-gold",
+     "title": "Violet and gold",
+     "basis": "purple edges, gold window",
+     "scene": "An abstract field of violet velvet with gold dust drifting at the top, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of violet velvet with gold dust drifting at the top, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-06-violet-and-gold-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-06-violet-and-gold.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:29+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.124,
+        "contrast": 0.505,
+        "saturation": 0.753,
+        "meanColour": "#311a2a",
+        "meanHue": "magenta"
+       },
+       "edgeBand": {
+        "brightness": 0.195,
+        "contrast": 0.695,
+        "saturation": 0.726,
+        "meanColour": "#4b2a35",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.20, saturation 0.73, #4b2a35 (red)"
+    },
+    {
+     "id": "colour-07-teal-and-coral",
+     "title": "Teal and coral",
+     "basis": "cyan edges, coral window",
+     "scene": "An abstract underwater-like field of teal light caustics at the sides with coral pink glints, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract underwater-like field of teal light caustics at the sides with coral pink glints, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-07-teal-and-coral-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-07-teal-and-coral.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:27:46+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.27,
+        "contrast": 0.625,
+        "saturation": 0.693,
+        "meanColour": "#2b4b57",
+        "meanHue": "cyan"
+       },
+       "edgeBand": {
+        "brightness": 0.341,
+        "contrast": 0.689,
+        "saturation": 0.58,
+        "meanColour": "#435b64",
+        "meanHue": "cyan"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.34, saturation 0.58, #435b64 (cyan)"
+    },
+    {
+     "id": "colour-08-sunset-gradient",
+     "title": "Sunset gradient",
+     "basis": "orange to purple edges, dark window",
+     "scene": "An abstract sunset gradient from orange at the bottom corners to purple at the top, soft glow, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract sunset gradient from orange at the bottom corners to purple at the top, soft glow, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-08-sunset-gradient-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-08-sunset-gradient.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:04+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.322,
+        "contrast": 0.542,
+        "saturation": 0.601,
+        "meanColour": "#80435c",
+        "meanHue": "red"
+       },
+       "edgeBand": {
+        "brightness": 0.361,
+        "contrast": 0.68,
+        "saturation": 0.599,
+        "meanColour": "#8d4f52",
+        "meanHue": "red"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.36, saturation 0.60, #8d4f52 (red)"
+    },
+    {
+     "id": "colour-09-black-and-neon-green",
+     "title": "Black and neon green",
+     "basis": "black edges, neon green window",
+     "scene": "An abstract black field with thin neon green circuit lines at the sides, faint glow, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract black field with thin neon green circuit lines at the sides, faint glow, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-09-black-and-neon-green-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-09-black-and-neon-green.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:19+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.102,
+        "contrast": 0.319,
+        "saturation": 0.802,
+        "meanColour": "#0a1f19",
+        "meanHue": "black"
+       },
+       "edgeBand": {
+        "brightness": 0.166,
+        "contrast": 0.462,
+        "saturation": 0.738,
+        "meanColour": "#123226",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.17, saturation 0.74, #123226 (green)"
+    },
+    {
+     "id": "colour-10-jade-and-red",
+     "title": "Jade and red",
+     "basis": "green edges, red window",
+     "scene": "An abstract field of jade green mist at the sides with small red lantern-like glows, dark centre.",
+     "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of jade green mist at the sides with small red lantern-like glows, dark centre. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+     "picture": "excel-list-games/proposals/colour-10-jade-and-red-thumb.webp",
+     "generated": {
+      "file": "documents/excel-list-games/proposals/colour-10-jade-and-red.webp",
+      "model": "gemini-nano-banana-2.1",
+      "via": "Vertex AI, project art-generation-515813",
+      "made": "2026-12-01T15:28:36+00:00",
+      "size": [
+       1376,
+       768
+      ],
+      "measured": {
+       "width": 1376,
+       "height": 768,
+       "screen": {
+        "brightness": 0.204,
+        "contrast": 0.364,
+        "saturation": 0.49,
+        "meanColour": "#283829",
+        "meanHue": "green"
+       },
+       "edgeBand": {
+        "brightness": 0.229,
+        "contrast": 0.423,
+        "saturation": 0.507,
+        "meanColour": "#2b412d",
+        "meanHue": "green"
+       }
+      }
+     },
+     "measuredNote": "edge brightness 0.23, saturation 0.51, #2b412d (green)"
+    }
+   ]
+  }
+ ]
 }

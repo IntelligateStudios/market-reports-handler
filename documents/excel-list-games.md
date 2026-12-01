@@ -205,6 +205,15 @@ Over the 75 games with a screenshot of their base game (Coin Strike XXL, listed 
 
 So the list's backgrounds are mostly a dark-to-mid, saturated, warm field or scene with three groups of elements kept to the edges, a hero object over the reels and an opaque dark reel window. The proposals below follow that, and each names the games it rests on.
 
+## How the games perform, and what their backgrounds share
+
+Performance is the ledger's report data, as stated: each game's best rank and highest Theo Win Index across the five Eilers-Fantini editions (July to November 2026). 71 of the list's 94 ledger games are ranked in a report; 49 have both a Theo figure and a reading here.
+
+- **Top third by Theo (16 games, median 20.7):** Cash Eruption 48.53, Money Gong Empress 29.68, Fire Rail Express 27.51, Frankensteins Fortune 27.04, 7s Fire Blitz Power Force 5 24.67, Coin Collect Piggy Patrons 21.81, Dark Waters 3 21.57, Gold Blitz Express 21.29 and eight more. Their backgrounds (read): 7 scenes, 4 light-only, 2 pattern, 2 split, 1 burst; three element groups (median).
+- **Bottom third (16 games, median 10.5):** 5 scenes, 6 light-only, 4 pattern fields, 2 not visible; two element groups (median); magenta the commonest edge hue (4).
+- **Brightness and saturation do not separate them (measured):** edge band 0.24 / 0.68 at the top against 0.26 / 0.66 at the bottom. What differs is what the background is: a place with three groups of things at its edges, more often than a field of light.
+- **By theme (read, median Theo):** spooky 21.6 (3 games), electric blue 17.6 (5), fire 14.8 (11), money 14.5 (7), Asian 12.9 (7). The groups are small; the order is a hint, not a finding, and a rank reflects math, brand and placement as much as art (inference).
+
 ## Ten proposed backgrounds
 
 Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy. Each picture was drawn on 1 Dec 2026 and measured with the same code as the screenshots: one meets both targets, the others come out darker or less saturated than asked, which a colour grade or a second draw would correct (not done).
@@ -388,6 +397,341 @@ Spooky is rare in the list (3 games) but each is a recent title with a strong lo
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A spooky but playful mad-scientist laboratory in deep teal darkness, tall glowing green glass tubes and copper pipes at the left and right edges, a faint gothic arched window at the top, drifting green haze. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
 **Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.22, saturation 0.54, mean colour #293d36 (cyan); whole picture brightness 0.23. Against its targets: brightness met (0.22 in 0.15 to 0.25); saturation under (0.54 against about 0.70).
+
+
+## Ten proposed backgrounds, set 2: Follow the leaders
+
+Built from the top third by Theo Win Index: a place rather than an abstract field, three groups of elements at the edges, one hot light source behind the middle, edge brightness about 0.24 and saturation about 0.68. Each picture takes one leading game's idea (named), never its art.
+
+Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.
+
+### 2.1 Volcano temple at dusk
+
+![Volcano temple at dusk, generated](excel-list-games/proposals/leaders-01-volcano-temple-at-dusk-thumb.webp)
+
+**From:** Cash Eruption, Triple Cash Eruption. **Scene:** An ancient stone temple courtyard at the foot of an erupting volcano at dusk, glowing lava rivers far behind the centre, carved pillars at both sides, smoke at the top. **Measured:** edge brightness 0.13, saturation 0.47, #261f1a (orange).
+
+### 2.2 Jade palace hall
+
+![Jade palace hall, generated](excel-list-games/proposals/leaders-02-jade-palace-hall-thumb.webp)
+
+**From:** Money Gong Empress, Money Gong Emperor. **Scene:** A grand palace hall in deep violet and gold, silk curtains at the sides, a huge bronze gong half seen at the left, gold lanterns along the top. **Measured:** edge brightness 0.20, saturation 0.61, #512c29 (red).
+
+### 2.3 Night express station
+
+![Night express station, generated](excel-list-games/proposals/leaders-03-night-express-station-thumb.webp)
+
+**From:** Fire Rail Express Hold And Win, Gold Blitz Express. **Scene:** A steam railway platform at night, an ornate gold locomotive front at the left edge, sparks and steam drifting, a station roof of iron arches at the top. **Measured:** edge brightness 0.20, saturation 0.49, #472e2c (red).
+
+### 2.4 Lightning laboratory
+
+![Lightning laboratory, generated](excel-list-games/proposals/leaders-04-lightning-laboratory-thumb.webp)
+
+**From:** Frankensteins Fortune. **Scene:** A playful gothic laboratory at night, tesla coils crackling at both sides, glass jars of glowing liquid, a tall arched window with lightning at the top. **Measured:** edge brightness 0.14, saturation 0.54, #212238 (blue).
+
+### 2.5 Furnace of fire orbs
+
+![Furnace of fire orbs, generated](excel-list-games/proposals/leaders-05-furnace-of-fire-orbs-thumb.webp)
+
+**From:** 7s Fire Blitz Power Force 5. **Scene:** A dark red forge chamber with five glowing fire orbs set in a stone arch along the top, embers rising, iron braziers at the sides. **Measured:** edge brightness 0.14, saturation 0.64, #401e14 (red).
+
+### 2.6 Bankers' private vault
+
+![Bankers' private vault, generated](excel-list-games/proposals/leaders-06-bankers-private-vault-thumb.webp)
+
+**From:** Coin Collect Piggy Patrons, 333 Boom Banks 2 Power Combo. **Scene:** A rich private bank vault with green leather and brass, towers of gold coins at the bottom corners, a brass vault door at the right, chandelier light at the top. **Measured:** edge brightness 0.32, saturation 0.66, #6d4c24 (orange).
+
+### 2.7 Cursed ship deck
+
+![Cursed ship deck, generated](excel-list-games/proposals/leaders-07-cursed-ship-deck-thumb.webp)
+
+**From:** Dark Waters 3 Power Combo The Cursed Voyage. **Scene:** The deck of a ghost pirate ship at night on a dark teal sea, tattered sails and rigging at the sides, green ghost lanterns, fog over the water. **Measured:** edge brightness 0.22, saturation 0.59, #1d3f3b (cyan).
+
+### 2.8 Casino floor glamour
+
+![Casino floor glamour, generated](excel-list-games/proposals/leaders-08-casino-floor-glamour-thumb.webp)
+
+**From:** Jewel Boom Xxx. **Scene:** A luxurious casino floor at night out of focus, deep red carpet and gold trim, warm bokeh lights, velvet ropes at the bottom corners. **Measured:** edge brightness 0.21, saturation 0.72, #51301c (orange).
+
+### 2.9 Cruise deck holiday
+
+![Cruise deck holiday, generated](excel-list-games/proposals/leaders-09-cruise-deck-holiday-thumb.webp)
+
+**From:** Break The Diamond Piggy. **Scene:** A sunny luxury cruise ship deck, turquoise pool and loungers at the sides, palm planters, bright sky with soft clouds at the top. **Measured:** edge brightness 0.47, saturation 0.42, #6f7983 (grey).
+
+### 2.10 Canyon eagle sunset
+
+![Canyon eagle sunset, generated](excel-list-games/proposals/leaders-10-canyon-eagle-sunset-thumb.webp)
+
+**From:** Mega Eagle Power Combo. **Scene:** A red rock canyon at sunset, a huge eagle silhouette soaring at the top left, mesas at the sides, warm orange sky. **Measured:** edge brightness 0.32, saturation 0.50, #734745 (red).
+
+
+## Ten proposed backgrounds, set 3: White space
+
+Themes and hues the list under-serves while its few games in them perform well (spooky median Theo 21.6 from 3 games; electric blue 17.6 from 5; cool hues on 13 of 75 edge bands; daylight nature 7 games). Small samples: a bet, not a finding.
+
+Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.
+
+### 3.1 Haunted carnival
+
+![Haunted carnival, generated](excel-list-games/proposals/whitespace-01-haunted-carnival-thumb.webp)
+
+**From:** spooky (Frankensteins Fortune, Piggy Prizes Ghost Of Gambini, Dark Waters 3). **Scene:** A haunted carnival at night, a crooked big-top tent and a ferris wheel at the sides, purple fog, glowing jack-o-lanterns, a pale moon at the top. **Measured:** edge brightness 0.17, saturation 0.44, #342838 (purple).
+
+### 3.2 Electric arctic aurora
+
+![Electric arctic aurora, generated](excel-list-games/proposals/whitespace-02-electric-arctic-aurora-thumb.webp)
+
+**From:** electric blue (Coin Strike, Voltage Blitz). **Scene:** A frozen arctic night, blue ice cliffs at both sides, a vivid green and blue aurora with electric sparks across the top, snow drifting. **Measured:** edge brightness 0.46, saturation 0.69, #3b80ad (blue).
+
+### 3.3 Deep sea treasure trench
+
+![Deep sea treasure trench, generated](excel-list-games/proposals/whitespace-03-deep-sea-treasure-trench-thumb.webp)
+
+**From:** cool hues. **Scene:** A deep ocean trench in teal blue, coral and kelp at the sides, shafts of light from the surface at the top, a sunken chest glinting at the bottom left. **Measured:** edge brightness 0.27, saturation 0.76, #1e4e56 (cyan).
+
+### 3.4 Sky island in daylight
+
+![Sky island in daylight, generated](excel-list-games/proposals/whitespace-04-sky-island-in-daylight-thumb.webp)
+
+**From:** daylight nature. **Scene:** Floating grassy islands in a bright blue sky, waterfalls pouring off their edges at the sides, white clouds and birds at the top. **Measured:** edge brightness 0.49, saturation 0.41, #6a847f (grey).
+
+### 3.5 Jungle ruins at noon
+
+![Jungle ruins at noon, generated](excel-list-games/proposals/whitespace-05-jungle-ruins-at-noon-thumb.webp)
+
+**From:** daylight nature. **Scene:** Overgrown jungle temple ruins in bright midday light, giant leaves and vines at the sides, a stepped stone pyramid top half hidden in mist. **Measured:** edge brightness 0.28, saturation 0.47, #454b2f (green).
+
+### 3.6 Neon cyber city
+
+![Neon cyber city, generated](excel-list-games/proposals/whitespace-06-neon-cyber-city-thumb.webp)
+
+**From:** electric blue. **Scene:** A futuristic city skyline at night in electric blue and cyan, glowing towers at the sides, holographic light beams at the top, rain. **Measured:** edge brightness 0.25, saturation 0.84, #15476d (blue).
+
+### 3.7 Witch's moonlit forest
+
+![Witch's moonlit forest, generated](excel-list-games/proposals/whitespace-07-witch-s-moonlit-forest-thumb.webp)
+
+**From:** spooky. **Scene:** A moonlit forest of twisted dark trees, a witch's cottage window glowing at the left, floating green sparks, a huge full moon at the top. **Measured:** edge brightness 0.16, saturation 0.54, #23292f (blue).
+
+### 3.8 Glacier crystal cave
+
+![Glacier crystal cave, generated](excel-list-games/proposals/whitespace-08-glacier-crystal-cave-thumb.webp)
+
+**From:** cool hues. **Scene:** A crystal ice cave in turquoise and white, glowing crystals at the sides, icicles along the top, cold light from the far end. **Measured:** edge brightness 0.52, saturation 0.59, #4a91a5 (cyan).
+
+### 3.9 Desert oasis by day
+
+![Desert oasis by day, generated](excel-list-games/proposals/whitespace-09-desert-oasis-by-day-thumb.webp)
+
+**From:** daylight nature. **Scene:** A desert oasis under a clear sky, palm trees and a blue pool at the sides, golden dunes in the distance, bright sun at the top right. **Measured:** edge brightness 0.41, saturation 0.61, #6e694a (yellow).
+
+### 3.10 Storm over the sea cliffs
+
+![Storm over the sea cliffs, generated](excel-list-games/proposals/whitespace-10-storm-over-the-sea-cliffs-thumb.webp)
+
+**From:** electric blue. **Scene:** Dark sea cliffs in a thunderstorm, waves crashing at the bottom corners, blue lightning forks at both sides, heavy clouds at the top. **Measured:** edge brightness 0.30, saturation 0.58, #315370 (blue).
+
+
+## Ten proposed backgrounds, set 4: Mechanic first
+
+The list's leaders are hold-and-win, coin-collect, jackpot-ladder and wheel games. Each background leaves its zones for the feature: a ladder column at the left, a collector or prize row at the top, a wheel or tower at one side, all kept off the reel window.
+
+Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.
+
+### 4.1 Jackpot ladder column
+
+![Jackpot ladder column, generated](excel-list-games/proposals/mechanic-01-jackpot-ladder-column-thumb.webp)
+
+**From:** Cash Eruption, Fire Rail Express. **Scene:** A warm treasure hall with a tall empty ornate gold frame column at the far left for a jackpot ladder, a gold rail across the top, torches at the right. **Measured:** edge brightness 0.21, saturation 0.74, #553114 (orange).
+
+### 4.2 Collector on a balcony
+
+![Collector on a balcony, generated](excel-list-games/proposals/mechanic-02-collector-on-a-balcony-thumb.webp)
+
+**From:** Coin Collect Piggy Patrons, Wolf Prime Diamond X Up. **Scene:** A grand hall with an empty stone balcony across the top centre where a collector character can stand, coin piles at the bottom corners. **Measured:** edge brightness 0.25, saturation 0.50, #573931 (red).
+
+### 4.3 Three pots over the reels
+
+![Three pots over the reels, generated](excel-list-games/proposals/mechanic-03-three-pots-over-the-reels-thumb.webp)
+
+**From:** Lucky Penny 3 Pots, 4 Pots Riches. **Scene:** A green hillside under a rainbow, three empty stone plinths in a row along the top centre for prize pots, flowers at the sides. **Measured:** edge brightness 0.42, saturation 0.48, #636e53 (green).
+
+### 4.4 Prize wheel at the side
+
+![Prize wheel at the side, generated](excel-list-games/proposals/mechanic-04-prize-wheel-at-the-side-thumb.webp)
+
+**From:** Bigger Piggy Bank Superwheel, Wolf It Up Again. **Scene:** A carnival stage with a large empty circular frame at the far left for a bonus wheel, curtains at the right, spotlights at the top. **Measured:** edge brightness 0.20, saturation 0.62, #512a31 (red).
+
+### 4.5 Tower that grows
+
+![Tower that grows, generated](excel-list-games/proposals/mechanic-05-tower-that-grows-thumb.webp)
+
+**From:** Dancing Drums Tower, Fire And Roses Fortune Tower. **Scene:** A tall pagoda tower rising behind the right edge with empty floors to light up, red lanterns at the left, night sky at the top. **Measured:** edge brightness 0.21, saturation 0.53, #383444 (blue).
+
+### 4.6 Express train of wagons
+
+![Express train of wagons, generated](excel-list-games/proposals/mechanic-06-express-train-of-wagons-thumb.webp)
+
+**From:** Fire Rail Express, Super Grand Link Express. **Scene:** A railway at sunset, a row of empty open wagons along the top edge for prizes to ride in, a locomotive at the left, rails at the bottom. **Measured:** edge brightness 0.21, saturation 0.40, #443236 (red).
+
+### 4.7 Coin rain sky
+
+![Coin rain sky, generated](excel-list-games/proposals/mechanic-07-coin-rain-sky-thumb.webp)
+
+**From:** Coin Strike, Thunder Coins. **Scene:** A dark stormy sky with a wide open area at the top where gold coins can fall, lightning at the far sides, clouds framing. **Measured:** edge brightness 0.24, saturation 0.45, #353e58 (blue).
+
+### 4.8 Four meter plinths
+
+![Four meter plinths, generated](excel-list-games/proposals/mechanic-08-four-meter-plinths-thumb.webp)
+
+**From:** Cash Eruption, Money Gong. **Scene:** A stone temple wall with four empty carved plaques along the top for Grand, Major, Minor and Mini meters, braziers at the sides. **Measured:** edge brightness 0.22, saturation 0.46, #3e3729 (orange).
+
+### 4.9 Upgrade orbs track
+
+![Upgrade orbs track, generated](excel-list-games/proposals/mechanic-09-upgrade-orbs-track-thumb.webp)
+
+**From:** 7s Fire Blitz Power Force 5, Voltage Blitz. **Scene:** A dark arena with five empty glowing sockets in an arc along the top for feature orbs, energy pylons at the sides. **Measured:** edge brightness 0.24, saturation 0.39, #383f4e (blue).
+
+### 4.10 Bonus doors
+
+![Bonus doors, generated](excel-list-games/proposals/mechanic-10-bonus-doors-thumb.webp)
+
+**From:** Huff N Puff series style of reveals. **Scene:** A street of three closed ornate doors in the distance at the top centre for a pick bonus, lamp posts at the sides, evening light. **Measured:** edge brightness 0.21, saturation 0.50, #4c3130 (red).
+
+
+## Ten proposed backgrounds, set 5: Live-ops seasons
+
+One calendar for the US market: ten event backgrounds to swap in during the year, each the same layout rule, so a game can run seasonal skins. Halloween Golden Winner in the list shows providers already ship seasonal editions.
+
+Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.
+
+### 5.1 Lunar New Year
+
+![Lunar New Year, generated](excel-list-games/proposals/liveops-01-lunar-new-year-thumb.webp)
+
+**From:** Jan to Feb. **Scene:** A night street festival with red lanterns strung across the top, a dragon dance figure at the left, fireworks at the right. **Measured:** edge brightness 0.21, saturation 0.59, #502e2e (red).
+
+### 5.2 Valentine's Day
+
+![Valentine's Day, generated](excel-list-games/proposals/liveops-02-valentine-s-day-thumb.webp)
+
+**From:** Feb. **Scene:** A romantic rooftop garden at dusk, pink roses and heart-shaped lanterns at the sides, soft pink sky at the top. **Measured:** edge brightness 0.19, saturation 0.51, #3c2c2d (red).
+
+### 5.3 St Patrick's Day
+
+![St Patrick's Day, generated](excel-list-games/proposals/liveops-03-st-patrick-s-day-thumb.webp)
+
+**From:** Mar. **Scene:** A green Irish valley with a rainbow across the top, a pot of gold at the bottom left, shamrocks and stone walls at the sides. **Measured:** edge brightness 0.36, saturation 0.53, #536340 (green).
+
+### 5.4 Easter spring
+
+![Easter spring, generated](excel-list-games/proposals/liveops-04-easter-spring-thumb.webp)
+
+**From:** Apr. **Scene:** A spring meadow with blossoming trees at the sides, painted eggs in the grass at the bottom corners, soft morning sky. **Measured:** edge brightness 0.38, saturation 0.53, #676341 (yellow).
+
+### 5.5 Fourth of July
+
+![Fourth of July, generated](excel-list-games/proposals/liveops-05-fourth-of-july-thumb.webp)
+
+**From:** Jul. **Scene:** A small-town harbour at night with fireworks in red white and blue at the top, star bunting at the sides. **Measured:** edge brightness 0.20, saturation 0.60, #3b304a (purple).
+
+### 5.6 Summer beach
+
+![Summer beach, generated](excel-list-games/proposals/liveops-06-summer-beach-thumb.webp)
+
+**From:** Jun to Aug. **Scene:** A tropical beach at golden hour, palm trees at the sides, beach umbrellas at the bottom corners, calm sea in the distance. **Measured:** edge brightness 0.25, saturation 0.64, #4a3e32 (orange).
+
+### 5.7 Oktoberfest
+
+![Oktoberfest, generated](excel-list-games/proposals/liveops-07-oktoberfest-thumb.webp)
+
+**From:** Sep to Oct. **Scene:** A beer garden festival at evening, wooden beer hall facades at the sides, blue and white bunting across the top. **Measured:** edge brightness 0.21, saturation 0.56, #48322f (red).
+
+### 5.8 Halloween
+
+![Halloween, generated](excel-list-games/proposals/liveops-08-halloween-thumb.webp)
+
+**From:** Oct. **Scene:** A spooky village square at night, carved pumpkins at the bottom corners, bare trees at the sides, bats across a full moon at the top. **Measured:** edge brightness 0.22, saturation 0.44, #3e363a (grey).
+
+### 5.9 Thanksgiving harvest
+
+![Thanksgiving harvest, generated](excel-list-games/proposals/liveops-09-thanksgiving-harvest-thumb.webp)
+
+**From:** Nov. **Scene:** A warm autumn farm at sunset, hay bales and pumpkins at the sides, falling orange leaves at the top. **Measured:** edge brightness 0.31, saturation 0.74, #814425 (orange).
+
+### 5.10 Christmas and New Year
+
+![Christmas and New Year, generated](excel-list-games/proposals/liveops-10-christmas-and-new-year-thumb.webp)
+
+**From:** Dec. **Scene:** A snowy town square at night, decorated Christmas trees at the sides, string lights and falling snow at the top. **Measured:** edge brightness 0.36, saturation 0.41, #63586a (grey).
+
+
+## Ten proposed backgrounds, set 6: Colour science
+
+Ten palette pairs taken from the measured edge-band hues (orange 16, red 14, blue 13, green 9, magenta 9 of 75), each held at the measured median: edge brightness about 0.25, saturation about 0.68, a dark centre, and named reel-window colour opposite the background's hue.
+
+Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.
+
+### 6.1 Ember orange and teal
+
+![Ember orange and teal, generated](excel-list-games/proposals/colour-01-ember-orange-and-teal-thumb.webp)
+
+**From:** orange edges, teal window. **Scene:** An abstract field of warm ember orange glow at the edges fading to dark in the centre, faint teal light accents at the corners. **Measured:** edge brightness 0.22, saturation 0.51, #483426 (orange).
+
+### 6.2 Crimson and gold
+
+![Crimson and gold, generated](excel-list-games/proposals/colour-02-crimson-and-gold-thumb.webp)
+
+**From:** red edges, dark gold window. **Scene:** An abstract field of deep crimson silk folds at the sides with fine gold glints, dark centre. **Measured:** edge brightness 0.11, saturation 0.81, #431312 (red).
+
+### 6.3 Royal blue and amber
+
+![Royal blue and amber, generated](excel-list-games/proposals/colour-03-royal-blue-and-amber-thumb.webp)
+
+**From:** blue edges, amber window. **Scene:** An abstract field of royal blue light rays from the top corners, small amber sparks, dark navy centre. **Measured:** edge brightness 0.27, saturation 0.56, #4e4152 (grey).
+
+### 6.4 Emerald and copper
+
+![Emerald and copper, generated](excel-list-games/proposals/colour-04-emerald-and-copper-thumb.webp)
+
+**From:** green edges, copper window. **Scene:** An abstract field of emerald green smoke at the sides with copper metallic flecks, dark centre. **Measured:** edge brightness 0.25, saturation 0.59, #284731 (green).
+
+### 6.5 Magenta and cyan
+
+![Magenta and cyan, generated](excel-list-games/proposals/colour-05-magenta-and-cyan-thumb.webp)
+
+**From:** magenta edges, cyan window. **Scene:** An abstract field of magenta neon haze at the edges with thin cyan light lines, near-black centre. **Measured:** edge brightness 0.25, saturation 0.61, #613166 (magenta).
+
+### 6.6 Violet and gold
+
+![Violet and gold, generated](excel-list-games/proposals/colour-06-violet-and-gold-thumb.webp)
+
+**From:** purple edges, gold window. **Scene:** An abstract field of violet velvet with gold dust drifting at the top, dark centre. **Measured:** edge brightness 0.20, saturation 0.73, #4b2a35 (red).
+
+### 6.7 Teal and coral
+
+![Teal and coral, generated](excel-list-games/proposals/colour-07-teal-and-coral-thumb.webp)
+
+**From:** cyan edges, coral window. **Scene:** An abstract underwater-like field of teal light caustics at the sides with coral pink glints, dark centre. **Measured:** edge brightness 0.34, saturation 0.58, #435b64 (cyan).
+
+### 6.8 Sunset gradient
+
+![Sunset gradient, generated](excel-list-games/proposals/colour-08-sunset-gradient-thumb.webp)
+
+**From:** orange to purple edges, dark window. **Scene:** An abstract sunset gradient from orange at the bottom corners to purple at the top, soft glow, dark centre. **Measured:** edge brightness 0.36, saturation 0.60, #8d4f52 (red).
+
+### 6.9 Black and neon green
+
+![Black and neon green, generated](excel-list-games/proposals/colour-09-black-and-neon-green-thumb.webp)
+
+**From:** black edges, neon green window. **Scene:** An abstract black field with thin neon green circuit lines at the sides, faint glow, dark centre. **Measured:** edge brightness 0.17, saturation 0.74, #123226 (green).
+
+### 6.10 Jade and red
+
+![Jade and red, generated](excel-list-games/proposals/colour-10-jade-and-red-thumb.webp)
+
+**From:** green edges, red window. **Scene:** An abstract field of jade green mist at the sides with small red lantern-like glows, dark centre. **Measured:** edge brightness 0.23, saturation 0.51, #2b412d (green).
 
 
 ## Sources

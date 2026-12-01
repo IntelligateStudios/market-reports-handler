@@ -1,0 +1,12 @@
+{
+ "id": "whitespace-02-electric-arctic-aurora",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A frozen arctic night, blue ice cliffs at both sides, a vivid green and blue aurora with electric sparks across the top, snow drifting. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T15:26:23+00:00",
+ "files": [
+  "sources/generated/whitespace-02-electric-arctic-aurora-1.png",
+  "sources/generated/whitespace-02-electric-arctic-aurora-2.png"
+ ]
+}

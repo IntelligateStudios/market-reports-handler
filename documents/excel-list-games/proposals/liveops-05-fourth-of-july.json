@@ -1,0 +1,12 @@
+{
+ "id": "liveops-05-fourth-of-july",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A small-town harbour at night with fireworks in red white and blue at the top, star bunting at the sides. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T15:27:20+00:00",
+ "files": [
+  "sources/generated/liveops-05-fourth-of-july-1.png",
+  "sources/generated/liveops-05-fourth-of-july-2.png"
+ ]
+}

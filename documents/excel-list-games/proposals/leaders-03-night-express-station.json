@@ -1,0 +1,12 @@
+{
+ "id": "leaders-03-night-express-station",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. A steam railway platform at night, an ornate gold locomotive front at the left edge, sparks and steam drifting, a station roof of iron arches at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T15:26:43+00:00",
+ "files": [
+  "sources/generated/leaders-03-night-express-station-1.png",
+  "sources/generated/leaders-03-night-express-station-2.png"
+ ]
+}

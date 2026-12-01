@@ -1,0 +1,12 @@
+{
+ "id": "colour-01-ember-orange-and-teal",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game background art, 16:9 landscape, 1920x1080, polished casual-casino style with soft 3D rendering. An abstract field of warm ember orange glow at the edges fading to dark in the centre, faint teal light accents at the corners. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T15:26:06+00:00",
+ "files": [
+  "sources/generated/colour-01-ember-orange-and-teal-1.png",
+  "sources/generated/colour-01-ember-orange-and-teal-2.png"
+ ]
+}

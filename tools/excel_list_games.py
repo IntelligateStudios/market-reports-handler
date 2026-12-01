@@ -5,7 +5,8 @@
 
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
-        reading of its screenshot, `read`, written by whoever looked at it, and the recommendations, `proposals`);
+        reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
+        of the games' report performance, `performance`, and five further sets of ten drawn backgrounds, `extraSets`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -150,6 +151,8 @@ def main():
         md.append(f"| {e['row']} | {esc_cell(e['game'])} | {f2(s['brightness'])} | {f2(s['contrast'])} | {f2(s['saturation'])} | {f2(b['brightness'])} | {f2(b['saturation'])} | {b['meanColour']} ({b['meanHue']}) |")
     if data.get("summary"):
         md += ["", "## What the list shows (read and measured)", ""] + data["summary"]
+    if data.get("performance"):
+        md += ["", "## How the games perform, and what their backgrounds share", ""] + data["performance"]
     if data.get("proposals"):
         md += ["", "## Ten proposed backgrounds", "", data.get("proposalsIntro", ""), ""]
         for i, p in enumerate(data["proposals"], 1):
@@ -160,6 +163,14 @@ def main():
             if p.get("prompt"):
                 md += [f"**Generation prompt:** {p['prompt']}", ""]
             md += [f"**Picture:** {p.get('pictureNote', 'not generated yet')}", ""]
+    for k, st in enumerate(data.get("extraSets", []), 2):
+        md += ["", f"## Ten proposed backgrounds, set {k}: {st['title']}", "", st["why"], "",
+               "Each drawn once with the same model and rule as the first ten (no reference picture, the middle left calm for the reels); the figures under each are measured on the picture.", ""]
+        for i, it in enumerate(st["items"], 1):
+            md += [f"### {k}.{i} {it['title']}", ""]
+            if it.get("picture") and (ROOT / "documents" / it["picture"]).exists():
+                md += [f"![{esc_cell(it['title'])}, generated]({it['picture']})", ""]
+            md += [f"**From:** {it['basis']}. **Scene:** {it['scene']} **Measured:** {it.get('measuredNote', 'not drawn')}.", ""]
     md += ["", "## Sources", "", "| Row | Game | Screenshot | Shows | From |", "| --- | --- | --- | --- | --- |"]
     for e in board["games"]:
         sc = e.get("screen") or {}
