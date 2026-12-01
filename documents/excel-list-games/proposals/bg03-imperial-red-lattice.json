@@ -1,0 +1,12 @@
+{
+ "id": "bg03-imperial-red-lattice",
+ "model": "gemini-nano-banana-2.1",
+ "via": "Vertex AI, project art-generation-515813",
+ "prompt": "Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A rich deep-red wall of carved Chinese lattice and auspicious cloud patterns, a gold carved rail along the top, a cluster of red paper lanterns and a golden gong at the far left, warm soft light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.",
+ "references": [],
+ "made": "2026-12-01T14:42:32+00:00",
+ "files": [
+  "sources/generated/bg03-imperial-red-lattice-1.png",
+  "sources/generated/bg03-imperial-red-lattice-2.png"
+ ]
+}

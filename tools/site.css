@@ -543,6 +543,12 @@ details .scroll {
   background: repeating-conic-gradient(var(--line, #8884) 0% 25%, transparent 0% 50%) 50% / 12px 12px;
 }
 
+.doc > p > .thumb.wide {
+  max-width: 100%;
+  max-height: none;
+  width: 640px;
+}
+
 .grid td .thumb + .thumb {
   margin-top: 4px;
 }

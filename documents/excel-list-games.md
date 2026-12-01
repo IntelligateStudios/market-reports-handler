@@ -207,9 +207,11 @@ So the list's backgrounds are mostly a dark-to-mid, saturated, warm field or sce
 
 ## Ten proposed backgrounds
 
-Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy.
+Ten proposed backgrounds for our next games, chosen from the list's most common directions (and two it under-serves), each with the targets measured above: game background brightness about 0.20 to 0.35 and saturation 0.6 to 0.8 at the edges, at most four groups of elements at the sides and top, the middle left calm for an opaque, dark reel window. Each comes with the prompt to draw it with the image model (Nano Banana on Roei's Vertex AI project, Games-AI-art `tools/generate_image.py`), which takes no reference game's art: the prompts describe, they do not copy. Each picture was drawn on 1 Dec 2026 and measured with the same code as the screenshots: one meets both targets, the others come out darker or less saturated than asked, which a colour grade or a second draw would correct (not done).
 
 ### 1. Ember temple hall
+
+![Ember temple hall, generated](excel-list-games/proposals/bg01-ember-temple-hall-thumb.webp)
 
 Fire and heat is the list's most common direction (20 games), and the measured leaders of it are warm scenes lit from one hot source.
 
@@ -223,9 +225,11 @@ Fire and heat is the list's most common direction (20 games), and the measured l
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The interior of an ancient stone temple seen straight on, carved stone piers at the left and right, a wide stair across the bottom, two burning braziers, one hot orange glow behind the centre from a crack of lava light, the sides falling into deep red-brown shadow. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.10, saturation 0.66, mean colour #2d140f (black); whole picture brightness 0.13. Against its targets: darker than asked (0.10 against 0.20 to 0.30); saturation a little under (0.66 against about 0.75).
 
 ### 2. Storm night over the reels
+
+![Storm night over the reels, generated](excel-list-games/proposals/bg02-storm-night-over-the-reels-thumb.webp)
 
 Storm, electric and space is second (14 games), and the list's blue screens are nearly all this one idea; it suits hold-and-win coin games.
 
@@ -239,9 +243,11 @@ Storm, electric and space is second (14 games), and the list's blue screens are 
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A dramatic night sky of heavy dark blue storm clouds, bright lightning forks striking at the far left and far right, a soft cold cyan glow low in the centre, faint rain. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.27, saturation 0.65, mean colour #254962 (blue); whole picture brightness 0.25. Against its targets: a little brighter than asked (0.27 against 0.15 to 0.25); saturation a little under (0.65 against 0.70 to 0.85).
 
 ### 3. Imperial red lattice
+
+![Imperial red lattice, generated](excel-list-games/proposals/bg03-imperial-red-lattice-thumb.webp)
 
 Asian luck is a steady third (9 games); the list does it as a red pattern field with one ornament at a side, which keeps the reels clear.
 
@@ -255,9 +261,11 @@ Asian luck is a steady third (9 games); the list does it as a red pattern field 
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A rich deep-red wall of carved Chinese lattice and auspicious cloud patterns, a gold carved rail along the top, a cluster of red paper lanterns and a golden gong at the far left, warm soft light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.25, saturation 0.84, mean colour #763514 (orange); whole picture brightness 0.20. Against its targets: both met (brightness 0.25 in 0.20 to 0.30, saturation 0.84 in 0.80 to 0.90).
 
 ### 4. Green vault of cash
+
+![Green vault of cash, generated](excel-list-games/proposals/bg04-green-vault-of-cash-thumb.webp)
 
 Money and vaults (8 games) is how the list's US-style games show value; a green field with cash at the edges is its common form.
 
@@ -271,9 +279,11 @@ Money and vaults (8 games) is how the list's US-style games show value; a green 
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. The inside of a grand bank vault in money green, the huge round steel vault door half visible at the right, stacks of banknotes and gold coins piled in the bottom corners, a faint banknote guilloche pattern on the walls, warm overhead light. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.24, saturation 0.46, mean colour #473d24 (orange); whole picture brightness 0.23. Against its targets: brightness just under (0.24 against 0.25 to 0.35); saturation under (0.46 against about 0.65).
 
 ### 5. Sunset canyon railway
+
+![Sunset canyon railway, generated](excel-list-games/proposals/bg05-sunset-canyon-railway-thumb.webp)
 
 Western and railway (7 games) carries several of the list's train and eagle games; the warm canyon is its strongest picture.
 
@@ -287,9 +297,11 @@ Western and railway (7 games) carries several of the list's train and eagle game
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A desert canyon at sunset, tall red rock walls framing the left and right edges, an orange to violet dusk sky, a wooden railway trestle crossing low in the far distance, a few birds high at the top. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.21, saturation 0.58, mean colour #552b2f (red); whole picture brightness 0.26. Against its targets: darker than asked (0.21 against 0.30 to 0.40); saturation under (0.58 against about 0.70).
 
 ### 6. Violet neon night
+
+![Violet neon night, generated](excel-list-games/proposals/bg06-violet-neon-night-thumb.webp)
 
 Light-only fields are the second most common kind (14 games), and violet is the list's usual colour for them: cheap to make, calm behind busy symbols.
 
@@ -303,9 +315,11 @@ Light-only fields are the second most common kind (14 games), and violet is the 
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An abstract violet night background, soft out-of-focus bokeh lights, a few thin neon pink light streaks curving at the edges, a gentle glow at the top centre, deep purple falling to near black at the bottom. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.18, saturation 0.73, mean colour #4c2062 (purple); whole picture brightness 0.13. Against its targets: brightness met (0.18 in 0.15 to 0.25); saturation under (0.73 against 0.80 to 0.90).
 
 ### 7. Golden sunburst
+
+![Golden sunburst, generated](excel-list-games/proposals/bg07-golden-sunburst-thumb.webp)
 
 Bursts (6 games) are how the list's luck and fruit games make heat without a scene; gold rays behind the reels frame them.
 
@@ -319,9 +333,11 @@ Bursts (6 games) are how the list's luck and fruit games make heat without a sce
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A radiant golden sunburst of rays spreading from behind the centre, warm orange and yellow light, dark autumn foliage silhouettes in the four corners, sparkles drifting. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.24, saturation 0.86, mean colour #6d3515 (orange); whole picture brightness 0.38. Against its targets: darker than asked (0.24 against 0.35 to 0.45); saturation met (0.86).
 
 ### 8. Pastel candy land
+
+![Pastel candy land, generated](excel-list-games/proposals/bg08-pastel-candy-land-thumb.webp)
 
 Candy (5 games) is the list's one light, pastel direction and carries two of its biggest titles; it is the exception to the dark window.
 
@@ -335,9 +351,11 @@ Candy (5 games) is the list's one light, pastel direction and carries two of its
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A whimsical candy land under a soft pastel pink and baby-blue sky, rolling hills of cream and frosting, giant lollipops and ice-cream cones at the left and right edges, fluffy pastel clouds. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.65, saturation 0.34, mean colour #c59bb4 (magenta); whole picture brightness 0.66. Against its targets: brightness met (0.65 in 0.60 to 0.70); saturation a little under (0.34 against 0.40 to 0.50).
 
 ### 9. Enchanted daylight forest
+
+![Enchanted daylight forest, generated](excel-list-games/proposals/bg09-enchanted-daylight-forest-thumb.webp)
 
 Daylight nature (7 games) is the list's fresh, green alternative and is under-used against the many dark warm screens.
 
@@ -351,9 +369,11 @@ Daylight nature (7 games) is the list's fresh, green alternative and is under-us
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. An enchanted forest clearing in daylight, twisted old tree trunks at the left and right edges, a lush green canopy across the top, mossy rocks and glowing fireflies in the bottom corners, soft beams of sunlight. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.24, saturation 0.53, mean colour #394123 (green); whole picture brightness 0.35. Against its targets: darker than asked (0.24 against 0.30 to 0.40); saturation under (0.53 against about 0.70).
 
 ### 10. Haunted green laboratory
+
+![Haunted green laboratory, generated](excel-list-games/proposals/bg10-haunted-green-laboratory-thumb.webp)
 
 Spooky is rare in the list (3 games) but each is a recent title with a strong look; a green-lit lab gives a seasonal option with one hue.
 
@@ -367,7 +387,7 @@ Spooky is rare in the list (3 games) but each is a recent title with a strong lo
 
 **Generation prompt:** Slot game background art, 16:9 landscape, 1920x1080, painted in a polished casual-casino style with soft 3D rendering. A spooky but playful mad-scientist laboratory in deep teal darkness, tall glowing green glass tubes and copper pipes at the left and right edges, a faint gothic arched window at the top, drifting green haze. Keep the middle 60 percent of the width calm and slightly darker, with no objects, where a 5x3 reel window will sit; put detail only at the left, right and top edges. No reels, no symbols, no text, no logos, no user interface, no people.
 
-**Picture:** not generated yet (see the record of 1 Dec 2026: drawing needs Roei's Google Cloud credentials restored in this session)
+**Picture:** drawn with gemini-nano-banana-2.1 (Vertex AI, project art-generation-515813) on 2026-12-01 from the prompt below, with no reference picture; 1376x768. Measured on the picture: edge band brightness 0.22, saturation 0.54, mean colour #293d36 (cyan); whole picture brightness 0.23. Against its targets: brightness met (0.22 in 0.15 to 0.25); saturation under (0.54 against about 0.70).
 
 
 ## Sources

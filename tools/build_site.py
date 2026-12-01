@@ -81,7 +81,8 @@ def picture(alt, path):
         return esc(alt, quote=False)
     kind = {".jpg": "jpeg", ".jpeg": "jpeg"}.get(f.suffix.lower(), f.suffix.lower()[1:])
     data = base64.b64encode(f.read_bytes()).decode()
-    return f'<img class="thumb" src="data:image/{kind};base64,{data}" alt="{esc(alt)}" loading="lazy">'
+    cls = "thumb wide" if "/proposals/" in path else "thumb"  # a proposed background is shown wide, not as a table thumbnail
+    return f'<img class="{cls}" src="data:image/{kind};base64,{data}" alt="{esc(alt)}" loading="lazy">'
 
 
 def inline(text):
