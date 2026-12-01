@@ -6,7 +6,7 @@
 Reads:  boards/2026-12-01-excel-list-games/board.json (the list in the file's order: row, game, provider, and for each
         its main-screen screenshot: where it came from, `screen`); documents/excel-list-games.json (each game's
         reading of its screenshot, `read`, written by whoever looked at it, the recommendations, `proposals`, the reading
-        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, and three original themes on the leaders' look and feel, `themes`);
+        of the games' report performance, `performance`, five further sets of ten drawn backgrounds, `extraSets`, three background families, `families`, three original packages by colour popularity, `packs`, three original themes on the leaders' look and feel, `themes`, and the colour families measured over the list, `colours`);
         registry/games.json (ledger id, provider and art status of each game).
         With --shots, the original screenshots named in board.json (`screen.original`), from that folder.
 Writes: with --shots, documents/excel-list-games/<key>.webp (the screenshot at 640 px wide, the copy the page shows
@@ -175,6 +175,20 @@ def main():
                 pic = f"![{esc_cell(r['title'])}: {esc_cell(c['label'])}, generated]({c['thumb']})" if (ROOT / "documents" / c["thumb"]).exists() else "not drawn"
                 cells.append(f"{pic} {m['brightness']:.2f} / {m['saturation']:.2f}" + (" (redrawn)" if c.get("redrawn") else ""))
             md.append(f"| **{esc_cell(r['title'])}** | " + " | ".join(cells) + " |")
+    if data.get("colours"):
+        co = data["colours"]
+        pct = lambda v: f"{v * 100:.1f}%"
+        md += ["", "## Colours in numbers (measured)", "",
+               f"Every pixel of the {co['games']} screenshots (the 640 px copies; whole screens, interface included) sorted into a colour family by hue, with black (lightness under 0.12) and grey or white (saturation under 0.12) apart. "
+               "**Share** is the family's part of all pixels; **dominant in** counts the games where it is the largest colour family (black, grey and white not counted); **10% or more** counts the games where it covers at least a tenth of the screen; the swatch is the family's mean colour. "
+               f"The last two columns compare the {co['thirdSize']} games with the highest Theo Win Index with the {co['thirdSize']} with the lowest ({co['theoGames']} games have a Theo figure).", "",
+               "| Colour | Share of all pixels | Dominant in (games) | 10% or more (games) | Mean colour | Top third by Theo | Bottom third |", "| --- | --- | --- | --- | --- | --- | --- |"]
+        for f in sorted(co["families"], key=lambda x: -x["share"]):
+            md.append(f"| {f['family']} | {pct(f['share'])} | {f['dominantIn']} | {f['atLeast10']} | {f['meanColour']} | {pct(f['shareTopThird'])} | {pct(f['shareBottomThird'])} |")
+        md += ["", "Each game's three largest colour families (measured, share of its screen):", "", "| Row | Game | 1st | 2nd | 3rd | Dominant colour |", "| --- | --- | --- | --- | --- | --- |"]
+        for g in sorted(co["perGame"], key=lambda x: x["row"]):
+            top3 = sorted(g["shares"].items(), key=lambda kv: -kv[1])[:3]
+            md.append(f"| {g['row']} | {esc_cell(g['game'])} | " + " | ".join(f"{k} {pct(v)}" for k, v in top3) + f" | {g['dominant']} |")
     if data.get("themes"):
         tr = data["themes"]["rows"]
         md += ["", "## Our original themes on the leaders' look and feel", "",

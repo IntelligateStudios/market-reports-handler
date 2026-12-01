@@ -409,6 +409,104 @@ Three of the drawn proposals, each with the other backgrounds a slot ships besid
 | **Volcano temple at dusk** | ![Volcano temple at dusk: Base game, generated](excel-list-games/families/family-volcano-base-thumb.webp) 0.18 / 0.46 | ![Volcano temple at dusk: Reel background, generated](excel-list-games/families/family-volcano-reels-thumb.webp) 0.14 / 0.23 | ![Volcano temple at dusk: Free spins background, generated](excel-list-games/families/family-volcano-fs-thumb.webp) 0.18 / 0.55 | ![Volcano temple at dusk: Hold-and-win bonus background, generated](excel-list-games/families/family-volcano-bonus-thumb.webp) 0.18 / 0.48 | ![Volcano temple at dusk: Loading screen, generated](excel-list-games/families/family-volcano-loading-thumb.webp) 0.19 / 0.37 (redrawn) | ![Volcano temple at dusk: Base game, portrait, generated](excel-list-games/families/family-volcano-portrait-thumb.webp) 0.19 / 0.45 |
 | **Storm night over the reels** | ![Storm night over the reels: Base game, generated](excel-list-games/families/family-storm-base-thumb.webp) 0.25 / 0.67 | ![Storm night over the reels: Reel background, generated](excel-list-games/families/family-storm-reels-thumb.webp) 0.13 / 0.72 (redrawn) | ![Storm night over the reels: Free spins background, generated](excel-list-games/families/family-storm-fs-thumb.webp) 0.27 / 0.47 | ![Storm night over the reels: Hold-and-win bonus background, generated](excel-list-games/families/family-storm-bonus-thumb.webp) 0.31 / 0.60 | ![Storm night over the reels: Loading screen, generated](excel-list-games/families/family-storm-loading-thumb.webp) 0.32 / 0.61 | ![Storm night over the reels: Base game, portrait, generated](excel-list-games/families/family-storm-portrait-thumb.webp) 0.26 / 0.65 |
 
+## Colours in numbers (measured)
+
+Every pixel of the 75 screenshots (the 640 px copies; whole screens, interface included) sorted into a colour family by hue, with black (lightness under 0.12) and grey or white (saturation under 0.12) apart. **Share** is the family's part of all pixels; **dominant in** counts the games where it is the largest colour family (black, grey and white not counted); **10% or more** counts the games where it covers at least a tenth of the screen; the swatch is the family's mean colour. The last two columns compare the 16 games with the highest Theo Win Index with the 16 with the lowest (49 games have a Theo figure).
+
+| Colour | Share of all pixels | Dominant in (games) | 10% or more (games) | Mean colour | Top third by Theo | Bottom third |
+| --- | --- | --- | --- | --- | --- | --- |
+| orange | 18.6% | 19 | 52 | #bb7c38 | 20.2% | 16.8% |
+| black | 17.6% | 0 | 46 | #10090f | 25.5% | 22.5% |
+| red | 16.0% | 17 | 39 | #8f312f | 14.4% | 15.5% |
+| blue | 15.6% | 18 | 32 | #354c8f | 9.0% | 11.2% |
+| green | 7.2% | 10 | 13 | #4d9147 | 7.0% | 9.5% |
+| magenta | 6.3% | 4 | 17 | #8f3f7e | 3.8% | 5.3% |
+| purple | 6.0% | 6 | 12 | #5f2b83 | 4.9% | 6.9% |
+| yellow | 6.0% | 0 | 11 | #d9c957 | 6.9% | 6.0% |
+| cyan | 3.8% | 1 | 8 | #57aeb7 | 5.0% | 3.2% |
+| grey | 2.6% | 0 | 5 | #6f6e6f | 3.0% | 2.9% |
+| white | 0.3% | 0 | 0 | #f1f1f1 | 0.3% | 0.2% |
+
+Each game's three largest colour families (measured, share of its screen):
+
+| Row | Game | 1st | 2nd | 3rd | Dominant colour |
+| --- | --- | --- | --- | --- | --- |
+| 2 | Cash Eruption | orange 29.8% | black 29.8% | red 22.0% | orange |
+| 6 | Fire Rail Express Hold And Win | red 25.1% | purple 20.1% | orange 19.5% | red |
+| 9 | Coin Collect Piggy Patrons | black 31.9% | green 26.4% | orange 11.0% | green |
+| 10 | Money Gong Empress | purple 25.5% | black 24.1% | magenta 17.0% | purple |
+| 11 | 7s Fire Blitz Power Force 5 | orange 41.6% | red 30.4% | black 12.5% | orange |
+| 15 | Frankensteins Fortune | green 27.1% | black 25.4% | cyan 18.2% | green |
+| 20 | Gold Blitz Express | black 36.9% | blue 30.7% | orange 9.0% | blue |
+| 23 | Dark Waters 3 Power Combo The Cursed Voyage | black 56.8% | green 13.2% | orange 13.2% | green |
+| 27 | Jewel Boom Xxx | black 43.5% | orange 19.3% | red 15.5% | orange |
+| 28 | Triple Cash Eruption | black 24.3% | red 16.1% | blue 14.4% | red |
+| 29 | Bigger Piggy Bank Superwheel | blue 27.0% | black 23.8% | yellow 11.0% | blue |
+| 30 | Break The Diamond Piggy | orange 54.7% | cyan 11.9% | yellow 10.2% | orange |
+| 31 | Dancing Drums Tower | red 29.0% | orange 28.7% | black 17.2% | red |
+| 32 | Hypernova Megaways | blue 29.3% | black 21.8% | orange 13.9% | blue |
+| 33 | Mega Eagle Power Combo | red 45.7% | orange 25.5% | magenta 7.3% | red |
+| 34 | 333 Boom Banks 2 Power Combo | black 40.0% | blue 17.1% | grey 9.3% | blue |
+| 36 | 12 Masks Of Fire Drum Frenzy | orange 48.3% | red 31.2% | yellow 11.1% | orange |
+| 37 | Capital Gains | green 39.2% | black 34.1% | orange 6.6% | green |
+| 42 | Hot As Hades Power Combo | orange 32.0% | red 21.9% | black 21.5% | orange |
+| 46 | Golden Winner Bonus Cherries | orange 41.8% | red 22.2% | black 13.7% | orange |
+| 49 | Money Stacks | green 39.9% | black 18.1% | grey 12.4% | green |
+| 53 | Money Gong Emperor | red 48.1% | black 23.6% | orange 19.2% | red |
+| 54 | Piggy Prizes Lock And Spin Ghost Of Gambini | orange 22.5% | red 19.3% | yellow 12.8% | orange |
+| 62 | 3 Apex Treasures | cyan 27.3% | green 25.2% | red 12.0% | cyan |
+| 63 | 3x Ultra Diamond | black 44.6% | purple 18.7% | blue 12.7% | purple |
+| 64 | 4 Dragon Pots | orange 44.6% | red 42.4% | yellow 5.1% | orange |
+| 65 | 4 Gold Carts | red 35.6% | magenta 18.5% | orange 16.6% | red |
+| 66 | 4 Pots Riches | green 33.1% | orange 21.0% | yellow 17.1% | green |
+| 67 | 7s Fire Blitz Hot Stepper | black 40.8% | red 17.6% | orange 16.0% | red |
+| 68 | 7s Fire Blitz Power 5 Jackpot Royale Express | black 37.7% | orange 28.6% | red 17.1% | orange |
+| 70 | 88 Fortunes | black 38.5% | red 28.5% | orange 22.9% | red |
+| 72 | Almighty Mustang Express | orange 27.8% | red 13.2% | purple 13.0% | orange |
+| 79 | Big Money Frenzy Cash Gains | green 36.9% | magenta 15.8% | orange 13.9% | green |
+| 84 | Blazing Bison Gold Blitz Ultimate Double X | magenta 28.4% | red 27.8% | black 15.8% | magenta |
+| 89 | Cash Machine | black 50.7% | green 30.4% | grey 8.2% | green |
+| 92 | Coin Strike | blue 36.4% | black 32.8% | orange 10.6% | blue |
+| 93 | Coin Strike 2 | blue 44.6% | black 30.8% | orange 8.8% | blue |
+| 94 | Coin Strike XXL | blue 46.4% | black 16.8% | orange 12.5% | blue |
+| 98 | Double Bubble | red 26.9% | green 23.9% | grey 14.0% | red |
+| 99 | Firework Fusion | blue 37.0% | purple 13.9% | orange 10.6% | blue |
+| 100 | Fortune Tiger | red 36.2% | blue 19.7% | magenta 15.2% | red |
+| 101 | Fourfold The Gold | purple 20.8% | orange 18.6% | black 14.7% | purple |
+| 102 | Gates of Olympus | magenta 32.1% | orange 30.4% | red 9.2% | magenta |
+| 103 | Hotter Than Blazes Respins | red 27.6% | magenta 25.0% | black 22.6% | red |
+| 111 | King Of The Sky | blue 80.4% | orange 5.8% | red 3.3% | blue |
+| 112 | King Richwin | black 20.2% | orange 17.9% | green 15.9% | orange |
+| 116 | Lion Link Wealth Of The Dragon | red 34.2% | orange 32.2% | black 10.8% | red |
+| 117 | Locomotoro | purple 29.9% | orange 22.2% | blue 18.1% | purple |
+| 118 | Lucky Fire Blitz Power 5 | orange 41.6% | black 28.6% | red 17.8% | orange |
+| 119 | Lucky Penny 2 | orange 39.3% | blue 25.8% | yellow 9.0% | orange |
+| 120 | Lucky Penny 3 Pots: Super Wheel | orange 45.3% | yellow 17.0% | blue 10.1% | orange |
+| 125 | Money Link Ultimate 8 | orange 28.2% | red 25.5% | black 19.2% | orange |
+| 126 | More Magic Apple | green 24.4% | orange 15.8% | blue 13.6% | green |
+| 128 | Oink Oink Oink | black 50.7% | orange 9.5% | purple 8.8% | orange |
+| 130 | Pirots 4 | blue 70.0% | black 9.9% | grey 3.7% | blue |
+| 134 | Quick Hit Link Gems | red 29.0% | black 24.7% | orange 12.4% | red |
+| 135 | Rakin Bacon Triple Oink San Shen Zhu | red 30.9% | black 24.6% | orange 23.6% | red |
+| 137 | Rising Rockets Emperor | red 47.2% | orange 20.6% | black 15.0% | red |
+| 144 | Sugar Rush 1000 | blue 28.6% | magenta 22.9% | purple 12.7% | blue |
+| 145 | Sugar Teddy | purple 52.0% | magenta 10.2% | red 9.0% | purple |
+| 146 | Super Ace | black 64.2% | blue 15.2% | red 6.2% | blue |
+| 147 | Super Grand Link Express Hold And Win | purple 23.9% | black 22.6% | orange 17.7% | purple |
+| 148 | Super Hot Flaming Pots Mr Lee | red 35.4% | magenta 18.2% | black 14.5% | red |
+| 149 | Sweet Bonanza | magenta 24.6% | orange 16.1% | cyan 15.9% | magenta |
+| 152 | Voltage Blitz Vortex | blue 74.7% | black 11.4% | purple 4.7% | blue |
+| 153 | Wanted Dead or a Wild | black 52.8% | orange 15.4% | red 10.8% | orange |
+| 155 | Wild Wagon | red 44.0% | orange 30.6% | blue 11.4% | red |
+| 156 | Wolf It Up Again | green 41.6% | red 18.9% | orange 14.2% | green |
+| 157 | Wolf Prime Diamond X Up | blue 59.1% | black 19.7% | grey 4.2% | blue |
+| 158 | Wrappin Gold | blue 37.5% | orange 25.6% | black 8.6% | blue |
+| 159 | Zeus Power | orange 30.0% | red 20.6% | blue 13.4% | orange |
+| 160 | Zeus vs Hades POP | blue 57.7% | red 11.6% | orange 9.3% | blue |
+| 161 | Voltage Blitz Rapid | blue 51.8% | cyan 21.4% | black 11.4% | blue |
+| 162 | Voltage Blitz Rapid Boost | blue 42.0% | cyan 28.5% | purple 17.6% | blue |
+| 165 | Pink Joker: Hold and Win | magenta 60.9% | orange 15.5% | yellow 8.6% | magenta |
+
 ## Our original themes on the leaders' look and feel
 
 Roei: "I want our original themes based on the leading games". The three leaders by Theo Win Index that have our own frames, each answered by an original theme that keeps its look and feel (background type, palette, measured edge brightness and saturation, reel-window treatment, mechanic) and changes the place, the story and every icon. The model was given no picture of a leader: the look and feel went into the prompt as words and numbers, and the reel background and symbols were drawn from our own base. Checks (measured): look and feel kept when our base's edge brightness is within 0.05 and saturation within 0.10 of the leader's, in the same hue family; original when the colour-histogram distance from our base to the leader is at least the list's median nearest distance (0.16), i.e. no closer to its leader than two different listed games are to each other. Two bases came out darker than their leaders and were colour-graded (gamma and saturation) to the leader's figures; the graded base is shown and marked. Subjects and icons were compared by eye with the leader (read).

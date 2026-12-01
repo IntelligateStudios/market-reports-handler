@@ -6184,5 +6184,1614 @@
     }
    }
   ]
+ },
+ "colours": {
+  "games": 75,
+  "pixelsPerGame": "640 px wide copy",
+  "families": [
+   {
+    "family": "red",
+    "share": 0.1597,
+    "dominantIn": 17,
+    "atLeast10": 39,
+    "meanColour": "#8f312f",
+    "shareTopThird": 0.1439,
+    "shareBottomThird": 0.1553
+   },
+   {
+    "family": "orange",
+    "share": 0.1857,
+    "dominantIn": 19,
+    "atLeast10": 52,
+    "meanColour": "#bb7c38",
+    "shareTopThird": 0.2018,
+    "shareBottomThird": 0.1675
+   },
+   {
+    "family": "yellow",
+    "share": 0.0604,
+    "dominantIn": 0,
+    "atLeast10": 11,
+    "meanColour": "#d9c957",
+    "shareTopThird": 0.0688,
+    "shareBottomThird": 0.0598
+   },
+   {
+    "family": "green",
+    "share": 0.072,
+    "dominantIn": 10,
+    "atLeast10": 13,
+    "meanColour": "#4d9147",
+    "shareTopThird": 0.0705,
+    "shareBottomThird": 0.0946
+   },
+   {
+    "family": "cyan",
+    "share": 0.0376,
+    "dominantIn": 1,
+    "atLeast10": 8,
+    "meanColour": "#57aeb7",
+    "shareTopThird": 0.0495,
+    "shareBottomThird": 0.0316
+   },
+   {
+    "family": "blue",
+    "share": 0.1562,
+    "dominantIn": 18,
+    "atLeast10": 32,
+    "meanColour": "#354c8f",
+    "shareTopThird": 0.0905,
+    "shareBottomThird": 0.1121
+   },
+   {
+    "family": "purple",
+    "share": 0.0605,
+    "dominantIn": 6,
+    "atLeast10": 12,
+    "meanColour": "#5f2b83",
+    "shareTopThird": 0.0485,
+    "shareBottomThird": 0.0694
+   },
+   {
+    "family": "magenta",
+    "share": 0.0627,
+    "dominantIn": 4,
+    "atLeast10": 17,
+    "meanColour": "#8f3f7e",
+    "shareTopThird": 0.0381,
+    "shareBottomThird": 0.0531
+   },
+   {
+    "family": "black",
+    "share": 0.1761,
+    "dominantIn": 0,
+    "atLeast10": 46,
+    "meanColour": "#10090f",
+    "shareTopThird": 0.2552,
+    "shareBottomThird": 0.2251
+   },
+   {
+    "family": "grey",
+    "share": 0.0261,
+    "dominantIn": 0,
+    "atLeast10": 5,
+    "meanColour": "#6f6e6f",
+    "shareTopThird": 0.0305,
+    "shareBottomThird": 0.0291
+   },
+   {
+    "family": "white",
+    "share": 0.003,
+    "dominantIn": 0,
+    "atLeast10": 0,
+    "meanColour": "#f1f1f1",
+    "shareTopThird": 0.0026,
+    "shareBottomThird": 0.0024
+   }
+  ],
+  "perGame": [
+   {
+    "row": 2,
+    "key": "igt-cash-eruption",
+    "game": "Cash Eruption",
+    "shares": {
+     "red": 0.2203,
+     "orange": 0.2984,
+     "yellow": 0.0354,
+     "green": 0.043,
+     "cyan": 0.0809,
+     "blue": 0.0066,
+     "purple": 0.008,
+     "magenta": 0.0057,
+     "black": 0.2979,
+     "grey": 0.0027,
+     "white": 0.0012
+    },
+    "dominant": "orange",
+    "theo": 48.53
+   },
+   {
+    "row": 6,
+    "key": "octoplay-fire-rail-express-hold-and-win",
+    "game": "Fire Rail Express Hold And Win",
+    "shares": {
+     "red": 0.2508,
+     "orange": 0.1946,
+     "yellow": 0.0527,
+     "green": 0.0323,
+     "cyan": 0.0034,
+     "blue": 0.0147,
+     "purple": 0.2012,
+     "magenta": 0.0793,
+     "black": 0.1612,
+     "grey": 0.0084,
+     "white": 0.0015
+    },
+    "dominant": "red",
+    "theo": 27.51
+   },
+   {
+    "row": 9,
+    "key": "gamesglobal-coin-collect-piggy-patrons",
+    "game": "Coin Collect Piggy Patrons",
+    "shares": {
+     "red": 0.0221,
+     "orange": 0.1102,
+     "yellow": 0.0825,
+     "green": 0.264,
+     "cyan": 0.094,
+     "blue": 0.0688,
+     "purple": 0.0018,
+     "magenta": 0.0229,
+     "black": 0.3185,
+     "grey": 0.0146,
+     "white": 0.0005
+    },
+    "dominant": "green",
+    "theo": 21.81
+   },
+   {
+    "row": 10,
+    "key": "igt-money-gong-empress",
+    "game": "Money Gong Empress",
+    "shares": {
+     "red": 0.0862,
+     "orange": 0.1688,
+     "yellow": 0.0517,
+     "green": 0.0066,
+     "cyan": 0.0024,
+     "blue": 0.0106,
+     "purple": 0.2548,
+     "magenta": 0.1698,
+     "black": 0.241,
+     "grey": 0.0073,
+     "white": 0.0008
+    },
+    "dominant": "purple",
+    "theo": 29.68
+   },
+   {
+    "row": 11,
+    "key": "whitehat-7s-fire-blitz-power-force-5",
+    "game": "7s Fire Blitz Power Force 5",
+    "shares": {
+     "red": 0.3044,
+     "orange": 0.4164,
+     "yellow": 0.104,
+     "green": 0.0331,
+     "cyan": 0.0001,
+     "blue": 0.0013,
+     "purple": 0.0033,
+     "magenta": 0.0114,
+     "black": 0.1249,
+     "grey": 0.0011,
+     "white": 0.0
+    },
+    "dominant": "orange",
+    "theo": 24.67
+   },
+   {
+    "row": 15,
+    "key": "whitehat-frankensteins-fortune",
+    "game": "Frankensteins Fortune",
+    "shares": {
+     "red": 0.0335,
+     "orange": 0.1276,
+     "yellow": 0.0634,
+     "green": 0.2711,
+     "cyan": 0.182,
+     "blue": 0.0269,
+     "purple": 0.013,
+     "magenta": 0.0124,
+     "black": 0.2535,
+     "grey": 0.0164,
+     "white": 0.0002
+    },
+    "dominant": "green",
+    "theo": 27.04
+   },
+   {
+    "row": 20,
+    "key": "gamesglobal-gold-blitz-express",
+    "game": "Gold Blitz Express",
+    "shares": {
+     "red": 0.0346,
+     "orange": 0.0899,
+     "yellow": 0.0631,
+     "green": 0.0288,
+     "cyan": 0.0478,
+     "blue": 0.3071,
+     "purple": 0.0242,
+     "magenta": 0.0255,
+     "black": 0.3687,
+     "grey": 0.0101,
+     "white": 0.0003
+    },
+    "dominant": "blue",
+    "theo": 21.29
+   },
+   {
+    "row": 23,
+    "key": "gamesglobal-dark-waters-3-power-combo-the-cursed-voyage",
+    "game": "Dark Waters 3 Power Combo The Cursed Voyage",
+    "shares": {
+     "red": 0.0435,
+     "orange": 0.1321,
+     "yellow": 0.0548,
+     "green": 0.1325,
+     "cyan": 0.0267,
+     "blue": 0.0055,
+     "purple": 0.0058,
+     "magenta": 0.0059,
+     "black": 0.5675,
+     "grey": 0.0251,
+     "white": 0.0005
+    },
+    "dominant": "green",
+    "theo": 21.57
+   },
+   {
+    "row": 27,
+    "key": "atlanticdigital-jewel-boom-xxx",
+    "game": "Jewel Boom Xxx",
+    "shares": {
+     "red": 0.1551,
+     "orange": 0.1928,
+     "yellow": 0.043,
+     "green": 0.0052,
+     "cyan": 0.003,
+     "blue": 0.0322,
+     "purple": 0.0023,
+     "magenta": 0.0043,
+     "black": 0.4348,
+     "grey": 0.12,
+     "white": 0.0073
+    },
+    "dominant": "orange",
+    "theo": 19.08
+   },
+   {
+    "row": 28,
+    "key": "igt-triple-cash-eruption",
+    "game": "Triple Cash Eruption",
+    "shares": {
+     "red": 0.1612,
+     "orange": 0.0895,
+     "yellow": 0.037,
+     "green": 0.057,
+     "cyan": 0.1328,
+     "blue": 0.1443,
+     "purple": 0.0529,
+     "magenta": 0.0404,
+     "black": 0.2426,
+     "grey": 0.0399,
+     "white": 0.0025
+    },
+    "dominant": "red",
+    "theo": 20.2
+   },
+   {
+    "row": 29,
+    "key": "inspired-bigger-piggy-bank-superwheel",
+    "game": "Bigger Piggy Bank Superwheel",
+    "shares": {
+     "red": 0.07,
+     "orange": 0.0978,
+     "yellow": 0.1098,
+     "green": 0.0611,
+     "cyan": 0.0103,
+     "blue": 0.2695,
+     "purple": 0.0278,
+     "magenta": 0.0631,
+     "black": 0.238,
+     "grey": 0.0497,
+     "white": 0.0028
+    },
+    "dominant": "blue",
+    "theo": 17.63
+   },
+   {
+    "row": 30,
+    "key": "octoplay-break-the-diamond-piggy",
+    "game": "Break The Diamond Piggy",
+    "shares": {
+     "red": 0.0284,
+     "orange": 0.5468,
+     "yellow": 0.102,
+     "green": 0.0579,
+     "cyan": 0.1187,
+     "blue": 0.0327,
+     "purple": 0.0123,
+     "magenta": 0.0337,
+     "black": 0.0141,
+     "grey": 0.0358,
+     "white": 0.0175
+    },
+    "dominant": "orange",
+    "theo": 18.42
+   },
+   {
+    "row": 31,
+    "key": "lnw-dancing-drums-tower",
+    "game": "Dancing Drums Tower",
+    "shares": {
+     "red": 0.2896,
+     "orange": 0.2871,
+     "yellow": 0.1277,
+     "green": 0.0389,
+     "cyan": 0.0049,
+     "blue": 0.0384,
+     "purple": 0.0041,
+     "magenta": 0.0288,
+     "black": 0.1721,
+     "grey": 0.0076,
+     "white": 0.0009
+    },
+    "dominant": "red",
+    "theo": 17.24
+   },
+   {
+    "row": 32,
+    "key": "reelplay-hypernova-megaways",
+    "game": "Hypernova Megaways",
+    "shares": {
+     "red": 0.1202,
+     "orange": 0.1389,
+     "yellow": 0.0416,
+     "green": 0.028,
+     "cyan": 0.0628,
+     "blue": 0.2932,
+     "purple": 0.0291,
+     "magenta": 0.0188,
+     "black": 0.2181,
+     "grey": 0.0475,
+     "white": 0.0019
+    },
+    "dominant": "blue",
+    "theo": 17.71
+   },
+   {
+    "row": 33,
+    "key": "gamesglobal-mega-eagle-power-combo",
+    "game": "Mega Eagle Power Combo",
+    "shares": {
+     "red": 0.4567,
+     "orange": 0.2546,
+     "yellow": 0.0405,
+     "green": 0.0355,
+     "cyan": 0.0136,
+     "blue": 0.0255,
+     "purple": 0.059,
+     "magenta": 0.0733,
+     "black": 0.0312,
+     "grey": 0.0093,
+     "white": 0.0008
+    },
+    "dominant": "red",
+    "theo": 16.92
+   },
+   {
+    "row": 34,
+    "key": "gamesglobal-333-boom-banks-2-power-combo",
+    "game": "333 Boom Banks 2 Power Combo",
+    "shares": {
+     "red": 0.0251,
+     "orange": 0.0828,
+     "yellow": 0.0918,
+     "green": 0.0336,
+     "cyan": 0.0094,
+     "blue": 0.1707,
+     "purple": 0.0767,
+     "magenta": 0.0139,
+     "black": 0.3999,
+     "grey": 0.0932,
+     "white": 0.003
+    },
+    "dominant": "blue",
+    "theo": 16.59
+   },
+   {
+    "row": 36,
+    "key": "gamesglobal-12-masks-of-fire-drum-frenzy",
+    "game": "12 Masks Of Fire Drum Frenzy",
+    "shares": {
+     "red": 0.3122,
+     "orange": 0.4832,
+     "yellow": 0.111,
+     "green": 0.0107,
+     "cyan": 0.0008,
+     "blue": 0.0136,
+     "purple": 0.0095,
+     "magenta": 0.0339,
+     "black": 0.0239,
+     "grey": 0.001,
+     "white": 0.0001
+    },
+    "dominant": "orange",
+    "theo": 16.59
+   },
+   {
+    "row": 37,
+    "key": "ags-capital-gains",
+    "game": "Capital Gains",
+    "shares": {
+     "red": 0.0243,
+     "orange": 0.0659,
+     "yellow": 0.0564,
+     "green": 0.3916,
+     "cyan": 0.0132,
+     "blue": 0.0641,
+     "purple": 0.0142,
+     "magenta": 0.0035,
+     "black": 0.3406,
+     "grey": 0.0248,
+     "white": 0.0015
+    },
+    "dominant": "green",
+    "theo": 16.35
+   },
+   {
+    "row": 42,
+    "key": "gamesglobal-hot-as-hades-power-combo",
+    "game": "Hot As Hades Power Combo",
+    "shares": {
+     "red": 0.2195,
+     "orange": 0.3205,
+     "yellow": 0.0279,
+     "green": 0.0309,
+     "cyan": 0.0028,
+     "blue": 0.0275,
+     "purple": 0.0173,
+     "magenta": 0.1078,
+     "black": 0.2151,
+     "grey": 0.0293,
+     "white": 0.0014
+    },
+    "dominant": "orange",
+    "theo": 15.69
+   },
+   {
+    "row": 46,
+    "key": "inspired-golden-winner-bonus-cherries",
+    "game": "Golden Winner Bonus Cherries",
+    "shares": {
+     "red": 0.2222,
+     "orange": 0.4184,
+     "yellow": 0.0757,
+     "green": 0.0723,
+     "cyan": 0.0055,
+     "blue": 0.0152,
+     "purple": 0.0065,
+     "magenta": 0.0407,
+     "black": 0.1369,
+     "grey": 0.0063,
+     "white": 0.0003
+    },
+    "dominant": "orange",
+    "theo": 14.97
+   },
+   {
+    "row": 49,
+    "key": "ags-money-stacks",
+    "game": "Money Stacks",
+    "shares": {
+     "red": 0.0034,
+     "orange": 0.0422,
+     "yellow": 0.0762,
+     "green": 0.3989,
+     "cyan": 0.0215,
+     "blue": 0.088,
+     "purple": 0.0457,
+     "magenta": 0.0093,
+     "black": 0.1813,
+     "grey": 0.1244,
+     "white": 0.0091
+    },
+    "dominant": "green",
+    "theo": 14.52
+   },
+   {
+    "row": 53,
+    "key": "igt-money-gong-emperor",
+    "game": "Money Gong Emperor",
+    "shares": {
+     "red": 0.4815,
+     "orange": 0.1922,
+     "yellow": 0.0496,
+     "green": 0.0071,
+     "cyan": 0.0044,
+     "blue": 0.0088,
+     "purple": 0.0075,
+     "magenta": 0.0056,
+     "black": 0.2361,
+     "grey": 0.0063,
+     "white": 0.0009
+    },
+    "dominant": "red",
+    "theo": 14.12
+   },
+   {
+    "row": 54,
+    "key": "greentube-piggy-prizes-lock-and-spin-ghost-of-gambini",
+    "game": "Piggy Prizes Lock And Spin Ghost Of Gambini",
+    "shares": {
+     "red": 0.1932,
+     "orange": 0.2248,
+     "yellow": 0.1285,
+     "green": 0.0377,
+     "cyan": 0.0217,
+     "blue": 0.103,
+     "purple": 0.0634,
+     "magenta": 0.1046,
+     "black": 0.091,
+     "grey": 0.0314,
+     "white": 0.0007
+    },
+    "dominant": "orange",
+    "theo": 14.75
+   },
+   {
+    "row": 62,
+    "key": "1x2-3-apex-treasures",
+    "game": "3 Apex Treasures",
+    "shares": {
+     "red": 0.1204,
+     "orange": 0.1092,
+     "yellow": 0.0565,
+     "green": 0.2521,
+     "cyan": 0.2726,
+     "blue": 0.0845,
+     "purple": 0.0193,
+     "magenta": 0.0339,
+     "black": 0.037,
+     "grey": 0.0133,
+     "white": 0.0013
+    },
+    "dominant": "cyan",
+    "theo": 10.59
+   },
+   {
+    "row": 63,
+    "key": "ags-3x-ultra-diamond",
+    "game": "3x Ultra Diamond",
+    "shares": {
+     "red": 0.013,
+     "orange": 0.0577,
+     "yellow": 0.0455,
+     "green": 0.0016,
+     "cyan": 0.0009,
+     "blue": 0.1266,
+     "purple": 0.1871,
+     "magenta": 0.0149,
+     "black": 0.4458,
+     "grey": 0.1026,
+     "white": 0.0043
+    },
+    "dominant": "purple",
+    "theo": 8.88
+   },
+   {
+    "row": 64,
+    "key": "1x2-4-dragon-pots",
+    "game": "4 Dragon Pots",
+    "shares": {
+     "red": 0.4245,
+     "orange": 0.4459,
+     "yellow": 0.0505,
+     "green": 0.013,
+     "cyan": 0.003,
+     "blue": 0.0042,
+     "purple": 0.0033,
+     "magenta": 0.005,
+     "black": 0.021,
+     "grey": 0.0283,
+     "white": 0.0014
+    },
+    "dominant": "orange",
+    "theo": 10.09
+   },
+   {
+    "row": 65,
+    "key": "kendoo-4-gold-cards",
+    "game": "4 Gold Carts",
+    "shares": {
+     "red": 0.3558,
+     "orange": 0.1664,
+     "yellow": 0.0463,
+     "green": 0.0479,
+     "cyan": 0.0071,
+     "blue": 0.0291,
+     "purple": 0.1204,
+     "magenta": 0.1851,
+     "black": 0.0375,
+     "grey": 0.0039,
+     "white": 0.0006
+    },
+    "dominant": "red",
+    "theo": null
+   },
+   {
+    "row": 66,
+    "key": "playson-4-pots-riches",
+    "game": "4 Pots Riches",
+    "shares": {
+     "red": 0.0499,
+     "orange": 0.2099,
+     "yellow": 0.1714,
+     "green": 0.3307,
+     "cyan": 0.053,
+     "blue": 0.1207,
+     "purple": 0.0127,
+     "magenta": 0.0158,
+     "black": 0.0294,
+     "grey": 0.006,
+     "white": 0.0006
+    },
+    "dominant": "green",
+    "theo": null
+   },
+   {
+    "row": 67,
+    "key": "whitehat-7s-fire-blitz-hot-stepper",
+    "game": "7s Fire Blitz Hot Stepper",
+    "shares": {
+     "red": 0.1764,
+     "orange": 0.1601,
+     "yellow": 0.0554,
+     "green": 0.0734,
+     "cyan": 0.0,
+     "blue": 0.0,
+     "purple": 0.017,
+     "magenta": 0.1041,
+     "black": 0.4075,
+     "grey": 0.0062,
+     "white": 0.0
+    },
+    "dominant": "red",
+    "theo": 12.84
+   },
+   {
+    "row": 68,
+    "key": "whitehat-7s-fire-blitz-power-5-jackpot-royale-express",
+    "game": "7s Fire Blitz Power 5 Jackpot Royale Express",
+    "shares": {
+     "red": 0.171,
+     "orange": 0.2857,
+     "yellow": 0.1145,
+     "green": 0.0275,
+     "cyan": 0.0,
+     "blue": 0.0,
+     "purple": 0.0055,
+     "magenta": 0.0161,
+     "black": 0.377,
+     "grey": 0.0027,
+     "white": 0.0001
+    },
+    "dominant": "orange",
+    "theo": 11.5
+   },
+   {
+    "row": 70,
+    "key": "lnw-88-fortunes",
+    "game": "88 Fortunes",
+    "shares": {
+     "red": 0.2849,
+     "orange": 0.2295,
+     "yellow": 0.0659,
+     "green": 0.0165,
+     "cyan": 0.0037,
+     "blue": 0.0017,
+     "purple": 0.0002,
+     "magenta": 0.0056,
+     "black": 0.3846,
+     "grey": 0.007,
+     "white": 0.0002
+    },
+    "dominant": "red",
+    "theo": 12.91
+   },
+   {
+    "row": 72,
+    "key": "whitehat-almighty-mustang-express",
+    "game": "Almighty Mustang Express",
+    "shares": {
+     "red": 0.1325,
+     "orange": 0.2784,
+     "yellow": 0.0757,
+     "green": 0.0231,
+     "cyan": 0.0154,
+     "blue": 0.0846,
+     "purple": 0.1295,
+     "magenta": 0.1014,
+     "black": 0.1295,
+     "grey": 0.029,
+     "white": 0.0009
+    },
+    "dominant": "orange",
+    "theo": 11.88
+   },
+   {
+    "row": 79,
+    "key": "whitehat-big-money-frenzy-cash-gains",
+    "game": "Big Money Frenzy Cash Gains",
+    "shares": {
+     "red": 0.052,
+     "orange": 0.1392,
+     "yellow": 0.0909,
+     "green": 0.3692,
+     "cyan": 0.0082,
+     "blue": 0.016,
+     "purple": 0.0901,
+     "magenta": 0.1578,
+     "black": 0.071,
+     "grey": 0.0053,
+     "white": 0.0003
+    },
+    "dominant": "green",
+    "theo": 7.94
+   },
+   {
+    "row": 84,
+    "key": "gamesglobal-blazing-bison-gold-blitz-ultimate-double-x",
+    "game": "Blazing Bison Gold Blitz Ultimate Double X",
+    "shares": {
+     "red": 0.2784,
+     "orange": 0.1326,
+     "yellow": 0.0221,
+     "green": 0.006,
+     "cyan": 0.0153,
+     "blue": 0.0241,
+     "purple": 0.0698,
+     "magenta": 0.2845,
+     "black": 0.1581,
+     "grey": 0.0088,
+     "white": 0.0002
+    },
+    "dominant": "magenta",
+    "theo": 11.38
+   },
+   {
+    "row": 89,
+    "key": "everi-cash-machine",
+    "game": "Cash Machine",
+    "shares": {
+     "red": 0.0064,
+     "orange": 0.0001,
+     "yellow": 0.0012,
+     "green": 0.3042,
+     "cyan": 0.0197,
+     "blue": 0.0416,
+     "purple": 0.025,
+     "magenta": 0.0096,
+     "black": 0.5073,
+     "grey": 0.0821,
+     "white": 0.0029
+    },
+    "dominant": "green",
+    "theo": 9.24
+   },
+   {
+    "row": 92,
+    "key": "playson-coin-strike",
+    "game": "Coin Strike",
+    "shares": {
+     "red": 0.0253,
+     "orange": 0.1063,
+     "yellow": 0.0521,
+     "green": 0.0431,
+     "cyan": 0.0386,
+     "blue": 0.3643,
+     "purple": 0.0099,
+     "magenta": 0.0195,
+     "black": 0.3277,
+     "grey": 0.0115,
+     "white": 0.0019
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 93,
+    "key": "playson-coin-strike-2",
+    "game": "Coin Strike 2",
+    "shares": {
+     "red": 0.0322,
+     "orange": 0.0877,
+     "yellow": 0.0447,
+     "green": 0.0255,
+     "cyan": 0.0265,
+     "blue": 0.4461,
+     "purple": 0.0085,
+     "magenta": 0.0103,
+     "black": 0.3083,
+     "grey": 0.0089,
+     "white": 0.0014
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 94,
+    "key": "playson-coin-strike-xxl",
+    "game": "Coin Strike XXL",
+    "shares": {
+     "red": 0.0504,
+     "orange": 0.1248,
+     "yellow": 0.0638,
+     "green": 0.0103,
+     "cyan": 0.0736,
+     "blue": 0.4642,
+     "purple": 0.018,
+     "magenta": 0.0152,
+     "black": 0.1681,
+     "grey": 0.0082,
+     "white": 0.0033
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 98,
+    "key": "roxor-double-bubble",
+    "game": "Double Bubble",
+    "shares": {
+     "red": 0.2694,
+     "orange": 0.0359,
+     "yellow": 0.0322,
+     "green": 0.2393,
+     "cyan": 0.0529,
+     "blue": 0.0218,
+     "purple": 0.0258,
+     "magenta": 0.0862,
+     "black": 0.0227,
+     "grey": 0.1396,
+     "white": 0.0741
+    },
+    "dominant": "red",
+    "theo": null
+   },
+   {
+    "row": 99,
+    "key": "gamesglobal-firework-fusion",
+    "game": "Firework Fusion",
+    "shares": {
+     "red": 0.1049,
+     "orange": 0.1057,
+     "yellow": 0.0361,
+     "green": 0.028,
+     "cyan": 0.0318,
+     "blue": 0.3703,
+     "purple": 0.1386,
+     "magenta": 0.0991,
+     "black": 0.0764,
+     "grey": 0.0077,
+     "white": 0.0014
+    },
+    "dominant": "blue",
+    "theo": 11.54
+   },
+   {
+    "row": 100,
+    "key": "pgsoft-fortune-tiger",
+    "game": "Fortune Tiger",
+    "shares": {
+     "red": 0.3623,
+     "orange": 0.1491,
+     "yellow": 0.0293,
+     "green": 0.048,
+     "cyan": 0.0103,
+     "blue": 0.1967,
+     "purple": 0.0424,
+     "magenta": 0.1518,
+     "black": 0.0029,
+     "grey": 0.007,
+     "white": 0.0002
+    },
+    "dominant": "red",
+    "theo": null
+   },
+   {
+    "row": 101,
+    "key": "gamesglobal-fourfold-the-gold",
+    "game": "Fourfold The Gold",
+    "shares": {
+     "red": 0.0435,
+     "orange": 0.1864,
+     "yellow": 0.1355,
+     "green": 0.0401,
+     "cyan": 0.0077,
+     "blue": 0.104,
+     "purple": 0.2077,
+     "magenta": 0.0641,
+     "black": 0.1466,
+     "grey": 0.061,
+     "white": 0.0034
+    },
+    "dominant": "purple",
+    "theo": 11.19
+   },
+   {
+    "row": 102,
+    "key": "pragmatic-gates-of-olympus",
+    "game": "Gates of Olympus",
+    "shares": {
+     "red": 0.092,
+     "orange": 0.3039,
+     "yellow": 0.0792,
+     "green": 0.0352,
+     "cyan": 0.0132,
+     "blue": 0.0344,
+     "purple": 0.0415,
+     "magenta": 0.3209,
+     "black": 0.0671,
+     "grey": 0.0112,
+     "white": 0.0013
+    },
+    "dominant": "magenta",
+    "theo": null
+   },
+   {
+    "row": 103,
+    "key": "igt-hotter-than-blazes-respins",
+    "game": "Hotter Than Blazes Respins",
+    "shares": {
+     "red": 0.2755,
+     "orange": 0.0227,
+     "yellow": 0.0102,
+     "green": 0.0035,
+     "cyan": 0.0171,
+     "blue": 0.0892,
+     "purple": 0.098,
+     "magenta": 0.2497,
+     "black": 0.2257,
+     "grey": 0.0053,
+     "white": 0.0031
+    },
+    "dominant": "red",
+    "theo": 11.2
+   },
+   {
+    "row": 111,
+    "key": "playson-king-of-the-sky",
+    "game": "King Of The Sky",
+    "shares": {
+     "red": 0.0332,
+     "orange": 0.0583,
+     "yellow": 0.0282,
+     "green": 0.0076,
+     "cyan": 0.0154,
+     "blue": 0.8044,
+     "purple": 0.0066,
+     "magenta": 0.0047,
+     "black": 0.0248,
+     "grey": 0.0143,
+     "white": 0.0025
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 112,
+    "key": "playtech-king-richwin",
+    "game": "King Richwin",
+    "shares": {
+     "red": 0.0857,
+     "orange": 0.1787,
+     "yellow": 0.0861,
+     "green": 0.1588,
+     "cyan": 0.0906,
+     "blue": 0.0639,
+     "purple": 0.0654,
+     "magenta": 0.0442,
+     "black": 0.2018,
+     "grey": 0.0223,
+     "white": 0.0025
+    },
+    "dominant": "orange",
+    "theo": 7.57
+   },
+   {
+    "row": 116,
+    "key": "lnw-lion-link-wealth-of-the-dragon",
+    "game": "Lion Link Wealth Of The Dragon",
+    "shares": {
+     "red": 0.3416,
+     "orange": 0.3225,
+     "yellow": 0.026,
+     "green": 0.0028,
+     "cyan": 0.0009,
+     "blue": 0.0119,
+     "purple": 0.0725,
+     "magenta": 0.1066,
+     "black": 0.1085,
+     "grey": 0.0054,
+     "white": 0.0011
+    },
+    "dominant": "red",
+    "theo": 12.19
+   },
+   {
+    "row": 117,
+    "key": "kendoo-locomoto",
+    "game": "Locomotoro",
+    "shares": {
+     "red": 0.0989,
+     "orange": 0.2221,
+     "yellow": 0.0566,
+     "green": 0.0121,
+     "cyan": 0.0101,
+     "blue": 0.1814,
+     "purple": 0.2993,
+     "magenta": 0.0323,
+     "black": 0.0794,
+     "grey": 0.0071,
+     "white": 0.0008
+    },
+    "dominant": "purple",
+    "theo": null
+   },
+   {
+    "row": 118,
+    "key": "whitehat-lucky-fire-blitz-power-5",
+    "game": "Lucky Fire Blitz Power 5",
+    "shares": {
+     "red": 0.1782,
+     "orange": 0.4161,
+     "yellow": 0.0452,
+     "green": 0.0611,
+     "cyan": 0.0003,
+     "blue": 0.0004,
+     "purple": 0.0005,
+     "magenta": 0.0099,
+     "black": 0.2856,
+     "grey": 0.0026,
+     "white": 0.0001
+    },
+    "dominant": "orange",
+    "theo": 10.89
+   },
+   {
+    "row": 119,
+    "key": "unknown-lucky-penny-2",
+    "game": "Lucky Penny 2",
+    "shares": {
+     "red": 0.0892,
+     "orange": 0.3927,
+     "yellow": 0.0903,
+     "green": 0.0615,
+     "cyan": 0.0115,
+     "blue": 0.2582,
+     "purple": 0.0198,
+     "magenta": 0.026,
+     "black": 0.0236,
+     "grey": 0.0267,
+     "white": 0.0004
+    },
+    "dominant": "orange",
+    "theo": null
+   },
+   {
+    "row": 120,
+    "key": "3oaks-lucky-penny-3-pots",
+    "game": "Lucky Penny 3 Pots: Super Wheel",
+    "shares": {
+     "red": 0.0942,
+     "orange": 0.4527,
+     "yellow": 0.1695,
+     "green": 0.0728,
+     "cyan": 0.026,
+     "blue": 0.1013,
+     "purple": 0.01,
+     "magenta": 0.0211,
+     "black": 0.023,
+     "grey": 0.0284,
+     "white": 0.001
+    },
+    "dominant": "orange",
+    "theo": null
+   },
+   {
+    "row": 125,
+    "key": "lnw-money-link-ultimate-8",
+    "game": "Money Link Ultimate 8",
+    "shares": {
+     "red": 0.2549,
+     "orange": 0.2817,
+     "yellow": 0.0713,
+     "green": 0.0185,
+     "cyan": 0.0132,
+     "blue": 0.1222,
+     "purple": 0.0058,
+     "magenta": 0.0188,
+     "black": 0.1923,
+     "grey": 0.021,
+     "white": 0.0002
+    },
+    "dominant": "orange",
+    "theo": 13.56
+   },
+   {
+    "row": 126,
+    "key": "3oaks-more-magic-apples",
+    "game": "More Magic Apple",
+    "shares": {
+     "red": 0.126,
+     "orange": 0.1576,
+     "yellow": 0.0709,
+     "green": 0.2442,
+     "cyan": 0.1168,
+     "blue": 0.1355,
+     "purple": 0.0557,
+     "magenta": 0.0319,
+     "black": 0.038,
+     "grey": 0.0229,
+     "white": 0.0003
+    },
+    "dominant": "green",
+    "theo": null
+   },
+   {
+    "row": 128,
+    "key": "playtech-oink-oink-oink",
+    "game": "Oink Oink Oink",
+    "shares": {
+     "red": 0.0557,
+     "orange": 0.0947,
+     "yellow": 0.0719,
+     "green": 0.0717,
+     "cyan": 0.0065,
+     "blue": 0.0234,
+     "purple": 0.0877,
+     "magenta": 0.0589,
+     "black": 0.507,
+     "grey": 0.0147,
+     "white": 0.0079
+    },
+    "dominant": "orange",
+    "theo": 10.52
+   },
+   {
+    "row": 130,
+    "key": "elk-pirots-4",
+    "game": "Pirots 4",
+    "shares": {
+     "red": 0.0329,
+     "orange": 0.0353,
+     "yellow": 0.0151,
+     "green": 0.0151,
+     "cyan": 0.026,
+     "blue": 0.7005,
+     "purple": 0.0201,
+     "magenta": 0.0179,
+     "black": 0.0986,
+     "grey": 0.0368,
+     "white": 0.0016
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 134,
+    "key": "lnw-quick-hit-link-gems",
+    "game": "Quick Hit Link Gems",
+    "shares": {
+     "red": 0.29,
+     "orange": 0.1238,
+     "yellow": 0.043,
+     "green": 0.0885,
+     "cyan": 0.0043,
+     "blue": 0.1108,
+     "purple": 0.0395,
+     "magenta": 0.0466,
+     "black": 0.2468,
+     "grey": 0.0061,
+     "white": 0.0006
+    },
+    "dominant": "red",
+    "theo": 9.37
+   },
+   {
+    "row": 135,
+    "key": "ags-rakin-bacon-triple-oink-san-shen-zhu",
+    "game": "Rakin Bacon Triple Oink San Shen Zhu",
+    "shares": {
+     "red": 0.3088,
+     "orange": 0.2357,
+     "yellow": 0.0994,
+     "green": 0.0246,
+     "cyan": 0.0027,
+     "blue": 0.0605,
+     "purple": 0.0045,
+     "magenta": 0.0101,
+     "black": 0.2462,
+     "grey": 0.007,
+     "white": 0.0005
+    },
+    "dominant": "red",
+    "theo": 10.94
+   },
+   {
+    "row": 137,
+    "key": "igt-rising-rockets-emperor",
+    "game": "Rising Rockets Emperor",
+    "shares": {
+     "red": 0.4721,
+     "orange": 0.2057,
+     "yellow": 0.0564,
+     "green": 0.0305,
+     "cyan": 0.0022,
+     "blue": 0.0158,
+     "purple": 0.001,
+     "magenta": 0.0609,
+     "black": 0.1499,
+     "grey": 0.0051,
+     "white": 0.0004
+    },
+    "dominant": "red",
+    "theo": 7.9
+   },
+   {
+    "row": 144,
+    "key": "pragmatic-sugar-rush-1000",
+    "game": "Sugar Rush 1000",
+    "shares": {
+     "red": 0.082,
+     "orange": 0.0599,
+     "yellow": 0.0156,
+     "green": 0.0527,
+     "cyan": 0.087,
+     "blue": 0.2861,
+     "purple": 0.1274,
+     "magenta": 0.2289,
+     "black": 0.0328,
+     "grey": 0.0259,
+     "white": 0.0017
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 145,
+    "key": "playson-sugar-teddy",
+    "game": "Sugar Teddy",
+    "shares": {
+     "red": 0.0903,
+     "orange": 0.083,
+     "yellow": 0.0202,
+     "green": 0.0333,
+     "cyan": 0.0245,
+     "blue": 0.0562,
+     "purple": 0.5199,
+     "magenta": 0.1024,
+     "black": 0.0687,
+     "grey": 0.0007,
+     "white": 0.0007
+    },
+    "dominant": "purple",
+    "theo": null
+   },
+   {
+    "row": 146,
+    "key": "jili-super-ace",
+    "game": "Super Ace",
+    "shares": {
+     "red": 0.0621,
+     "orange": 0.036,
+     "yellow": 0.0058,
+     "green": 0.0008,
+     "cyan": 0.0547,
+     "blue": 0.1521,
+     "purple": 0.0033,
+     "magenta": 0.0048,
+     "black": 0.642,
+     "grey": 0.0368,
+     "white": 0.0016
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 147,
+    "key": "octoplay-super-grand-link-express-hold-and-win",
+    "game": "Super Grand Link Express Hold And Win",
+    "shares": {
+     "red": 0.0569,
+     "orange": 0.1768,
+     "yellow": 0.1179,
+     "green": 0.032,
+     "cyan": 0.0011,
+     "blue": 0.0876,
+     "purple": 0.239,
+     "magenta": 0.0356,
+     "black": 0.2264,
+     "grey": 0.0211,
+     "white": 0.0056
+    },
+    "dominant": "purple",
+    "theo": 8.88
+   },
+   {
+    "row": 148,
+    "key": "lnw-super-hot-flaming-pots-mr-lee",
+    "game": "Super Hot Flaming Pots Mr Lee",
+    "shares": {
+     "red": 0.3535,
+     "orange": 0.0608,
+     "yellow": 0.0337,
+     "green": 0.0775,
+     "cyan": 0.0059,
+     "blue": 0.0469,
+     "purple": 0.0426,
+     "magenta": 0.1821,
+     "black": 0.1447,
+     "grey": 0.0512,
+     "white": 0.0012
+    },
+    "dominant": "red",
+    "theo": 13.48
+   },
+   {
+    "row": 149,
+    "key": "pragmatic-sweet-bonanza",
+    "game": "Sweet Bonanza",
+    "shares": {
+     "red": 0.1509,
+     "orange": 0.1607,
+     "yellow": 0.0506,
+     "green": 0.0941,
+     "cyan": 0.1586,
+     "blue": 0.0987,
+     "purple": 0.0177,
+     "magenta": 0.2461,
+     "black": 0.0023,
+     "grey": 0.0172,
+     "white": 0.0031
+    },
+    "dominant": "magenta",
+    "theo": null
+   },
+   {
+    "row": 152,
+    "key": "koala-voltage-blitz",
+    "game": "Voltage Blitz Vortex",
+    "shares": {
+     "red": 0.006,
+     "orange": 0.0119,
+     "yellow": 0.0111,
+     "green": 0.013,
+     "cyan": 0.0279,
+     "blue": 0.747,
+     "purple": 0.0468,
+     "magenta": 0.0132,
+     "black": 0.1136,
+     "grey": 0.0085,
+     "white": 0.001
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 153,
+    "key": "hacksaw-wanted-dead-or-a-wild",
+    "game": "Wanted Dead or a Wild",
+    "shares": {
+     "red": 0.1084,
+     "orange": 0.1544,
+     "yellow": 0.0603,
+     "green": 0.0718,
+     "cyan": 0.0077,
+     "blue": 0.0003,
+     "purple": 0.0001,
+     "magenta": 0.0002,
+     "black": 0.5281,
+     "grey": 0.0664,
+     "white": 0.0023
+    },
+    "dominant": "orange",
+    "theo": null
+   },
+   {
+    "row": 155,
+    "key": "bigbart-wild-wagon",
+    "game": "Wild Wagon",
+    "shares": {
+     "red": 0.4399,
+     "orange": 0.3063,
+     "yellow": 0.0063,
+     "green": 0.0027,
+     "cyan": 0.011,
+     "blue": 0.1136,
+     "purple": 0.0018,
+     "magenta": 0.0017,
+     "black": 0.0094,
+     "grey": 0.1065,
+     "white": 0.0007
+    },
+    "dominant": "red",
+    "theo": null
+   },
+   {
+    "row": 156,
+    "key": "inspired-wolf-it-up-again",
+    "game": "Wolf It Up Again",
+    "shares": {
+     "red": 0.189,
+     "orange": 0.1425,
+     "yellow": 0.0955,
+     "green": 0.4164,
+     "cyan": 0.0083,
+     "blue": 0.0373,
+     "purple": 0.0157,
+     "magenta": 0.013,
+     "black": 0.056,
+     "grey": 0.0258,
+     "white": 0.0005
+    },
+    "dominant": "green",
+    "theo": 12.15
+   },
+   {
+    "row": 157,
+    "key": "gamesglobal-wolf-prime-diamond-x-up",
+    "game": "Wolf Prime Diamond X Up",
+    "shares": {
+     "red": 0.0345,
+     "orange": 0.0315,
+     "yellow": 0.0115,
+     "green": 0.0047,
+     "cyan": 0.0419,
+     "blue": 0.591,
+     "purple": 0.0261,
+     "magenta": 0.018,
+     "black": 0.1972,
+     "grey": 0.0421,
+     "white": 0.0016
+    },
+    "dominant": "blue",
+    "theo": 10.46
+   },
+   {
+    "row": 158,
+    "key": "playngo-wrappin-gold",
+    "game": "Wrappin Gold",
+    "shares": {
+     "red": 0.068,
+     "orange": 0.2556,
+     "yellow": 0.0351,
+     "green": 0.0584,
+     "cyan": 0.0267,
+     "blue": 0.3748,
+     "purple": 0.0157,
+     "magenta": 0.0304,
+     "black": 0.0858,
+     "grey": 0.0475,
+     "white": 0.0019
+    },
+    "dominant": "blue",
+    "theo": 10.85
+   },
+   {
+    "row": 159,
+    "key": "kendoo-zeus-power",
+    "game": "Zeus Power",
+    "shares": {
+     "red": 0.2063,
+     "orange": 0.3005,
+     "yellow": 0.0596,
+     "green": 0.0207,
+     "cyan": 0.0777,
+     "blue": 0.1338,
+     "purple": 0.0863,
+     "magenta": 0.085,
+     "black": 0.0228,
+     "grey": 0.0066,
+     "white": 0.0008
+    },
+    "dominant": "orange",
+    "theo": null
+   },
+   {
+    "row": 160,
+    "key": "pragmatic-zeus-vs-hades-pop",
+    "game": "Zeus vs Hades POP",
+    "shares": {
+     "red": 0.1163,
+     "orange": 0.0929,
+     "yellow": 0.0442,
+     "green": 0.0226,
+     "cyan": 0.0689,
+     "blue": 0.5768,
+     "purple": 0.0181,
+     "magenta": 0.0275,
+     "black": 0.0092,
+     "grey": 0.0211,
+     "white": 0.0024
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 161,
+    "key": "new-voltage-blitz-rapid-rubyplay",
+    "game": "Voltage Blitz Rapid",
+    "shares": {
+     "red": 0.0077,
+     "orange": 0.0228,
+     "yellow": 0.0253,
+     "green": 0.0161,
+     "cyan": 0.2142,
+     "blue": 0.5179,
+     "purple": 0.0507,
+     "magenta": 0.0222,
+     "black": 0.1144,
+     "grey": 0.0085,
+     "white": 0.0003
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 162,
+    "key": "new-voltage-blitz-rapid-boost-koala-games",
+    "game": "Voltage Blitz Rapid Boost",
+    "shares": {
+     "red": 0.0044,
+     "orange": 0.0093,
+     "yellow": 0.01,
+     "green": 0.0057,
+     "cyan": 0.2855,
+     "blue": 0.4197,
+     "purple": 0.1762,
+     "magenta": 0.0862,
+     "black": 0.0,
+     "grey": 0.0028,
+     "white": 0.0001
+    },
+    "dominant": "blue",
+    "theo": null
+   },
+   {
+    "row": 165,
+    "key": "new-pink-joker-hold-and-win",
+    "game": "Pink Joker: Hold and Win",
+    "shares": {
+     "red": 0.0799,
+     "orange": 0.1553,
+     "yellow": 0.0855,
+     "green": 0.0211,
+     "cyan": 0.0023,
+     "blue": 0.0111,
+     "purple": 0.0104,
+     "magenta": 0.6093,
+     "black": 0.0231,
+     "grey": 0.0017,
+     "white": 0.0002
+    },
+    "dominant": "magenta",
+    "theo": null
+   }
+  ],
+  "theoGames": 49,
+  "thirdSize": 16
  }
 }
