@@ -6,6 +6,8 @@ Reads:  registry/games.json; reports/*/report.json, rankings.json and unify.json
         written documents, when they exist).
 Writes: site/index.html, self-contained (the pictures are inside it), and site/site.json (what it holds).
 
+The Summary and the Games page count the games in each analysis state (the ledger's, at each build).
+
 Pages, each at its own plain #address: summary, reports, report-<id>, games, game-<id>, art-report,
 next-steps, backgrounds (when documents/background-recommendations.md exists, with the pictures of
 documents/backgrounds/ that it names), selected-backgrounds (when documents/selected-backgrounds.md
@@ -220,6 +222,31 @@ def boards():
     return [json.loads(p.read_text()) for p in sorted(L.BOARDS.glob("*/board.json"), reverse=True)]
 
 
+STATUS_ORDER = ["complete", "running", "found", "blocked", "none"]
+
+
+def status_counts(group):
+    """How many games of a group are in each analysis state, from the ledger."""
+    counts = {k: 0 for k in STATUS_ORDER}
+    for g in group:
+        st = g["analysis"]["art"]["status"]
+        counts[st] = counts.get(st, 0) + 1
+    return counts
+
+
+def status_table(groups):
+    """The analysis status in numbers: one row per (label, games) group; a state no game is in is left out."""
+    shown = [k for k in STATUS_ORDER if any(status_counts(gs).get(k) for _, gs in groups)]
+    head = ["Games"] + [STATUS[k][0] for k in shown] + ["Total", "Analysed share"]
+    rows = []
+    for label, gs in groups:
+        c = status_counts(gs)
+        n = len(gs)
+        share = f"{round(100 * c['complete'] / n)}%" if n else "–"
+        rows.append([label] + [f'<span class="num">{c.get(k, 0)}</span>' for k in shown] + [f'<span class="num">{n}</span>', f'<span class="num">{share}</span>'])
+    return table(head, rows, "status")
+
+
 def page_summary(ledger, games, reports, digests, leaders):
     done = [g for g in leaders if games[g]["analysis"]["art"]["status"] == "complete"]
     analysed_all = [g for g in games.values() if g["analysis"]["art"]["status"] == "complete"]
@@ -231,6 +258,20 @@ def page_summary(ledger, games, reports, digests, leaders):
     ]
     out = ['<p class="lede">Which slot games lead the market reports the studio receives, and what their art is made of. Each game is analysed once, however many reports name it.</p>']
     out.append('<dl class="facts">' + "".join(f"<div><dt>{label}</dt><dd>{n}</dd></div>" for n, label in facts) + "</dl>")
+    groups = []
+    if leaders:
+        groups.append(("The leading slot games", [games[g] for g in leaders]))
+    for b in boards():
+        picked = [g for g in games.values() if any(k["board"] == b["id"] for k in g.get("picks", []))]
+        if picked:
+            groups.append((f"From the {esc(b['title'])}", picked))
+    record = [g for g in games.values() if g["id"] not in leaders and not g.get("picks") and (g["existing"] or g["analysis"]["art"]["status"] != "none")]
+    if record:
+        groups.append(("Already on the studio's record", record))
+    groups.append(("<strong>All games on record</strong>", list(games.values())))
+    out.append("<h3>Where the analyses stand</h3>")
+    out.append('<p class="note">Counted from the ledger at each build. A game can be in more than one group; the last row counts each game once.</p>')
+    out.append(status_table(groups))
     if leaders:
         rows = []
         for gid, info in sorted(leaders.items(), key=lambda kv: (kv[1]["position"], kv[0])):
@@ -312,7 +353,8 @@ def page_games(games, leaders):
         reports = sorted({a["report"] for a in g["appearances"]})
         rows.append([game_link(g), esc(g["provider"] or ""), esc(g["type"]), source_cell(g), f'<span class="num">{leaders[g["id"]]["position"]}</span>' if g["id"] in leaders else "", f'<span class="num">{len(reports)}</span>', pill(g["analysis"]["art"]["status"]), art_links(g)])
     control = '<label class="filter" for="game-filter">Find a game or provider <input id="game-filter" type="search" autocomplete="off"></label>'
-    return "Games", control + table(["Game", "Provider", "Type", "Source", "Best position", "Reports", "Art analysis", "Open"], rows, "filterable")
+    counts = status_table([("All games on record", list(games.values()))])
+    return "Games", counts + control + table(["Game", "Provider", "Type", "Source", "Best position", "Reports", "Art analysis", "Open"], rows, "filterable")
 
 
 def page_game(g, digests, reports):
