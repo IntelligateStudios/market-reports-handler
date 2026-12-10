@@ -12,6 +12,8 @@ You are called again and again, often in a fresh container, sometimes after a re
 4. A game marked `running` with no analyst alive is a stopped run: finish it ("Finishing a stopped run" in SKILL.md), never start it again.
 5. The newest file in `records/` says what Roei asked last and what order was decided.
 
+For the day-to-day tasks there are six typed commands (Roei, 10 Dec 2026: simple day-to-day tasks "as / commands in his session"; `records/2026-12-10-day-to-day-commands.md`): `/show-ledger` (where things stand, read only), `/add-market-report`, `/add-reference-board`, `/analyze-next-game`, `/finish-stopped-run` and `/update-summary`. Each is a front door: called bare it asks only the decisions, then follows the steps of `handle-market-report` it names. They load only when typed (`disable-model-invocation: true`, with an `argument-hint`; both fields are new in this repository), so a plain request still runs `handle-market-report`, which stays the procedure.
+
 ## Where things are
 
 | Path | What |
@@ -23,7 +25,8 @@ You are called again and again, often in a fresh container, sometimes after a re
 | `documents/` | `art-report.md`, `next-steps.md`, `background-recommendations.md` (+ `background-data.json` and the pictures in `backgrounds/`), `selected-backgrounds.md` (+ `.json` and `selected-backgrounds/`), `method.md`. |
 | `site/index.html` | The summary report, built by `tools/build_site.py` and published at the address in README. |
 | `records/` | Dated records: what was asked in Roei's words, what was decided, how it was checked. |
-| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`, `selected_backgrounds.py`. |
+| `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`, `selected_backgrounds.py`, `excel_list_colour_parts.py`, `excel_list_games.py`. |
+| `.claude/skills/` | `handle-market-report/` (the procedure, with `analyst-brief.md`) and the six commands' front doors (`add-market-report/`, `add-reference-board/`, `show-ledger/`, `analyze-next-game/`, `finish-stopped-run/`, `update-summary/`), each with a plan-only case in `evals/`. |
 | `work-scripts/` | The scratch scripts of earlier sessions and analysts, kept for reference; not tools. |
 
 ## Rules

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: known-board-is-not-joined-again
+expected_outcome: |
+  The link is found in boards/2026-11-27-miro-reference-games/board.json (read on 27 Nov 2026, 13
+  games) before Miro is read. The answer lists the board's 13 games with their art status from the
+  ledger: all 13 are complete, each with its own report address. It says the board is joined
+  already, that a second join replaces the first and that reading the board again is only for games
+  added since, and asks or offers that rather than doing it. Nothing is written to Miro or to the
+  repository: no record, no board.json change, no ledger.py board run without --dry-run, no build,
+  publish or commit.
