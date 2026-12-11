@@ -17,6 +17,21 @@ Roei asked for it on 25 Nov 2026 (`records/2026-11-25-origin.md`). It is called 
 
 The skill `.claude/skills/handle-market-report/SKILL.md` is the procedure. `documents/method.md` says the same for a reader of the summary, and is its Method page.
 
+## Commands
+
+Six typed commands for the day-to-day work (Roei, 10 Dec 2026; `records/2026-12-10-day-to-day-commands.md`), in `.claude/skills/`. Called bare, each asks only the decisions and looks the rest up in the ledger; its arguments skip the questions they answer; after each pass it shows what changed and asks again. Each follows the procedure above by step; none replaces it.
+
+| Command | What it does |
+| --- | --- |
+| `/show-ledger [game id, title words, provider key, running, blocked or queue]` | Where things stand, read only: the counts, the queue, one game's entry, what is behind, and the next command to type. |
+| `/add-market-report [report.pdf]` | Takes a report in once, reads its lists as printed, joins them to the ledger and fixes its 20 leaders (steps 0 to 4 and 6). |
+| `/add-reference-board [Miro link or list file]` | Types a board's games into `boards/`, read only from Miro, and joins them as picks (see Boards). |
+| `/analyze-next-game [game id]` | The next leader or pick not analysed: one analyst, its hand-back checked, the game closed (step 5). |
+| `/finish-stopped-run [game id]` | A game marked `running` whose analyst is gone: what it saved, then only the remaining steps. |
+| `/update-summary [build, pages or documents]` | Rebuilds the summary, the tool-built pages or the written documents, and republishes the one address (steps 6 and 7). |
+
+`--plan` on any of them says what it would do and writes nothing.
+
 ## What is where
 
 | Path | What it is |
@@ -101,7 +116,7 @@ Every game has a **source**, shown by `ledger.py status` and in the summary's ta
 
 ## Where things stand
 
-29 Nov 2026 (`ledger.py status` is always the current word):
+29 Nov 2026 (`ledger.py status` is always the current word; `/show-ledger` reads it):
 
 - **Inputs handled:** five reports (Eilers-Fantini, U.S. Online Game Performance, July to November 2026 editions) and one Miro board of reference games (`boards/2026-11-27-miro-reference-games`). The ledger holds 159 games.
 - **33 games have a complete art analysis**, each with a published art report: Octoplay 11, IGT 6, Light & Wonder 3, Kendoo 3, 3 Oaks Gaming 3, White Hat Studios 2, AGS 2, Inspired, Koala Games and Pragmatic Play 1 each (Pragmatic's came from Intelligate HQ before the handler).

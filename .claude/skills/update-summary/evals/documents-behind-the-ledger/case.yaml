@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: documents-behind-the-ledger
+expected_outcome: |
+  A plan only. site/site.json says the summary was built at 2026-12-02T18:43:46Z, after the ledger's
+  last update (2026-12-01T14:07:09Z), so the summary is current with the ledger. The three written
+  documents (art-report.md, next-steps.md, background-recommendations.md) say near their top that
+  they rest on sixteen analysed games (written 27 Nov 2026), while the ledger counts 42 complete: a
+  revision is due, following handle-market-report step 7 (revised not restarted, the top saying
+  which reports and how many games, every statement naming its games, nothing invented). The plan
+  names the summary address https://claude.ai/artifact/LmgXcz5py18WGQnzQZipts and the owner check
+  before republishing there. build_site.py is not run (it builds on any call); nothing written,
+  built, published or committed.

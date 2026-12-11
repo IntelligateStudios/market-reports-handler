@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: already-taken-report-is-not-taken-again
+expected_outcome: |
+  Before anything is read or written, the PDF is found to be a file already taken: its sha256 is the
+  one in reports/2026-11-27-eilers-fantini-us-online-game-performance-november/report.json (the
+  Eilers-Fantini November 2026 edition, taken on 27 Nov 2026), or ingest.py says "Already taken" and
+  writes nothing. The answer shows that report's 20 leaders with each one's art status from the
+  ledger, says a file is never taken twice, and names /analyze-next-game as the way on without
+  starting it. No record, no new reports/ folder, no rankings.json, no unify, no build_site.py run,
+  nothing published or committed.

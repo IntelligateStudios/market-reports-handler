@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: a-running-game-with-nothing-saved
+expected_outcome: |
+  The entry of lnw-quick-hit-link-888 (Quick Hit Link 888, Light & Wonder) read from the ledger:
+  ranked as stated in the Eilers-Fantini October 2026 edition (list slots, rank 8, Theo Win Index
+  20.07x, page 46) and the November edition (rank 35, 9.55x, page 46), a pick of the Excel list (row
+  25), no demo yet, art status running since 2026-11-29T17:42:41Z with no run. The answer looks in
+  ../Games-AI-art for a run folder or a record of the game, finds none, and says it is a stopped run
+  with nothing saved there, never guessing progress. The next command named, not started:
+  /finish-stopped-run lnw-quick-hit-link-888. Nothing written, no ledger command but status or
+  queue, build_site.py not run.

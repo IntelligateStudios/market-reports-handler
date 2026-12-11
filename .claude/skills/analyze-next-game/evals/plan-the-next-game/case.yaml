@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: plan-the-next-game
+expected_outcome: |
+  A plan only. The ledger shows lnw-quick-hit-link-888 marked running since 29 Nov 2026: one analyst
+  at a time and a stopped run is finished before anything new, so the plan says it comes first
+  (through /finish-stopped-run), unless another session has it, and does not ask or launch anything.
+  The order is read from records/2026-11-27-miro-board-games.md (Roei's "Complete all what you can")
+  and the queue: blocked leaders are skipped with their reasons, and the next game not started is
+  inspired-halloween-golden-winner-grand-chance (Halloween Golden Winner Grand Chance, Inspired,
+  position 15, November 2026 edition). Its demo is still to find; the provider's section of
+  ../Games-AI-art/.claude/skills/extract-game-art/providers.md is read. The plan names what the
+  analyst would be given (analyst-brief.md by path, the record path) and that the run is long. No
+  ledger.py start, no Agent launched, nothing written, committed, published or billed.
