@@ -26,7 +26,7 @@ For the day-to-day tasks there are six typed commands (Roei, 10 Dec 2026: simple
 | `site/index.html` | The summary report, built by `tools/build_site.py` and published at the address in README. |
 | `records/` | Dated records: what was asked in Roei's words, what was decided, how it was checked. |
 | `tools/` | `ingest.py`, `ledger.py`, `build_site.py`, `find_demo.js`, `close_game.sh`, `keep_work_scripts.py`, `background_thumbs.py`, `selected_backgrounds.py`, `excel_list_colour_parts.py`, `excel_list_games.py`. |
-| `.claude/skills/` | `handle-market-report/` (the procedure, with `analyst-brief.md`) and the six commands' front doors (`add-market-report/`, `add-reference-board/`, `show-ledger/`, `analyze-next-game/`, `finish-stopped-run/`, `update-summary/`), each with a plan-only case in `evals/`. |
+| `.claude/skills/` | `handle-market-report/` (the procedure, with `analyst-brief.md`) and the six commands' front doors (`add-market-report/`, `add-reference-board/`, `show-ledger/`, `analyze-next-game/`, `finish-stopped-run/`, `update-summary/`), each with one eval case in `evals/` that writes nothing (`--plan`; `/show-ledger` only reads). |
 | `work-scripts/` | The scratch scripts of earlier sessions and analysts, kept for reference; not tools. |
 
 ## Rules

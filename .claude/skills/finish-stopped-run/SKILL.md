@@ -26,12 +26,13 @@ Arguments: `$ARGUMENTS`
    - Its `started` and `run` from the ledger entry (read as `.claude/skills/show-ledger/SKILL.md` step 1 does).
    - Ask: Is another session analysing <game> now? No, it stopped (Recommended) / Yes: stop here (one analyst at a time). With `--plan`, say this instead of asking.
 
-1. **Find what it saved** (SKILL.md "After a restart"). The run folder is `<YYYY-MM-DD>-<HHMM>-<game id>` and the record `<YYYY-MM-DD>-<game id>.md`:
+1. **Find what it saved** (SKILL.md "After a restart"). The run folder is the ledger entry's `run` when it names one; otherwise `<YYYY-MM-DD>-<HHMM>-<provider key>-<slug>` and the record `<YYYY-MM-DD>-<provider key>-<slug>.md`, the slug as the analyst wrote it, which is not always the ledger id's (`kendoo-4-gold-cards` ran as `2026-11-27-2126-kendoo-4-gold-carts`, `unknown-lucky-penny-2` as `2026-11-28-2047-3oaks-lucky-penny-2`). So list the provider's runs and records and search them for the title:
    ```bash
-   ls -d "$ART"/runs/*-<game id> "$ART"/records/*-<game id>.md 2>/dev/null
-   git -C "$ART" log --all --oneline -- "runs/*-<game id>/*" "records/*-<game id>.md" | head
+   ls -d "$ART"/runs/*-<provider key>-* "$ART"/records/*-<provider key>-*.md 2>/dev/null
+   grep -ril --exclude-dir=raw --include='*.md' --include=run.json "<title words>" "$ART"/runs "$ART"/records
+   git -C "$ART" log --all --oneline -- "runs/*-<provider key>-*" "records/*-<provider key>-*" | head -20
    git -C "$ART" status --short -- runs records
-   gh pr list --repo IntelligateStudios/Games-AI-art --state open   # or the session's GitHub tools, read only
+   gh api "repos/IntelligateStudios/Games-AI-art/pulls?state=open" --jq '.[] | "\(.number) \(.head.ref) \(.title)"'   # read only; REST, as gh pr list needs GraphQL, which cloud sessions refuse
    ```
    Fetch first (`git -C "$ART" fetch origin`) when the session may, so other branches are seen, and say which branches were searched.
    - **Nothing anywhere** (no folder, no record, no commit on any branch searched): the analyst saved nothing, so there is nothing to finish. Say so, with where you looked; never invent progress. Propose, as "confirm this proposal": analyse it from the start, one analyst, as `.claude/skills/analyze-next-game/SKILL.md` steps 2 to 7 do (`ledger.py start <game id>` again). Nothing saved is lost by that.
